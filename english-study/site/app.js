@@ -435,11 +435,11 @@ function drawOrder(){
   '<div class="row" style="justify-content:center">'+(o.wrong.length?'<button class="primary" data-act="oretry">틀린 문장 다시 풀기 '+o.wrong.length+'</button><button data-act="oagain">다시 풀기</button>':'<button class="primary" data-act="oagain">다시 풀기</button>')+'</div></div>';return}
  const x=o.list[o.i],tk=x.en.split(' ');
  o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>tk[v]===tk[i])&&tries++<5)o.mix=shuffle(o.mix);
- o.picked=[];o.checked=false;o.missed=false;o.busy=false;
+ o.picked=[];o.checked=false;o.missed=false;o.busy=false;o.hints=0;
  body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+LV[o.lv]+' '+(o.i+1)+' / '+o.list.length+'</span></div>')+
  '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
  '<div class="slot" id="slot" aria-label="내가 만든 문장"></div><div class="pool" id="pool"></div>'+
- '<div class="row"><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':'')+'</div><div id="ores"></div>';
+ '<div class="row"><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':o.lv===4?'<button data-act="hint">💡 힌트</button>':'')+'</div><div id="ores"></div>';
  drawChips();
 }
 function drawChips(){
@@ -453,7 +453,7 @@ function checkOrder(force){
  if(!force&&o.picked.length<o.tk.length){$('#ores').innerHTML='<p class="mut">단어를 모두 놓아 주세요.</p>';return}
  const ok=!force&&built===en;
  const last=o.mode==='quiz'&&o.i+1>=o.list.length;
- if(ok){o.checked=true;if(o.mode==='quiz'&&!o.missed)o.score++;
+ if(ok){o.checked=true;if(o.mode==='quiz'&&!o.missed&&!o.hints)o.score++;
   $('#slot').classList.add('ok');$('#ores').innerHTML='<div class="res ok"><h3>정답이에요 👍</h3></div>';say(en);
   const keep=o;o.t=setTimeout(()=>{if(ord===keep&&keep.checked){nextOrder()}},1300);return}
  if(!force&&!o.missed){o.missed=true;if(o.mode==='quiz')o.wrong.push(x);
@@ -508,7 +508,7 @@ document.addEventListener('click',e=>{
   case 'peek':b.classList.toggle('show');break;
   case 'check':checkOrder(false);break;
   case 'reset':if(!ord.checked){ord.picked=[];drawChips();$('#ores').innerHTML=''}break;
-  case 'hint':{const o=ord;if(o.checked)return;let k=0;while(k<o.picked.length&&o.tk[o.picked[k]]===o.tk[k])k++;
+  case 'hint':{const o=ord;if(o.checked||o.busy)return;o.hints++;if(o.mode==='quiz')$('#ores').innerHTML='<p class="mut" style="font-size:13px">힌트를 쓴 문제는 맞혀도 점수에 들어가지 않아요.</p>';let k=0;while(k<o.picked.length&&o.tk[o.picked[k]]===o.tk[k])k++;
    const want=o.tk[k];if(want===undefined)return;const used=new Set(o.picked.slice(0,k));
    const ti=o.tk.findIndex((t,i)=>t===want&&!used.has(i));o.picked=[...o.picked.slice(0,k),ti];drawChips();autoCheck();break}
   case 'show':checkOrder(true);break;

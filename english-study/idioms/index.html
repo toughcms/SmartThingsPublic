@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영어 숙어 퀴즈</title>
+<meta name="claude:search" content="일상 영어 숙어 100개를 퀴즈로 외우는 학습 앱. 뜻 고르기, 예문 빈칸 채우기, 플래시카드 세 가지 방식으로 풀고, 틀린 숙어는 더 자주 다시 나오는 간격 반복 방식이다. 학습 기록과 연속 학습일이 저장되며 단어장 앱이나 Anki 같은 암기 카드처럼 쓴다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 짧고 경쾌한 연습장. 한 번에 한 문제, 군더더기 없음.
+   IDEA: 손에 쥔 단어 카드 한 장. 카드가 곧 화면의 주인공.
+   PICTURE: 큰 숙어 카드 + 보기 4개. 맞히면 민트, 틀리면 코랄.
+   COLOUR and TYPE: 흑백 + 민트 #b8f5d0 한 필드. Space Grotesk 숙어, Inter/Noto Sans KR 본문.
+   LAYOUT: 상단 진행 줄, 카드, 보기, 해설. 600px 아래에서 한 줄로 쌓임. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e10);--ink:light-dark(#111214,#f2f3f1);--mut:light-dark(#5d6168,#9ba0a6);
+ --line:light-dark(#e4e5e2,#26282c);--soft:light-dark(#f4f5f2,#17191c);--mint:#b8f5d0;--mintink:light-dark(#0f5132,#b8f5d0);
+ --bad:light-dark(#fde2e1,#3a1717);--badink:light-dark(#a1191b,#ffb4b1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(18px,4vw,40px) max(4vw,16px) 48px}
+h1{font:700 clamp(26px,5vw,34px)/1.05 "Space Grotesk","Noto Sans KR",sans-serif;margin:0}
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.stats{display:flex;gap:18px;font-size:13px;color:var(--mut)}.stats b{display:block;font:700 22px/1.1 "Space Grotesk",sans-serif;color:var(--ink)}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;padding-bottom:2px}
+.tabs button{flex:none}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--mintink);outline-offset:2px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{background:var(--mint);color:#0b2a1b;border-radius:20px;padding:clamp(22px,5vw,36px);min-height:200px;display:flex;flex-direction:column;justify-content:center;gap:10px;position:relative}
+.card .lab{font-size:13px;opacity:.75}
+.card .q{font:700 clamp(26px,6vw,40px)/1.1 "Space Grotesk","Noto Sans KR",sans-serif;text-wrap:balance;margin:0}
+.card .q.sent{font:500 clamp(19px,4vw,24px)/1.4 Inter,"Noto Sans KR",sans-serif}
+.card .q .gap{display:inline-block;min-width:3.2em;border-bottom:3px solid #0b2a1b}
+.card .sub{font-size:15px;opacity:.8;margin:0}
+.speak{position:absolute;top:12px;right:12px;min-height:40px;padding:0 12px;background:rgba(255,255,255,.55);border-color:transparent;color:#0b2a1b}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.opts button{min-height:60px;text-align:left;padding:10px 14px;line-height:1.35}
+.opts button.ok{background:var(--mint);color:#0b2a1b;border-color:#3fbf7a}
+.opts button.no{background:var(--bad);color:var(--badink);border-color:var(--badink)}
+.opts button:disabled{cursor:default}
+.res{margin-top:14px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--soft)}
+.res h3{margin:0 0 4px;font-size:17px}.res p{margin:4px 0}.res .ko{color:var(--mut)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.primary{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.box{display:flex;gap:4px;margin-top:6px}.box i{width:18px;height:6px;border-radius:3px;background:var(--line)}.box i.on{background:#3fbf7a}.card .box i{background:rgba(0,0,0,.13)}.card .box i.on{background:#1f8a52}
+.list input{width:100%;font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);margin-bottom:10px}
+.list ul{list-style:none;margin:0;padding:0}.list li{border-bottom:1px solid var(--line);padding:12px 2px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.list li b{font-family:"Space Grotesk","Noto Sans KR",sans-serif}.list li span{color:var(--mut);font-size:14px}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--mut);align-self:start;white-space:nowrap}
+.tag.m{background:var(--mint);color:#0b2a1b}.tag.w{background:var(--bad);color:var(--badink)}
+.note{font-size:13px;color:var(--mut);margin-top:22px}
+.hide{display:none!important}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out}@keyframes in{from{transform:translateY(6px);opacity:.4}}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <div class="top">
+  <h1>영어 숙어 퀴즈</h1>
+  <div class="stats" aria-live="polite">
+   <div><b id="sLearned">0</b>외운 숙어</div>
+   <div><b id="sStreak">0</b>연속 학습일</div>
+   <div><b id="sToday">0</b>오늘 푼 문제</div>
+  </div>
+ </div>
+ <nav class="tabs" aria-label="학습 방식">
+  <button data-mode="meaning" aria-pressed="true">뜻 고르기</button>
+  <button data-mode="blank" aria-pressed="false">빈칸 채우기</button>
+  <button data-mode="flash" aria-pressed="false">카드 넘기기</button>
+  <button data-mode="list" aria-pressed="false">전체 목록</button>
+ </nav>
+
+ <section id="quiz">
+  <div class="card" id="card"></div>
+  <div class="opts" id="opts"></div>
+  <div class="row hide" id="flashBtns">
+   <button class="primary" id="fShow">뜻 보기</button>
+  </div>
+  <div class="row hide" id="flashGrade">
+   <button id="fNo">몰랐어요</button>
+   <button class="primary" id="fYes">알았어요</button>
+  </div>
+  <div class="res hide" id="res"></div>
+ </section>
+
+ <section class="list hide" id="list">
+  <input id="search" type="search" placeholder="숙어나 뜻으로 검색" aria-label="숙어 검색">
+  <ul id="ul"></ul>
+ </section>
+
+ <p class="note" id="syncNote">틀린 숙어는 자주, 맞힌 숙어는 점점 드물게 다시 나와요. 칸 5개가 모두 차면 ‘외운 숙어’가 됩니다.</p>
+</main>
+
+<script>
+{
+// [숙어, 뜻, 예문, 예문 뜻, 빈칸 단어]
+const RAW=[
+["a piece of cake","식은 죽 먹기, 아주 쉬운 일","The test was a piece of cake.","시험은 식은 죽 먹기였어.","cake"],
+["break the ice","어색한 분위기를 깨다","He told a joke to break the ice.","그는 어색함을 깨려고 농담을 했다.","ice"],
+["call it a day","오늘은 여기까지 하다","We're all tired. Let's call it a day.","다들 피곤하네. 오늘은 여기까지 하자.","day"],
+["hit the sack","잠자리에 들다","I'm exhausted. I'm going to hit the sack.","너무 피곤해. 이제 자러 갈래.","sack"],
+["under the weather","몸이 좀 안 좋은","I'm feeling a bit under the weather today.","오늘 몸이 좀 안 좋아.","weather"],
+["on cloud nine","너무 행복한","She's been on cloud nine since her promotion.","그녀는 승진 후 엄청 행복해한다.","cloud"],
+["once in a blue moon","아주 가끔","I play tennis once in a blue moon.","테니스는 아주 가끔 쳐.","moon"],
+["cost an arm and a leg","엄청 비싸다","That new car cost an arm and a leg.","그 새 차는 엄청 비쌌어.","arm"],
+["get the hang of","요령을 익히다","Linux is hard, but I'm getting the hang of it.","리눅스는 어렵지만 요령이 생기고 있어.","hang"],
+["keep in touch","연락하고 지내다","Let's keep in touch after the trip.","여행 끝나고도 연락하고 지내자.","touch"],
+["give someone a hand","~를 도와주다","Can you give me a hand with these boxes?","이 상자들 좀 도와줄래?","hand"],
+["it's on me","내가 낼게","Put your wallet away. Lunch is on me.","지갑 넣어. 점심은 내가 살게.","on"],
+["run into a problem","문제에 부딪히다","We ran into a problem with the server.","서버에 문제가 생겼어.","problem"],
+["sleep on it","하룻밤 자며 생각해 보다","Let me sleep on it and tell you tomorrow.","생각해 보고 내일 말해 줄게.","sleep"],
+["take a rain check","다음으로 미루다","Can I take a rain check on dinner?","저녁은 다음에 해도 될까?","rain"],
+["the ball is in your court","이제 네가 결정할 차례야","I made my offer. The ball is in your court.","난 제안했어. 이제 네 차례야.","court"],
+["hang in there","조금만 버텨","Exams are almost over. Hang in there!","시험 거의 끝났어. 조금만 버텨!","hang"],
+["no big deal","별일 아니야","Don't worry about it. It's no big deal.","걱정 마. 별일 아니야.","deal"],
+["beat around the bush","돌려 말하다","Stop beating around the bush and tell me.","돌려 말하지 말고 그냥 말해.","bush"],
+["cut to the chase","본론으로 들어가다","Let's cut to the chase. How much is it?","본론으로 가죠. 얼마예요?","chase"],
+["get out of hand","통제할 수 없게 되다","The party got out of hand.","파티가 걷잡을 수 없게 됐어.","hand"],
+["in hot water","곤경에 처한","He's in hot water with his boss.","그는 상사한테 단단히 찍혔어.","water"],
+["on the same page","생각이 같은","Let's make sure we're on the same page.","우리 생각이 같은지 확인하자.","page"],
+["pull someone's leg","놀리다, 농담하다","Relax, I'm just pulling your leg.","진정해, 그냥 농담이야.","leg"],
+["spill the beans","비밀을 털어놓다","Who spilled the beans about the party?","누가 파티 비밀을 말했어?","beans"],
+["let the cat out of the bag","비밀을 무심코 누설하다","She let the cat out of the bag about the wedding.","그녀가 결혼 소식을 무심코 흘렸어.","cat"],
+["miss the boat","기회를 놓치다","I waited too long and missed the boat.","너무 오래 기다리다 기회를 놓쳤어.","boat"],
+["back to square one","원점으로 돌아가다","The plan failed, so we're back to square one.","계획이 실패해서 원점이야.","square"],
+["see eye to eye","의견이 일치하다","We don't always see eye to eye.","우리가 늘 의견이 맞진 않아.","eye"],
+["a blessing in disguise","전화위복","Missing the flight was a blessing in disguise.","비행기를 놓친 게 전화위복이었어.","disguise"],
+["better late than never","늦더라도 안 하는 것보다 낫다","You finally called! Better late than never.","드디어 전화했구나! 늦어도 안 하는 것보다 낫지.","never"],
+["get cold feet","겁이 나서 망설이다","He got cold feet before the speech.","그는 발표 직전에 겁을 먹었어.","feet"],
+["kill two birds with one stone","일석이조","I'll visit Mom and buy groceries. Two birds with one stone.","엄마 집 들르면서 장도 볼 거야. 일석이조지.","birds"],
+["the last straw","더는 못 참는 마지막 한계","Being late again was the last straw.","또 늦은 게 결정타였어.","straw"],
+["peace of mind","마음의 평화, 안심","Insurance gives me peace of mind.","보험이 있으니 마음이 편해.","peace"],
+["out of the blue","갑자기, 난데없이","She called me out of the blue.","그녀가 갑자기 전화했어.","blue"],
+["by the skin of my teeth","간신히","I passed the exam by the skin of my teeth.","시험을 간신히 통과했어.","skin"],
+["go the extra mile","한층 더 노력하다","She always goes the extra mile for customers.","그녀는 고객을 위해 늘 한 발 더 뛴다.","mile"],
+["keep an eye on","~을 지켜보다","Can you keep an eye on my bag?","내 가방 좀 봐 줄래?","eye"],
+["make ends meet","겨우 먹고살다","It's hard to make ends meet these days.","요즘은 먹고살기 힘들어.","ends"],
+["play it by ear","상황 봐서 하다","I don't have a plan. Let's play it by ear.","계획은 없어. 상황 봐서 하자.","ear"],
+["take it easy","쉬엄쉬엄 해, 진정해","You've worked hard. Take it easy today.","열심히 했잖아. 오늘은 쉬어.","easy"],
+["up in the air","아직 미정인","Our trip plans are still up in the air.","여행 계획은 아직 미정이야.","air"],
+["a long shot","가능성이 낮은 일","Winning is a long shot, but let's try.","이길 가능성은 낮지만 해 보자.","shot"],
+["hit the road","출발하다","It's getting late. Let's hit the road.","늦었다. 출발하자.","road"],
+["in the long run","장기적으로","Exercise pays off in the long run.","운동은 장기적으로 효과가 있어.","run"],
+["on the fence","결정을 못 한","I'm still on the fence about the job.","그 일자리는 아직 고민 중이야.","fence"],
+["rule of thumb","경험에서 나온 법칙","As a rule of thumb, drink two liters of water a day.","보통은 하루 물 2리터를 마셔.","thumb"],
+["know the ropes","요령을 잘 알다","Ask Tom. He knows the ropes.","톰한테 물어봐. 그는 요령을 잘 알아.","ropes"],
+["learn the ropes","요령을 배우다","It took me a month to learn the ropes.","요령을 익히는 데 한 달 걸렸어.","ropes"],
+["face the music","결과를 받아들이다","You made the mistake. Now face the music.","실수했으니 이제 책임져.","music"],
+["get a kick out of","~이 아주 재밌다","I get a kick out of playing golf.","골프 치는 게 정말 재밌어.","kick"],
+["break a leg","행운을 빌어 (공연 전)","You have a big presentation? Break a leg!","큰 발표 있어? 잘해!","leg"],
+["cross my fingers","행운을 빌다","I'm crossing my fingers for good weather.","날씨 좋길 빌고 있어.","fingers"],
+["easier said than done","말이야 쉽지","Quit sugar? Easier said than done.","설탕 끊기? 말이야 쉽지.","said"],
+["get on my nerves","신경을 거슬리게 하다","That noise is getting on my nerves.","저 소리 정말 거슬려.","nerves"],
+["have a lot on my plate","할 일이 많다","I have a lot on my plate this week.","이번 주에 할 일이 많아.","plate"],
+["in a nutshell","간단히 말해","In a nutshell, the project was a success.","간단히 말해서 프로젝트는 성공이었어.","nutshell"],
+["it's not my cup of tea","내 취향이 아니야","Opera is not my cup of tea.","오페라는 내 취향이 아니야.","tea"],
+["jump the gun","너무 서두르다","Don't jump the gun. Wait for the results.","서두르지 마. 결과를 기다려.","gun"],
+["keep my chin up","기운 내다","Keep your chin up. Things will get better.","기운 내. 나아질 거야.","chin"],
+["let off steam","스트레스를 풀다","I go to the driving range to let off steam.","스트레스 풀러 연습장에 가.","steam"],
+["on the go","바쁘게 돌아다니는","I've been on the go all day.","하루 종일 바쁘게 돌아다녔어.","go"],
+["over the moon","너무 기쁜","I was over the moon about my hole-in-one.","홀인원해서 너무 기뻤어.","moon"],
+["read between the lines","행간을 읽다, 숨은 뜻을 알아채다","Read between the lines. She's not happy.","숨은 뜻을 봐. 그녀는 기분 안 좋아.","lines"],
+["ring a bell","들어 본 것 같다","That name rings a bell.","그 이름 들어 본 것 같아.","bell"],
+["save for a rainy day","만일을 위해 저축하다","I save some money for a rainy day.","만일을 대비해 돈을 좀 모아 둬.","rainy"],
+["speak of the devil","호랑이도 제 말 하면 온다","Speak of the devil! Here comes Mike.","호랑이도 제 말 하면 온다더니! 마이크 온다.","devil"],
+["take something with a grain of salt","~을 걸러 듣다","Take his advice with a grain of salt.","그의 조언은 걸러 들어.","salt"],
+["the best of both worlds","두 가지 장점을 다 누림","Business and golf? The best of both worlds!","출장에 골프까지? 둘 다 누리네!","worlds"],
+["time flies","시간이 쏜살같다","Time flies when you're having fun.","즐거우면 시간이 금방 가.","flies"],
+["to be honest","솔직히 말하면","To be honest, I don't like Chinese food.","솔직히 중국 음식은 별로야.","honest"],
+["what's up","무슨 일이야, 잘 지내?","Hey, what's up? Long time no see.","야, 잘 지냈어? 오랜만이다.","up"],
+["long time no see","오랜만이야","Long time no see! How have you been?","오랜만이야! 어떻게 지냈어?","long"],
+["I'm all ears","귀 기울여 듣고 있어","Tell me your idea. I'm all ears.","아이디어 말해 봐. 다 듣고 있어.","ears"],
+["you can say that again","정말 그래, 완전 동의","\"It's cold today.\" \"You can say that again.\"","\"오늘 춥다.\" \"진짜 그래.\"","again"],
+["I couldn't care less","전혀 상관없어","I couldn't care less about the gossip.","그 소문엔 전혀 관심 없어.","less"],
+["make up my mind","결심하다","I can't make up my mind about the trip.","여행 갈지 결정을 못 하겠어.","mind"],
+["figure out","알아내다, 해결하다","I finally figured out the Ubuntu problem.","드디어 우분투 문제를 해결했어.","figured"],
+["look forward to","~을 고대하다","I look forward to our next round.","다음 라운드가 기대돼.","forward"],
+["catch up","밀린 이야기를 나누다","Let's grab coffee and catch up.","커피 마시면서 그동안 얘기 좀 하자.","catch"],
+["chill out","진정하다, 느긋하게 쉬다","I just want to chill out this weekend.","이번 주말엔 그냥 쉬고 싶어.","chill"],
+["get over","극복하다, 잊다","It took me a while to get over her.","그녀를 잊는 데 시간이 좀 걸렸어.","over"],
+["let go","놓아주다, 잊다","Sometimes you have to let go.","때로는 놓아줘야 해.","let"],
+["count on","~를 믿다, 의지하다","You can always count on me.","언제든 나를 믿어도 돼.","count"],
+["show up","나타나다","He didn't show up for the meeting.","그는 회의에 안 나타났어.","show"],
+["run late","늦어지다","Sorry, I'm running late.","미안, 좀 늦을 것 같아.","running"],
+["on my way","가는 중","I'm on my way. See you soon.","가는 중이야. 곧 봐.","way"],
+["up to you","너한테 달렸어","Korean or Japanese food? It's up to you.","한식 아니면 일식? 네가 정해.","you"],
+["slip my mind","깜빡하다","Sorry, your email slipped my mind.","미안, 네 이메일을 깜빡했어.","slipped"],
+["in the same boat","같은 처지인","Don't worry, we're all in the same boat.","걱정 마, 우리 다 같은 처지야.","boat"],
+["a no-brainer","고민할 필요도 없는 일","Taking the free upgrade was a no-brainer.","무료 업그레이드는 고민할 것도 없었어.","no-brainer"],
+["sit tight","가만히 기다리다","Sit tight. I'll be right back.","가만히 기다려. 금방 올게.","tight"],
+["word of mouth","입소문","The restaurant became popular by word of mouth.","그 식당은 입소문으로 유명해졌어.","mouth"],
+["get the ball rolling","일을 시작하다","Let's get the ball rolling on the project.","프로젝트를 시작해 보자.","ball"],
+["hit the nail on the head","정곡을 찌르다","You hit the nail on the head.","네 말이 딱 맞아.","nail"],
+["par for the course","흔히 있는 일","Delays are par for the course here.","여기선 지연이 흔한 일이야.","par"],
+["right off the bat","즉시, 처음부터","I liked her right off the bat.","처음부터 그녀가 마음에 들었어.","bat"],
+["a ballpark figure","대략적인 수치","Can you give me a ballpark figure?","대략 얼마인지 말해 줄래?","ballpark"],
+["call the shots","결정권을 갖다","In this team, the manager calls the shots.","이 팀에선 매니저가 결정해.","shots"],
+["down to earth","소탈한","Despite her success, she's very down to earth.","성공했어도 그녀는 아주 소탈해.","earth"]
+];
+
+const IDS=RAW.map(r=>r[0]);
+const DATA=Object.fromEntries(RAW.map(([en,ko,ex,exko,blank])=>[en,{en,ko,ex,exko,blank}]));
+const GAP=[0,1,2,4,8,16]; // box별 다음 출제까지 일수
+const KEY='idiomQuiz.v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const addDays=(s,n)=>{const [y,m,d]=s.split('-').map(Number);const t=new Date(y,m-1,d+n);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+let S={v:1,cards:{},days:{},updated:0};
+let mode='meaning',cur=null,answered=false,recent=[];
+
+function loadLocal(){try{const t=localStorage.getItem(KEY);if(t){const s=JSON.parse(t);if(s&&s.cards)S=s}}catch(e){}}
+function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+function learned(){return IDS.filter(id=>(S.cards[id]?.b||0)>=5).length}
+function streak(){let n=0,d=today();if(!S.days[d])d=addDays(d,-1);while(S.days[d]){n++;d=addDays(d,-1)}return n}
+function renderStats(){$('sLearned').textContent=learned()+' / '+IDS.length;$('sStreak').textContent=streak();$('sToday').textContent=S.days[today()]||0}
+
+function pick(){
+ const t=today();
+ const seen=IDS.filter(id=>S.cards[id]&&!recent.includes(id));
+ const due=seen.filter(id=>S.cards[id].due<=t).sort((a,b)=>S.cards[a].b-S.cards[b].b);
+ if(due.length)return due[Math.random()*Math.min(due.length,3)|0];
+ const fresh=IDS.filter(id=>!S.cards[id]);
+ if(fresh.length)return fresh[0];
+ const rest=IDS.filter(id=>!recent.includes(id)).sort((a,b)=>S.cards[a].b-S.cards[b].b);
+ return rest[Math.random()*Math.min(rest.length,10)|0];
+}
+
+function grade(id,ok){
+ const t=today(),c=S.cards[id]||{b:0,ok:0,ng:0};
+ if(ok){c.b=Math.min(5,c.b+1);c.ok++}else{c.b=0;c.ng++}
+ c.due=addDays(t,ok?GAP[c.b]:0);c.last=t;
+ S.cards[id]=c;S.days[t]=(S.days[t]||0)+1;S.updated=Date.now();
+ recent=[id,...recent].slice(0,4);
+ saveLocal();saveRemote();renderStats();
+}
+
+function boxes(id){const b=S.cards[id]?.b||0;return '<div class="box" aria-label="숙련도 '+b+'/5">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=b?'on':'')+'"></i>').join('')+'</div>'}
+
+function speakBtn(text){return '<button class="speak" data-say="'+esc(text)+'" aria-label="발음 듣기">🔊</button>'}
+
+function question(){
+ answered=false;cur=pick();const d=DATA[cur];
+ $('res').classList.add('hide');$('opts').innerHTML='';
+ $('flashBtns').classList.add('hide');$('flashGrade').classList.add('hide');
+ if(mode==='meaning'){
+  $('card').innerHTML=speakBtn(d.en)+'<span class="lab">이 숙어의 뜻은?</span><p class="q">'+esc(d.en)+'</p>'+boxes(cur);
+  const wrong=shuffle(IDS.filter(x=>x!==cur&&DATA[x].blank!==d.blank&&!/잊다/.test(DATA[x].ko+d.ko))).slice(0,3);
+  $('opts').innerHTML=shuffle([cur,...wrong]).map(x=>'<button data-id="'+esc(x)+'">'+esc(DATA[x].ko)+'</button>').join('');
+ }else if(mode==='blank'){
+  const re=new RegExp('\\b'+d.blank.replace(/[-]/g,'\\-')+'\\b','i');
+  const html=esc(d.ex).replace(re,'<span class="gap" aria-label="빈칸">&nbsp;</span>');
+  $('card').innerHTML='<span class="lab">빈칸에 들어갈 단어는? · '+esc(d.exko)+'</span><p class="q sent">'+html+'</p>'+boxes(cur);
+  const pool=[...new Set(IDS.map(x=>DATA[x].blank.toLowerCase()))].filter(w=>w!==d.blank.toLowerCase());
+  $('opts').innerHTML=shuffle([d.blank.toLowerCase(),...shuffle(pool).slice(0,3)]).map(w=>'<button data-w="'+esc(w)+'">'+esc(w)+'</button>').join('');
+ }else{
+  $('card').innerHTML=speakBtn(d.en)+'<span class="lab">뜻을 떠올려 보세요</span><p class="q">'+esc(d.en)+'</p>'+boxes(cur);
+  $('flashBtns').classList.remove('hide');
+ }
+}
+
+function explain(ok){
+ const d=DATA[cur];
+ $('res').innerHTML='<h3>'+(ok?'정답이에요 👍':'아쉬워요. 다시 나올 거예요')+'</h3><p><b>'+esc(d.en)+'</b>: '+esc(d.ko)+'</p><p>'+esc(d.ex)+'</p><p class="ko">'+esc(d.exko)+'</p><div class="row"><button data-say="'+esc(d.ex)+'">🔊 예문 듣기</button><button class="primary" id="next">다음 문제 →</button></div>';
+ $('res').classList.remove('hide');$('next').focus();
+}
+
+function answer(btn){
+ if(answered)return;answered=true;const d=DATA[cur];
+ const ok=mode==='meaning'?btn.dataset.id===cur:btn.dataset.w===d.blank.toLowerCase();
+ for(const b of $('opts').children){b.disabled=true;
+  if((mode==='meaning'&&b.dataset.id===cur)||(mode==='blank'&&b.dataset.w===d.blank.toLowerCase()))b.classList.add('ok')}
+ if(!ok)btn.classList.add('no');
+ grade(cur,ok);explain(ok);
+}
+
+function renderList(){
+ const q=$('search').value.trim().toLowerCase();
+ $('ul').innerHTML=IDS.filter(id=>!q||id.toLowerCase().includes(q)||DATA[id].ko.includes(q)).map(id=>{
+  const c=S.cards[id];const tag=!c?'<span class="tag">새 숙어</span>':c.b>=5?'<span class="tag m">외움</span>':c.b===0?'<span class="tag w">복습 필요</span>':'<span class="tag">'+c.b+'/5</span>';
+  return '<li><div><b>'+esc(id)+'</b><br><span>'+esc(DATA[id].ko)+'</span></div>'+tag+'</li>'}).join('')||'<li><span>찾는 숙어가 없어요.</span></li>';
+}
+
+function setMode(m){
+ mode=m;for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-pressed',b.dataset.mode===m);
+ $('quiz').classList.toggle('hide',m==='list');$('list').classList.toggle('hide',m!=='list');
+ if(m==='list')renderList();else question();
+}
+
+function say(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.say){say(b.dataset.say);return}
+ if(b.dataset.mode){setMode(b.dataset.mode);return}
+ if(b.parentElement===$('opts')){answer(b);return}
+ if(b.id==='next')question();
+ if(b.id==='fShow'){const d=DATA[cur];$('flashBtns').classList.add('hide');$('flashGrade').classList.remove('hide');
+  $('card').insertAdjacentHTML('beforeend','<p class="sub"><b>'+esc(d.ko)+'</b><br>'+esc(d.ex)+'<br>'+esc(d.exko)+'</p>')}
+ if(b.id==='fYes'||b.id==='fNo'){if(answered)return;answered=true;$('flashGrade').classList.add('hide');grade(cur,b.id==='fYes');explain(b.id==='fYes')}
+});
+$('search').addEventListener('input',renderList);
+document.addEventListener('keydown',e=>{
+ if(mode==='list'||e.target.tagName==='INPUT')return;
+ const n=parseInt(e.key,10);if(n>=1&&n<=4&&!answered&&$('opts').children[n-1]){answer($('opts').children[n-1]);return}
+ if(e.key==='Enter'&&answered&&document.activeElement?.id!=='next'){e.preventDefault();question()}
+});
+
+// 기기 간 동기화: 계정별 진도 문서 (없으면 이 브라우저에만 저장)
+let db=null,docRef=null,writing=false,pending=false;
+async function saveRemote(){
+ if(!docRef)return;if(writing){pending=true;return}
+ writing=true;try{await docRef.set(JSON.parse(JSON.stringify(S)))}catch(e){}
+ writing=false;if(pending){pending=false;saveRemote()}
+}
+async function connect(){
+ try{
+  if(!window.claude||!claude.use)return;
+  db=await claude.use('db');const user=await claude.use('user');if(!db||!user)return;
+  const id=await user.id();if(!id)return;
+  docRef=db.doc('progress/'+id);
+  const snap=await docRef.get();
+  if(snap.exists){const r=snap.data();if(r&&r.cards&&(r.updated||0)>(S.updated||0)){S=JSON.parse(JSON.stringify(r));saveLocal();renderStats();if(mode==='list')renderList()}
+   else if((S.updated||0)>(r?.updated||0))saveRemote()}
+  else if(!snap.metadata?.fromCache&&S.updated)saveRemote();
+  $('syncNote').textContent+=' 학습 기록은 계정에 저장돼서 다른 기기에서도 이어집니다.';
+ }catch(e){}
+}
+
+loadLocal();renderStats();question();connect();
+}
+</script>
+</body>
+</html>

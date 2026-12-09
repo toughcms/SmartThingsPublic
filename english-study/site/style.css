@@ -143,3 +143,4 @@ h2{font-size:19px;margin:28px 0 10px}
 .tile.revt{margin-top:16px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .tile.revt .mut{color:inherit;opacity:.75}
 .btnlink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.voice select{font:inherit;font-size:15px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);max-width:100%}

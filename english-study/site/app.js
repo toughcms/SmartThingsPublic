@@ -46,7 +46,26 @@ const wrongOf=(prefix,map,lv)=>Object.keys(P.wrong).sort((a,b)=>P.wrong[b]-P.wro
 const focus=list=>shuffle(list.slice(0,20)).slice(0,10); // 많이 틀린 20개 중 10문제
 const doneDays=lv=>{let n=0;for(let d=1;d<=days(lv);d++)if((P.best['w'+lv+'-'+d]||0)>=80)n++;return n};
 
-function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+// 목소리: 영어 여성 목소리를 우선 고르고, 사용자가 고른 목소리는 기억해요.
+const FEMALE=['Samantha','Ava','Allison','Susan','Zoe','Nicky','Karen','Moira','Tessa','Serena','Kate','Victoria','Google US English','Google UK English Female','Microsoft Aria','Microsoft Jenny','Microsoft Michelle','Microsoft Ana','Microsoft Zira','Microsoft Emma','Microsoft Libby','Microsoft Sonia','Female'];
+const MALE=/grandpa|grandma|daniel|alex|fred|rocko|ralph|albert|bruce|junior|reed|eddy|aaron|arthur|gordon|guy|david|mark|george|ryan|thomas|oliver|tom|male|bad news|bahh|bells|boing|bubbles|cellos|wobble|whisper|zarvox|trinoids|organ|superstar|jester|good news/i;
+let voices=[];
+const enVoices=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang))}catch(e){voices=[]}return voices};
+function pickVoice(){
+ const vs=voices.length?voices:enVoices();if(!vs.length)return null;
+ if(P.voice){const v=vs.find(x=>x.name===P.voice);if(v)return v}
+ for(const n of FEMALE){const v=vs.find(x=>x.name.includes(n)&&!/grandma/i.test(x.name)&&(!/male/i.test(x.name)||/female/i.test(x.name)));if(v)return v}
+ return vs.find(x=>/en[-_]US/i.test(x.lang)&&!MALE.test(x.name))||vs.find(x=>!MALE.test(x.name))||vs[0];
+}
+try{speechSynthesis.addEventListener('voiceschanged',()=>{enVoices();const el=document.getElementById('voicesel');if(el)el.outerHTML=voiceSel()})}catch(e){}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.9;u.pitch=1.05;speechSynthesis.speak(u)}catch(e){}}
+function voiceSel(){
+ const vs=voices.length?voices:enVoices(),cur=pickVoice();
+ if(!vs.length)return '<span id="voicesel" class="mut">이 기기에서는 목소리를 고를 수 없어요.</span>';
+ const ok=vs.filter(v=>!MALE.test(v.name)||v===cur);
+ return '<select id="voicesel" aria-label="목소리 선택">'+ok.map(v=>'<option value="'+esc(v.name)+'"'+(cur&&v.name===cur.name?' selected':'')+'>'+esc(v.name.replace(/^Microsoft |^Google /,''))+' ('+esc(v.lang)+')</option>').join('')+'</select>';
+}
+document.addEventListener('change',e=>{if(e.target.id==='voicesel'){P.voice=e.target.value;save();say('Hello! This is my voice.')}});
 const sayBtn=t=>'<button class="say" data-say="'+esc(t)+'" aria-label="발음 듣기">🔊</button>';
 const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(String(k)===String(cur))+'">'+l+'</button>').join('')+'</div>';
 const lvSeg=()=>seg('lv',[[1,'초급'],[2,'중급'],[3,'고급']],P.lv);
@@ -72,7 +91,7 @@ function home(){
  (nWrong?'<a class="tile revt" href="#review"><b>오답 집중 퀴즈 →</b><span class="mut">틀린 문제 '+nWrong+'개를 많이 틀린 순서로 복습해요</span></a>':'')+'<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
  '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
   return '<a class="tile" href="#'+r+'"><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+(b?b+'점':'—')+'</div><span class="mut" style="font-size:13px">퀴즈 최고 점수</span><div class="bar"><i style="width:'+b+'%"></i></div></a>'}).join('')+'</div>'+
- '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
+ '<h2>발음 목소리</h2><div class="row voice" style="margin-top:0;align-items:center">'+voiceSel()+'<button data-say="Nice to meet you. Let\'s study English together.">🔊 들어 보기</button></div>' + '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
 }
 
 /* ---------- 공통 퀴즈 ---------- */

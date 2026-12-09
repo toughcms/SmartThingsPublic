@@ -3,68 +3,90 @@ const $=s=>document.querySelector(s);
 const main=$('#main');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const pickN=(a,n,not)=>shuffle(a.filter(x=>!not||!not(x))).slice(0,n);
-const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const pickN=(a,n,not)=>shuffle(not?a.filter(x=>!not(x)):a).slice(0,n);
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>ymd(new Date());
 const dayNo=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\-]/g,'\\$&');
 
-const W=window.WORDS,V=window.VERBS,I=window.IDIOMS,S=window.SENTENCES;
-const LEVEL={basic:'기초',mid:'중급',adv:'고급'};
-const word=r=>({en:r[0],pos:r[1],ko:r[2],ex:r[3],exko:r[4]});
-const verb=r=>({base:r[0],past:r[1],pp:r[2],ko:r[3],subj:r[4],rest:r[5],irr:r[1]!==r[0]+'ed'&&r[1]!==r[0]+'d'&&r[1]!==r[0].replace(/y$/,'ied')});
-const idiom=r=>({en:r[0],ko:r[1],ex:r[2],exko:r[3],blank:r[4]});
-const DBL=['run','swim','hit','put','begin','win','get','sit','stop','shop','forget'];
-const ing=b=>DBL.includes(b)?b+b.slice(-1)+'ing':/ie$/.test(b)?b.slice(0,-2)+'ying':/[^e]e$/.test(b)?b.slice(0,-1)+'ing':b+'ing';
-const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+/* ---------- 데이터 ---------- */
+const LV={1:'초급',2:'중급',3:'고급'};
+const UNIT=50;
+const W=window.WORDS.map(r=>({en:r[0],pos:r[1],ko:r[2],ex:r[3],exko:r[4],lv:r[5]}));
+const V=window.VERBS.map(r=>({base:r[0],past:r[1],pp:r[2],ko:r[3],ex:r[4],exko:r[5],irr:!!r[6],lv:r[7]}));
+const I=window.IDIOMS.map(r=>({en:r[0],lv:r[1],ko:r[2],ex:r[3],exko:r[4],blank:r[5]}));
+const S=window.SENTENCES.map((r,i)=>({en:r[0],ko:r[1],lv:r[2],i}));
+const WL={1:W.filter(w=>w.lv===1),2:W.filter(w=>w.lv===2),3:W.filter(w=>w.lv===3)};
+const days=lv=>Math.ceil(WL[lv].length/UNIT);
+const dayWords=(lv,d)=>WL[lv].slice((d-1)*UNIT,d*UNIT);
+const wById=new Map(W.map(w=>['w:'+w.en,w])),vById=new Map(V.map(v=>['v:'+v.base,v])),iById=new Map(I.map(x=>['i:'+x.en,x]));
 
-// 기록 (이 기기 브라우저에 저장)
+// 동사 형태 만들기 (보기용)
+const DBL=new Set(['run','swim','hit','put','begin','win','get','sit','forget','cut','set','let','shut','quit','bet','dig','spin','upset','rid','spit','split']);
+V.forEach(v=>{if(!v.irr&&v.past===v.base+v.base.slice(-1)+'ed')DBL.add(v.base)});
+const ing=b=>b==='be'?'being':DBL.has(b)?b+b.slice(-1)+'ing':/ie$/.test(b)?b.slice(0,-2)+'ying':/[^aeoy]e$/.test(b)?b.slice(0,-1)+'ing':b+'ing';
+const sForm=b=>({be:'is',have:'has',do:'does',go:'goes'}[b])||(/(s|x|z|ch|sh|o)$/.test(b)?b+'es':/[^aeiou]y$/.test(b)?b.slice(0,-1)+'ies':b+'s');
+const regGuess=b=>/e$/.test(b)?b+'d':/[^aeiou]y$/.test(b)?b.slice(0,-1)+'ied':b+'ed';
+
+/* ---------- 기록 (이 기기 브라우저에 저장) ---------- */
 const KEY='engsite.v1';
-let P={best:{},plays:{},days:{},wrong:{}};
+let P={best:{},plays:{},days:{},wrong:{},lv:1};
 try{const t=JSON.parse(localStorage.getItem(KEY));if(t&&t.best)P=Object.assign(P,t)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
-function record(key,score,total,wrongIds){
+function record(key,score,total,wrongIds,rightIds){
  P.best[key]=Math.max(P.best[key]||0,Math.round(score/total*100));
  P.plays[key]=(P.plays[key]||0)+1;P.days[today()]=(P.days[today()]||0)+1;
  for(const w of wrongIds)P.wrong[w]=(P.wrong[w]||0)+1;
+ for(const r of rightIds)if(P.wrong[r]){if(--P.wrong[r]<=0)delete P.wrong[r]}
  save();
 }
 function streak(){let n=0;const d=new Date();if(!P.days[today()])d.setDate(d.getDate()-1);
- for(;;){const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(!P.days[k])break;n++;d.setDate(d.getDate()-1)}return n}
+ while(P.days[ymd(d)]){n++;d.setDate(d.getDate()-1)}return n}
+const wrongOf=(prefix,map,lv)=>Object.keys(P.wrong).filter(k=>k.startsWith(prefix)&&map.has(k)&&(!lv||map.get(k).lv===lv)).map(k=>map.get(k));
+const doneDays=lv=>{let n=0;for(let d=1;d<=days(lv);d++)if((P.best['w'+lv+'-'+d]||0)>=80)n++;return n};
 
 function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
 const sayBtn=t=>'<button class="say" data-say="'+esc(t)+'" aria-label="발음 듣기">🔊</button>';
-const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(k===cur)+'">'+l+'</button>').join('')+'</div>';
+const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(String(k)===String(cur))+'">'+l+'</button>').join('')+'</div>';
+const lvSeg=()=>seg('lv',[[1,'초급'],[2,'중급'],[3,'고급']],P.lv);
+const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['review','오답 복습'+(nWrong?' '+nWrong:'')]],cur,true);
+const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
-// 상태
-const st={words:{lv:'basic',tab:'learn',cover:false},verbs:{tab:'learn',f:'all'},idioms:{tab:'learn',q:''},order:{tab:'learn',i:0}};
+/* ---------- 상태 ---------- */
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn',i:{1:0,2:0,3:0}}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
 function home(){
- const t=I[dayNo()%I.length];
- const tiles=[['words','단어','기초 · 중급 · 고급 '+(W.basic.length+W.mid.length+W.adv.length)+'개',['words-basic','words-mid','words-adv']],
-  ['verbs','동사','과거 · 현재 · 미래 '+V.length+'개',['verbs']],
-  ['idioms','숙어','일상 대화 숙어 '+I.length+'개',['idioms']],
-  ['order','문장 배열','뒤섞인 문장 맞추기 '+S.length+'개',['order']]];
- const totalPlays=Object.values(P.plays).reduce((a,b)=>a+b,0);
- main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>배우고, 퀴즈로 복습하세요. 메뉴마다 학습과 퀴즈가 있어요.</p></div>'+
- '<div class="today"><div class="lab">오늘의 숙어</div><div class="en">'+esc(t[0])+'</div><div>'+esc(t[1])+'</div><div class="mut" style="font-size:14px;margin-top:6px">'+esc(t[2])+'</div><div class="row" style="margin-top:8px">'+sayBtn(t[2])+'</div></div></section>'+
- '<div class="stats"><div><b>'+streak()+'일</b>연속 학습</div><div><b>'+totalPlays+'회</b>퀴즈 완료</div><div><b>'+(P.days[today()]||0)+'회</b>오늘 퀴즈</div></div>'+
- '<div class="grid">'+tiles.map(([r,n,d,keys])=>{const b=Math.max(0,...keys.map(k=>P.best[k]||0));
+ const t=I[dayNo()%I.length],w=WL[P.lv][dayNo()%WL[P.lv].length];
+ const totalPlays=Object.values(P.plays).reduce((a,b)=>a+b,0),nWrong=Object.keys(P.wrong).length;
+ const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
+ const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 (불규칙 '+V.filter(v=>v.irr).length+')','v'],
+  ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
+  ['order','문장 배열','뒤섞인 문장 맞추기 '+S.length+'개','o']];
+ main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>빈도순 필수 단어 3,000개와 일상 표현 500개. 하루 Day 1개씩 배우고 퀴즈로 복습하세요.</p></div>'+
+ '<div class="today"><div class="lab">오늘의 표현</div><div class="en">'+esc(t.en)+'</div><div>'+esc(t.ko)+'</div><div class="mut" style="font-size:14px;margin-top:6px">'+esc(t.ex)+'</div>'+
+ '<div class="lab" style="margin-top:12px">오늘의 '+LV[P.lv]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
+ '<div class="stats"><div><b>'+streak()+'일</b>연속 학습</div><div><b>'+totalPlays+'회</b>퀴즈 완료</div><div><b>'+(P.days[today()]||0)+'회</b>오늘 퀴즈</div><div><b>'+nWrong+'개</b>복습할 오답</div></div>'+
+ '<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
+ '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
   return '<a class="tile" href="#'+r+'"><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+(b?b+'점':'—')+'</div><span class="mut" style="font-size:13px">퀴즈 최고 점수</span><div class="bar"><i style="width:'+b+'%"></i></div></a>'}).join('')+'</div>'+
- '<p class="mut" style="font-size:13px;margin-top:20px">학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
+ '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
 }
 
 /* ---------- 공통 퀴즈 ---------- */
-// q: {id, lab, prompt, sent, sayText, opts:[text], ans:index, ex:[lines]}
-function startQuiz(key,title,qs){quiz={key,title,qs,i:0,score:0,wrong:[],answered:false};drawQuiz()}
+// q: {id, lab, prompt(html), sent, sayText, opts:[text], ans:index, ex:[lines], review:[a,b]}
+function startQuiz(key,title,qs){
+ if(!qs.length){$('#qbox').innerHTML='<p class="mut">문제가 없어요.</p>';return}
+ quiz={key,title,qs,i:0,score:0,wrong:[],right:[],answered:false};drawQuiz()}
 function drawQuiz(){
  const z=quiz,box=$('#qbox');if(!box)return;
  if(z.i>=z.qs.length){
-  record(z.key,z.score,z.qs.length,z.wrong.map(q=>q.id));
+  record(z.key,z.score,z.qs.length,z.wrong.map(q=>q.id),z.right.map(q=>q.id));
   const pct=Math.round(z.score/z.qs.length*100);
-  box.innerHTML='<div class="done"><div class="mut">'+esc(z.title)+' 퀴즈 결과</div><div class="big">'+z.score+' / '+z.qs.length+'</div><div>'+(pct===100?'완벽해요! 🎉':pct>=70?'잘했어요! 👏':'틀린 문제를 다시 확인해 봐요 💪')+'</div>'+
+  box.innerHTML='<div class="done"><div class="mut">'+esc(z.title)+' 결과</div><div class="big">'+z.score+' / '+z.qs.length+'</div><div>'+(pct===100?'완벽해요! 🎉':pct>=80?'잘했어요! 👏':'틀린 문제는 오답 복습에 모아 뒀어요 💪')+'</div>'+
   (z.wrong.length?'<ul class="wrong">'+z.wrong.map(q=>'<li><b>'+esc(q.review[0])+'</b> · '+esc(q.review[1])+'</li>').join('')+'</ul>':'')+
-  '<div class="row" style="justify-content:center"><button class="primary" data-act="again">다시 풀기</button><button data-act="tolearn">학습으로</button></div></div>';
+  '<div class="row" style="justify-content:center"><button class="primary" data-act="again">다시 풀기</button>'+(z.next?'<button data-act="nextday">다음 Day →</button>':'')+'<button data-act="tolearn">학습으로</button></div></div>';
   return}
  const q=z.qs[z.i];z.answered=false;
  box.innerHTML='<div class="qhead"><span>'+esc(z.title)+'</span><span>'+(z.i+1)+' / '+z.qs.length+' · 맞힌 문제 '+z.score+'</span></div><div class="prog"><i style="width:'+(z.i/z.qs.length*100)+'%"></i></div>'+
@@ -73,108 +95,161 @@ function drawQuiz(){
 }
 function answer(i){
  const z=quiz,q=z.qs[z.i];if(z.answered)return;z.answered=true;
- const ok=i===q.ans;if(ok)z.score++;else z.wrong.push(q);
+ const ok=i===q.ans;if(ok){z.score++;z.right.push(q)}else z.wrong.push(q);
  document.querySelectorAll('.opts button').forEach((b,k)=>{b.disabled=true;if(k===q.ans)b.classList.add('ok');if(k===i&&!ok)b.classList.add('no')});
- $('#qres').innerHTML='<div class="res"><h3>'+(ok?'정답이에요 👍':'아쉬워요. 정답: '+esc(q.opts[q.ans]))+'</h3>'+q.ex.map(l=>'<p>'+esc(l)+'</p>').join('')+'<div class="row"><button class="primary" data-act="next">'+(z.i+1<z.qs.length?'다음 문제 →':'결과 보기')+'</button></div></div>';
+ $('#qres').innerHTML='<div class="res"><h3>'+(ok?'정답이에요 👍':'아쉬워요. 정답: '+esc(q.opts[q.ans]))+'</h3>'+q.ex.filter(Boolean).map(l=>'<p>'+esc(l)+'</p>').join('')+'<div class="row"><button class="primary" data-act="next">'+(z.i+1<z.qs.length?'다음 문제 →':'결과 보기')+'</button></div></div>';
  $('[data-act=next]').focus();
 }
-const optsWith=(ans,wrongs)=>{const o=shuffle([ans,...wrongs]);return{opts:o,ans:o.indexOf(ans)}};
+const uniq=a=>a.filter((x,i)=>a.indexOf(x)===i);
+const optsWith=(ans,wrongs)=>{const o=shuffle([ans,...uniq(wrongs).filter(x=>x!==ans).slice(0,3)]);return{opts:o,ans:o.indexOf(ans)}};
 
 /* ---------- 단어 ---------- */
+function wordQ(w,n,pool){
+ const others=pool.filter(x=>x.en!==w.en&&x.ko!==w.ko);
+ const re=new RegExp('\\b'+reEsc(w.en)+'\\b','i');
+ if(n%3===2&&re.test(w.ex)){
+  const same=others.filter(x=>x.pos===w.pos&&!/\s/.test(x.en));const o=optsWith(w.en,pickN(same.length>=3?same:others,3).map(x=>x.en));
+  return{id:'w:'+w.en,lab:'빈칸에 알맞은 단어는? · '+w.exko,sent:true,prompt:esc(w.ex).replace(re,'<span class="gap"> </span>'),...o,ex:[w.en+' ('+w.pos+') '+w.ko,w.ex],review:[w.en,w.ko]}}
+ if(n%3===0){const o=optsWith(w.ko,pickN(others,6).map(x=>x.ko));
+  return{id:'w:'+w.en,lab:'이 단어의 뜻은?',prompt:esc(w.en),sayText:w.en,...o,ex:[w.ex,w.exko],review:[w.en,w.ko]}}
+ const o=optsWith(w.en,pickN(others,6).map(x=>x.en));
+ return{id:'w:'+w.en,lab:'이 뜻에 맞는 영어 단어는?',prompt:esc(w.ko),...o,ex:[w.en+' ('+w.pos+'): '+w.ko,w.ex],review:[w.en,w.ko]};
+}
 function words(){
- const s=st.words,list=W[s.lv].map(word);
- main.innerHTML='<div class="view"><h1>단어</h1><p class="lead">수준별 필수 단어를 익히고 퀴즈로 확인하세요.</p>'+
- seg('lv',Object.entries(LEVEL),s.lv)+seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab,true)+'<div id="body"></div></div>';
+ const s=st.words,lv=P.lv,d=s.day[lv],list=dayWords(lv,d),wrong=wrongOf('w:',wById,lv);
+ main.innerHTML='<div class="view"><h1>단어</h1><p class="lead">사용 빈도순 필수 단어 3,000개. 한 Day에 '+UNIT+'개씩, 자주 쓰는 단어부터 나와요.</p>'+
+ lvSeg()+'<div class="days" role="group" aria-label="Day 선택">'+Array.from({length:days(lv)},(_,k)=>{const n=k+1,b=P.best['w'+lv+'-'+n]||0;
+  return '<button data-day="'+n+'" aria-pressed="'+(n===d)+'" class="'+(b>=80?'done':'')+'">Day '+n+(b>=80?' ✓':'')+'</button>'}).join('')+'</div>'+
+ tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
  if(s.tab==='learn'){
-  $('#body').innerHTML='<div class="row" style="margin:0 0 12px"><button data-act="cover" aria-pressed="'+s.cover+'">'+(s.cover?'뜻 모두 보이기':'뜻 가리고 외우기')+'</button></div>'+
-  '<div class="cards'+(s.cover?' cover':'')+'">'+list.map(w=>'<div class="wc"><div class="en">'+esc(w.en)+'<span class="pos">'+esc(w.pos)+'</span></div>'+sayBtn(w.en)+'<div class="ko" data-act="peek">'+esc(w.ko)+'</div><div class="ex">'+esc(w.ex)+'<br>'+esc(w.exko)+'</div></div>').join('')+'</div>';
- }else{
+  $('#body').innerHTML='<div class="row" style="margin:0 0 12px;align-items:center"><input type="search" id="wq" placeholder="전체 3,000단어에서 검색 (영어/한글)" aria-label="단어 검색" value="'+esc(s.q)+'" style="flex:1 1 240px"><button data-act="cover" aria-pressed="'+s.cover+'">'+(s.cover?'뜻 모두 보이기':'뜻 가리고 외우기')+'</button></div><div id="wlist"></div>';
+  const draw=()=>{const q=s.q.trim().toLowerCase();
+   const l=q?W.filter(w=>w.en.toLowerCase().startsWith(q)||w.ko.includes(q)).slice(0,60):list;
+   $('#wlist').innerHTML=(q?'<p class="mut" style="margin:0 0 10px">검색 결과 '+l.length+'개'+(l.length>=60?' (앞 60개)':'')+'</p>':'<p class="mut" style="margin:0 0 10px">'+LV[lv]+' Day '+d+' · '+((d-1)*UNIT+1)+'–'+((d-1)*UNIT+l.length)+'번째 단어</p>')+
+   '<div class="cards'+(s.cover?' cover':'')+'">'+l.map(w=>'<div class="wc"><div class="en">'+esc(w.en)+'<span class="pos">'+esc(w.pos)+(q?' · '+LV[w.lv]:'')+'</span></div>'+sayBtn(w.en)+'<div class="ko" data-act="peek">'+esc(w.ko)+'</div><div class="ex">'+mark(w.ex,w.en)+'<br>'+esc(w.exko)+'</div></div>').join('')+'</div>'+
+   (q?'':'<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">Day '+d+' 퀴즈 풀기</button></div>')};
+  draw();$('#wq').addEventListener('input',e=>{s.q=e.target.value;draw()});
+ }else if(s.tab==='quiz'){
   $('#body').innerHTML='<div id="qbox"></div>';
-  const qs=pickN(list,10).map((w,n)=>{
-   const others=list.filter(x=>x.en!==w.en);
-   if(n%2===0){const o=optsWith(w.ko,pickN(others,3).map(x=>x.ko));
-    return{id:'w:'+w.en,lab:'이 단어의 뜻은?',prompt:esc(w.en),sayText:w.en,...o,ex:[w.ex,w.exko],review:[w.en,w.ko]}}
-   const o=optsWith(w.en,pickN(others,3).map(x=>x.en));
-   return{id:'w:'+w.en,lab:'이 뜻에 맞는 영어 단어는?',prompt:esc(w.ko),...o,ex:[w.en+': '+w.ko,w.ex],review:[w.en,w.ko]}});
-  startQuiz('words-'+s.lv,'단어 · '+LEVEL[s.lv],qs);
+  startQuiz('w'+lv+'-'+d,LV[lv]+' Day '+d+' 퀴즈',pickN(list,10).map((w,n)=>wordQ(w,n,WL[lv])));
+  if(d<days(lv))quiz.next=true;
+ }else{
+  $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 단어에 틀린 문제가 없어요. 퀴즈를 풀면 틀린 단어가 여기에 모여요.</p>';
+  if(wrong.length)startQuiz('wr'+lv,LV[lv]+' 오답 복습',pickN(wrong,10).map((w,n)=>wordQ(w,n,WL[lv])));
  }
 }
 
 /* ---------- 동사 ---------- */
-const forms=v=>({pres:'Every day, '+v.subj+' '+v.base+' '+v.rest+'.',past:'Yesterday, '+v.subj+' '+v.past+' '+v.rest+'.',fut:'Tomorrow, '+v.subj+' will '+v.base+' '+v.rest+'.'});
+function findForm(v){ // 예문 안의 동사 형태 찾기
+ if(!v.ex)return null;
+ const forms=uniq([v.base,sForm(v.base),...v.past.split('/'),...v.pp.split('/'),ing(v.base)]);
+ const toks=v.ex.match(/[A-Za-z']+/g)||[];
+ for(const t of toks){const f=forms.find(x=>x.toLowerCase()===t.toLowerCase());if(f)return t}
+ return null;
+}
+function verbQ(v,n,pool){
+ const kind=n%3;
+ const tok=kind===0?findForm(v):null;
+ const review=[v.base+' → '+v.past+' → '+v.pp,v.ko];
+ if(tok){
+  const re=new RegExp('\\b'+reEsc(tok)+'\\b');
+  const o=optsWith(tok,shuffle(uniq([v.base,sForm(v.base),v.past.split('/')[0],v.pp.split('/')[0],ing(v.base),'will '+v.base]).filter(x=>x.toLowerCase()!==tok.toLowerCase())));
+  return{id:'v:'+v.base,lab:'빈칸에 알맞은 형태는? ('+v.base+': '+v.ko+') · '+v.exko,sent:true,prompt:esc(v.ex).replace(re,'<span class="gap"> </span>'),...o,ex:[v.ex,v.base+' → '+v.past+' → '+v.pp],review}}
+ if(kind!==2||v.irr){
+  const ans=v.past+' – '+v.pp,g=regGuess(v.base);
+  const wr=[g+' – '+g,v.past+' – '+v.past,v.pp+' – '+v.past,v.base+' – '+v.pp,v.past+' – '+g,v.base+' – '+v.base];
+  const o=optsWith(ans,shuffle(wr));
+  return{id:'v:'+v.base,lab:'과거 – 과거분사 형태는?',prompt:esc(v.base)+' <span style="font-size:.55em;font-weight:500">('+esc(v.ko)+')</span>',sayText:v.base,...o,ex:[v.base+' → '+v.past+' → '+v.pp+(v.irr?' (불규칙)':' (규칙: -ed)'),v.ex],review}}
+ const o=optsWith(v.ko,pickN(pool.filter(x=>x.ko!==v.ko),6).map(x=>x.ko));
+ return{id:'v:'+v.base,lab:'이 동사의 뜻은?',prompt:esc(v.base),sayText:v.base,...o,ex:[v.base+' → '+v.past+' → '+v.pp+': '+v.ko,v.ex],review};
+}
 function verbs(){
- const s=st.verbs,all=V.map(verb),list=all.filter(v=>s.f==='all'||(s.f==='irr')===v.irr);
- main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">현재 · 과거 · 미래 형태를 예문과 함께 익히세요. 행을 누르면 세 가지 시제 예문이 나와요.</p>'+
- seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab)+'<div id="body"></div></div>';
+ const s=st.verbs,lv=P.lv,lvl=V.filter(v=>v.lv===lv),wrong=wrongOf('v:',vById,lv);
+ const list=lvl.filter(v=>s.f==='all'||(s.f==='irr')===v.irr);
+ main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">핵심 동사 '+V.length+'개의 현재 · 과거 · 미래. 행을 누르면 시제별 형태와 예문이 나와요.</p>'+
+ lvSeg()+tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
  if(s.tab==='learn'){
-  $('#body').innerHTML=seg('f',[['all','전체'],['irr','불규칙'],['reg','규칙']],s.f,true)+
-  '<table class="vt"><thead><tr><th>현재(원형)</th><th>과거</th><th>미래</th><th>뜻</th><th>과거분사</th></tr></thead><tbody>'+
-  list.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+'</td><td class="e p">'+esc(v.past)+'</td><td class="e">will '+esc(v.base)+'</td><td>'+esc(v.ko)+'</td><td class="e">'+esc(v.pp)+'</td></tr>').join('')+'</tbody></table>'+
+  $('#body').innerHTML=seg('f',[['all','전체 '+lvl.length],['irr','불규칙 '+lvl.filter(v=>v.irr).length],['reg','규칙 '+lvl.filter(v=>!v.irr).length]],s.f,true)+
+  '<input type="search" id="vq" placeholder="전체 동사에서 검색 (영어/한글)" aria-label="동사 검색" value="'+esc(s.q)+'" style="margin-bottom:10px"><div id="vlist"></div>'+
   '<p class="mut" style="font-size:13px">초록색 과거형은 불규칙 동사예요. 미래는 모든 동사가 will + 원형이에요.</p>';
+  const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?V.filter(v=>v.base.startsWith(q)||v.past.startsWith(q)||v.ko.includes(q)):list;
+   $('#vlist').innerHTML='<table class="vt"><thead><tr><th>현재(원형)</th><th>과거</th><th>미래</th><th>뜻</th><th>과거분사</th></tr></thead><tbody>'+
+   l.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+'</td><td class="e p">'+esc(v.past)+'</td><td class="e">will '+esc(v.base)+'</td><td>'+esc(v.ko)+'</td><td class="e">'+esc(v.pp)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 동사가 없어요.</p>')};
+  draw();$('#vq').addEventListener('input',e=>{s.q=e.target.value;draw()});
+ }else if(s.tab==='quiz'){
+  $('#body').innerHTML=seg('f',[['all','전체'],['irr','불규칙만'],['reg','규칙만']],s.f,true)+'<div id="qbox"></div>';
+  startQuiz('v'+lv+s.f,LV[lv]+' 동사 퀴즈',pickN(list,10).map((v,n)=>verbQ(v,n,lvl)));
  }else{
-  $('#body').innerHTML='<div id="qbox"></div>';
-  const qs=pickN(all,10).map((v,n)=>{
-   const f=forms(v),kind=['past','fut','pres','past','fut'][n%5];
-   if(n===3||n===8){const reg=v.base.endsWith('e')?v.base+'d':v.base+'ed';
-    const o=optsWith(v.past,[v.base,v.pp,reg,'will '+v.base,ing(v.base)].filter((x,i,a)=>x!==v.past&&a.indexOf(x)===i).slice(0,3));
-    return{id:'v:'+v.base,lab:'과거형은?',prompt:esc(v.base)+' <span style="font-size:.6em;font-weight:500">('+esc(v.ko)+')</span>',sayText:v.base,...o,ex:[v.base+' → '+v.past+' → '+v.pp,f.past],review:[v.base+' → '+v.past,v.ko]}}
-   const ans=kind==='past'?v.past:kind==='fut'?'will '+v.base:v.base;
-   const pool=[v.base,v.past,'will '+v.base,v.pp,ing(v.base)].filter((x,i,a)=>x!==ans&&a.indexOf(x)===i);
-   const o=optsWith(ans,pool.slice(0,3));
-   const lead={past:'Yesterday,',fut:'Tomorrow,',pres:'Every day,'}[kind];
-   return{id:'v:'+v.base,lab:'빈칸에 알맞은 형태는? ('+v.base+': '+v.ko+')',sent:true,prompt:esc(lead+' '+v.subj+' ')+'<span class="gap"> </span>'+esc(' '+v.rest+'.'),...o,
-    ex:[f[kind],'시간 표현 "'+lead.replace(',','')+'"가 '+{past:'과거',fut:'미래',pres:'현재(습관)'}[kind]+'를 알려 줘요.'],review:[f[kind],v.ko]}});
-  startQuiz('verbs','동사 시제',qs);
+  $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 동사에 틀린 문제가 없어요.</p>';
+  if(wrong.length)startQuiz('vr'+lv,LV[lv]+' 동사 오답 복습',pickN(wrong,10).map((v,n)=>verbQ(v,n,lvl)));
  }
+}
+function verbRow(tr){
+ const next=tr.nextElementSibling;
+ if(next&&next.classList.contains('exrow')){next.remove();tr.classList.remove('open');return}
+ const v=V.find(x=>x.base===tr.dataset.v);tr.classList.add('open');
+ const pr=v.base==='be'?'am / is / are':v.base+' / '+sForm(v.base);
+ tr.insertAdjacentHTML('afterend','<tr class="exrow open"><td colspan="5"><div class="exs">'+
+  '현재 <b>'+esc(pr)+'</b> · 과거 <b>'+esc(v.past)+'</b> · 미래 <b>will '+esc(v.base)+'</b><br>완료 <b>have '+esc(v.pp)+'</b> · 진행 <b>be '+esc(ing(v.base))+'</b>'+
+  (v.ex?'<br>예문 '+mark(v.ex,findForm(v))+'<br><span class="mut">'+esc(v.exko)+'</span>':'')+
+  '</div>'+(v.ex?'<div class="row" style="margin-top:6px">'+sayBtn(v.ex)+'</div>':'')+'</td></tr>');
 }
 
 /* ---------- 숙어 ---------- */
+function idiomQ(x,n,pool){
+ const others=pool.filter(y=>y.en!==x.en&&y.ko!==x.ko);
+ if(n%3===1&&x.blank){
+  const re=new RegExp('\\b'+reEsc(x.blank)+'\\b','i');
+  const blanks=uniq(pool.map(y=>y.blank.toLowerCase()).filter(Boolean));
+  const o=optsWith(x.blank.toLowerCase(),pickN(blanks,6,w=>w===x.blank.toLowerCase()));
+  return{id:'i:'+x.en,lab:'빈칸에 들어갈 단어는? · '+x.exko,sent:true,prompt:esc(x.ex).replace(re,'<span class="gap"> </span>'),...o,ex:[x.en+': '+x.ko,x.ex],review:[x.en,x.ko]}}
+ if(n%3===2){const o=optsWith(x.en,pickN(others,6).map(y=>y.en));
+  return{id:'i:'+x.en,lab:'이 뜻의 영어 표현은?',prompt:esc(x.ko),...o,ex:[x.en+': '+x.ko,x.ex],review:[x.en,x.ko]}}
+ const o=optsWith(x.ko,pickN(others,6).map(y=>y.ko));
+ return{id:'i:'+x.en,lab:'이 표현의 뜻은?',prompt:esc(x.en),sayText:x.en,...o,ex:[x.ex,x.exko],review:[x.en,x.ko]};
+}
 function idioms(){
- const s=st.idioms,all=I.map(idiom);
- main.innerHTML='<div class="view"><h1>숙어</h1><p class="lead">원어민이 일상 대화에서 자주 쓰는 표현이에요.</p>'+
- seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab)+'<div id="body"></div></div>';
+ const s=st.idioms,lv=P.lv,list=I.filter(x=>x.lv===lv),wrong=wrongOf('i:',iById,lv);
+ main.innerHTML='<div class="view"><h1>숙어 · 구동사</h1><p class="lead">원어민이 일상 대화에서 자주 쓰는 구동사와 관용구 '+I.length+'개.</p>'+
+ lvSeg()+tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
  if(s.tab==='learn'){
-  $('#body').innerHTML='<input type="search" id="iq" placeholder="숙어나 뜻으로 검색" aria-label="숙어 검색" value="'+esc(s.q)+'"><div class="cards" id="ilist" style="margin-top:12px"></div>';
-  const draw=()=>{const q=s.q.trim().toLowerCase();const l=all.filter(x=>!q||x.en.toLowerCase().includes(q)||x.ko.includes(q));
-   $('#ilist').innerHTML=l.map(x=>'<div class="wc"><div class="en">'+esc(x.en)+'</div>'+sayBtn(x.ex)+'<div class="ko">'+esc(x.ko)+'</div><div class="ex">'+esc(x.ex)+'<br>'+esc(x.exko)+'</div></div>').join('')||'<p class="mut">찾는 숙어가 없어요.</p>'};
+  $('#body').innerHTML='<input type="search" id="iq" placeholder="전체 표현에서 검색 (영어/한글)" aria-label="숙어 검색" value="'+esc(s.q)+'"><div id="ilist" style="margin-top:12px"></div>';
+  const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?I.filter(x=>x.en.toLowerCase().includes(q)||x.ko.includes(q)):list;
+   $('#ilist').innerHTML='<p class="mut" style="margin:0 0 10px">'+(q?'검색 결과 '+l.length+'개':LV[lv]+' 표현 '+l.length+'개')+'</p><div class="cards">'+
+   l.map(x=>'<div class="wc"><div class="en">'+esc(x.en)+(q?'<span class="pos">'+LV[x.lv]+'</span>':'')+'</div>'+sayBtn(x.ex)+'<div class="ko">'+esc(x.ko)+'</div><div class="ex">'+esc(x.ex)+'<br>'+esc(x.exko)+'</div></div>').join('')+'</div>'+(l.length?'':'<p class="mut">찾는 표현이 없어요.</p>')};
   draw();$('#iq').addEventListener('input',e=>{s.q=e.target.value;draw()});
- }else{
+ }else if(s.tab==='quiz'){
   $('#body').innerHTML='<div id="qbox"></div>';
-  const blanks=[...new Set(all.map(x=>x.blank.toLowerCase()))];
-  const qs=pickN(all,10).map((x,n)=>{
-   if(n%2===0){const o=optsWith(x.ko,pickN(all,3,y=>y.en===x.en||y.blank===x.blank).map(y=>y.ko));
-    return{id:'i:'+x.en,lab:'이 숙어의 뜻은?',prompt:esc(x.en),sayText:x.en,...o,ex:[x.ex,x.exko],review:[x.en,x.ko]}}
-   const re=new RegExp('\\b'+x.blank.replace(/-/g,'\\-')+'\\b','i');
-   const o=optsWith(x.blank.toLowerCase(),pickN(blanks,3,w=>w===x.blank.toLowerCase()));
-   return{id:'i:'+x.en,lab:'빈칸에 들어갈 단어는? · '+x.exko,sent:true,prompt:esc(x.ex).replace(re,'<span class="gap"> </span>'),...o,ex:[x.en+': '+x.ko,x.ex],review:[x.en,x.ko]}});
-  startQuiz('idioms','숙어',qs);
+  startQuiz('i'+lv,LV[lv]+' 숙어 퀴즈',pickN(list,10).map((x,n)=>idiomQ(x,n,list)));
+ }else{
+  $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 표현에 틀린 문제가 없어요.</p>';
+  if(wrong.length)startQuiz('ir'+lv,LV[lv]+' 숙어 오답 복습',pickN(wrong,10).map((x,n)=>idiomQ(x,n,list)));
  }
 }
 
 /* ---------- 문장 배열 ---------- */
-let ord=null; // {list, i, picked:[idx], tokens, mode, score, wrong, checked}
-function tokens(en){return en.split(' ')}
+let ord=null;
 function order(){
- const s=st.order;
+ const s=st.order,lv=P.lv,pool=S.filter(x=>x.lv===lv);
+ if(s.tab==='review')s.tab='learn';
  main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">뒤섞인 단어를 눌러 올바른 순서로 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p>'+
- seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab)+'<div id="body"></div></div>';
- const list=s.tab==='learn'?S.map((r,i)=>i):pickN(S.map((r,i)=>i),10);
- ord={list,i:s.tab==='learn'?s.i%S.length:0,mode:s.tab,score:0,wrong:[]};
- if(s.tab==='learn')ord.i=list.indexOf(s.i%S.length);
+ lvSeg()+seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab,true)+'<div id="body"></div></div>';
+ const quizMode=s.tab==='quiz';
+ ord={list:quizMode?pickN(pool,10):pool,i:quizMode?0:s.i[lv]%pool.length,mode:quizMode?'quiz':'learn',score:0,wrong:[],lv};
  drawOrder();
 }
 function drawOrder(){
  const o=ord,body=$('#body');
  if(o.mode==='quiz'&&o.i>=o.list.length){
-  record('order',o.score,o.list.length,o.wrong.map(i=>'o:'+i));
-  body.innerHTML='<div class="done"><div class="mut">문장 배열 퀴즈 결과</div><div class="big">'+o.score+' / '+o.list.length+'</div>'+
-  (o.wrong.length?'<ul class="wrong">'+o.wrong.map(i=>'<li><b>'+esc(S[i][0])+'</b><br><span class="mut">'+esc(S[i][1])+'</span></li>').join('')+'</ul>':'<div>완벽해요! 🎉</div>')+
+  record('o'+o.lv,o.score,o.list.length,[],[]);
+  body.innerHTML='<div class="done"><div class="mut">'+LV[o.lv]+' 문장 배열 퀴즈 결과</div><div class="big">'+o.score+' / '+o.list.length+'</div>'+
+  (o.wrong.length?'<ul class="wrong">'+o.wrong.map(x=>'<li><b>'+esc(x.en)+'</b><br><span class="mut">'+esc(x.ko)+'</span></li>').join('')+'</ul>':'<div>완벽해요! 🎉</div>')+
   '<div class="row" style="justify-content:center"><button class="primary" data-act="oagain">다시 풀기</button></div></div>';return}
- const idx=o.list[o.i],[en,ko]=S[idx],tk=tokens(en);
- o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>v===i)&&tries++<5)o.mix=shuffle(o.mix);
+ const x=o.list[o.i],tk=x.en.split(' ');
+ o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>tk[v]===tk[i])&&tries++<5)o.mix=shuffle(o.mix);
  o.picked=[];o.checked=false;
- body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+(o.i+1)+' / '+o.list.length+'</span></div>')+
- '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(ko)+'</p></div>'+
+ body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+LV[o.lv]+' '+(o.i+1)+' / '+o.list.length+'</span></div>')+
+ '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
  '<div class="slot" id="slot" aria-label="내가 만든 문장"></div><div class="pool" id="pool"></div>'+
  '<div class="row"><button class="primary" data-act="check">확인</button><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':'')+'</div><div id="ores"></div>';
  drawChips();
@@ -186,7 +261,7 @@ function drawChips(){
 }
 function checkOrder(force){
  const o=ord;if(o.checked)return;
- const built=o.picked.map(i=>o.tk[i]).join(' '),en=S[o.list[o.i]][0];
+ const built=o.picked.map(i=>o.tk[i]).join(' '),en=o.list[o.i].en;
  if(!force&&o.picked.length<o.tk.length){$('#ores').innerHTML='<p class="mut">단어를 모두 놓아 주세요.</p>';return}
  const ok=!force&&built===en;o.checked=true;
  if(o.mode==='quiz'){if(ok)o.score++;else o.wrong.push(o.list[o.i])}
@@ -197,37 +272,40 @@ function checkOrder(force){
 
 /* ---------- 라우터와 이벤트 ---------- */
 const ROUTES={home,words,verbs,idioms,order};
+const cur=()=>{const r=(location.hash||'#home').slice(1);return ROUTES[r]?r:'home'};
 function route(){
- const r=(location.hash||'#home').slice(1);const fn=ROUTES[r]||home;
- document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===(ROUTES[r]?r:'home')));
- quiz=null;fn();window.scrollTo(0,0);
+ const r=cur();
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));
+ quiz=null;ROUTES[r]();window.scrollTo(0,0);
 }
-const cur=()=>(location.hash||'#home').slice(1);
+const redraw=()=>{quiz=null;ROUTES[cur()]()};
 document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-golv]');if(g){P.lv=+g.dataset.golv;save();return}
  const b=e.target.closest('button,[data-act],tr[data-v]');if(!b)return;
  if(b.dataset.say){say(b.dataset.say);return}
  const r=cur(),s=st[r];
- if(b.dataset.lv){s.lv=b.dataset.lv;return ROUTES[r]()}
- if(b.dataset.tab){s.tab=b.dataset.tab;return ROUTES[r]()}
- if(b.dataset.f){s.f=b.dataset.f;return ROUTES[r]()}
+ if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
+ if(b.dataset.day){s.day[P.lv]=+b.dataset.day;s.q='';return redraw()}
+ if(b.dataset.tab){s.tab=b.dataset.tab;redraw();if(r==='words'&&s.tab==='quiz')window.scrollTo(0,0);return}
+ if(b.dataset.f){s.f=b.dataset.f;return redraw()}
  if(b.dataset.opt!==undefined){answer(+b.dataset.opt);return}
- if(b.dataset.v){const tr=b,next=tr.nextElementSibling;
-  if(next&&next.classList.contains('exrow')){next.remove();tr.classList.remove('open');return}
-  const v=verb(V.find(x=>x[0]===tr.dataset.v)),f=forms(v);tr.classList.add('open');
-  tr.insertAdjacentHTML('afterend','<tr class="exrow open"><td colspan="5"><div class="exs">현재 '+esc(f.pres).replace(' '+esc(v.base)+' ',' <b>'+esc(v.base)+'</b> ')+'<br>과거 '+esc(f.past).replace(' '+esc(v.past)+' ',' <b>'+esc(v.past)+'</b> ')+'<br>미래 '+esc(f.fut).replace('will '+esc(v.base),'<b>will '+esc(v.base)+'</b>')+'</div><div class="row" style="margin-top:6px">'+sayBtn(f.pres+' '+f.past+' '+f.fut)+'</div></td></tr>');return}
- if(b.dataset.pick!==undefined){const o=ord;if(o.checked)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips();if(o.picked.length===o.tk.length&&o.mode==='quiz'){}}return}
+ if(b.dataset.v){verbRow(b);return}
+ if(b.dataset.pick!==undefined){const o=ord;if(o.checked)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips()}return}
  if(b.dataset.un!==undefined){const o=ord;if(o.checked)return;o.picked.splice(+b.dataset.un,1);drawChips();return}
  switch(b.dataset.act){
   case 'next':quiz.i++;drawQuiz();break;
-  case 'again':ROUTES[r]();break;
-  case 'tolearn':s.tab='learn';ROUTES[r]();break;
+  case 'again':redraw();break;
+  case 'nextday':st.words.day[P.lv]++;st.words.tab='learn';redraw();window.scrollTo(0,0);break;
+  case 'tolearn':s.tab='learn';redraw();break;
   case 'cover':s.cover=!s.cover;words();break;
   case 'peek':b.classList.toggle('show');break;
   case 'check':checkOrder(false);break;
   case 'reset':if(!ord.checked){ord.picked=[];drawChips();$('#ores').innerHTML=''}break;
-  case 'hint':{const o=ord;if(o.checked)return;let k=0;while(k<o.picked.length&&o.picked[k]===k)k++;o.picked=[...Array(k+1).keys()].filter(i=>i<o.tk.length);drawChips();break}
+  case 'hint':{const o=ord;if(o.checked)return;let k=0;while(k<o.picked.length&&o.tk[o.picked[k]]===o.tk[k])k++;
+   const want=o.tk[k];if(want===undefined)return;const used=new Set(o.picked.slice(0,k));
+   const ti=o.tk.findIndex((t,i)=>t===want&&!used.has(i));o.picked=[...o.picked.slice(0,k),ti];drawChips();break}
   case 'show':checkOrder(true);break;
-  case 'onext':ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i=ord.i}drawOrder();break;
+  case 'onext':ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder();break;
   case 'oagain':order();break;
  }
 });

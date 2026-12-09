@@ -1,0 +1,200 @@
+wake up|1|잠에서 깨다|I wake up at six every day.|나는 매일 6시에 깬다.
+get up|1|일어나다|What time do you get up?|몇 시에 일어나요?
+sit down|1|앉다|Please sit down.|앉으세요.
+stand up|1|일어서다|Everyone stood up and clapped.|모두 일어나서 박수를 쳤다.
+come in|1|들어오다|Come in, please.|들어오세요.
+go out|1|외출하다|Let's go out for dinner.|저녁 먹으러 나가자.
+come back|1|돌아오다|I just came back from China.|막 중국에서 돌아왔어.
+go back|1|돌아가다|I want to go back to Shenzhen.|선전에 다시 가고 싶다.
+get back|1|돌아오다|When did you get back?|언제 돌아왔어?
+look for|1|찾다|I'm looking for my keys.|열쇠를 찾고 있어.
+look at|1|보다|Look at this photo.|이 사진 좀 봐.
+look after|1|돌보다|Can you look after my dog?|우리 개 좀 봐 줄래?
+look up|1|찾아보다|Look up the word in the dictionary.|사전에서 그 단어를 찾아봐.
+turn on|1|켜다|Turn on the light.|불 켜.
+turn off|1|끄다|Turn off your phone.|휴대폰 꺼.
+turn up|1|소리를 키우다, 나타나다|Turn up the volume.|볼륨 좀 키워.
+turn down|1|소리를 줄이다, 거절하다|He turned down the offer.|그는 제안을 거절했다.
+put on|1|입다, 쓰다|Put on your jacket.|재킷 입어.
+take off|1|벗다, 이륙하다|The plane took off on time.|비행기가 제시간에 이륙했다.
+pick up|1|집어 들다, 태우러 가다|I'll pick you up at the airport.|공항으로 데리러 갈게.
+give up|1|포기하다|Don't give up!|포기하지 마!
+find out|1|알아내다|I found out the truth.|진실을 알아냈다.
+fill out|1|작성하다|Please fill out this form.|이 양식을 작성해 주세요.
+check in|1|체크인하다|We checked in at the hotel.|우리는 호텔에 체크인했다.
+check out|1|체크아웃하다, 확인하다|Check out this new club!|이 새 클럽 좀 봐!
+get on|1|타다|Get on the bus.|버스에 타.
+get off|1|내리다|Get off at the next stop.|다음 정거장에서 내려.
+get in|1|(차에) 타다|Get in the car.|차에 타.
+get out|1|나가다, 내리다|Get out of the car.|차에서 내려.
+hurry up|1|서두르다|Hurry up, we're late!|서둘러, 늦었어!
+slow down|1|속도를 줄이다|Slow down! You're driving too fast.|속도 줄여! 너무 빨리 달려.
+calm down|1|진정하다|Calm down and listen.|진정하고 들어 봐.
+cheer up|1|기운 내다|Cheer up! It's not your fault.|기운 내! 네 잘못이 아니야.
+grow up|1|자라다|I grew up in Busan.|나는 부산에서 자랐다.
+hang up|1|전화를 끊다|Don't hang up!|전화 끊지 마!
+hold on|1|기다리다, 꽉 잡다|Hold on a second.|잠깐만 기다려.
+come on|1|어서, 제발|Come on, let's go!|어서, 가자!
+go on|1|계속하다|Please go on.|계속하세요.
+come over|1|들르다|Come over for dinner.|저녁 먹으러 놀러 와.
+eat out|1|외식하다|We eat out on Fridays.|우리는 금요일마다 외식한다.
+dress up|1|차려입다|You don't need to dress up.|차려입을 필요 없어.
+clean up|1|청소하다|Let's clean up the kitchen.|부엌 청소하자.
+throw away|1|버리다|Don't throw away the receipt.|영수증 버리지 마.
+put away|1|치우다|Put away your toys.|장난감 치워.
+sign up|1|등록하다|I signed up for a golf lesson.|골프 레슨에 등록했다.
+log in|1|로그인하다|I can't log in to my account.|계정에 로그인이 안 돼.
+write down|1|적다|Write down your password.|비밀번호를 적어 둬.
+try on|1|입어 보다|Can I try on this jacket?|이 재킷 입어 봐도 될까요?
+show up|1|나타나다|He didn't show up.|그는 나타나지 않았다.
+stay up|1|안 자고 깨어 있다|I stayed up late last night.|어젯밤 늦게까지 안 잤다.
+run out of|1|다 떨어지다|We ran out of milk.|우유가 다 떨어졌다.
+take care of|1|돌보다, 처리하다|I'll take care of it.|내가 처리할게.
+get along with|1|~와 잘 지내다|I get along with my boss.|나는 상사와 잘 지낸다.
+look forward to|1|~을 고대하다|I look forward to seeing you.|만나길 고대하고 있어요.
+come from|1|~ 출신이다|Where do you come from?|어디 출신이에요?
+belong to|1|~에 속하다|This bag belongs to me.|이 가방은 내 거야.
+listen to|1|~을 듣다|I listen to music every day.|나는 매일 음악을 듣는다.
+wait for|1|~을 기다리다|I'm waiting for the bus.|버스를 기다리고 있어.
+think about|1|~에 대해 생각하다|I'll think about it.|생각해 볼게.
+talk about|1|~에 대해 이야기하다|Let's talk about her.|그녀에 대해 얘기하자.
+worry about|1|~을 걱정하다|Don't worry about it.|그건 걱정하지 마.
+pay for|1|~의 값을 치르다|I'll pay for lunch.|점심은 내가 낼게.
+fall down|1|넘어지다|The kid fell down.|아이가 넘어졌다.
+lie down|1|눕다|I need to lie down.|좀 누워야겠어.
+go away|1|떠나다|Go away! I'm busy.|저리 가! 나 바빠.
+run away|1|도망가다|The dog ran away.|개가 도망갔다.
+set up|1|설치하다, 준비하다|I set up a new computer.|새 컴퓨터를 세팅했다.
+take out|1|꺼내다, 가지고 나가다|Take out the trash.|쓰레기 내다 버려.
+bring back|1|돌려주다, 되살리다|This song brings back memories.|이 노래를 들으면 추억이 떠올라.
+call back|1|다시 전화하다|I'll call you back later.|나중에 다시 전화할게.
+come up|1|생기다, 다가오다|Something came up.|일이 좀 생겼어.
+fall asleep|1|잠들다|I fell asleep on the sofa.|소파에서 잠들었다.
+get together|1|모이다|Let's get together next week.|다음 주에 모이자.
+go ahead|1|어서 하다|Go ahead, ask me.|어서 물어봐.
+help out|1|돕다|Can you help me out?|좀 도와줄래?
+keep up|1|따라가다, 유지하다|Keep up the good work!|계속 잘해!
+let in|1|들여보내다|Open the door and let me in.|문 열고 나 좀 들여보내 줘.
+move in|1|이사 들어오다|We moved in last month.|우리는 지난달에 이사 왔다.
+move out|1|이사 나가다|They moved out last year.|그들은 작년에 이사 나갔다.
+pass away|1|돌아가시다|My grandfather passed away.|우리 할아버지가 돌아가셨다.
+put down|1|내려놓다|Put down your phone.|휴대폰 내려놔.
+take back|1|반품하다, 취소하다|I'll take back what I said.|내가 한 말 취소할게.
+warm up|1|준비 운동하다, 데우다|Warm up before you play.|치기 전에 몸 풀어.
+work out|1|운동하다, 잘 풀리다|I work out at the gym.|나는 헬스장에서 운동한다.
+add up|2|합산하다, 말이 되다|His story doesn't add up.|그의 이야기는 앞뒤가 안 맞는다.
+back up|2|백업하다, 지지하다|Back up your files.|파일을 백업해.
+blow up|2|폭발하다, 화내다|He blew up at me.|그가 나한테 버럭 화를 냈다.
+break down|2|고장 나다|My car broke down on the highway.|고속도로에서 차가 고장 났다.
+break up|2|헤어지다|They broke up last month.|그들은 지난달에 헤어졌다.
+bring up|2|(화제를) 꺼내다, 기르다|Don't bring up politics.|정치 얘기는 꺼내지 마.
+call off|2|취소하다|The game was called off.|경기가 취소됐다.
+carry on|2|계속하다|Carry on with your work.|하던 일 계속해.
+catch up|2|따라잡다, 밀린 이야기를 하다|Let's catch up over coffee.|커피 마시며 그동안 얘기 좀 하자.
+come across|2|우연히 발견하다|I came across an old photo.|우연히 옛날 사진을 발견했다.
+come up with|2|생각해 내다|She came up with a great idea.|그녀가 좋은 아이디어를 냈다.
+count on|2|믿다, 의지하다|You can count on me.|나를 믿어도 돼.
+cut down on|2|줄이다|I'm cutting down on sugar.|설탕을 줄이고 있다.
+deal with|2|처리하다, 다루다|I'll deal with it tomorrow.|내일 처리할게.
+drop by|2|잠깐 들르다|Drop by anytime.|언제든 들러.
+drop off|2|내려 주다|Can you drop me off at the station?|역에 내려 줄래?
+end up|2|결국 ~하게 되다|We ended up staying home.|결국 집에 있게 됐다.
+figure out|2|알아내다, 해결하다|I finally figured it out.|드디어 알아냈어.
+get over|2|극복하다, 잊다|It took time to get over her.|그녀를 잊는 데 시간이 걸렸다.
+get rid of|2|없애다|I want to get rid of this old sofa.|이 낡은 소파를 없애고 싶다.
+give back|2|돌려주다|Give me back my pen.|내 펜 돌려줘.
+go over|2|검토하다|Let's go over the plan again.|계획을 다시 검토하자.
+go through|2|겪다, 살펴보다|She went through a hard time.|그녀는 힘든 시기를 겪었다.
+hand in|2|제출하다|Hand in your report by Friday.|금요일까지 보고서를 제출해.
+hang out|2|어울려 놀다|We hang out on weekends.|우리는 주말에 같이 논다.
+keep on|2|계속하다|Keep on practicing.|계속 연습해.
+let down|2|실망시키다|I won't let you down.|실망시키지 않을게.
+look into|2|조사하다|I'll look into the problem.|그 문제를 알아볼게.
+look out|2|조심하다|Look out! A car is coming.|조심해! 차 온다.
+look up to|2|존경하다|I look up to my father.|나는 아버지를 존경한다.
+look down on|2|얕보다|Don't look down on people.|사람을 얕보지 마.
+make up|2|화해하다, 지어내다|They argued but made up.|그들은 다퉜지만 화해했다.
+make up for|2|보상하다, 만회하다|I'll make up for it.|그건 내가 만회할게.
+mix up|2|혼동하다|I always mix up their names.|나는 늘 그들 이름을 헷갈린다.
+pass out|2|기절하다|He passed out from the heat.|그는 더위에 기절했다.
+pay back|2|갚다|I'll pay you back tomorrow.|내일 갚을게.
+pick out|2|고르다|Help me pick out a gift.|선물 고르는 것 좀 도와줘.
+point out|2|지적하다|He pointed out my mistake.|그는 내 실수를 지적했다.
+put off|2|미루다|Don't put off your work.|일을 미루지 마.
+put up with|2|참다|I can't put up with the noise.|그 소음을 참을 수 없어.
+run into|2|우연히 만나다, 부딪히다|I ran into an old friend.|옛 친구를 우연히 만났다.
+set off|2|출발하다|We set off early in the morning.|우리는 아침 일찍 출발했다.
+settle down|2|정착하다, 진정하다|He settled down in Jeju.|그는 제주에 정착했다.
+show off|2|자랑하다|He likes to show off his car.|그는 차 자랑하는 걸 좋아한다.
+sort out|2|해결하다, 정리하다|Let's sort out the problem.|문제를 해결하자.
+take after|2|닮다|She takes after her mother.|그녀는 엄마를 닮았다.
+take over|2|인수하다, 넘겨받다|He took over the company.|그가 회사를 인수했다.
+take up|2|시작하다, 차지하다|I took up golf ten years ago.|나는 10년 전에 골프를 시작했다.
+think over|2|숙고하다|Let me think it over.|잘 생각해 볼게.
+try out|2|시험해 보다|I tried out the new driver.|새 드라이버를 시험해 봤다.
+turn out|2|~로 드러나다|It turned out to be true.|그게 사실로 드러났다.
+turn into|2|~로 변하다|The rain turned into snow.|비가 눈으로 바뀌었다.
+use up|2|다 써 버리다|I used up all my money.|돈을 다 써 버렸다.
+watch out|2|조심하다|Watch out for the water hazard.|워터 해저드 조심해.
+wear out|2|닳다, 지치게 하다|My shoes are worn out.|내 신발이 다 닳았다.
+break in|2|침입하다|Someone broke in last night.|어젯밤 누가 침입했다.
+bring about|2|일으키다|The new boss brought about changes.|새 상사가 변화를 일으켰다.
+call for|2|요구하다|This calls for a celebration!|이건 축하할 일이야!
+check up on|2|확인하다|I'm just checking up on you.|그냥 너 잘 있나 확인하는 거야.
+cheer on|2|응원하다|We cheered on our team.|우리는 우리 팀을 응원했다.
+come along|2|함께 가다, 진행되다|How is your project coming along?|프로젝트는 잘 되어 가?
+come down with|2|(병에) 걸리다|I came down with a cold.|감기에 걸렸다.
+cut off|2|끊다, 차단하다|We were cut off during the call.|통화 중에 끊겼다.
+do over|2|다시 하다|Can I do it over?|다시 해도 될까요?
+do without|2|~ 없이 지내다|I can't do without coffee.|커피 없이는 못 지내.
+drop out|2|중퇴하다, 그만두다|He dropped out of college.|그는 대학을 중퇴했다.
+fall behind|2|뒤처지다|Don't fall behind in class.|수업에서 뒤처지지 마.
+fall for|2|반하다, 속다|I fell for her right away.|나는 그녀에게 바로 반했다.
+fill in|2|채우다, 대신하다|Fill in the blanks.|빈칸을 채워.
+fill up|2|가득 채우다|Fill it up, please.|가득 넣어 주세요.
+get across|2|이해시키다|It's hard to get my idea across.|내 생각을 전달하기 어렵다.
+get around|2|돌아다니다|It's easy to get around by subway.|지하철로 돌아다니기 쉽다.
+get away|2|빠져나가다, 휴가 가다|I need to get away for a few days.|며칠 어디 좀 다녀와야겠어.
+get by|2|그럭저럭 살아가다|I get by with a little English.|약간의 영어로 그럭저럭 지낸다.
+get through|2|통과하다, 이겨 내다|We'll get through this.|우리는 이걸 이겨 낼 거야.
+give away|2|나눠 주다, 누설하다|They gave away free balls.|그들은 공을 공짜로 나눠 줬다.
+go off|2|울리다, 터지다|My alarm didn't go off.|알람이 안 울렸다.
+grow out of|2|~하기엔 너무 커지다|My son grew out of his shoes.|아들이 커서 신발이 안 맞는다.
+hand out|2|나눠 주다|Hand out the papers.|종이를 나눠 줘.
+head for|2|~로 향하다|We headed for the first tee.|우리는 1번 티로 향했다.
+hold up|2|지연시키다|Sorry, I got held up in traffic.|미안, 차가 막혀서 늦었어.
+keep away|2|멀리하다|Keep away from the edge.|가장자리에서 떨어져.
+lay off|2|해고하다|The company laid off 100 workers.|회사가 100명을 해고했다.
+leave out|2|빼다, 빠뜨리다|Don't leave out any details.|세부 사항을 빼먹지 마.
+let go|2|놓다, 놓아주다|Sometimes you have to let go.|때로는 놓아줘야 해.
+live on|2|~을 먹고 살다|I lived on ramen during the trip.|여행 중 라면으로 버텼다.
+look around|2|둘러보다|We looked around the city.|우리는 도시를 둘러봤다.
+look back|2|돌아보다|Don't look back.|뒤돌아보지 마.
+look over|2|훑어보다|Can you look over my email?|내 이메일 좀 봐 줄래?
+mess up|2|망치다|I messed up my last putt.|마지막 퍼트를 망쳤다.
+miss out|2|기회를 놓치다|Don't miss out on this deal.|이 할인을 놓치지 마.
+move on|2|넘어가다, 잊고 나아가다|It's time to move on.|이제 잊고 나아갈 때야.
+open up|2|마음을 열다|He finally opened up to me.|그가 드디어 나에게 마음을 열었다.
+pass by|2|지나가다|I passed by your office.|네 사무실 앞을 지나갔어.
+pull over|2|차를 세우다|Pull over here, please.|여기 세워 주세요.
+put out|2|(불을) 끄다|They put out the fire.|그들은 불을 껐다.
+put together|2|조립하다, 모으다|I put together a new desk.|새 책상을 조립했다.
+read out|2|소리 내어 읽다|Read out the first sentence.|첫 문장을 소리 내어 읽어.
+rely on|2|의지하다|I rely on my phone too much.|나는 휴대폰에 너무 의존한다.
+ring up|2|전화하다|I'll ring you up tonight.|오늘 밤 전화할게.
+run over|2|(차로) 치다|He was almost run over by a car.|그는 하마터면 차에 치일 뻔했다.
+see off|2|배웅하다|I saw him off at the airport.|공항에서 그를 배웅했다.
+shut down|2|종료하다, 폐쇄하다|Shut down your computer.|컴퓨터를 종료해.
+sleep in|2|늦잠 자다|I slept in on Sunday.|일요일에 늦잠을 잤다.
+speak up|2|크게 말하다, 의견을 말하다|Please speak up.|크게 말해 주세요.
+stand for|2|나타내다, 의미하다|What does OB stand for?|OB는 무슨 뜻이야?
+stand out|2|눈에 띄다|Her red dress stood out.|그녀의 빨간 원피스가 눈에 띄었다.
+stick to|2|고수하다|Stick to your plan.|계획을 고수해.
+take in|2|이해하다, 받아들이다|It's a lot to take in.|한 번에 받아들이기엔 많다.
+take part in|2|참가하다|I took part in the tournament.|나는 그 대회에 참가했다.
+tear up|2|찢다|He tore up the letter.|그는 편지를 찢었다.
+throw up|2|토하다|I felt like throwing up.|토할 것 같았다.
+tidy up|2|정리하다|Tidy up your room.|방 정리해.
+turn around|2|돌아서다, 호전되다|The company turned around.|회사가 회복됐다.
+wipe out|2|완전히 없애다, 녹초로 만들다|I'm wiped out after golf.|골프 치고 나서 녹초가 됐다.
+work on|2|~에 공들이다|I'm working on my short game.|나는 숏게임을 연습하고 있다.

@@ -1,0 +1,504 @@
+race|n.|경주, 인종|He won the race.|그는 경주에서 이겼다.
+racing|n.|경주, 레이싱|I like car racing.|나는 자동차 경주를 좋아한다.
+radio|n.|라디오|I listen to the radio in the car.|나는 차에서 라디오를 듣는다.
+rail|n.|철도, 난간|Hold on to the rail.|난간을 잡아.
+railway|n.|철도|The railway station is near.|기차역이 가깝다.
+rain|n.|비|We played golf in the rain.|우리는 빗속에서 골프를 쳤다.
+raise|v.|올리다, 기르다|Raise your hand.|손을 들어.
+range|n.|범위, 연습장|I go to the driving range.|나는 골프 연습장에 간다.
+rank|n.|순위, 계급|What's his rank?|그의 순위는 몇 위야?
+rapid|adj.|빠른|There was rapid growth.|빠른 성장이 있었다.
+rapidly|adv.|빠르게|The city is changing rapidly.|그 도시는 빠르게 변하고 있다.
+rare|adj.|드문, 덜 익힌|I'd like my steak rare.|스테이크는 레어로 주세요.
+rarely|adv.|거의 ~않는|I rarely watch TV.|나는 TV를 거의 안 본다.
+rate|n.|비율, 요금|What's the exchange rate?|환율이 얼마예요?
+rather|adv.|오히려, 꽤|I'd rather stay home.|차라리 집에 있을래.
+rating|n.|평가, 등급|The hotel has a high rating.|그 호텔은 평점이 높다.
+raw|adj.|날것의|I don't eat raw fish.|나는 회를 안 먹는다.
+reach|v.|도달하다, 닿다|We reached the hotel at ten.|우리는 10시에 호텔에 도착했다.
+react|v.|반응하다|How did she react?|그녀는 어떻게 반응했어?
+reaction|n.|반응|What was his reaction?|그의 반응은 어땠어?
+read|v.|읽다|I read the news every morning.|나는 매일 아침 뉴스를 읽는다.
+reader|n.|독자|She is a big reader.|그녀는 책을 많이 읽는다.
+reading|n.|독서|Reading is my hobby.|독서가 내 취미다.
+ready|adj.|준비된|Are you ready?|준비됐어?
+real|adj.|진짜의|Is this real?|이거 진짜야?
+realistic|adj.|현실적인|Be realistic.|현실적으로 생각해.
+reality|n.|현실|Face reality.|현실을 직시해.
+realize|v.|깨닫다|I didn't realize it was late.|늦은 줄 몰랐다.
+really|adv.|정말|I really like it.|정말 마음에 들어.
+reason|n.|이유|What's the reason?|이유가 뭐야?
+reasonable|adj.|합리적인|The price is reasonable.|가격이 합리적이다.
+recall|v.|기억해 내다|I can't recall his name.|그의 이름이 기억나지 않는다.
+receipt|n.|영수증|Can I have a receipt?|영수증 주시겠어요?
+receive|v.|받다|Did you receive my email?|내 이메일 받았어?
+recent|adj.|최근의|This is a recent photo.|이건 최근 사진이다.
+recently|adv.|최근에|I recently started yoga.|나는 최근에 요가를 시작했다.
+reception|n.|접수처, 환영회|Ask at reception.|접수처에서 물어보세요.
+recipe|n.|요리법|Can you give me the recipe?|요리법 좀 알려 줄래?
+recognize|v.|알아보다|I didn't recognize you.|너를 못 알아봤어.
+recommend|v.|추천하다|Can you recommend a restaurant?|식당 하나 추천해 줄래요?
+recommendation|n.|추천|Thanks for the recommendation.|추천해 줘서 고마워.
+record|n.|기록|He broke the course record.|그는 코스 기록을 깼다.
+recording|n.|녹음|Listen to the recording.|녹음을 들어 봐.
+recover|v.|회복하다|He recovered quickly.|그는 빨리 회복했다.
+recovery|n.|회복|I wish you a quick recovery.|빨리 회복하길 바라.
+red|adj.|빨간|She has a red car.|그녀는 빨간 차가 있다.
+reduce|v.|줄이다|Reduce your speed.|속도를 줄여.
+reduction|n.|감소, 할인|There's a 20% reduction.|20% 할인이 있다.
+refer|v.|언급하다, 참조하다|Refer to page 5.|5페이지를 참조하세요.
+reference|n.|참고, 추천서|Can you give me a reference?|추천서 좀 써 줄 수 있어요?
+reflect|v.|반사하다, 반영하다|The lake reflects the trees.|호수에 나무가 비친다.
+reform|n.|개혁|They need tax reform.|그들은 세제 개혁이 필요하다.
+refrigerator|n.|냉장고|The refrigerator is empty.|냉장고가 비었다.
+refund|n.|환불|Can I get a refund?|환불받을 수 있나요?
+refuse|v.|거절하다|He refused my offer.|그는 내 제안을 거절했다.
+regard|v.|여기다|I regard him as a friend.|나는 그를 친구로 여긴다.
+regarding|prep.|~에 관하여|I'm calling regarding your order.|주문 건으로 전화드렸어요.
+region|n.|지역|It's a wine region.|와인 생산 지역이다.
+regional|adj.|지역의|He is the regional manager.|그는 지역 관리자다.
+register|v.|등록하다|Register for the tournament.|대회에 등록해.
+regret|v.|후회하다|I don't regret it.|후회하지 않아.
+regular|adj.|규칙적인, 보통의|I'd like a regular coffee.|보통 커피 주세요.
+regularly|adv.|규칙적으로|Exercise regularly.|규칙적으로 운동해.
+regulation|n.|규정|Follow the safety regulations.|안전 규정을 따르세요.
+reject|v.|거절하다|They rejected my application.|그들은 내 지원서를 거절했다.
+relate|v.|관련시키다, 공감하다|I can relate to that.|그거 공감돼.
+related|adj.|관련된|Is it related to work?|일과 관련된 거야?
+relation|n.|관계|We have good relations with China.|우리는 중국과 좋은 관계다.
+relationship|n.|관계|We have a good relationship.|우리는 사이가 좋다.
+relative|n.|친척|I visited my relatives.|친척들을 방문했다.
+relatively|adv.|비교적|It's relatively cheap.|비교적 싸다.
+relax|v.|휴식하다|Just relax.|그냥 편히 쉬어.
+relaxed|adj.|느긋한|I feel relaxed.|마음이 편해.
+release|v.|풀어 주다, 출시하다|They released a new album.|그들은 새 앨범을 냈다.
+relevant|adj.|관련 있는|That's not relevant.|그건 관련 없어.
+reliable|adj.|믿을 만한|He is a reliable partner.|그는 믿을 만한 파트너다.
+relief|n.|안도|What a relief!|정말 다행이다!
+religion|n.|종교|What's your religion?|종교가 뭐예요?
+religious|adj.|종교적인|She is very religious.|그녀는 신앙심이 깊다.
+rely|v.|의지하다|You can rely on me.|나한테 의지해도 돼.
+remain|v.|남다, 여전히 ~이다|Please remain seated.|자리에 앉아 계세요.
+remark|n.|발언|That was a rude remark.|무례한 발언이었다.
+remarkable|adj.|놀라운|It's a remarkable achievement.|놀라운 성과다.
+remember|v.|기억하다|I can't remember his name.|그의 이름이 기억 안 나.
+remind|v.|상기시키다|Remind me to call her.|그녀한테 전화하라고 나한테 말해 줘.
+remote|adj.|외딴, 원격의|I work in remote areas.|나는 외딴 지역에서 일한다.
+remove|v.|제거하다|Remove your shoes, please.|신발을 벗어 주세요.
+rent|n.|집세, 임대료|The rent is too high.|집세가 너무 비싸다.
+repair|v.|수리하다|I need to repair my car.|차를 수리해야 해.
+repeat|v.|반복하다|Could you repeat that?|다시 말씀해 주실래요?
+repeatedly|adv.|반복해서|I told him repeatedly.|나는 그에게 여러 번 말했다.
+replace|v.|교체하다|I need to replace the battery.|배터리를 교체해야 한다.
+reply|v.|답장하다|Please reply soon.|빨리 답장해 주세요.
+report|n.|보고서|I finished the report.|보고서를 끝냈다.
+reporter|n.|기자|The reporter asked a question.|기자가 질문을 했다.
+represent|v.|대표하다|He represents our company.|그는 우리 회사를 대표한다.
+representative|n.|대표자, 담당자|Talk to our sales representative.|영업 담당자와 이야기하세요.
+reputation|n.|평판|The hotel has a good reputation.|그 호텔은 평판이 좋다.
+request|n.|요청|I have a request.|부탁이 하나 있어요.
+require|v.|요구하다|This job requires patience.|이 일은 인내심이 필요하다.
+requirement|n.|요구 사항|What are the requirements?|요구 사항이 뭐예요?
+rescue|v.|구조하다|They rescued the child.|그들은 아이를 구조했다.
+research|n.|연구, 조사|I did some research online.|온라인으로 좀 조사했다.
+reservation|n.|예약|I have a reservation.|예약했어요.
+reserve|v.|예약하다|I reserved a table for four.|4인 테이블을 예약했다.
+resident|n.|주민|Residents can park here.|주민은 여기 주차할 수 있다.
+resist|v.|저항하다, 참다|I can't resist chocolate.|초콜릿은 못 참아.
+resolve|v.|해결하다|We resolved the problem.|우리는 문제를 해결했다.
+resort|n.|리조트|We stayed at a golf resort.|우리는 골프 리조트에 묵었다.
+resource|n.|자원|We have limited resources.|자원이 한정되어 있다.
+respect|n.|존경, 존중|I have great respect for him.|나는 그를 크게 존경한다.
+respond|v.|응답하다|He didn't respond to my email.|그는 내 이메일에 답하지 않았다.
+response|n.|응답|Thanks for your quick response.|빠른 답변 감사합니다.
+responsibility|n.|책임|It's my responsibility.|그건 내 책임이다.
+responsible|adj.|책임 있는|Who is responsible for this?|이건 누구 책임이야?
+rest|n.|휴식, 나머지|Get some rest.|좀 쉬어.
+restaurant|n.|식당|Let's go to a Korean restaurant.|한식당에 가자.
+restore|v.|복구하다|They restored the old building.|그들은 오래된 건물을 복원했다.
+restrict|v.|제한하다|Access is restricted.|출입이 제한된다.
+result|n.|결과|What was the result?|결과가 어떻게 됐어?
+retain|v.|유지하다|Retain your receipt.|영수증을 보관하세요.
+retire|v.|은퇴하다|He retired at 60.|그는 60세에 은퇴했다.
+retirement|n.|은퇴|I'll play golf after retirement.|은퇴 후에는 골프를 칠 거야.
+return|v.|돌아오다, 반납하다|I returned from China.|나는 중국에서 돌아왔다.
+reveal|v.|드러내다|He revealed the secret.|그는 비밀을 밝혔다.
+revenue|n.|수익|Revenue increased by 20%.|수익이 20% 늘었다.
+review|n.|검토, 후기|I read the reviews first.|나는 먼저 후기를 읽는다.
+revolution|n.|혁명|It was a digital revolution.|그것은 디지털 혁명이었다.
+reward|n.|보상|Hard work brings rewards.|열심히 하면 보상이 따른다.
+rice|n.|쌀, 밥|I eat rice every day.|나는 매일 밥을 먹는다.
+rich|adj.|부유한|He is very rich.|그는 아주 부자다.
+rid|v.|없애다|I want to get rid of this old sofa.|이 낡은 소파를 없애고 싶다.
+ride|v.|타다|I ride my bike on weekends.|나는 주말에 자전거를 탄다.
+ridiculous|adj.|터무니없는|That's ridiculous!|말도 안 돼!
+right|adj.|옳은, 오른쪽의|You're right.|네 말이 맞아.
+ring|n.|반지|She wore a gold ring.|그녀는 금반지를 꼈다.
+rise|v.|오르다|Prices keep rising.|물가가 계속 오른다.
+risk|n.|위험|It's not worth the risk.|그런 위험을 감수할 가치가 없다.
+river|n.|강|We walked along the river.|우리는 강을 따라 걸었다.
+road|n.|도로|The road is closed.|도로가 막혔다.
+rob|v.|강도질하다|They robbed a bank.|그들은 은행을 털었다.
+robot|n.|로봇|Robots can clean the house.|로봇이 집을 청소할 수 있다.
+rock|n.|바위, 록 음악|Don't sit on that rock.|그 바위에 앉지 마.
+role|n.|역할|What's your role in the team?|팀에서 네 역할이 뭐야?
+roll|v.|구르다|The ball rolled into the cup.|공이 컵 안으로 굴러 들어갔다.
+romantic|adj.|낭만적인|It was a romantic dinner.|낭만적인 저녁 식사였다.
+roof|n.|지붕|The roof is leaking.|지붕에서 물이 샌다.
+room|n.|방, 공간|Is there room for one more?|한 명 더 탈 자리 있어?
+root|n.|뿌리|That's the root of the problem.|그게 문제의 근원이다.
+rope|n.|밧줄|Hold the rope.|밧줄을 잡아.
+rough|adj.|거친|The rough was very long.|러프가 아주 길었다.
+roughly|adv.|대략|It costs roughly $50.|대략 50달러다.
+round|n.|(경기의) 라운드|Let's play a round of golf.|골프 한 라운드 치자.
+route|n.|경로|What's the fastest route?|가장 빠른 길이 뭐야?
+routine|n.|일과|Exercise is part of my routine.|운동은 내 일과의 일부다.
+row|n.|줄, 열|We sat in the front row.|우리는 앞줄에 앉았다.
+royal|adj.|왕실의|It's a royal palace.|왕궁이다.
+rub|v.|문지르다|Rub your hands together.|손을 비벼.
+rubbish|n.|쓰레기, 헛소리|Put the rubbish in the bin.|쓰레기를 통에 넣어.
+rude|adj.|무례한|Don't be rude.|무례하게 굴지 마.
+ruin|v.|망치다|The rain ruined our trip.|비 때문에 여행을 망쳤다.
+rule|n.|규칙|Follow the rules.|규칙을 따라.
+run|v.|달리다, 운영하다|He runs a small company.|그는 작은 회사를 운영한다.
+rural|adj.|시골의|I grew up in a rural area.|나는 시골에서 자랐다.
+rush|v.|서두르다|Don't rush.|서두르지 마.
+sad|adj.|슬픈|I feel sad today.|오늘 슬프다.
+sadly|adv.|슬프게도|Sadly, he passed away.|슬프게도 그는 세상을 떠났다.
+safe|adj.|안전한|Have a safe trip.|안전한 여행 되세요.
+safety|n.|안전|Safety comes first.|안전이 최우선이다.
+sail|v.|항해하다|We sailed to the island.|우리는 섬으로 항해했다.
+salad|n.|샐러드|I'll have a salad.|샐러드로 할게요.
+salary|n.|월급|My salary is paid monthly.|내 월급은 매달 나온다.
+sale|n.|판매, 할인|This shirt was on sale.|이 셔츠는 세일 중이었다.
+sales|n.|판매량, 영업|Sales went up this year.|올해 판매량이 늘었다.
+salt|n.|소금|Pass me the salt.|소금 좀 건네줘.
+same|adj.|같은|We have the same phone.|우리는 같은 폰을 갖고 있다.
+sample|n.|샘플|Can I try a sample?|샘플을 써 봐도 될까요?
+sand|n.|모래|My ball is in the sand.|내 공이 모래에 빠졌다.
+sandwich|n.|샌드위치|I had a sandwich for lunch.|점심으로 샌드위치를 먹었다.
+satellite|n.|위성|It's a satellite image.|위성 사진이다.
+satisfaction|n.|만족|Customer satisfaction is important.|고객 만족은 중요하다.
+satisfied|adj.|만족한|I'm satisfied with my score.|내 점수에 만족한다.
+sauce|n.|소스|This sauce is spicy.|이 소스는 맵다.
+save|v.|저축하다, 구하다|I'm saving money for a trip.|여행을 위해 돈을 모으고 있다.
+saving|n.|저축, 절약|It's a big saving.|큰 절약이다.
+say|v.|말하다|What did you say?|뭐라고 했어?
+scale|n.|규모, 저울|It's a large-scale project.|대규모 프로젝트다.
+scan|v.|스캔하다|Scan the QR code.|QR 코드를 스캔해.
+scandal|n.|추문|There was a big scandal.|큰 스캔들이 있었다.
+scare|v.|겁주다|You scared me!|깜짝 놀랐잖아!
+scared|adj.|무서워하는|I'm scared of the dark.|나는 어둠이 무섭다.
+scary|adj.|무서운|That movie was scary.|그 영화 무서웠어.
+scene|n.|장면, 현장|I love this scene.|이 장면이 정말 좋아.
+schedule|n.|일정|My schedule is full.|내 일정이 꽉 찼다.
+scheme|n.|계획, 제도|It's a new pension scheme.|새 연금 제도다.
+scholarship|n.|장학금|She got a scholarship.|그녀는 장학금을 받았다.
+school|n.|학교|My kids walk to school.|우리 아이들은 걸어서 학교에 간다.
+science|n.|과학|I like science.|나는 과학을 좋아한다.
+scientific|adj.|과학적인|There's no scientific proof.|과학적 증거가 없다.
+scientist|n.|과학자|She is a scientist.|그녀는 과학자다.
+score|n.|점수|What's your score?|점수가 몇 점이야?
+scream|v.|비명을 지르다|Everyone screamed.|모두가 소리를 질렀다.
+screen|n.|화면|The screen is black.|화면이 까맣다.
+script|n.|대본, 스크립트|Run the script.|스크립트를 실행해.
+sea|n.|바다|I love the sea.|나는 바다를 좋아한다.
+search|v.|찾다, 검색하다|Search it on Google.|구글에서 검색해 봐.
+season|n.|계절|What's your favorite season?|가장 좋아하는 계절이 뭐야?
+seat|n.|자리, 좌석|Is this seat taken?|이 자리 주인 있어요?
+second|adj.|두 번째의|This is my second time.|이번이 두 번째야.
+secondly|adv.|둘째로|Secondly, it's too expensive.|둘째로, 너무 비싸.
+secret|n.|비밀|Can you keep a secret?|비밀 지킬 수 있어?
+secretary|n.|비서|My secretary will call you.|제 비서가 전화드릴 거예요.
+section|n.|부분, 구역|Read the first section.|첫 번째 부분을 읽어.
+sector|n.|부문|He works in the public sector.|그는 공공 부문에서 일한다.
+secure|adj.|안전한|Keep your password secure.|비밀번호를 안전하게 보관해.
+security|n.|보안|Go through security.|보안 검색대를 통과하세요.
+see|v.|보다|I can see the green.|그린이 보인다.
+seed|n.|씨앗|Plant the seeds in spring.|봄에 씨를 심어.
+seek|v.|찾다, 구하다|He is seeking a new job.|그는 새 일자리를 찾고 있다.
+seem|v.|~처럼 보이다|You seem tired.|너 피곤해 보여.
+select|v.|선택하다|Select one option.|하나를 선택하세요.
+selection|n.|선택, 선발|They have a good selection of wine.|그곳은 와인 종류가 다양하다.
+self|n.|자기 자신|Be your true self.|진정한 너 자신이 돼.
+sell|v.|팔다|They sell fresh fruit here.|여기서 신선한 과일을 판다.
+send|v.|보내다|Send me the file.|파일 보내 줘.
+senior|adj.|고위의, 연장자의|He is a senior manager.|그는 고위 관리자다.
+sense|n.|감각, 의미|That makes sense.|그거 말 되네.
+sensible|adj.|분별 있는|That's a sensible idea.|현명한 생각이다.
+sensitive|adj.|민감한|My skin is sensitive.|내 피부는 민감하다.
+sentence|n.|문장|Read the sentence aloud.|문장을 소리 내어 읽어.
+separate|adj.|분리된|Can we have separate bills?|따로 계산해도 될까요?
+sequence|n.|순서|Put them in the right sequence.|올바른 순서로 놓아.
+series|n.|시리즈|I watched the whole series.|시리즈 전체를 봤다.
+serious|adj.|심각한, 진지한|Is it serious?|심각한 거야?
+seriously|adv.|심각하게, 진지하게|Are you seriously going?|너 정말 가는 거야?
+servant|n.|하인|He was a loyal servant.|그는 충실한 하인이었다.
+serve|v.|제공하다, 근무하다|Breakfast is served at seven.|아침 식사는 7시에 제공된다.
+server|n.|서버, 종업원|The server is down.|서버가 다운됐다.
+service|n.|서비스|The service was excellent.|서비스가 훌륭했다.
+session|n.|기간, 시간|The next session starts at two.|다음 시간은 2시에 시작한다.
+set|v.|놓다, 설정하다|Set the alarm for six.|알람을 6시에 맞춰.
+setting|n.|설정, 배경|Check the settings.|설정을 확인해.
+settle|v.|해결하다, 정착하다|They settled in Canada.|그들은 캐나다에 정착했다.
+several|det.|몇몇의|I've been there several times.|거기 여러 번 가 봤다.
+severe|adj.|심각한|There was a severe storm.|심한 폭풍이 있었다.
+sex|n.|성별, 성|What's the baby's sex?|아기 성별이 뭐예요?
+shade|n.|그늘|Let's sit in the shade.|그늘에 앉자.
+shadow|n.|그림자|I saw a shadow.|그림자를 봤다.
+shake|v.|흔들다|Shake the bottle.|병을 흔들어.
+shall|modal|~할까요|Shall we go?|갈까요?
+shallow|adj.|얕은|The water is shallow.|물이 얕다.
+shame|n.|수치, 유감|What a shame!|정말 아쉽다!
+shape|n.|모양|What shape is it?|그건 어떤 모양이야?
+share|v.|나누다, 공유하다|Let's share the cost.|비용을 나눠 내자.
+sharp|adj.|날카로운|The knife is sharp.|칼이 날카롭다.
+shave|v.|면도하다|I shave every morning.|나는 매일 아침 면도한다.
+sheep|n.|양|There are sheep on the hill.|언덕에 양이 있다.
+sheet|n.|시트, 한 장|Change the bed sheets.|침대 시트를 갈아.
+shelf|n.|선반|Put the book on the shelf.|책을 선반에 올려놔.
+shell|n.|껍데기|We collected shells on the beach.|우리는 해변에서 조개껍데기를 모았다.
+shelter|n.|피난처|We found shelter from the rain.|우리는 비를 피할 곳을 찾았다.
+shift|n.|교대 근무|I work the night shift.|나는 야간 근무를 한다.
+shine|v.|빛나다|The sun is shining.|해가 빛나고 있다.
+ship|n.|배|The ship left the port.|배가 항구를 떠났다.
+shirt|n.|셔츠|I need a new shirt.|새 셔츠가 필요하다.
+shock|n.|충격|It was a big shock.|큰 충격이었다.
+shocked|adj.|충격받은|I was shocked by the news.|그 소식에 충격받았다.
+shoe|n.|신발|These shoes are comfortable.|이 신발은 편하다.
+shoot|v.|쏘다, 촬영하다, (타수를) 치다|I shot 79 today.|오늘 79타를 쳤다.
+shop|n.|가게|The shop opens at ten.|그 가게는 10시에 연다.
+shopping|n.|쇼핑|Let's go shopping.|쇼핑하러 가자.
+short|adj.|짧은, 키가 작은|Life is short.|인생은 짧다.
+shortly|adv.|곧|The plane will land shortly.|비행기가 곧 착륙합니다.
+shot|n.|샷, 발사|Nice shot!|나이스 샷!
+should|modal|~해야 한다|You should rest.|좀 쉬어야 해.
+shoulder|n.|어깨|My shoulder hurts.|어깨가 아프다.
+shout|v.|소리치다|Don't shout at me.|나한테 소리치지 마.
+show|v.|보여 주다|Show me your ticket.|표를 보여 주세요.
+shower|n.|샤워, 소나기|I take a shower every morning.|나는 매일 아침 샤워한다.
+shut|v.|닫다|Shut the window.|창문 닫아.
+shy|adj.|수줍은|She is shy.|그녀는 수줍음이 많다.
+sick|adj.|아픈|I feel sick.|몸이 안 좋아.
+side|n.|쪽, 측면|Which side are you on?|너는 누구 편이야?
+sight|n.|시력, 광경|What a beautiful sight!|정말 아름다운 광경이다!
+sign|v.|서명하다|Sign here, please.|여기에 서명해 주세요.
+signal|n.|신호|There's no signal here.|여기는 신호가 안 잡힌다.
+signature|n.|서명|I need your signature.|서명이 필요합니다.
+significant|adj.|상당한, 중요한|It's a significant change.|중요한 변화다.
+silence|n.|침묵|There was a long silence.|긴 침묵이 흘렀다.
+silent|adj.|조용한|Keep your phone silent.|휴대폰을 무음으로 해 둬.
+silly|adj.|어리석은|Don't be silly.|바보같이 굴지 마.
+silver|n.|은|She won a silver medal.|그녀는 은메달을 땄다.
+similar|adj.|비슷한|We have similar tastes.|우리는 취향이 비슷하다.
+similarly|adv.|비슷하게|Similarly, prices went up.|마찬가지로 물가도 올랐다.
+simple|adj.|간단한|It's a simple question.|간단한 질문이다.
+simply|adv.|그냥, 간단히|I simply forgot.|그냥 잊어버렸어.
+since|prep.|~ 이후로|I've lived here since 2010.|나는 2010년부터 여기 살았다.
+sincerely|adv.|진심으로|Sincerely, Kim.|김 올림.
+sing|v.|노래하다|She sings very well.|그녀는 노래를 아주 잘한다.
+singer|n.|가수|He is a famous singer.|그는 유명한 가수다.
+single|adj.|하나의, 독신의|I'd like a single room.|싱글룸으로 주세요.
+sink|n.|싱크대|Put the dishes in the sink.|그릇을 싱크대에 넣어.
+sir|n.|선생님, 손님|Can I help you, sir?|무엇을 도와드릴까요, 손님?
+sister|n.|자매|My sister lives in Busan.|내 여동생은 부산에 산다.
+sit|v.|앉다|Please sit down.|앉으세요.
+site|n.|현장, 사이트|Visit our web site.|우리 웹사이트를 방문하세요.
+situation|n.|상황|It's a difficult situation.|어려운 상황이다.
+size|n.|크기, 사이즈|What size do you wear?|사이즈가 어떻게 돼요?
+skill|n.|기술|You need good skills.|좋은 기술이 필요하다.
+skilled|adj.|숙련된|He is a skilled worker.|그는 숙련된 노동자다.
+skin|n.|피부|She has smooth skin.|그녀는 피부가 매끄럽다.
+skirt|n.|치마|She wore a long skirt.|그녀는 긴 치마를 입었다.
+sky|n.|하늘|The sky is clear today.|오늘 하늘이 맑다.
+sleep|v.|자다|I couldn't sleep last night.|어젯밤 잠을 못 잤다.
+sleeve|n.|소매|It has long sleeves.|긴소매다.
+slice|n.|조각|A slice of pizza, please.|피자 한 조각 주세요.
+slide|v.|미끄러지다|The kids slid down the hill.|아이들이 언덕을 미끄러져 내려갔다.
+slight|adj.|약간의|There's a slight problem.|약간의 문제가 있다.
+slightly|adv.|약간|I'm slightly tired.|약간 피곤해.
+slip|v.|미끄러지다|I slipped on the ice.|얼음에서 미끄러졌다.
+slow|adj.|느린|The internet is slow.|인터넷이 느리다.
+slowly|adv.|천천히|Please speak slowly.|천천히 말해 주세요.
+small|adj.|작은|It's a small town.|작은 마을이다.
+smart|adj.|똑똑한, 맵시 있는|She is very smart.|그녀는 아주 똑똑하다.
+smartphone|n.|스마트폰|I bought a new smartphone.|새 스마트폰을 샀다.
+smell|v.|냄새가 나다|It smells good.|좋은 냄새가 난다.
+smile|v.|미소 짓다|Smile for the camera!|카메라 보고 웃어!
+smoke|v.|담배를 피우다|I don't smoke.|나는 담배를 안 피운다.
+smooth|adj.|매끄러운|The green is smooth.|그린이 매끄럽다.
+snack|n.|간식|Let's have a snack.|간식 먹자.
+snake|n.|뱀|I'm afraid of snakes.|나는 뱀이 무섭다.
+snow|n.|눈|We had a lot of snow.|눈이 많이 왔다.
+so|adv.|너무, 그래서|I'm so tired.|너무 피곤해.
+soap|n.|비누|Wash your hands with soap.|비누로 손을 씻어.
+social|adj.|사회의|I use social media.|나는 소셜 미디어를 쓴다.
+society|n.|사회|We live in a modern society.|우리는 현대 사회에 산다.
+sock|n.|양말|I need clean socks.|깨끗한 양말이 필요해.
+soft|adj.|부드러운|The bed is soft.|침대가 푹신하다.
+software|n.|소프트웨어|Update the software.|소프트웨어를 업데이트해.
+soil|n.|흙, 토양|The soil is wet.|흙이 젖었다.
+soldier|n.|군인|My son is a soldier.|우리 아들은 군인이다.
+solid|adj.|단단한, 고체의|The ice is solid.|얼음이 단단하다.
+solution|n.|해결책|Is there a solution?|해결책이 있어?
+solve|v.|해결하다|We solved the problem.|우리는 문제를 해결했다.
+some|det.|약간의, 몇몇|I need some water.|물이 좀 필요해.
+somebody|pron.|누군가|Somebody called you.|누가 너한테 전화했어.
+somehow|adv.|어떻게든|We'll finish it somehow.|어떻게든 끝낼 거야.
+someone|pron.|누군가|Someone is at the door.|누가 문 앞에 있어.
+something|pron.|무언가|I have something for you.|너한테 줄 게 있어.
+sometimes|adv.|가끔|Sometimes I cook dinner.|가끔 내가 저녁을 요리한다.
+somewhat|adv.|다소|I'm somewhat tired.|다소 피곤하다.
+somewhere|adv.|어딘가에|I left it somewhere.|어딘가에 뒀는데.
+son|n.|아들|My son is 15.|우리 아들은 열다섯 살이다.
+song|n.|노래|I love this song.|이 노래 정말 좋아.
+soon|adv.|곧|See you soon.|곧 봐.
+sore|adj.|아픈, 쑤시는|I have a sore throat.|목이 아프다.
+sorry|adj.|미안한|I'm sorry I'm late.|늦어서 미안해.
+sort|n.|종류|What sort of music do you like?|어떤 종류의 음악을 좋아해?
+soul|n.|영혼|He put his heart and soul into it.|그는 그 일에 혼신을 다했다.
+sound|v.|~하게 들리다|That sounds great!|좋은 생각이야!
+soup|n.|수프, 국|This soup is hot.|이 국은 뜨겁다.
+sour|adj.|신|This lemon is sour.|이 레몬은 시다.
+source|n.|원천, 출처|What's the source of the news?|그 소식의 출처가 어디야?
+south|n.|남쪽|Busan is in the south.|부산은 남쪽에 있다.
+southern|adj.|남쪽의|It's warm in southern China.|중국 남부는 따뜻하다.
+space|n.|공간, 우주|There's no space in my bag.|내 가방에 공간이 없다.
+spare|adj.|여분의|Do you have a spare key?|여분 열쇠 있어?
+speak|v.|말하다|Do you speak English?|영어 할 줄 알아요?
+speaker|n.|화자, 스피커|She is a native speaker.|그녀는 원어민이다.
+special|adj.|특별한|Today is a special day.|오늘은 특별한 날이다.
+specialist|n.|전문가|See a specialist.|전문의에게 진료받아.
+species|n.|종|It's a rare species.|희귀종이다.
+specific|adj.|구체적인|Can you be more specific?|좀 더 구체적으로 말해 줄래?
+specifically|adv.|구체적으로|I specifically asked for no onions.|양파 빼 달라고 분명히 말했어요.
+speech|n.|연설|He gave a speech.|그는 연설을 했다.
+speed|n.|속도|Slow down your speed.|속도를 줄여.
+spell|v.|철자를 말하다|How do you spell your name?|이름 철자가 어떻게 돼요?
+spend|v.|쓰다, 보내다|I spend weekends with my family.|나는 주말을 가족과 보낸다.
+spicy|adj.|매운|I love spicy food.|나는 매운 음식을 좋아한다.
+spirit|n.|정신, 기분|Keep your spirits up.|기운 내.
+spiritual|adj.|정신적인|It was a spiritual experience.|영적인 경험이었다.
+spite|n.|악의|In spite of the rain, we played.|비에도 불구하고 우리는 경기했다.
+split|v.|나누다|Let's split the bill.|계산은 나눠서 하자.
+spoil|v.|망치다|Don't spoil the ending.|결말을 스포하지 마.
+spoon|n.|숟가락|Can I have a spoon?|숟가락 하나 주실래요?
+sport|n.|스포츠|What sports do you play?|무슨 운동 해요?
+spot|n.|장소, 점|It's a nice spot for a picnic.|소풍하기 좋은 장소다.
+spread|v.|퍼지다, 바르다|The news spread quickly.|소식이 빠르게 퍼졌다.
+spring|n.|봄|I love spring.|나는 봄이 좋다.
+square|n.|광장, 정사각형|Let's meet at the square.|광장에서 만나자.
+stable|adj.|안정된|His condition is stable.|그의 상태는 안정적이다.
+staff|n.|직원|The staff were very helpful.|직원들이 아주 도움이 됐다.
+stage|n.|무대, 단계|She is on stage now.|그녀는 지금 무대에 있다.
+stair|n.|계단|Take the stairs.|계단으로 가.
+stamp|n.|우표, 도장|I need a stamp.|우표가 필요해.
+stand|v.|서다, 참다|Please stand up.|일어나 주세요.
+standard|n.|기준, 수준|The standard is very high.|기준이 아주 높다.
+star|n.|별, 스타|Look at the stars!|별 좀 봐!
+stare|v.|빤히 쳐다보다|Don't stare at people.|사람들을 빤히 쳐다보지 마.
+start|v.|시작하다|The meeting starts at ten.|회의는 10시에 시작한다.
+state|n.|상태, 주|The house is in a bad state.|집 상태가 안 좋다.
+statement|n.|진술, 명세서|Check your bank statement.|은행 거래 내역을 확인해.
+station|n.|역|Where is the subway station?|지하철역이 어디예요?
+statistics|n.|통계|The statistics show a rise.|통계는 증가를 보여 준다.
+statue|n.|동상|There's a statue in the park.|공원에 동상이 있다.
+status|n.|지위, 상태|Check the order status.|주문 상태를 확인해.
+stay|v.|머물다|I stayed at a hotel.|나는 호텔에 묵었다.
+steady|adj.|꾸준한|Keep a steady pace.|꾸준한 속도를 유지해.
+steak|n.|스테이크|How would you like your steak?|스테이크를 어떻게 해 드릴까요?
+steal|v.|훔치다|Someone stole my bike.|누가 내 자전거를 훔쳐 갔다.
+steam|n.|증기|Steam came out of the pot.|냄비에서 김이 나왔다.
+steel|n.|강철|The bridge is made of steel.|그 다리는 강철로 만들어졌다.
+steep|adj.|가파른|The hill is steep.|언덕이 가파르다.
+step|n.|걸음, 단계|Take one step at a time.|한 번에 한 단계씩 해.
+stick|v.|붙다, 고수하다|Stick to the plan.|계획대로 해.
+still|adv.|여전히|I'm still working on it.|아직 작업 중이야.
+stock|n.|주식, 재고|It's out of stock.|품절이다.
+stomach|n.|배, 위|My stomach hurts.|배가 아프다.
+stone|n.|돌|He threw a stone.|그는 돌을 던졌다.
+stop|v.|멈추다|Stop the car!|차 세워!
+storage|n.|저장, 창고|I need more storage.|저장 공간이 더 필요하다.
+store|n.|가게|The store closes at nine.|가게는 9시에 닫는다.
+storm|n.|폭풍|A storm is coming.|폭풍이 오고 있다.
+story|n.|이야기|Tell me a story.|이야기 하나 해 줘.
+straight|adv.|똑바로|Go straight ahead.|곧장 가세요.
+strange|adj.|이상한|That's strange.|그거 이상하네.
+stranger|n.|낯선 사람|Don't talk to strangers.|모르는 사람과 얘기하지 마.
+strategy|n.|전략|We need a new strategy.|새 전략이 필요하다.
+stream|n.|개울|There's a stream near the green.|그린 근처에 개울이 있다.
+street|n.|거리|I live on this street.|나는 이 거리에 산다.
+strength|n.|힘, 강점|What are your strengths?|당신의 강점은 무엇인가요?
+stress|n.|스트레스|I'm under a lot of stress.|스트레스를 많이 받고 있다.
+stretch|v.|늘이다, 스트레칭하다|Stretch before you play.|치기 전에 스트레칭해.
+strict|adj.|엄격한|My coach is strict.|내 코치는 엄격하다.
+strike|n.|파업, 타격|The workers are on strike.|노동자들이 파업 중이다.
+string|n.|끈|Tie it with string.|끈으로 묶어.
+strong|adj.|강한|He is very strong.|그는 아주 힘이 세다.
+strongly|adv.|강하게|I strongly disagree.|나는 강하게 반대한다.
+structure|n.|구조|The structure is simple.|구조가 간단하다.
+struggle|v.|애쓰다, 고생하다|I'm struggling with Linux.|리눅스 때문에 고생하고 있다.
+student|n.|학생|She is a college student.|그녀는 대학생이다.
+studio|n.|스튜디오|They recorded it in a studio.|그들은 그것을 스튜디오에서 녹음했다.
+study|v.|공부하다|I study English every day.|나는 매일 영어를 공부한다.
+stuff|n.|물건, 것|I have a lot of stuff.|짐이 많아.
+stupid|adj.|어리석은|That was a stupid mistake.|바보 같은 실수였다.
+style|n.|스타일|I like your style.|네 스타일이 좋아.
+subject|n.|주제, 과목|What's your favorite subject?|가장 좋아하는 과목이 뭐야?
+submit|v.|제출하다|Submit your report by Friday.|금요일까지 보고서를 제출해.
+subsequent|adj.|그다음의|Subsequent meetings went well.|그 후의 회의들은 잘 진행됐다.
+substance|n.|물질|It's a dangerous substance.|위험한 물질이다.
+substantial|adj.|상당한|There was a substantial increase.|상당한 증가가 있었다.
+subway|n.|지하철|I take the subway to work.|나는 지하철로 출근한다.
+succeed|v.|성공하다|You will succeed.|넌 성공할 거야.
+success|n.|성공|The event was a success.|그 행사는 성공적이었다.
+successful|adj.|성공한|He is a successful businessman.|그는 성공한 사업가다.
+successfully|adv.|성공적으로|We successfully finished the project.|우리는 프로젝트를 성공적으로 마쳤다.
+such|det.|그런|Don't say such things.|그런 말 하지 마.
+suck|v.|빨다, 형편없다|My putting sucks.|내 퍼팅은 형편없다.
+sudden|adj.|갑작스러운|It was a sudden change.|갑작스러운 변화였다.
+suddenly|adv.|갑자기|Suddenly, it started to rain.|갑자기 비가 오기 시작했다.
+suffer|v.|고통받다|He suffers from back pain.|그는 허리 통증을 앓고 있다.
+sufficient|adj.|충분한|Is the time sufficient?|시간이 충분해요?
+sugar|n.|설탕|No sugar, please.|설탕은 빼 주세요.
+suggest|v.|제안하다|I suggest we leave early.|일찍 떠나는 게 좋겠어.
+suggestion|n.|제안|Do you have any suggestions?|제안할 거 있어?
+suit|n.|정장|He wore a black suit.|그는 검은 정장을 입었다.
+suitable|adj.|적합한|Is this suitable for kids?|이거 아이들에게 적합해요?
+suitcase|n.|여행 가방|I packed my suitcase.|여행 가방을 쌌다.
+sum|n.|합계, 금액|It's a large sum of money.|큰 금액이다.
+summary|n.|요약|Give me a short summary.|짧게 요약해 줘.
+summer|n.|여름|It's hot in summer.|여름에는 덥다.
+sun|n.|해, 태양|The sun is shining.|해가 비치고 있다.
+sunny|adj.|화창한|It's sunny today.|오늘은 화창하다.
+super|adj.|대단한|That's super!|대단하다!
+supermarket|n.|슈퍼마켓|I went to the supermarket.|슈퍼마켓에 갔다.
+supply|n.|공급|We need more supplies.|물품이 더 필요하다.
+support|v.|지지하다, 지원하다|My family supports me.|우리 가족은 나를 지지해 준다.
+supporter|n.|지지자|He is a big supporter of the team.|그는 그 팀의 열렬한 지지자다.
+suppose|v.|생각하다, 가정하다|I suppose you're right.|네 말이 맞는 것 같아.
+supposed|adj.|~하기로 되어 있는|I'm supposed to meet him at six.|6시에 그를 만나기로 했어.
+sure|adj.|확신하는|Are you sure?|확실해?
+surely|adv.|분명히|Surely you know that.|너 그거 분명히 알잖아.
+surface|n.|표면|The surface is smooth.|표면이 매끄럽다.
+surgery|n.|수술|He had knee surgery.|그는 무릎 수술을 받았다.
+surprise|n.|놀람, 깜짝 선물|What a surprise!|이게 웬일이야!
+surprised|adj.|놀란|I was surprised to see him.|그를 보고 놀랐다.
+surprising|adj.|놀라운|The result was surprising.|결과가 놀라웠다.
+surround|v.|둘러싸다|The course is surrounded by trees.|코스는 나무로 둘러싸여 있다.
+survey|n.|설문 조사|Please fill out the survey.|설문지를 작성해 주세요.
+survive|v.|살아남다|Only two people survived.|두 명만 살아남았다.
+suspect|v.|의심하다|I suspect he's lying.|그가 거짓말하는 것 같아.
+swallow|v.|삼키다|I can't swallow the pill.|알약을 못 삼키겠어.
+swear|v.|맹세하다, 욕하다|I swear it's true.|맹세코 사실이야.
+sweater|n.|스웨터|Wear a warm sweater.|따뜻한 스웨터를 입어.
+sweep|v.|쓸다|Sweep the floor.|바닥을 쓸어.
+sweet|adj.|달콤한, 다정한|This cake is too sweet.|이 케이크는 너무 달다.
+swim|v.|수영하다|Can you swim?|수영할 줄 알아?
+swimming|n.|수영|Swimming is good exercise.|수영은 좋은 운동이다.
+swing|n.|스윙, 그네|Your swing looks great.|네 스윙 멋져 보여.
+switch|v.|바꾸다, 전환하다|Switch off the light.|불 꺼.
+symbol|n.|상징|The dove is a symbol of peace.|비둘기는 평화의 상징이다.
+sympathy|n.|동정, 공감|You have my sympathy.|정말 안됐어.
+symptom|n.|증상|What are your symptoms?|증상이 어떻게 되세요?
+system|n.|시스템, 체계|The system is down.|시스템이 다운됐다.

@@ -1,0 +1,93 @@
+a piece of cake|1|식은 죽 먹기, 아주 쉬운 일|The test was a piece of cake.|시험은 식은 죽 먹기였어.
+break the ice|2|어색한 분위기를 깨다|He told a joke to break the ice.|그는 어색함을 깨려고 농담을 했다.
+call it a day|1|오늘은 여기까지 하다|We're all tired. Let's call it a day.|다들 피곤하네. 오늘은 여기까지 하자.
+hit the sack|2|잠자리에 들다|I'm exhausted. I'm going to hit the sack.|너무 피곤해. 이제 자러 갈래.
+under the weather|2|몸이 좀 안 좋은|I'm feeling a bit under the weather today.|오늘 몸이 좀 안 좋아.
+on cloud nine|2|너무 행복한|She's been on cloud nine since her promotion.|그녀는 승진 후 엄청 행복해한다.
+once in a blue moon|1|아주 가끔|I play tennis once in a blue moon.|테니스는 아주 가끔 쳐.
+cost an arm and a leg|3|엄청 비싸다|That new car cost an arm and a leg.|그 새 차는 엄청 비쌌어.
+get the hang of|2|요령을 익히다|Linux is hard, but I'm getting the hang of it.|리눅스는 어렵지만 요령이 생기고 있어.
+keep in touch|1|연락하고 지내다|Let's keep in touch after the trip.|여행 끝나고도 연락하고 지내자.
+give someone a hand|1|~를 도와주다|Can you give me a hand with these boxes?|이 상자들 좀 도와줄래?
+it's on me|1|내가 낼게|Put your wallet away. Lunch is on me.|지갑 넣어. 점심은 내가 살게.
+run into a problem|2|문제에 부딪히다|We ran into a problem with the server.|서버에 문제가 생겼어.
+sleep on it|1|하룻밤 자며 생각해 보다|Let me sleep on it and tell you tomorrow.|생각해 보고 내일 말해 줄게.
+take a rain check|2|다음으로 미루다|Can I take a rain check on dinner?|저녁은 다음에 해도 될까?
+the ball is in your court|3|이제 네가 결정할 차례야|I made my offer. The ball is in your court.|난 제안했어. 이제 네 차례야.
+hang in there|1|조금만 버텨|Exams are almost over. Hang in there!|시험 거의 끝났어. 조금만 버텨!
+no big deal|1|별일 아니야|Don't worry about it. It's no big deal.|걱정 마. 별일 아니야.
+beat around the bush|3|돌려 말하다|Stop beating around the bush and tell me.|돌려 말하지 말고 그냥 말해.
+cut to the chase|2|본론으로 들어가다|Let's cut to the chase. How much is it?|본론으로 가죠. 얼마예요?
+get out of hand|2|통제할 수 없게 되다|The party got out of hand.|파티가 걷잡을 수 없게 됐어.
+in hot water|3|곤경에 처한|He's in hot water with his boss.|그는 상사한테 단단히 찍혔어.
+on the same page|2|생각이 같은|Let's make sure we're on the same page.|우리 생각이 같은지 확인하자.
+pull someone's leg|2|놀리다, 농담하다|Relax, I'm just pulling your leg.|진정해, 그냥 농담이야.
+spill the beans|3|비밀을 털어놓다|Who spilled the beans about the party?|누가 파티 비밀을 말했어?
+let the cat out of the bag|3|비밀을 무심코 누설하다|She let the cat out of the bag about the wedding.|그녀가 결혼 소식을 무심코 흘렸어.
+miss the boat|3|기회를 놓치다|I waited too long and missed the boat.|너무 오래 기다리다 기회를 놓쳤어.
+back to square one|2|원점으로 돌아가다|The plan failed, so we're back to square one.|계획이 실패해서 원점이야.
+see eye to eye|2|의견이 일치하다|We don't always see eye to eye.|우리가 늘 의견이 맞진 않아.
+a blessing in disguise|3|전화위복|Missing the flight was a blessing in disguise.|비행기를 놓친 게 전화위복이었어.
+better late than never|1|늦더라도 안 하는 것보다 낫다|You finally called! Better late than never.|드디어 전화했구나! 늦어도 안 하는 것보다 낫지.
+get cold feet|2|겁이 나서 망설이다|He got cold feet before the speech.|그는 발표 직전에 겁을 먹었어.
+kill two birds with one stone|3|일석이조|I'll visit Mom and buy groceries. Two birds with one stone.|엄마 집 들르면서 장도 볼 거야. 일석이조지.
+the last straw|3|더는 못 참는 마지막 한계|Being late again was the last straw.|또 늦은 게 결정타였어.
+peace of mind|2|마음의 평화, 안심|Insurance gives me peace of mind.|보험이 있으니 마음이 편해.
+out of the blue|2|갑자기, 난데없이|She called me out of the blue.|그녀가 갑자기 전화했어.
+by the skin of my teeth|3|간신히|I passed the exam by the skin of my teeth.|시험을 간신히 통과했어.
+go the extra mile|3|한층 더 노력하다|She always goes the extra mile for customers.|그녀는 고객을 위해 늘 한 발 더 뛴다.
+keep an eye on|2|~을 지켜보다|Can you keep an eye on my bag?|내 가방 좀 봐 줄래?
+play it by ear|2|상황 봐서 하다|I don't have a plan. Let's play it by ear.|계획은 없어. 상황 봐서 하자.
+take it easy|1|쉬엄쉬엄 해, 진정해|You've worked hard. Take it easy today.|열심히 했잖아. 오늘은 쉬어.
+up in the air|2|아직 미정인|Our trip plans are still up in the air.|여행 계획은 아직 미정이야.
+a long shot|2|가능성이 낮은 일|Winning is a long shot, but let's try.|이길 가능성은 낮지만 해 보자.
+hit the road|1|출발하다|It's getting late. Let's hit the road.|늦었다. 출발하자.
+in the long run|2|장기적으로|Exercise pays off in the long run.|운동은 장기적으로 효과가 있어.
+on the fence|2|결정을 못 한|I'm still on the fence about the job.|그 일자리는 아직 고민 중이야.
+rule of thumb|3|경험에서 나온 법칙|As a rule of thumb, drink two liters of water a day.|보통은 하루 물 2리터를 마셔.
+know the ropes|3|요령을 잘 알다|Ask Tom. He knows the ropes.|톰한테 물어봐. 그는 요령을 잘 알아.
+learn the ropes|3|요령을 배우다|It took me a month to learn the ropes.|요령을 익히는 데 한 달 걸렸어.
+face the music|3|결과를 받아들이다|You made the mistake. Now face the music.|실수했으니 이제 책임져.
+get a kick out of|2|~이 아주 재밌다|I get a kick out of playing golf.|골프 치는 게 정말 재밌어.
+break a leg|2|행운을 빌어 (공연 전)|You have a big presentation? Break a leg!|큰 발표 있어? 잘해!
+cross my fingers|2|행운을 빌다|I'm crossing my fingers for good weather.|날씨 좋길 빌고 있어.
+easier said than done|2|말이야 쉽지|Quit sugar? Easier said than done.|설탕 끊기? 말이야 쉽지.
+get on my nerves|2|신경을 거슬리게 하다|That noise is getting on my nerves.|저 소리 정말 거슬려.
+have a lot on my plate|2|할 일이 많다|I have a lot on my plate this week.|이번 주에 할 일이 많아.
+in a nutshell|2|간단히 말해|In a nutshell, the project was a success.|간단히 말해서 프로젝트는 성공이었어.
+it's not my cup of tea|2|내 취향이 아니야|Opera is not my cup of tea.|오페라는 내 취향이 아니야.
+jump the gun|3|너무 서두르다|Don't jump the gun. Wait for the results.|서두르지 마. 결과를 기다려.
+keep my chin up|2|기운 내다|Keep your chin up. Things will get better.|기운 내. 나아질 거야.
+let off steam|2|스트레스를 풀다|I go to the driving range to let off steam.|스트레스 풀러 연습장에 가.
+on the go|1|바쁘게 돌아다니는|I've been on the go all day.|하루 종일 바쁘게 돌아다녔어.
+over the moon|2|너무 기쁜|I was over the moon about my hole-in-one.|홀인원해서 너무 기뻤어.
+read between the lines|3|행간을 읽다, 숨은 뜻을 알아채다|Read between the lines. She's not happy.|숨은 뜻을 봐. 그녀는 기분 안 좋아.
+ring a bell|2|들어 본 것 같다|That name rings a bell.|그 이름 들어 본 것 같아.
+save for a rainy day|2|만일을 위해 저축하다|I save some money for a rainy day.|만일을 대비해 돈을 좀 모아 둬.
+speak of the devil|3|호랑이도 제 말 하면 온다|Speak of the devil! Here comes Mike.|호랑이도 제 말 하면 온다더니! 마이크 온다.
+take something with a grain of salt|3|~을 걸러 듣다|Take his advice with a grain of salt.|그의 조언은 걸러 들어.
+the best of both worlds|3|두 가지 장점을 다 누림|Business and golf? The best of both worlds!|출장에 골프까지? 둘 다 누리네!
+time flies|1|시간이 쏜살같다|Time flies when you're having fun.|즐거우면 시간이 금방 가.
+to be honest|1|솔직히 말하면|To be honest, I don't like Chinese food.|솔직히 중국 음식은 별로야.
+what's up|1|무슨 일이야, 잘 지내?|Hey, what's up? Long time no see.|야, 잘 지냈어? 오랜만이다.
+long time no see|1|오랜만이야|Long time no see! How have you been?|오랜만이야! 어떻게 지냈어?
+I'm all ears|2|귀 기울여 듣고 있어|Tell me your idea. I'm all ears.|아이디어 말해 봐. 다 듣고 있어.
+you can say that again|2|정말 그래, 완전 동의|"It's cold today." "You can say that again."|"오늘 춥다." "진짜 그래."
+I couldn't care less|2|전혀 상관없어|I couldn't care less about the gossip.|그 소문엔 전혀 관심 없어.
+make up my mind|2|결심하다|I can't make up my mind about the trip.|여행 갈지 결정을 못 하겠어.
+chill out|1|진정하다, 느긋하게 쉬다|I just want to chill out this weekend.|이번 주말엔 그냥 쉬고 싶어.
+run late|1|늦어지다|Sorry, I'm running late.|미안, 좀 늦을 것 같아.
+on my way|1|가는 중|I'm on my way. See you soon.|가는 중이야. 곧 봐.
+up to you|1|너한테 달렸어|Korean or Japanese food? It's up to you.|한식 아니면 일식? 네가 정해.
+slip my mind|2|깜빡하다|Sorry, your email slipped my mind.|미안, 네 이메일을 깜빡했어.
+in the same boat|2|같은 처지인|Don't worry, we're all in the same boat.|걱정 마, 우리 다 같은 처지야.
+a no-brainer|3|고민할 필요도 없는 일|Taking the free upgrade was a no-brainer.|무료 업그레이드는 고민할 것도 없었어.
+sit tight|2|가만히 기다리다|Sit tight. I'll be right back.|가만히 기다려. 금방 올게.
+word of mouth|3|입소문|The restaurant became popular by word of mouth.|그 식당은 입소문으로 유명해졌어.
+get the ball rolling|2|일을 시작하다|Let's get the ball rolling on the project.|프로젝트를 시작해 보자.
+hit the nail on the head|3|정곡을 찌르다|You hit the nail on the head.|네 말이 딱 맞아.
+par for the course|3|흔히 있는 일|Delays are par for the course here.|여기선 지연이 흔한 일이야.
+right off the bat|3|즉시, 처음부터|I liked her right off the bat.|처음부터 그녀가 마음에 들었어.
+a ballpark figure|3|대략적인 수치|Can you give me a ballpark figure?|대략 얼마인지 말해 줄래?
+call the shots|3|결정권을 갖다|In this team, the manager calls the shots.|이 팀에선 매니저가 결정해.
+down to earth|2|소탈한|Despite her success, she's very down to earth.|성공했어도 그녀는 아주 소탈해.

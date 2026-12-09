@@ -1,0 +1,446 @@
+each|det.|각각의|Each room has a TV.|각 방에는 TV가 있다.
+eager|adj.|열망하는|I'm eager to learn.|나는 배우고 싶은 마음이 크다.
+ear|n.|귀|My ears hurt.|귀가 아프다.
+early|adv.|일찍|I get up early.|나는 일찍 일어난다.
+earn|v.|벌다|How much do you earn?|얼마나 벌어요?
+earth|n.|지구, 땅|The earth is round.|지구는 둥글다.
+earthquake|n.|지진|There was an earthquake in Japan.|일본에 지진이 있었다.
+easily|adv.|쉽게|I can do it easily.|난 그거 쉽게 할 수 있어.
+east|n.|동쪽|The sun rises in the east.|해는 동쪽에서 뜬다.
+eastern|adj.|동쪽의|It's in eastern Europe.|그곳은 동유럽에 있다.
+easy|adj.|쉬운|This question is easy.|이 문제는 쉽다.
+eat|v.|먹다|Let's eat out tonight.|오늘 밤엔 외식하자.
+economic|adj.|경제의|There are economic problems.|경제적 문제가 있다.
+economy|n.|경제|The economy is growing.|경제가 성장하고 있다.
+edge|n.|가장자리|Don't stand near the edge.|가장자리 가까이 서지 마.
+edit|v.|편집하다|Can you edit my report?|내 보고서 좀 편집해 줄래?
+edition|n.|판|This is the new edition.|이건 새 판이다.
+editor|n.|편집자|She is a magazine editor.|그녀는 잡지 편집자다.
+educate|v.|교육하다|We need to educate children.|아이들을 교육해야 한다.
+education|n.|교육|Education is important.|교육은 중요하다.
+effect|n.|효과, 영향|The medicine had no effect.|약이 효과가 없었다.
+effective|adj.|효과적인|This is an effective method.|이건 효과적인 방법이다.
+efficient|adj.|효율적인|The new system is efficient.|새 시스템은 효율적이다.
+effort|n.|노력|Thank you for your effort.|노력해 줘서 고마워요.
+egg|n.|달걀|I had two eggs for breakfast.|아침으로 달걀 두 개를 먹었다.
+either|det.|둘 중 하나|You can take either one.|둘 중 아무거나 가져가.
+elderly|adj.|연세 드신|Help elderly people.|어르신들을 도와드려.
+elect|v.|선출하다|He was elected president.|그는 회장으로 선출되었다.
+election|n.|선거|Who won the election?|누가 선거에서 이겼어?
+electric|adj.|전기의|I want an electric car.|전기차를 갖고 싶다.
+electricity|n.|전기|The electricity went off.|전기가 나갔다.
+electronic|adj.|전자의|I bought an electronic dictionary.|전자사전을 샀다.
+element|n.|요소|Trust is a key element.|신뢰가 핵심 요소다.
+elevator|n.|엘리베이터|Take the elevator to the 5th floor.|엘리베이터를 타고 5층으로 가세요.
+else|adv.|그 밖의|Anything else?|더 필요한 거 있으세요?
+elsewhere|adv.|다른 곳에서|Let's eat elsewhere.|다른 데서 먹자.
+email|n.|이메일|I'll send you an email.|이메일 보낼게요.
+embarrassed|adj.|당황한, 창피한|I was so embarrassed.|정말 창피했어.
+embarrassing|adj.|난처하게 만드는|It was an embarrassing moment.|난처한 순간이었다.
+emerge|v.|나타나다|A new problem emerged.|새로운 문제가 나타났다.
+emergency|n.|비상사태|Call 119 in an emergency.|응급 상황에는 119에 전화해.
+emotion|n.|감정|He showed no emotion.|그는 감정을 드러내지 않았다.
+emotional|adj.|감정적인|It was an emotional goodbye.|감정이 북받치는 이별이었다.
+emphasis|n.|강조|Put emphasis on speaking.|말하기에 중점을 둬.
+emphasize|v.|강조하다|He emphasized safety.|그는 안전을 강조했다.
+empire|n.|제국|The Roman Empire was huge.|로마 제국은 거대했다.
+employ|v.|고용하다|The company employs 200 people.|그 회사는 200명을 고용하고 있다.
+employee|n.|직원|We have 50 employees.|우리는 직원이 50명이다.
+employer|n.|고용주|My employer is very fair.|내 고용주는 아주 공정하다.
+employment|n.|고용, 일자리|He's looking for employment.|그는 일자리를 찾고 있다.
+empty|adj.|빈|The room is empty.|방이 비어 있다.
+enable|v.|가능하게 하다|The app enables you to learn fast.|그 앱으로 빨리 배울 수 있다.
+encounter|v.|마주치다|We encountered some problems.|우리는 몇 가지 문제에 부딪혔다.
+encourage|v.|격려하다|My wife encouraged me.|아내가 나를 격려했다.
+end|n.|끝|See you at the end of the month.|월말에 봐요.
+ending|n.|결말|I didn't like the ending.|결말이 마음에 안 들었다.
+enemy|n.|적|He has no enemies.|그는 적이 없다.
+energy|n.|에너지, 기운|I have no energy today.|오늘은 기운이 없다.
+engage|v.|참여시키다, 관여하다|The game engages students.|그 게임은 학생들을 몰입시킨다.
+engine|n.|엔진|The engine won't start.|엔진이 시동이 안 걸린다.
+engineer|n.|기술자, 엔지니어|My son is an engineer.|우리 아들은 엔지니어다.
+engineering|n.|공학|He studied engineering.|그는 공학을 공부했다.
+enhance|v.|향상시키다|It will enhance your skills.|그것은 네 실력을 향상시킬 것이다.
+enjoy|v.|즐기다|Enjoy your meal!|맛있게 드세요!
+enormous|adj.|거대한|The house is enormous.|그 집은 어마어마하게 크다.
+enough|det.|충분한|Do we have enough time?|시간 충분해?
+ensure|v.|보장하다|Please ensure the door is locked.|문이 잠겼는지 꼭 확인해 주세요.
+enter|v.|들어가다, 입력하다|Enter your password.|비밀번호를 입력하세요.
+entertain|v.|즐겁게 하다|He entertained the guests.|그는 손님들을 즐겁게 했다.
+entertainment|n.|오락|What do you do for entertainment?|여가로 뭐 해요?
+enthusiasm|n.|열정|She has great enthusiasm.|그녀는 열정이 대단하다.
+enthusiastic|adj.|열정적인|He's enthusiastic about golf.|그는 골프에 열정적이다.
+entire|adj.|전체의|I spent the entire day at home.|하루 종일 집에 있었다.
+entirely|adv.|완전히|I entirely agree.|전적으로 동의해.
+entrance|n.|입구|Meet me at the main entrance.|정문에서 만나.
+entry|n.|입장, 출품작|Entry is free.|입장은 무료다.
+envelope|n.|봉투|Put the letter in the envelope.|편지를 봉투에 넣어.
+environment|n.|환경|We must protect the environment.|우리는 환경을 보호해야 한다.
+environmental|adj.|환경의|It's an environmental problem.|그건 환경 문제다.
+episode|n.|(드라마의) 회|I watched the last episode.|마지막 회를 봤다.
+equal|adj.|동등한|All people are equal.|모든 사람은 평등하다.
+equally|adv.|똑같이|Divide it equally.|똑같이 나눠.
+equipment|n.|장비|Golf equipment is expensive.|골프 장비는 비싸다.
+equivalent|adj.|동등한|It's equivalent to $100.|그건 100달러에 해당한다.
+era|n.|시대|It's the end of an era.|한 시대의 끝이다.
+error|n.|오류|There's an error on the screen.|화면에 오류가 떴다.
+escape|v.|탈출하다|The bird escaped from the cage.|새가 새장에서 도망쳤다.
+especially|adv.|특히|I love fruit, especially apples.|나는 과일, 특히 사과를 좋아한다.
+essay|n.|에세이, 수필|Write an essay about your hobby.|취미에 대해 에세이를 써.
+essential|adj.|필수적인|Water is essential for life.|물은 생명에 필수적이다.
+establish|v.|설립하다|The company was established in 1990.|그 회사는 1990년에 설립되었다.
+estate|n.|부동산, 사유지|He works in real estate.|그는 부동산 일을 한다.
+estimate|v.|추정하다|I estimate it will take a week.|일주일쯤 걸릴 거라고 봐.
+etc.|abbr.|기타 등등|Bring food, water, etc.|음식, 물 등을 가져와.
+ethnic|adj.|민족의|It's an ethnic restaurant.|그건 민족 음식점이다.
+evaluate|v.|평가하다|We need to evaluate the results.|결과를 평가해야 한다.
+even|adv.|~조차, 심지어|Even a child can do it.|어린아이도 할 수 있다.
+evening|n.|저녁|Good evening!|안녕하세요! (저녁 인사)
+event|n.|행사, 사건|The event starts at seven.|행사는 7시에 시작한다.
+eventually|adv.|결국|Eventually, we found it.|결국 우리는 그것을 찾았다.
+ever|adv.|언젠가, 한 번이라도|Have you ever been to China?|중국에 가 본 적 있어요?
+every|det.|모든, 매|I play golf every Saturday.|나는 매주 토요일에 골프를 친다.
+everybody|pron.|모든 사람|Everybody loves her.|모두가 그녀를 좋아한다.
+everyday|adj.|일상의|It's an everyday problem.|그건 일상적인 문제다.
+everyone|pron.|모든 사람|Hello, everyone!|안녕하세요, 여러분!
+everything|pron.|모든 것|Everything is fine.|다 괜찮아.
+everywhere|adv.|어디에나|I looked everywhere.|사방을 찾아봤다.
+evidence|n.|증거|There's no evidence.|증거가 없다.
+evil|adj.|사악한|He is an evil man.|그는 사악한 사람이다.
+exact|adj.|정확한|What's the exact time?|정확한 시간이 몇 시야?
+exactly|adv.|정확히|That's exactly right.|바로 그거야.
+exam|n.|시험|I passed the exam.|시험에 합격했다.
+examine|v.|검사하다|The doctor examined me.|의사가 나를 진찰했다.
+example|n.|예|Can you give me an example?|예를 하나 들어 줄래요?
+excellent|adj.|훌륭한|Your English is excellent.|당신 영어 실력은 훌륭해요.
+except|prep.|~을 제외하고|I work every day except Sunday.|나는 일요일 빼고 매일 일한다.
+exception|n.|예외|There's no exception.|예외는 없다.
+exchange|n.|교환|Can I make an exchange?|교환할 수 있나요?
+excite|v.|흥분시키다|The news excited everyone.|그 소식에 모두가 들떴다.
+excited|adj.|신난|I'm so excited!|정말 신나!
+excitement|n.|흥분|I couldn't sleep from excitement.|설레서 잠을 못 잤다.
+exciting|adj.|흥미진진한|It was an exciting game.|흥미진진한 경기였다.
+exclude|v.|제외하다|The price excludes tax.|가격에 세금은 빠져 있다.
+excuse|n.|변명|That's no excuse.|그건 변명이 안 돼.
+executive|n.|임원|He is a senior executive.|그는 고위 임원이다.
+exercise|n.|운동|I need more exercise.|나는 운동이 더 필요하다.
+exhausted|adj.|녹초가 된|I'm exhausted after the trip.|여행 후에 녹초가 됐다.
+exhibition|n.|전시회|We went to an art exhibition.|우리는 미술 전시회에 갔다.
+exist|v.|존재하다|Do ghosts exist?|유령이 존재할까?
+existence|n.|존재|I didn't know of its existence.|그런 게 있는 줄 몰랐다.
+exit|n.|출구|Where is the exit?|출구가 어디예요?
+expand|v.|확장하다|The company is expanding.|회사가 확장 중이다.
+expect|v.|기대하다, 예상하다|I didn't expect that.|그건 예상 못 했어.
+expectation|n.|기대|It met my expectations.|기대에 부응했다.
+expense|n.|비용|Travel expenses are paid by the company.|여행 경비는 회사가 낸다.
+expensive|adj.|비싼|Golf is an expensive sport.|골프는 비싼 운동이다.
+experience|n.|경험|It was a great experience.|정말 좋은 경험이었다.
+experienced|adj.|경험 많은|She is an experienced teacher.|그녀는 경험 많은 교사다.
+experiment|n.|실험|We did an experiment.|우리는 실험을 했다.
+expert|n.|전문가|He is a computer expert.|그는 컴퓨터 전문가다.
+explain|v.|설명하다|Let me explain.|내가 설명할게.
+explanation|n.|설명|Thanks for the explanation.|설명해 줘서 고마워.
+explode|v.|폭발하다|The bomb exploded.|폭탄이 폭발했다.
+explore|v.|탐험하다|Let's explore the city.|도시를 둘러보자.
+export|n.|수출|Cars are our main export.|자동차는 우리의 주요 수출품이다.
+expose|v.|노출시키다|Don't expose it to sunlight.|햇빛에 노출시키지 마.
+express|v.|표현하다|It's hard to express in English.|영어로 표현하기 어렵다.
+expression|n.|표현|That's a useful expression.|유용한 표현이네.
+extend|v.|연장하다|I'd like to extend my stay.|숙박을 연장하고 싶어요.
+extension|n.|연장, 내선|My extension number is 205.|제 내선 번호는 205예요.
+extensive|adj.|광범위한|He has extensive experience.|그는 경험이 풍부하다.
+extent|n.|정도|To some extent, you're right.|어느 정도는 네 말이 맞아.
+extra|adj.|추가의|Is there an extra charge?|추가 요금이 있나요?
+extraordinary|adj.|비범한|She has extraordinary talent.|그녀는 비범한 재능이 있다.
+extreme|adj.|극도의|The heat was extreme.|더위가 극심했다.
+extremely|adv.|극도로|It's extremely cold.|극도로 춥다.
+eye|n.|눈|She has beautiful eyes.|그녀는 눈이 아름답다.
+face|n.|얼굴|Wash your face.|세수해.
+facility|n.|시설|The hotel has great facilities.|그 호텔은 시설이 훌륭하다.
+fact|n.|사실|In fact, I agree.|사실 나도 동의해.
+factor|n.|요인|Price is a key factor.|가격이 핵심 요인이다.
+factory|n.|공장|He works in a factory.|그는 공장에서 일한다.
+fail|v.|실패하다|I failed the test.|시험에 떨어졌다.
+failure|n.|실패|Failure is part of success.|실패는 성공의 일부다.
+fair|adj.|공정한|That's not fair!|그건 불공평해!
+fairly|adv.|꽤, 공정하게|The test was fairly easy.|시험이 꽤 쉬웠다.
+faith|n.|믿음, 신앙|I have faith in you.|나는 너를 믿어.
+fall|v.|떨어지다, 넘어지다|I fell down the stairs.|계단에서 넘어졌다.
+false|adj.|거짓의|True or false?|참이야 거짓이야?
+familiar|adj.|익숙한|Your face looks familiar.|얼굴이 낯익네요.
+family|n.|가족|I love my family.|나는 우리 가족을 사랑한다.
+famous|adj.|유명한|This restaurant is famous.|이 식당은 유명하다.
+fan|n.|팬, 선풍기|I'm a big fan of yours.|당신의 열렬한 팬이에요.
+fancy|adj.|화려한, 고급의|We ate at a fancy restaurant.|우리는 고급 식당에서 먹었다.
+fantastic|adj.|환상적인|The trip was fantastic.|여행은 환상적이었다.
+far|adv.|멀리|Is it far from here?|여기서 멀어요?
+fare|n.|요금|How much is the bus fare?|버스 요금이 얼마예요?
+farm|n.|농장|My uncle has a farm.|우리 삼촌은 농장을 갖고 있다.
+farmer|n.|농부|The farmer grows rice.|그 농부는 쌀을 재배한다.
+fascinating|adj.|매혹적인|It's a fascinating story.|아주 흥미로운 이야기다.
+fashion|n.|유행, 패션|She works in fashion.|그녀는 패션 업계에서 일한다.
+fashionable|adj.|유행하는|That's a fashionable jacket.|그건 유행하는 재킷이다.
+fast|adj.|빠른|He is a fast runner.|그는 빨리 달린다.
+fat|adj.|뚱뚱한, 지방이 많은|I'm getting fat.|나 살찌고 있어.
+father|n.|아버지|My father is 75.|우리 아버지는 75세시다.
+fault|n.|잘못, 결함|It's not your fault.|네 잘못이 아니야.
+favor|n.|호의, 부탁|Can you do me a favor?|부탁 하나 들어줄래?
+favorite|adj.|가장 좋아하는|What's your favorite food?|가장 좋아하는 음식이 뭐야?
+fear|n.|두려움|I have a fear of heights.|나는 고소공포증이 있다.
+feature|n.|특징, 기능|This phone has many features.|이 폰은 기능이 많다.
+fee|n.|요금, 수수료|The green fee is $100.|그린피는 100달러다.
+feed|v.|먹이를 주다|Did you feed the dog?|개 밥 줬어?
+feedback|n.|피드백, 의견|Thanks for the feedback.|피드백 고마워요.
+feel|v.|느끼다|I feel great today.|오늘 기분 최고야.
+feeling|n.|느낌, 감정|I have a good feeling about this.|이번엔 느낌이 좋아.
+fellow|adj.|동료의|He's a fellow golfer.|그는 함께 골프 치는 동료다.
+female|adj.|여성의|Most of the staff are female.|직원 대부분이 여성이다.
+fence|n.|울타리|The ball went over the fence.|공이 울타리를 넘어갔다.
+festival|n.|축제|We went to a music festival.|우리는 음악 축제에 갔다.
+fever|n.|열|I have a fever.|열이 있어.
+few|det.|몇몇의, 거의 없는|I have a few friends in China.|중국에 친구가 몇 명 있다.
+field|n.|들판, 분야|He's an expert in this field.|그는 이 분야의 전문가다.
+fight|v.|싸우다|Don't fight with your brother.|형이랑 싸우지 마.
+figure|n.|수치, 인물|The sales figures are good.|판매 수치가 좋다.
+file|n.|파일|Save the file.|파일을 저장해.
+fill|v.|채우다|Fill the glass with water.|잔에 물을 채워.
+film|n.|영화|Let's watch a film tonight.|오늘 밤 영화 보자.
+final|adj.|마지막의|This is the final round.|이게 마지막 라운드다.
+finally|adv.|마침내|I finally fixed the computer.|마침내 컴퓨터를 고쳤다.
+finance|n.|재정, 금융|She works in finance.|그녀는 금융 업계에서 일한다.
+financial|adj.|재정의|We have financial problems.|우리는 재정 문제가 있다.
+find|v.|찾다|I can't find my keys.|열쇠를 못 찾겠어.
+finding|n.|연구 결과|The findings were surprising.|연구 결과가 놀라웠다.
+fine|adj.|괜찮은, 좋은|I'm fine, thank you.|괜찮아요, 고마워요.
+finger|n.|손가락|I cut my finger.|손가락을 베었다.
+finish|v.|끝내다|Did you finish your work?|일 끝냈어?
+fire|n.|불, 화재|There was a fire last night.|어젯밤 화재가 있었다.
+firm|n.|회사|He works for a law firm.|그는 법률 회사에서 일한다.
+firmly|adv.|단단히|Hold the club firmly.|클럽을 단단히 잡아.
+first|adj.|첫 번째의|This is my first visit.|이번이 첫 방문이다.
+fish|n.|물고기, 생선|I don't eat fish.|나는 생선을 안 먹는다.
+fishing|n.|낚시|My dad loves fishing.|우리 아빠는 낚시를 좋아하신다.
+fit|v.|맞다|These shoes don't fit.|이 신발은 안 맞는다.
+fitness|n.|건강, 체력|I go to a fitness center.|나는 헬스장에 다닌다.
+fix|v.|고치다|Can you fix my computer?|내 컴퓨터 고쳐 줄 수 있어?
+fixed|adj.|고정된|The price is fixed.|가격이 정해져 있다.
+flag|n.|깃발|The flag is on the green.|깃발은 그린 위에 있다.
+flash|n.|섬광, 플래시|Turn off the flash.|플래시를 꺼.
+flat|adj.|평평한|The ground is flat.|땅이 평평하다.
+flavor|n.|맛, 풍미|What flavor do you want?|무슨 맛으로 할래?
+flexible|adj.|유연한|My hours are flexible.|내 근무 시간은 유연하다.
+flight|n.|비행, 항공편|My flight was delayed.|비행기가 지연됐다.
+float|v.|뜨다|Wood floats on water.|나무는 물에 뜬다.
+flood|n.|홍수|The flood damaged many homes.|홍수로 많은 집이 피해를 입었다.
+floor|n.|바닥, 층|My office is on the third floor.|내 사무실은 3층에 있다.
+flow|n.|흐름|The traffic flow is slow.|교통 흐름이 느리다.
+flower|n.|꽃|She loves flowers.|그녀는 꽃을 좋아한다.
+flu|n.|독감|I have the flu.|독감에 걸렸다.
+fly|v.|날다, 비행기로 가다|I'm flying to Shenzhen.|나는 비행기로 선전에 간다.
+focus|v.|집중하다|Focus on the ball.|공에 집중해.
+fold|v.|접다|Fold the paper in half.|종이를 반으로 접어.
+folk|n.|사람들|Hi, folks!|안녕하세요, 여러분!
+follow|v.|따르다, 따라가다|Follow me.|나를 따라와.
+following|adj.|다음의|See you the following week.|그다음 주에 봐요.
+food|n.|음식|Korean food is spicy.|한국 음식은 맵다.
+foot|n.|발|My foot hurts.|발이 아프다.
+football|n.|축구, 미식축구|Do you like football?|축구 좋아해?
+for|prep.|~을 위해, ~ 동안|This is for you.|이건 너를 위한 거야.
+force|n.|힘, 군대|He used force to open the door.|그는 힘으로 문을 열었다.
+forecast|n.|예보|What's the weather forecast?|일기 예보가 어때?
+foreign|adj.|외국의|I want to learn a foreign language.|외국어를 배우고 싶다.
+foreigner|n.|외국인|Many foreigners visit Seoul.|많은 외국인이 서울을 방문한다.
+forest|n.|숲|We walked through the forest.|우리는 숲을 걸었다.
+forever|adv.|영원히|I'll love you forever.|영원히 사랑할게.
+forget|v.|잊다|Don't forget your umbrella.|우산 잊지 마.
+forgive|v.|용서하다|Please forgive me.|용서해 줘.
+fork|n.|포크|Can I have a fork?|포크 하나 주실래요?
+form|n.|양식, 형태|Fill out this form.|이 양식을 작성하세요.
+formal|adj.|격식을 차린|Wear formal clothes.|정장을 입으세요.
+former|adj.|이전의|He is my former boss.|그는 내 전 상사다.
+fortunately|adv.|다행히|Fortunately, no one was hurt.|다행히 아무도 다치지 않았다.
+fortune|n.|재산, 운|He made a fortune.|그는 큰돈을 벌었다.
+forward|adv.|앞으로|I look forward to it.|그걸 기대하고 있어.
+found|v.|설립하다|He founded the company in 2010.|그는 2010년에 회사를 설립했다.
+foundation|n.|토대, 재단|It's the foundation of success.|그것이 성공의 토대다.
+frame|n.|틀, 액자|I put the photo in a frame.|사진을 액자에 넣었다.
+free|adj.|자유로운, 무료의|Are you free tonight?|오늘 밤 시간 있어?
+freedom|n.|자유|I love the freedom of travel.|나는 여행의 자유로움을 사랑한다.
+freeze|v.|얼다|The lake froze.|호수가 얼었다.
+frequent|adj.|잦은|He is a frequent visitor.|그는 자주 오는 손님이다.
+frequently|adv.|자주|I frequently travel to China.|나는 중국에 자주 출장 간다.
+fresh|adj.|신선한|The fish is fresh.|생선이 신선하다.
+fridge|n.|냉장고|Put the milk in the fridge.|우유를 냉장고에 넣어.
+friend|n.|친구|He is my best friend.|그는 나의 가장 친한 친구다.
+friendly|adj.|친절한, 다정한|The people were very friendly.|사람들이 아주 친절했다.
+friendship|n.|우정|Our friendship is important.|우리 우정은 소중하다.
+frighten|v.|겁주다|You frightened me!|깜짝 놀랐잖아!
+frightened|adj.|겁먹은|The child was frightened.|아이가 겁을 먹었다.
+from|prep.|~로부터|I'm from Korea.|나는 한국에서 왔다.
+front|n.|앞|Meet me in front of the hotel.|호텔 앞에서 만나.
+frozen|adj.|얼어붙은, 냉동된|I bought frozen pizza.|냉동 피자를 샀다.
+fruit|n.|과일|I eat fruit every day.|나는 매일 과일을 먹는다.
+frustrated|adj.|좌절한, 답답한|I'm frustrated with my swing.|내 스윙 때문에 답답하다.
+fuel|n.|연료|We need more fuel.|연료가 더 필요하다.
+full|adj.|가득 찬, 배부른|I'm full.|배불러.
+fully|adv.|완전히|The hotel is fully booked.|호텔이 예약이 꽉 찼다.
+fun|n.|재미|Golf is a lot of fun.|골프는 아주 재미있다.
+function|n.|기능|What's the function of this button?|이 버튼은 무슨 기능이야?
+fund|n.|기금, 자금|We raised funds for the school.|우리는 학교를 위해 기금을 모았다.
+fundamental|adj.|근본적인|There's a fundamental problem.|근본적인 문제가 있다.
+funeral|n.|장례식|I went to his funeral.|그의 장례식에 갔다.
+funny|adj.|웃기는|That's so funny!|그거 정말 웃기다!
+fur|n.|털, 모피|The cat has soft fur.|그 고양이는 털이 부드럽다.
+furniture|n.|가구|We bought new furniture.|우리는 새 가구를 샀다.
+further|adv.|더, 더 멀리|Do you have any further questions?|더 질문 있으세요?
+furthermore|adv.|게다가|Furthermore, the price is low.|게다가 가격도 낮다.
+future|n.|미래|What are your plans for the future?|앞으로의 계획이 뭐예요?
+gain|v.|얻다, 늘다|I gained 3 kilos.|3킬로 쪘다.
+gallery|n.|미술관|We visited an art gallery.|우리는 미술관을 방문했다.
+game|n.|게임, 경기|Did you watch the game?|경기 봤어?
+gap|n.|틈, 격차|There's a big gap between them.|그들 사이에 큰 격차가 있다.
+garage|n.|차고|The car is in the garage.|차는 차고에 있다.
+garbage|n.|쓰레기|Take out the garbage.|쓰레기 좀 내다 버려.
+garden|n.|정원|We grow vegetables in the garden.|우리는 정원에서 채소를 기른다.
+gas|n.|가스, 휘발유|We need to get gas.|기름 넣어야 해.
+gate|n.|문, 탑승구|Our flight leaves from gate 12.|우리 비행기는 12번 게이트에서 출발한다.
+gather|v.|모이다, 모으다|We gathered in the lobby.|우리는 로비에 모였다.
+general|adj.|일반적인|In general, I agree.|일반적으로는 동의해.
+generally|adv.|일반적으로|I generally go to bed early.|나는 대체로 일찍 잔다.
+generate|v.|발생시키다|The plan will generate profit.|그 계획은 수익을 낼 것이다.
+generation|n.|세대|The younger generation uses apps.|젊은 세대는 앱을 쓴다.
+generous|adj.|관대한, 후한|Thanks for your generous gift.|후한 선물 고마워요.
+gentle|adj.|온화한, 부드러운|Be gentle with the baby.|아기를 살살 다뤄.
+gentleman|n.|신사|He is a real gentleman.|그는 진정한 신사다.
+gently|adv.|부드럽게|Hit the putt gently.|퍼트를 부드럽게 쳐.
+genuine|adj.|진짜의|Is this genuine leather?|이거 진짜 가죽이에요?
+get|v.|얻다, 되다|I got a new job.|새 일자리를 얻었다.
+gift|n.|선물|This is a gift for you.|이건 너를 위한 선물이야.
+girl|n.|소녀|The girl is my daughter.|그 소녀는 내 딸이다.
+girlfriend|n.|여자 친구|He has a girlfriend.|그는 여자 친구가 있다.
+give|v.|주다|Give me a call.|전화 줘.
+glad|adj.|기쁜|I'm glad to hear that.|그 말을 들으니 기쁘다.
+glass|n.|유리, 유리잔|A glass of water, please.|물 한 잔 주세요.
+glasses|n.|안경|I can't find my glasses.|안경을 못 찾겠어.
+global|adj.|세계적인|It's a global company.|그건 글로벌 기업이다.
+glove|n.|장갑|I need a new golf glove.|새 골프 장갑이 필요하다.
+go|v.|가다|Let's go home.|집에 가자.
+goal|n.|목표, 골|My goal is to break 80.|내 목표는 70대 타수다.
+god|n.|신|Oh my god!|세상에!
+gold|n.|금|She won a gold medal.|그녀는 금메달을 땄다.
+golf|n.|골프|I play golf on weekends.|나는 주말에 골프를 친다.
+good|adj.|좋은|That's a good idea.|좋은 생각이야.
+goods|n.|상품|They sell sports goods.|그들은 스포츠 용품을 판다.
+govern|v.|통치하다|Who governs the country?|누가 그 나라를 다스리나?
+government|n.|정부|The government raised taxes.|정부가 세금을 올렸다.
+grab|v.|붙잡다, 간단히 먹다|Let's grab a coffee.|커피 한잔하자.
+grade|n.|성적, 등급|He got good grades.|그는 좋은 성적을 받았다.
+gradually|adv.|점차|My English is gradually improving.|내 영어가 점점 늘고 있다.
+graduate|v.|졸업하다|I graduated in 1995.|나는 1995년에 졸업했다.
+grandfather|n.|할아버지|My grandfather is 90.|우리 할아버지는 90세시다.
+grandmother|n.|할머니|My grandmother cooks well.|우리 할머니는 요리를 잘하신다.
+grant|v.|주다, 허가하다|They granted my request.|그들은 내 요청을 받아들였다.
+grass|n.|풀, 잔디|Keep off the grass.|잔디에 들어가지 마세요.
+grateful|adj.|감사하는|I'm grateful for your help.|도와줘서 감사해요.
+great|adj.|훌륭한, 큰|That's great news!|정말 좋은 소식이다!
+green|adj.|초록색의|The traffic light is green.|신호등이 초록불이다.
+greet|v.|인사하다|She greeted me with a smile.|그녀는 미소로 나를 맞았다.
+grey|adj.|회색의|The sky is grey.|하늘이 잿빛이다.
+grocery|n.|식료품|I need to buy groceries.|장을 봐야 해.
+ground|n.|땅, 지면|The ground is wet.|땅이 젖어 있다.
+group|n.|그룹, 무리|We traveled in a group.|우리는 단체로 여행했다.
+grow|v.|자라다, 기르다|My son grew up fast.|우리 아들은 빨리 자랐다.
+growth|n.|성장|The company had fast growth.|그 회사는 빠르게 성장했다.
+guarantee|v.|보장하다|I guarantee you'll like it.|분명히 마음에 들 거야.
+guard|n.|경비원|The guard checked my ID.|경비원이 내 신분증을 확인했다.
+guess|v.|추측하다|Guess what!|있잖아!
+guest|n.|손님|We have guests tonight.|오늘 밤 손님이 온다.
+guide|n.|안내원, 안내서|Our tour guide was great.|우리 여행 가이드는 훌륭했다.
+guilty|adj.|유죄의, 죄책감이 드는|I feel guilty about it.|그 일에 죄책감이 든다.
+guitar|n.|기타|I play the guitar.|나는 기타를 친다.
+gun|n.|총|He had a gun.|그는 총을 갖고 있었다.
+guy|n.|남자, 녀석|He's a nice guy.|그는 좋은 사람이다.
+gym|n.|체육관, 헬스장|I go to the gym every morning.|나는 매일 아침 헬스장에 간다.
+habit|n.|습관|Reading is a good habit.|독서는 좋은 습관이다.
+hair|n.|머리카락|She has long hair.|그녀는 머리가 길다.
+half|n.|절반|Half of the students are absent.|학생 절반이 결석했다.
+hall|n.|홀, 복도|Wait in the hall.|복도에서 기다려.
+hand|n.|손|Raise your hand.|손을 들어.
+handle|v.|다루다, 처리하다|I can handle it.|내가 처리할 수 있어.
+hang|v.|걸다|Hang your coat here.|코트를 여기 걸어.
+happen|v.|일어나다|What happened?|무슨 일이야?
+happily|adv.|행복하게|They lived happily.|그들은 행복하게 살았다.
+happiness|n.|행복|Money can't buy happiness.|돈으로 행복을 살 수 없다.
+happy|adj.|행복한|I'm happy to see you.|만나서 기뻐요.
+hard|adj.|어려운, 딱딱한|This job is hard.|이 일은 힘들다.
+hardly|adv.|거의 ~않다|I can hardly believe it.|거의 믿을 수가 없어.
+harm|n.|해|It does no harm.|해 될 건 없어.
+harmful|adj.|해로운|Smoking is harmful.|흡연은 해롭다.
+hat|n.|모자|Wear a hat in the sun.|햇볕에서는 모자를 써.
+hate|v.|몹시 싫어하다|I hate waiting.|나는 기다리는 게 정말 싫다.
+have|v.|가지다, 먹다|I have two kids.|나는 아이가 둘이다.
+head|n.|머리, 책임자|I have a headache.|머리가 아프다.
+headache|n.|두통|I have a terrible headache.|두통이 심하다.
+headline|n.|헤드라인|Did you see the headlines?|헤드라인 봤어?
+headquarters|n.|본사|Our headquarters is in Seoul.|우리 본사는 서울에 있다.
+heal|v.|낫다, 치유하다|The cut healed quickly.|상처가 빨리 나았다.
+health|n.|건강|Health is more important than money.|건강이 돈보다 중요하다.
+healthy|adj.|건강한|Eat healthy food.|건강한 음식을 먹어.
+hear|v.|듣다|Can you hear me?|내 말 들려?
+heart|n.|심장, 마음|She has a kind heart.|그녀는 마음씨가 착하다.
+heat|n.|열, 더위|I can't stand the heat.|더위를 못 참겠어.
+heating|n.|난방|The heating is broken.|난방이 고장 났다.
+heaven|n.|천국|This place is heaven.|여기는 천국이다.
+heavily|adv.|심하게, 많이|It rained heavily.|비가 많이 왔다.
+heavy|adj.|무거운|This bag is heavy.|이 가방은 무겁다.
+height|n.|높이, 키|What's your height?|키가 얼마예요?
+hello|int.|안녕하세요|Hello, nice to meet you.|안녕하세요, 만나서 반가워요.
+help|v.|돕다|Can you help me?|도와줄 수 있어요?
+helpful|adj.|도움이 되는|Thanks, that's very helpful.|고마워요, 정말 도움이 돼요.
+here|adv.|여기|Come here.|여기로 와.
+hero|n.|영웅|He is my hero.|그는 나의 영웅이다.
+hesitate|v.|망설이다|Don't hesitate to ask.|망설이지 말고 물어봐.
+hey|int.|이봐, 야|Hey, what's up?|야, 잘 지내?
+hide|v.|숨다, 숨기다|Where did you hide it?|그거 어디에 숨겼어?
+high|adj.|높은|The mountain is very high.|그 산은 아주 높다.
+highlight|n.|가장 좋은 부분|The highlight was the hole-in-one.|가장 멋진 순간은 홀인원이었다.
+highly|adv.|매우|I highly recommend it.|그거 강력 추천해.
+highway|n.|고속도로|Take the highway.|고속도로를 타.
+hill|n.|언덕|The house is on a hill.|그 집은 언덕 위에 있다.
+hire|v.|고용하다|We hired a new designer.|우리는 새 디자이너를 고용했다.
+historical|adj.|역사적인|It's a historical building.|그건 역사적인 건물이다.
+history|n.|역사|I love Korean history.|나는 한국 역사를 좋아한다.
+hit|v.|치다|Hit the ball straight.|공을 똑바로 쳐.
+hobby|n.|취미|My hobby is golf.|내 취미는 골프다.
+hold|v.|잡다, 개최하다|Hold my hand.|내 손 잡아.
+hole|n.|구멍, 홀|I made a hole-in-one on the 7th hole.|7번 홀에서 홀인원을 했다.
+holiday|n.|휴일, 휴가|We're going on holiday.|우리는 휴가 간다.
+home|n.|집, 가정|I'm going home.|집에 가는 중이야.
+homework|n.|숙제|Did you do your homework?|숙제했어?
+honest|adj.|정직한|To be honest, I don't like it.|솔직히 말하면 그거 별로야.
+honestly|adv.|솔직히|Honestly, I forgot.|솔직히 잊어버렸어.
+honey|n.|꿀, 자기|Honey, I'm home!|자기야, 나 왔어!
+honor|n.|영광, 명예|It's an honor to meet you.|만나 뵙게 되어 영광입니다.
+hope|v.|바라다|I hope you feel better.|빨리 낫길 바라.
+hopefully|adv.|바라건대|Hopefully, it won't rain.|비가 안 오면 좋겠다.
+horrible|adj.|끔찍한|The food was horrible.|음식이 끔찍했다.
+horror|n.|공포|I don't like horror movies.|나는 공포 영화를 싫어한다.
+horse|n.|말|Can you ride a horse?|말 탈 줄 알아?
+hospital|n.|병원|He's in the hospital.|그는 입원해 있다.
+host|n.|주최자, 진행자|He was the host of the party.|그가 파티의 주최자였다.
+hot|adj.|더운, 뜨거운, 매운|Be careful, it's hot.|조심해, 뜨거워.
+hotel|n.|호텔|I stayed at a hotel in Shenzhen.|선전에서 호텔에 묵었다.
+hour|n.|시간|The flight takes three hours.|비행은 세 시간 걸린다.
+house|n.|집|My house is near the park.|우리 집은 공원 근처다.
+household|n.|가정, 가구|It's a common household item.|그건 흔한 가정용품이다.
+housing|n.|주택|Housing prices are high.|집값이 비싸다.
+how|adv.|어떻게|How are you?|어떻게 지내?
+however|adv.|그러나|However, it was too late.|그러나 너무 늦었다.
+huge|adj.|거대한|That's a huge mistake.|그건 큰 실수다.
+human|adj.|인간의|It's human nature.|그게 인간의 본성이다.
+humor|n.|유머|He has a good sense of humor.|그는 유머 감각이 좋다.
+hungry|adj.|배고픈|Are you hungry?|배고파?
+hunt|v.|사냥하다|They hunt deer.|그들은 사슴을 사냥한다.
+hurry|v.|서두르다|Hurry up!|서둘러!
+hurt|v.|아프다, 다치게 하다|My back hurts.|허리가 아프다.
+husband|n.|남편|Her husband is a doctor.|그녀의 남편은 의사다.

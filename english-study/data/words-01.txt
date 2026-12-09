@@ -1,0 +1,353 @@
+ability|n.|능력|She has the ability to lead.|그녀는 이끄는 능력이 있다.
+able|adj.|~할 수 있는|I wasn't able to sleep.|나는 잠을 잘 수 없었다.
+abandon|v.|버리다, 포기하다|They abandoned the old car.|그들은 낡은 차를 버렸다.
+abroad|adv.|해외에|I want to study abroad.|나는 해외에서 공부하고 싶다.
+absence|n.|부재, 결석|Sorry for my absence yesterday.|어제 결석해서 죄송합니다.
+absolute|adj.|완전한|It was an absolute disaster.|그건 완전한 재앙이었다.
+absolutely|adv.|전적으로, 물론|Absolutely, I agree.|물론이죠, 동의해요.
+absorb|v.|흡수하다|Plants absorb water.|식물은 물을 흡수한다.
+abstract|adj.|추상적인|The idea is too abstract.|그 생각은 너무 추상적이다.
+abuse|n.|남용, 학대|Drug abuse is a big problem.|약물 남용은 큰 문제다.
+academic|adj.|학문의|Her academic record is excellent.|그녀의 학업 성적은 훌륭하다.
+academy|n.|학원, 아카데미|He teaches at a golf academy.|그는 골프 아카데미에서 가르친다.
+accent|n.|억양, 말씨|She has a British accent.|그녀는 영국식 억양이 있다.
+accept|v.|받아들이다|I accept your offer.|당신의 제안을 받아들입니다.
+acceptable|adj.|받아들일 만한|The price is acceptable.|그 가격은 받아들일 만하다.
+access|n.|접근, 이용|Do you have internet access?|인터넷을 쓸 수 있나요?
+accident|n.|사고|He had a car accident.|그는 교통사고를 당했다.
+accommodation|n.|숙소|We booked our accommodation online.|우리는 숙소를 온라인으로 예약했다.
+accompany|v.|동행하다|I'll accompany you to the station.|역까지 같이 갈게요.
+accomplish|v.|성취하다|We accomplished our goal.|우리는 목표를 달성했다.
+according to|prep.|~에 따르면|According to the news, it will rain.|뉴스에 따르면 비가 온다.
+account|n.|계좌, 계정|I opened a bank account.|나는 은행 계좌를 개설했다.
+accurate|adj.|정확한|The report is accurate.|그 보고서는 정확하다.
+accuse|v.|고발하다, 비난하다|He was accused of lying.|그는 거짓말했다고 비난받았다.
+achieve|v.|이루다|You can achieve anything.|너는 무엇이든 이룰 수 있다.
+achievement|n.|업적, 성취|It's a great achievement.|그건 대단한 성취다.
+acid|n.|산|Lemon juice contains acid.|레몬즙에는 산이 들어 있다.
+acknowledge|v.|인정하다|He acknowledged his mistake.|그는 실수를 인정했다.
+acquire|v.|얻다, 습득하다|She acquired new skills.|그녀는 새로운 기술을 습득했다.
+across|prep.|가로질러, 건너편에|The bank is across the street.|은행은 길 건너편에 있다.
+act|v.|행동하다|Think before you act.|행동하기 전에 생각해라.
+action|n.|행동|We need to take action now.|우리는 지금 행동해야 한다.
+active|adj.|활동적인|My grandfather is still active.|우리 할아버지는 아직 활동적이시다.
+activity|n.|활동|Golf is my favorite activity.|골프는 내가 가장 좋아하는 활동이다.
+actor|n.|배우|He is a famous actor.|그는 유명한 배우다.
+actual|adj.|실제의|The actual cost was higher.|실제 비용은 더 높았다.
+actually|adv.|사실은|Actually, I've never been there.|사실 거기 가 본 적 없어.
+adapt|v.|적응하다|It took time to adapt to the city.|그 도시에 적응하는 데 시간이 걸렸다.
+add|v.|더하다|Add some salt.|소금을 좀 넣어.
+addition|n.|추가|In addition, it's cheap.|게다가 그것은 싸다.
+additional|adj.|추가의|There is an additional fee.|추가 요금이 있다.
+address|n.|주소|What's your email address?|이메일 주소가 뭐예요?
+adequate|adj.|충분한, 적절한|The room was adequate.|방은 그럭저럭 괜찮았다.
+adjust|v.|조정하다|Adjust the seat height.|좌석 높이를 조정하세요.
+administration|n.|관리, 행정|She works in administration.|그녀는 행정 부서에서 일한다.
+admire|v.|존경하다, 감탄하다|I admire your courage.|당신의 용기에 감탄해요.
+admit|v.|인정하다|I admit I was wrong.|내가 틀렸다는 걸 인정해.
+adopt|v.|입양하다, 채택하다|They adopted a new policy.|그들은 새 정책을 채택했다.
+adult|n.|성인|Tickets are $10 for adults.|성인 표는 10달러다.
+advance|n.|발전, 진보|There have been great advances in AI.|AI에 큰 발전이 있었다.
+advanced|adj.|고급의, 진보한|This is an advanced course.|이건 고급 과정이다.
+advantage|n.|이점|Speaking English is a big advantage.|영어를 하는 건 큰 이점이다.
+adventure|n.|모험|Our trip was a real adventure.|우리 여행은 진짜 모험이었다.
+advertise|v.|광고하다|They advertise on TV.|그들은 TV에 광고한다.
+advertisement|n.|광고|I saw the advertisement online.|온라인에서 그 광고를 봤다.
+advice|n.|조언|Thanks for your advice.|조언 고마워요.
+advise|v.|조언하다|I advise you to rest.|쉬라고 조언할게요.
+affair|n.|일, 사건|That's my own affair.|그건 내 일이야.
+affect|v.|영향을 미치다|The weather affects my mood.|날씨는 내 기분에 영향을 준다.
+afford|v.|~할 여유가 있다|I can't afford a new car.|새 차를 살 여유가 없다.
+afraid|adj.|두려워하는|I'm afraid of dogs.|나는 개가 무섭다.
+after|prep.|~ 후에|Let's talk after lunch.|점심 후에 얘기하자.
+afternoon|n.|오후|See you this afternoon.|오늘 오후에 봐요.
+afterwards|adv.|나중에|We had dinner afterwards.|우리는 그 후에 저녁을 먹었다.
+again|adv.|다시|Please say that again.|다시 말해 주세요.
+against|prep.|~에 반대하여|I'm against the plan.|나는 그 계획에 반대한다.
+age|n.|나이|What's your age?|나이가 어떻게 되세요?
+agency|n.|대행사|I booked it through a travel agency.|여행사를 통해 예약했다.
+agenda|n.|안건, 의제|What's on the agenda today?|오늘 안건이 뭐예요?
+agent|n.|대리인, 요원|Call our customer service agent.|고객 상담원에게 전화하세요.
+aggressive|adj.|공격적인|He is an aggressive driver.|그는 운전을 거칠게 한다.
+ago|adv.|~ 전에|I met her two years ago.|2년 전에 그녀를 만났다.
+agree|v.|동의하다|I agree with you.|당신 말에 동의해요.
+agreement|n.|합의, 계약|We signed an agreement.|우리는 계약서에 서명했다.
+agriculture|n.|농업|Agriculture is important here.|이곳에서는 농업이 중요하다.
+ahead|adv.|앞으로, 미리|Go ahead, I'm listening.|어서 말해, 듣고 있어.
+aid|n.|원조, 도움|They sent food aid.|그들은 식량 원조를 보냈다.
+aim|n.|목표|Our aim is to win.|우리의 목표는 이기는 것이다.
+air|n.|공기|The air is fresh here.|여기는 공기가 맑다.
+aircraft|n.|항공기|The aircraft landed safely.|항공기가 안전하게 착륙했다.
+airline|n.|항공사|Which airline did you use?|어느 항공사를 이용했어요?
+airport|n.|공항|I'll pick you up at the airport.|공항으로 데리러 갈게.
+alarm|n.|경보, 알람|I set my alarm for six.|알람을 6시에 맞췄다.
+album|n.|앨범|This is their new album.|이것이 그들의 새 앨범이다.
+alcohol|n.|술, 알코올|I don't drink alcohol.|나는 술을 안 마신다.
+alive|adj.|살아 있는|The fish is still alive.|물고기가 아직 살아 있다.
+all|det.|모든|All the students passed.|모든 학생이 합격했다.
+allow|v.|허락하다|Smoking is not allowed here.|여기서는 흡연이 허용되지 않는다.
+almost|adv.|거의|I'm almost done.|거의 끝났어.
+alone|adj.|혼자|I live alone.|나는 혼자 산다.
+along|prep.|~을 따라|We walked along the river.|우리는 강을 따라 걸었다.
+already|adv.|이미|I already ate.|이미 먹었어.
+also|adv.|또한|I also like tennis.|나는 테니스도 좋아한다.
+alter|v.|바꾸다, 고치다|I need to alter my plans.|계획을 바꿔야 해.
+alternative|n.|대안|Is there an alternative?|대안이 있나요?
+although|conj.|비록 ~이지만|Although it rained, we played golf.|비가 왔지만 우리는 골프를 쳤다.
+altogether|adv.|전부 합쳐|That's $50 altogether.|전부 해서 50달러입니다.
+always|adv.|항상|I always wake up early.|나는 항상 일찍 일어난다.
+amazing|adj.|놀라운|The view was amazing.|경치가 놀라웠다.
+ambition|n.|야망|His ambition is to be CEO.|그의 야망은 CEO가 되는 것이다.
+ambulance|n.|구급차|Call an ambulance!|구급차를 불러요!
+among|prep.|~ 사이에|She is popular among students.|그녀는 학생들 사이에서 인기가 있다.
+amount|n.|양, 금액|That's a large amount of money.|그건 큰 금액이다.
+amusing|adj.|재미있는|It was an amusing story.|재미있는 이야기였다.
+analyse|v.|분석하다|We need to analyse the data.|데이터를 분석해야 한다.
+analysis|n.|분석|The analysis took a week.|분석은 일주일 걸렸다.
+ancient|adj.|고대의|We visited an ancient temple.|우리는 오래된 사원을 방문했다.
+anger|n.|분노|He couldn't hide his anger.|그는 화를 숨길 수 없었다.
+angle|n.|각도|Look at it from a different angle.|다른 각도에서 봐.
+angry|adj.|화난|Don't be angry with me.|나한테 화내지 마.
+animal|n.|동물|Do you like animals?|동물 좋아해요?
+anniversary|n.|기념일|Today is our wedding anniversary.|오늘은 우리 결혼기념일이다.
+announce|v.|발표하다|They announced the winner.|그들은 우승자를 발표했다.
+announcement|n.|발표, 안내 방송|Please listen to the announcement.|안내 방송을 들어 주세요.
+annoy|v.|짜증 나게 하다|The noise annoys me.|그 소음이 짜증 난다.
+annual|adj.|연례의|We have an annual meeting.|우리는 연례 회의가 있다.
+another|det.|또 하나의|Can I have another coffee?|커피 한 잔 더 주실래요?
+answer|n.|대답|I don't know the answer.|답을 모르겠어.
+anxious|adj.|불안한|I feel anxious about the test.|시험 때문에 불안하다.
+any|det.|어떤, 아무|Do you have any questions?|질문 있어요?
+anybody|pron.|누구든|Is anybody home?|집에 누구 있어요?
+anymore|adv.|더 이상|I don't smoke anymore.|더 이상 담배 안 피워.
+anyway|adv.|어쨌든|Anyway, let's go.|어쨌든 가자.
+anywhere|adv.|어디든|You can sit anywhere.|아무 데나 앉으세요.
+apart|adv.|떨어져서|We live far apart.|우리는 멀리 떨어져 산다.
+apartment|n.|아파트|I live in an apartment.|나는 아파트에 산다.
+apologize|v.|사과하다|I apologize for the delay.|지연에 대해 사과드립니다.
+apparent|adj.|명백한|For no apparent reason, he left.|뚜렷한 이유 없이 그는 떠났다.
+apparently|adv.|듣자 하니|Apparently, she quit her job.|듣자 하니 그녀가 일을 그만뒀대.
+appeal|v.|호소하다, 끌다|The idea appeals to me.|그 아이디어가 마음에 든다.
+appear|v.|나타나다, ~처럼 보이다|He appears to be tired.|그는 피곤해 보인다.
+appearance|n.|외모, 등장|Don't judge by appearance.|외모로 판단하지 마.
+apple|n.|사과|I eat an apple every day.|나는 매일 사과를 먹는다.
+application|n.|지원(서), 앱|I sent my job application.|입사 지원서를 보냈다.
+apply|v.|지원하다, 적용하다|I applied for the job.|그 일자리에 지원했다.
+appoint|v.|임명하다|She was appointed manager.|그녀는 매니저로 임명되었다.
+appointment|n.|약속, 예약|I have a doctor's appointment.|병원 예약이 있다.
+appreciate|v.|감사하다, 진가를 알다|I really appreciate your help.|도와줘서 정말 고마워요.
+approach|v.|다가가다, 접근하다|Winter is approaching.|겨울이 다가오고 있다.
+appropriate|adj.|적절한|Wear appropriate clothes.|적절한 옷을 입으세요.
+approval|n.|승인|We need the boss's approval.|사장님의 승인이 필요하다.
+approve|v.|승인하다|The plan was approved.|그 계획은 승인되었다.
+approximately|adv.|대략|It takes approximately two hours.|대략 두 시간 걸린다.
+architect|n.|건축가|My brother is an architect.|우리 형은 건축가다.
+architecture|n.|건축|I love old architecture.|나는 옛 건축물을 좋아한다.
+area|n.|지역|Is there a bank in this area?|이 지역에 은행이 있나요?
+argue|v.|다투다, 주장하다|They always argue about money.|그들은 항상 돈 때문에 다툰다.
+argument|n.|논쟁, 말다툼|We had an argument.|우리는 말다툼을 했다.
+arise|v.|생기다, 발생하다|Problems may arise.|문제가 생길 수도 있다.
+arm|n.|팔|I hurt my arm.|팔을 다쳤다.
+army|n.|군대|He served in the army.|그는 군대에서 복무했다.
+around|prep.|주위에, 약|It costs around $20.|약 20달러 한다.
+arrange|v.|정리하다, 준비하다|I'll arrange a meeting.|회의를 잡을게요.
+arrangement|n.|준비, 배치|We made travel arrangements.|우리는 여행 준비를 했다.
+arrest|v.|체포하다|The police arrested him.|경찰이 그를 체포했다.
+arrival|n.|도착|What's the arrival time?|도착 시간이 언제예요?
+arrive|v.|도착하다|We arrived late.|우리는 늦게 도착했다.
+art|n.|예술, 미술|I'm interested in art.|나는 미술에 관심이 있다.
+article|n.|기사|I read an article about golf.|골프에 관한 기사를 읽었다.
+artificial|adj.|인공의|It's made of artificial grass.|그것은 인조 잔디로 만들어졌다.
+artist|n.|예술가|She is a talented artist.|그녀는 재능 있는 예술가다.
+as|conj.|~처럼, ~로서|I work as a manager.|나는 매니저로 일한다.
+ashamed|adj.|부끄러운|I'm ashamed of my mistake.|내 실수가 부끄럽다.
+aside|adv.|옆으로, 따로|Put some money aside.|돈을 좀 따로 모아 둬.
+ask|v.|묻다, 요청하다|Can I ask you a question?|질문 하나 해도 될까요?
+asleep|adj.|잠든|The baby is asleep.|아기가 잠들었다.
+aspect|n.|측면|Think about every aspect.|모든 측면을 생각해.
+assess|v.|평가하다|We need to assess the damage.|피해를 평가해야 한다.
+assessment|n.|평가|The assessment is next week.|평가는 다음 주다.
+asset|n.|자산|She is a great asset to the team.|그녀는 팀의 큰 자산이다.
+assign|v.|배정하다|I was assigned a new project.|나는 새 프로젝트를 배정받았다.
+assignment|n.|과제, 임무|Did you finish the assignment?|과제 끝냈어?
+assist|v.|돕다|Can I assist you?|도와드릴까요?
+assistance|n.|도움|Thank you for your assistance.|도와주셔서 감사합니다.
+assistant|n.|조수, 비서|My assistant will call you.|제 비서가 전화드릴 거예요.
+associate|v.|연관 짓다|I associate summer with the beach.|나는 여름 하면 해변이 떠오른다.
+association|n.|협회|He joined the golf association.|그는 골프 협회에 가입했다.
+assume|v.|가정하다, 추측하다|I assume you're right.|네 말이 맞다고 생각해.
+assumption|n.|가정, 추정|That's a wrong assumption.|그건 잘못된 추정이다.
+assure|v.|장담하다|I assure you it's safe.|안전하다고 장담해요.
+atmosphere|n.|분위기, 대기|The restaurant has a nice atmosphere.|그 식당은 분위기가 좋다.
+attach|v.|붙이다, 첨부하다|I attached the file.|파일을 첨부했어요.
+attack|n.|공격|He had a heart attack.|그는 심장마비가 왔다.
+attempt|n.|시도|It was my first attempt.|그건 나의 첫 시도였다.
+attend|v.|참석하다|I'll attend the meeting.|회의에 참석할게요.
+attention|n.|주의, 관심|Pay attention, please.|주목해 주세요.
+attitude|n.|태도|He has a positive attitude.|그는 긍정적인 태도를 가졌다.
+attract|v.|끌어들이다|The festival attracts many tourists.|그 축제는 많은 관광객을 끌어들인다.
+attraction|n.|명소, 매력|It's a popular tourist attraction.|인기 있는 관광 명소다.
+attractive|adj.|매력적인|It's an attractive offer.|매력적인 제안이다.
+audience|n.|관객, 청중|The audience loved the show.|관객들이 공연을 좋아했다.
+aunt|n.|이모, 고모|My aunt lives in Busan.|우리 이모는 부산에 산다.
+author|n.|작가|Who is the author of this book?|이 책의 작가가 누구예요?
+authority|n.|권한, 당국|He has no authority to decide.|그는 결정할 권한이 없다.
+automatic|adj.|자동의|My car is automatic.|내 차는 자동 변속이다.
+autumn|n.|가을|Autumn is my favorite season.|가을은 내가 좋아하는 계절이다.
+available|adj.|이용 가능한, 시간이 되는|Are you available tomorrow?|내일 시간 돼요?
+average|n.|평균|My average score is 85.|내 평균 타수는 85다.
+avoid|v.|피하다|Avoid the traffic.|교통 체증을 피해.
+awake|adj.|깨어 있는|Are you still awake?|아직 안 자?
+award|n.|상|She won an award.|그녀는 상을 받았다.
+aware|adj.|알고 있는|Are you aware of the risk?|위험을 알고 있나요?
+away|adv.|떨어져, 멀리|The station is 5 minutes away.|역은 5분 거리다.
+awful|adj.|끔찍한|The weather was awful.|날씨가 끔찍했다.
+awkward|adj.|어색한|There was an awkward silence.|어색한 침묵이 흘렀다.
+baby|n.|아기|The baby is crying.|아기가 울고 있다.
+back|n.|등, 뒤|My back hurts.|허리가 아프다.
+background|n.|배경|Tell me about your background.|당신의 배경에 대해 말해 줘요.
+backward|adv.|뒤로|Take a step backward.|한 걸음 뒤로 물러나.
+bad|adj.|나쁜|I have bad news.|나쁜 소식이 있어.
+badly|adv.|심하게, 나쁘게|He was badly injured.|그는 심하게 다쳤다.
+bag|n.|가방|Where is my golf bag?|내 골프 가방 어디 있지?
+bake|v.|굽다|I baked a cake.|케이크를 구웠다.
+balance|n.|균형, 잔액|Keep your balance.|균형을 잡아.
+ball|n.|공|Hit the ball hard.|공을 세게 쳐.
+ban|v.|금지하다|Smoking is banned here.|여기서 흡연은 금지되어 있다.
+band|n.|밴드|He plays in a band.|그는 밴드에서 연주한다.
+bank|n.|은행|I need to go to the bank.|은행에 가야 해.
+bar|n.|술집, 막대|Let's meet at the bar.|바에서 만나자.
+barely|adv.|간신히|I could barely hear you.|네 말이 거의 안 들렸어.
+bargain|n.|싼 물건|This jacket was a bargain.|이 재킷은 정말 싸게 샀다.
+base|n.|기초, 기지|The company's base is in Seoul.|그 회사의 본사는 서울에 있다.
+basic|adj.|기초적인|I know basic English.|나는 기초 영어를 안다.
+basically|adv.|기본적으로|Basically, it's a good plan.|기본적으로 좋은 계획이다.
+basis|n.|기반, 기준|We meet on a weekly basis.|우리는 매주 만난다.
+basket|n.|바구니|Put the fruit in the basket.|과일을 바구니에 넣어.
+bath|n.|목욕|I take a bath every night.|나는 매일 밤 목욕한다.
+bathroom|n.|욕실, 화장실|Where is the bathroom?|화장실이 어디예요?
+battery|n.|배터리|My phone battery is dead.|휴대폰 배터리가 다 됐다.
+battle|n.|전투|It was a long battle.|긴 싸움이었다.
+bay|n.|만|We stayed near the bay.|우리는 만 근처에 머물렀다.
+beach|n.|해변|Let's go to the beach.|해변에 가자.
+bean|n.|콩|I like coffee beans.|나는 커피콩을 좋아한다.
+bear|v.|참다, 견디다|I can't bear the noise.|그 소음을 참을 수가 없다.
+beard|n.|턱수염|He has a long beard.|그는 턱수염이 길다.
+beat|v.|이기다, 때리다|We beat them 3 to 1.|우리가 3대 1로 이겼다.
+beautiful|adj.|아름다운|What a beautiful day!|정말 아름다운 날이야!
+beauty|n.|아름다움|I love the beauty of nature.|나는 자연의 아름다움을 사랑한다.
+because|conj.|왜냐하면|I'm tired because I worked late.|늦게까지 일해서 피곤하다.
+become|v.|~이 되다|She became a doctor.|그녀는 의사가 되었다.
+bed|n.|침대|I go to bed at eleven.|나는 11시에 잔다.
+bedroom|n.|침실|My bedroom is small.|내 침실은 작다.
+beef|n.|소고기|I'd like the beef, please.|소고기로 주세요.
+beer|n.|맥주|Let's have a beer.|맥주 한잔하자.
+before|prep.|~ 전에|Wash your hands before eating.|먹기 전에 손 씻어.
+beg|v.|간청하다|I beg your pardon?|뭐라고 하셨죠?
+begin|v.|시작하다|The movie begins at seven.|영화는 7시에 시작한다.
+beginning|n.|시작|It's only the beginning.|이건 시작일 뿐이야.
+behave|v.|행동하다|Please behave yourself.|얌전히 굴어.
+behavior|n.|행동|His behavior was strange.|그의 행동은 이상했다.
+behind|prep.|~ 뒤에|The car is behind the house.|차는 집 뒤에 있다.
+belief|n.|믿음|It's my strong belief.|그건 나의 확고한 믿음이다.
+believe|v.|믿다|I can't believe it!|믿을 수가 없어!
+bell|n.|종, 벨|The bell is ringing.|벨이 울리고 있다.
+belong|v.|~에 속하다|This bag belongs to me.|이 가방은 내 것이다.
+below|prep.|~ 아래에|It's below zero today.|오늘은 영하다.
+belt|n.|벨트|Fasten your seat belt.|안전벨트를 매세요.
+bench|n.|벤치|Let's sit on the bench.|벤치에 앉자.
+bend|v.|구부리다|Bend your knees a little.|무릎을 살짝 구부려.
+beneath|prep.|~ 아래에|The cat hid beneath the bed.|고양이가 침대 밑에 숨었다.
+benefit|n.|이익, 혜택|Exercise has many benefits.|운동은 많은 이점이 있다.
+beside|prep.|~ 옆에|Sit beside me.|내 옆에 앉아.
+besides|adv.|게다가|Besides, it's too expensive.|게다가 너무 비싸.
+best|adj.|최고의|You're my best friend.|넌 내 가장 친한 친구야.
+bet|v.|내기하다, 장담하다|I bet he'll be late.|그는 분명 늦을 거야.
+better|adj.|더 나은|I feel better today.|오늘은 몸이 좀 낫다.
+between|prep.|~ 사이에|It's between the bank and the cafe.|은행과 카페 사이에 있다.
+beyond|prep.|~ 너머에|It's beyond my control.|그건 내가 어쩔 수 없는 일이다.
+bicycle|n.|자전거|I ride my bicycle to work.|나는 자전거로 출근한다.
+bid|n.|입찰, 시도|We made a bid for the project.|우리는 그 프로젝트에 입찰했다.
+big|adj.|큰|That's a big house.|큰 집이다.
+bill|n.|계산서, 청구서|Can I have the bill, please?|계산서 주시겠어요?
+billion|num.|10억|The company is worth a billion dollars.|그 회사는 10억 달러의 가치가 있다.
+bird|n.|새|A bird is singing.|새가 노래하고 있다.
+birth|n.|출생|What's your date of birth?|생년월일이 어떻게 되세요?
+birthday|n.|생일|Happy birthday!|생일 축하해!
+biscuit|n.|비스킷|Would you like a biscuit?|비스킷 드실래요?
+bit|n.|조금|I'm a bit tired.|조금 피곤해.
+bite|v.|물다|Does your dog bite?|당신 개는 무나요?
+bitter|adj.|쓴|This coffee is bitter.|이 커피는 쓰다.
+black|adj.|검은|I'll have black coffee.|블랙커피로 할게요.
+blame|v.|탓하다|Don't blame me.|내 탓 하지 마.
+blank|adj.|빈|Leave this line blank.|이 줄은 비워 두세요.
+blanket|n.|담요|Can I have another blanket?|담요 하나 더 주실래요?
+blind|adj.|눈이 먼|The man is blind.|그 남자는 시각장애인이다.
+block|v.|막다|A truck is blocking the road.|트럭이 길을 막고 있다.
+blood|n.|피|I gave blood today.|오늘 헌혈했다.
+blow|v.|불다|The wind is blowing hard.|바람이 세게 분다.
+blue|adj.|파란|The sky is blue.|하늘이 파랗다.
+board|n.|판, 이사회|Write it on the board.|칠판에 써.
+boat|n.|배, 보트|We took a boat to the island.|우리는 배를 타고 섬에 갔다.
+body|n.|몸|Exercise is good for your body.|운동은 몸에 좋다.
+boil|v.|끓이다|Boil the water first.|먼저 물을 끓여.
+bold|adj.|대담한|That was a bold decision.|대담한 결정이었다.
+bomb|n.|폭탄|The bomb didn't explode.|폭탄은 터지지 않았다.
+bond|n.|유대|They have a strong bond.|그들은 강한 유대감이 있다.
+bone|n.|뼈|He broke a bone in his leg.|그는 다리뼈가 부러졌다.
+bonus|n.|보너스|I got a bonus this year.|올해 보너스를 받았다.
+book|v.|예약하다|I booked a tee time.|티 타임을 예약했다.
+boot|n.|부츠|I bought new boots.|새 부츠를 샀다.
+border|n.|국경, 경계|We crossed the border.|우리는 국경을 넘었다.
+bored|adj.|지루한|I'm bored.|심심해.
+boring|adj.|지루하게 하는|The movie was boring.|그 영화는 지루했다.
+born|adj.|태어난|I was born in Seoul.|나는 서울에서 태어났다.
+borrow|v.|빌리다|Can I borrow your pen?|펜 좀 빌려도 될까요?
+boss|n.|상사|My boss is very kind.|우리 상사는 아주 친절하다.
+both|det.|둘 다|Both answers are correct.|두 답 모두 맞다.
+bother|v.|귀찮게 하다|Sorry to bother you.|귀찮게 해서 죄송해요.
+bottle|n.|병|A bottle of water, please.|물 한 병 주세요.
+bottom|n.|바닥, 맨 아래|It's at the bottom of the page.|페이지 맨 아래에 있다.
+bowl|n.|그릇|I ate a bowl of rice.|밥 한 공기를 먹었다.
+box|n.|상자|Put it in the box.|상자에 넣어.
+boy|n.|소년|The boy is my son.|그 소년은 내 아들이다.
+boyfriend|n.|남자 친구|She has a boyfriend.|그녀는 남자 친구가 있다.
+brain|n.|뇌|Use your brain!|머리를 좀 써!
+branch|n.|나뭇가지, 지점|Our bank has a branch nearby.|우리 은행은 근처에 지점이 있다.
+brand|n.|상표, 브랜드|What brand is your driver?|네 드라이버는 어느 브랜드야?
+brave|adj.|용감한|You were very brave.|정말 용감했어.
+bread|n.|빵|I eat bread for breakfast.|나는 아침으로 빵을 먹는다.
+break|v.|깨다, 부수다|Don't break the glass.|유리잔 깨지 마.
+breakfast|n.|아침 식사|What did you have for breakfast?|아침으로 뭐 먹었어?
+breath|n.|숨|Take a deep breath.|숨을 깊이 쉬어.
+breathe|v.|숨 쉬다|I can't breathe.|숨을 쉴 수가 없어.
+brick|n.|벽돌|The house is made of brick.|그 집은 벽돌로 지어졌다.
+bridge|n.|다리|Cross the bridge and turn left.|다리를 건너서 왼쪽으로 가세요.
+brief|adj.|짧은|Let me give a brief summary.|짧게 요약할게요.
+briefly|adv.|간단히|Let me explain briefly.|간단히 설명할게요.
+bright|adj.|밝은|She has bright eyes.|그녀는 눈이 반짝인다.
+brilliant|adj.|훌륭한, 눈부신|That's a brilliant idea!|훌륭한 아이디어야!
+bring|v.|가져오다|Bring your umbrella.|우산 가져와.
+broad|adj.|넓은|He has broad shoulders.|그는 어깨가 넓다.
+broadcast|v.|방송하다|The game will be broadcast live.|경기는 생중계될 것이다.
+broken|adj.|부서진, 고장 난|My phone is broken.|내 휴대폰이 고장 났다.
+brother|n.|형제|I have one brother.|나는 형제가 한 명 있다.
+brown|adj.|갈색의|She has brown hair.|그녀는 갈색 머리다.
+brush|v.|솔질하다|Brush your teeth.|양치해.
+budget|n.|예산|We're over budget.|예산을 초과했다.
+build|v.|짓다|They built a new hotel.|그들은 새 호텔을 지었다.
+building|n.|건물|The building is very tall.|그 건물은 아주 높다.
+bullet|n.|총알|The bullet missed him.|총알이 그를 빗나갔다.
+bunch|n.|다발, 묶음|He bought a bunch of flowers.|그는 꽃 한 다발을 샀다.
+burn|v.|타다, 태우다|I burned my hand.|손을 데었다.
+burst|v.|터지다|The balloon burst.|풍선이 터졌다.
+bury|v.|묻다|The dog buried the bone.|개가 뼈를 묻었다.
+bus|n.|버스|I take the bus to work.|나는 버스로 출근한다.
+business|n.|사업, 일|How's business?|사업은 어때요?
+businessman|n.|사업가|He is a successful businessman.|그는 성공한 사업가다.
+busy|adj.|바쁜|I'm busy this week.|이번 주에 바빠.
+but|conj.|그러나|It's small but nice.|작지만 좋다.
+butter|n.|버터|Pass me the butter.|버터 좀 건네줘.
+button|n.|단추, 버튼|Press the red button.|빨간 버튼을 눌러.
+buy|v.|사다|I want to buy a new driver.|새 드라이버를 사고 싶다.
+by|prep.|~ 옆에, ~에 의해|Sit by the window.|창가에 앉아.

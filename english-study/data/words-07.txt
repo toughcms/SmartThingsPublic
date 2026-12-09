@@ -1,0 +1,369 @@
+table|n.|탁자, 표|Book a table for two.|2인 테이블을 예약해.
+tablet|n.|알약, 태블릿|I read on my tablet.|나는 태블릿으로 책을 읽는다.
+tackle|v.|다루다, 씨름하다|Let's tackle the problem together.|함께 문제를 해결해 보자.
+tag|n.|꼬리표|Check the price tag.|가격표를 확인해.
+tail|n.|꼬리|The dog wagged its tail.|개가 꼬리를 흔들었다.
+take|v.|가져가다, 타다, 걸리다|It takes an hour.|한 시간 걸린다.
+tale|n.|이야기|It's a fairy tale.|그건 동화다.
+talent|n.|재능|She has a talent for music.|그녀는 음악에 재능이 있다.
+talented|adj.|재능 있는|He is a talented golfer.|그는 재능 있는 골퍼다.
+talk|v.|말하다|Can we talk?|얘기 좀 할 수 있을까?
+tall|adj.|키가 큰, 높은|He is very tall.|그는 키가 아주 크다.
+tank|n.|탱크, 통|Fill up the tank.|기름을 가득 채워.
+tap|n.|수도꼭지|Turn off the tap.|수도꼭지를 잠가.
+tape|n.|테이프|Use tape to close the box.|테이프로 상자를 붙여.
+target|n.|목표|Our target is 10% growth.|우리의 목표는 10% 성장이다.
+task|n.|일, 과업|I have many tasks today.|오늘 할 일이 많다.
+taste|v.|맛이 나다|It tastes great.|맛이 아주 좋다.
+tax|n.|세금|Is tax included?|세금 포함이에요?
+taxi|n.|택시|Let's take a taxi.|택시 타자.
+tea|n.|차|Would you like some tea?|차 드실래요?
+teach|v.|가르치다|She teaches English.|그녀는 영어를 가르친다.
+teacher|n.|선생님|My teacher is very kind.|우리 선생님은 아주 친절하시다.
+teaching|n.|교직, 가르침|He's been in teaching for 20 years.|그는 20년간 교직에 있었다.
+team|n.|팀|Our team won.|우리 팀이 이겼다.
+tear|n.|눈물|She was in tears.|그녀는 울고 있었다.
+technical|adj.|기술적인|We had a technical problem.|기술적인 문제가 있었다.
+technique|n.|기술, 기법|Work on your putting technique.|퍼팅 기술을 연습해.
+technology|n.|기술|Technology changes fast.|기술은 빠르게 변한다.
+teenager|n.|십대|My son is a teenager.|우리 아들은 십대다.
+telephone|n.|전화|Answer the telephone.|전화 받아.
+television|n.|텔레비전|What's on television?|텔레비전에서 뭐 해?
+tell|v.|말해 주다|Tell me the truth.|사실대로 말해.
+temperature|n.|온도|What's the temperature today?|오늘 기온이 몇 도야?
+temple|n.|사원, 절|We visited a Buddhist temple.|우리는 절을 방문했다.
+temporary|adj.|일시적인|It's a temporary job.|임시직이다.
+tend|v.|~하는 경향이 있다|I tend to slice the ball.|나는 공이 슬라이스 나는 경향이 있다.
+tendency|n.|경향|He has a tendency to be late.|그는 늦는 경향이 있다.
+tennis|n.|테니스|Do you play tennis?|테니스 쳐요?
+tension|n.|긴장|There was tension in the room.|방 안에 긴장감이 돌았다.
+tent|n.|텐트|We slept in a tent.|우리는 텐트에서 잤다.
+term|n.|용어, 기간, 조건|What does this term mean?|이 용어는 무슨 뜻이야?
+terrible|adj.|끔찍한|The traffic was terrible.|교통이 끔찍했다.
+terribly|adv.|몹시|I'm terribly sorry.|정말 죄송합니다.
+terrific|adj.|아주 좋은|You look terrific!|너 정말 멋져 보여!
+territory|n.|영토, 지역|It's new territory for me.|그건 나에게 새로운 영역이다.
+terrorist|n.|테러범|The terrorist was arrested.|테러범이 체포됐다.
+test|n.|시험, 검사|I have a test tomorrow.|내일 시험이 있다.
+text|n.|문자, 본문|Send me a text.|문자 보내 줘.
+than|conj.|~보다|He is taller than me.|그는 나보다 키가 크다.
+thank|v.|감사하다|Thank you for coming.|와 줘서 고마워.
+thanks|n.|감사|Thanks a lot!|정말 고마워!
+that|det.|저, 그|Who is that man?|저 남자는 누구야?
+theater|n.|극장|We went to the theater.|우리는 극장에 갔다.
+theme|n.|주제, 테마|What's the theme of the party?|파티 주제가 뭐야?
+then|adv.|그때, 그러고 나서|Then the ball disappeared.|그러고 나서 공이 사라졌다.
+theory|n.|이론|In theory, it's possible.|이론상으로는 가능하다.
+therapy|n.|치료|He is in therapy.|그는 치료를 받고 있다.
+there|adv.|거기에|I'll meet you there.|거기서 만나자.
+therefore|adv.|그러므로|Therefore, we need more time.|그러므로 시간이 더 필요하다.
+thick|adj.|두꺼운|This book is thick.|이 책은 두껍다.
+thief|n.|도둑|The thief stole my wallet.|도둑이 내 지갑을 훔쳤다.
+thin|adj.|얇은, 마른|She is very thin.|그녀는 아주 말랐다.
+thing|n.|것, 물건|What's that thing?|저건 뭐야?
+think|v.|생각하다|I think so.|나도 그렇게 생각해.
+thinking|n.|사고, 생각|What's your thinking on this?|이것에 대한 네 생각은 어때?
+thirsty|adj.|목마른|I'm thirsty.|목말라.
+this|det.|이|This is my wife.|이쪽은 제 아내예요.
+thorough|adj.|철저한|He did a thorough job.|그는 일을 철저하게 했다.
+though|conj.|~이지만|Though it was cold, we played.|추웠지만 우리는 경기했다.
+thought|n.|생각|That's a good thought.|좋은 생각이야.
+thread|n.|실|I need a needle and thread.|바늘과 실이 필요해.
+threat|n.|위협|It's a threat to our business.|그것은 우리 사업에 위협이다.
+threaten|v.|위협하다|He threatened to quit.|그는 그만두겠다고 위협했다.
+throat|n.|목구멍|I have a sore throat.|목이 아프다.
+through|prep.|~을 통해|We walked through the park.|우리는 공원을 지나 걸었다.
+throughout|prep.|~ 내내|It rained throughout the day.|하루 종일 비가 왔다.
+throw|v.|던지다|Throw me the ball.|공 던져 줘.
+thumb|n.|엄지손가락|I hurt my thumb.|엄지손가락을 다쳤다.
+ticket|n.|표|I bought two tickets.|표 두 장을 샀다.
+tidy|adj.|깔끔한|Keep your room tidy.|방을 깔끔하게 유지해.
+tie|n.|넥타이, 동점|The game ended in a tie.|경기는 동점으로 끝났다.
+tight|adj.|꽉 끼는, 빠듯한|These shoes are too tight.|이 신발은 너무 꽉 낀다.
+till|prep.|~까지|Wait till tomorrow.|내일까지 기다려.
+time|n.|시간|What time is it?|몇 시예요?
+tiny|adj.|아주 작은|It's a tiny room.|아주 작은 방이다.
+tip|n.|팁, 조언|Thanks for the tip.|조언 고마워.
+tire|n.|타이어|I have a flat tire.|타이어가 펑크 났다.
+tired|adj.|피곤한|I'm tired after work.|퇴근 후엔 피곤하다.
+title|n.|제목|What's the title of the book?|그 책 제목이 뭐야?
+to|prep.|~에게, ~으로|I'm going to the office.|사무실에 가는 중이야.
+toast|n.|토스트, 건배|I had toast for breakfast.|아침으로 토스트를 먹었다.
+today|adv.|오늘|What's the date today?|오늘 며칠이야?
+toe|n.|발가락|I hurt my toe.|발가락을 다쳤다.
+together|adv.|함께|Let's go together.|같이 가자.
+toilet|n.|화장실, 변기|Where is the toilet?|화장실이 어디예요?
+tomato|n.|토마토|Add some tomatoes.|토마토를 좀 넣어.
+tomorrow|adv.|내일|See you tomorrow.|내일 봐.
+tone|n.|어조, 음색|Don't use that tone with me.|나한테 그런 말투 쓰지 마.
+tongue|n.|혀|I burned my tongue.|혀를 데었다.
+tonight|adv.|오늘 밤|Are you free tonight?|오늘 밤 시간 있어?
+too|adv.|너무, ~도|I like it too.|나도 그거 좋아해.
+tool|n.|도구|Use the right tool.|알맞은 도구를 써.
+tooth|n.|이, 치아|I have a bad tooth.|충치가 있다.
+top|n.|꼭대기, 상위|We reached the top.|우리는 꼭대기에 도착했다.
+topic|n.|주제|Let's change the topic.|주제를 바꾸자.
+total|n.|합계|What's the total?|합계가 얼마예요?
+totally|adv.|완전히|I totally agree.|완전히 동의해.
+touch|v.|만지다|Don't touch it.|그거 만지지 마.
+tough|adj.|힘든, 거친|It was a tough day.|힘든 하루였다.
+tour|n.|여행, 관광|We went on a golf tour.|우리는 골프 여행을 갔다.
+tourism|n.|관광업|Tourism is important here.|이곳에서는 관광업이 중요하다.
+tourist|n.|관광객|The city is full of tourists.|도시가 관광객으로 가득하다.
+tournament|n.|토너먼트, 대회|He won the golf tournament.|그는 골프 대회에서 우승했다.
+toward|prep.|~을 향하여|The ball rolled toward the pin.|공이 핀 쪽으로 굴러갔다.
+towel|n.|수건|Can I have a towel?|수건 하나 주실래요?
+tower|n.|탑|We went up the tower.|우리는 탑에 올라갔다.
+town|n.|마을, 시내|I live in a small town.|나는 작은 마을에 산다.
+toy|n.|장난감|The kids love their toys.|아이들은 장난감을 좋아한다.
+track|n.|길, 트랙|We're on the right track.|우리는 제대로 가고 있다.
+trade|n.|무역, 거래|Trade with China is growing.|중국과의 무역이 늘고 있다.
+tradition|n.|전통|It's a Korean tradition.|그건 한국의 전통이다.
+traditional|adj.|전통적인|I love traditional food.|나는 전통 음식을 좋아한다.
+traffic|n.|교통(량)|Traffic was terrible this morning.|오늘 아침 교통이 최악이었다.
+tragedy|n.|비극|It was a terrible tragedy.|끔찍한 비극이었다.
+trail|n.|오솔길|We walked along the trail.|우리는 오솔길을 따라 걸었다.
+train|n.|기차|I took the train to Busan.|부산까지 기차를 탔다.
+trainer|n.|트레이너|My trainer is strict.|내 트레이너는 엄격하다.
+training|n.|훈련|I have training today.|오늘 훈련이 있다.
+transfer|v.|옮기다, 송금하다|I transferred the money.|돈을 송금했다.
+transform|v.|변형시키다|The city was transformed.|도시가 완전히 바뀌었다.
+transition|n.|전환|It's a period of transition.|전환기다.
+translate|v.|번역하다|Can you translate this?|이것 좀 번역해 줄래?
+translation|n.|번역|We used a translation app.|우리는 번역 앱을 썼다.
+transport|n.|교통수단|Public transport is cheap here.|여기는 대중교통이 싸다.
+transportation|n.|교통|What kind of transportation did you use?|어떤 교통수단을 이용했어?
+trap|n.|덫|It's a trap!|함정이야!
+trash|n.|쓰레기|Take out the trash.|쓰레기 내다 버려.
+travel|v.|여행하다|I love to travel.|나는 여행을 좋아한다.
+traveler|n.|여행자|He is an experienced traveler.|그는 경험 많은 여행자다.
+treat|v.|대하다, 치료하다, 대접하다|Let me treat you to lunch.|점심은 내가 살게.
+treatment|n.|치료, 대우|He needs medical treatment.|그는 치료가 필요하다.
+tree|n.|나무|There are many trees on the course.|코스에 나무가 많다.
+trend|n.|추세, 유행|It's the latest trend.|최신 유행이다.
+trial|n.|재판, 시험|Try the free trial.|무료 체험판을 써 봐.
+trick|n.|속임수, 요령|Is there a trick to it?|무슨 요령이 있어?
+trip|n.|여행|How was your trip?|여행 어땠어?
+troop|n.|부대, 군대|The troops returned home.|군대가 귀환했다.
+trouble|n.|문제, 곤란|I had trouble sleeping.|잠들기 힘들었다.
+trousers|n.|바지|I need new trousers.|새 바지가 필요해.
+truck|n.|트럭|A truck blocked the road.|트럭이 길을 막았다.
+true|adj.|사실인|Is it true?|그거 사실이야?
+truly|adv.|진심으로|I'm truly sorry.|진심으로 미안해.
+trust|v.|믿다|Trust me.|날 믿어.
+truth|n.|진실|Tell me the truth.|진실을 말해.
+try|v.|시도하다|Try again.|다시 해 봐.
+tube|n.|관, 튜브|It's in a plastic tube.|플라스틱 튜브에 들어 있다.
+tune|n.|곡조|I can't get the tune out of my head.|그 곡조가 머리에서 떠나지 않는다.
+tunnel|n.|터널|We drove through a tunnel.|우리는 터널을 지나갔다.
+turn|v.|돌다, 돌리다|Turn left at the corner.|모퉁이에서 왼쪽으로 돌아.
+twice|adv.|두 번|I've been there twice.|거기 두 번 가 봤다.
+twin|n.|쌍둥이|They are twins.|그들은 쌍둥이다.
+type|n.|유형, 종류|What type of music do you like?|어떤 종류의 음악을 좋아해?
+typical|adj.|전형적인|It's a typical Korean breakfast.|전형적인 한국식 아침 식사다.
+typically|adv.|보통, 전형적으로|I typically get up at six.|나는 보통 6시에 일어난다.
+ugly|adj.|못생긴|That building is ugly.|저 건물은 흉하다.
+ultimate|adj.|궁극적인|What's your ultimate goal?|궁극적인 목표가 뭐야?
+ultimately|adv.|궁극적으로|Ultimately, it's your choice.|결국 네 선택이야.
+umbrella|n.|우산|Take an umbrella.|우산 챙겨.
+unable|adj.|~할 수 없는|I was unable to come.|나는 올 수 없었다.
+unbelievable|adj.|믿을 수 없는|That's unbelievable!|믿을 수 없어!
+uncle|n.|삼촌|My uncle is a golfer.|우리 삼촌은 골퍼다.
+uncomfortable|adj.|불편한|This chair is uncomfortable.|이 의자는 불편하다.
+unconscious|adj.|의식이 없는|He was unconscious.|그는 의식이 없었다.
+under|prep.|~ 아래에|The cat is under the table.|고양이가 탁자 밑에 있다.
+underground|adj.|지하의|There's an underground parking lot.|지하 주차장이 있다.
+underneath|prep.|~ 밑에|It's underneath the bed.|침대 밑에 있다.
+understand|v.|이해하다|I don't understand.|이해가 안 돼요.
+understanding|n.|이해|Thanks for your understanding.|이해해 주셔서 감사합니다.
+unemployed|adj.|실직한|He has been unemployed for months.|그는 몇 달째 실직 상태다.
+unemployment|n.|실업|Unemployment is rising.|실업률이 오르고 있다.
+unexpected|adj.|예상치 못한|It was an unexpected visit.|예상치 못한 방문이었다.
+unfair|adj.|불공평한|That's unfair!|그건 불공평해!
+unfortunately|adv.|불행히도|Unfortunately, it rained.|안타깝게도 비가 왔다.
+unhappy|adj.|불행한|She looks unhappy.|그녀는 불행해 보인다.
+uniform|n.|유니폼, 제복|The staff wear uniforms.|직원들은 유니폼을 입는다.
+union|n.|노조, 연합|He joined the union.|그는 노조에 가입했다.
+unique|adj.|독특한|It's a unique design.|독특한 디자인이다.
+unit|n.|단위, 구성 단위|This is unit 5.|이건 5단원이다.
+united|adj.|연합한|We are united.|우리는 하나다.
+universe|n.|우주|The universe is huge.|우주는 거대하다.
+university|n.|대학교|She studies at a university.|그녀는 대학교에서 공부한다.
+unknown|adj.|알려지지 않은|The cause is unknown.|원인은 알려지지 않았다.
+unless|conj.|~하지 않으면|Unless it rains, we'll play.|비가 오지 않으면 칠 거야.
+unlike|prep.|~와 달리|Unlike me, he loves cooking.|나와 달리 그는 요리를 좋아한다.
+unlikely|adj.|~할 것 같지 않은|It's unlikely to rain.|비가 올 것 같지 않다.
+unlock|v.|잠금을 풀다|Unlock your phone.|휴대폰 잠금을 풀어.
+unusual|adj.|특이한|That's unusual.|그거 특이하네.
+up|adv.|위로|Stand up.|일어나.
+update|v.|업데이트하다|Update the software.|소프트웨어를 업데이트해.
+upgrade|n.|업그레이드|I got a free upgrade.|무료 업그레이드를 받았다.
+upon|prep.|~ 위에, ~하자마자|Upon arrival, call me.|도착하자마자 전화해.
+upper|adj.|위쪽의|It's on the upper floor.|위층에 있다.
+upset|adj.|속상한|She is upset.|그녀는 속상해한다.
+upstairs|adv.|위층에|My room is upstairs.|내 방은 위층에 있다.
+urban|adj.|도시의|I prefer urban life.|나는 도시 생활을 선호한다.
+urge|v.|촉구하다|I urge you to go.|꼭 가라고 권하고 싶어.
+urgent|adj.|긴급한|It's urgent.|급한 일이야.
+use|v.|사용하다|Can I use your phone?|전화 좀 써도 될까?
+used|adj.|중고의, 익숙한|I'm used to the cold.|나는 추위에 익숙하다.
+useful|adj.|유용한|That's a useful expression.|유용한 표현이다.
+useless|adj.|쓸모없는|This tool is useless.|이 도구는 쓸모없다.
+user|n.|사용자|Enter your user name.|사용자 이름을 입력해.
+usual|adj.|평소의|I'll have the usual.|늘 먹던 걸로 주세요.
+usually|adv.|보통|I usually get up at six.|나는 보통 6시에 일어난다.
+vacation|n.|휴가|I'm on vacation.|나 휴가 중이야.
+valley|n.|계곡|There's a river in the valley.|계곡에 강이 있다.
+valuable|adj.|귀중한|It's a valuable lesson.|귀중한 교훈이다.
+value|n.|가치|It's good value for money.|가격 대비 가치가 좋다.
+van|n.|승합차|We rented a van.|우리는 승합차를 빌렸다.
+variety|n.|다양성|There's a variety of food.|음식이 다양하다.
+various|adj.|다양한|We have various options.|우리는 다양한 선택지가 있다.
+vary|v.|다르다|Prices vary by season.|가격은 계절마다 다르다.
+vast|adj.|광대한|It's a vast country.|광대한 나라다.
+vegetable|n.|채소|Eat more vegetables.|채소를 더 먹어.
+vehicle|n.|차량|Park your vehicle here.|차량을 여기 주차하세요.
+version|n.|버전|Install the latest version.|최신 버전을 설치해.
+very|adv.|매우|Thank you very much.|정말 감사합니다.
+via|prep.|~을 거쳐|We flew via Hong Kong.|우리는 홍콩을 경유해 갔다.
+victim|n.|희생자|The victims were taken to hospital.|희생자들은 병원으로 옮겨졌다.
+victory|n.|승리|It was a great victory.|대단한 승리였다.
+video|n.|동영상|Watch this video.|이 영상 봐.
+view|n.|경치, 견해|The view is amazing.|경치가 멋지다.
+village|n.|마을|I grew up in a small village.|나는 작은 마을에서 자랐다.
+violence|n.|폭력|I hate violence.|나는 폭력을 싫어한다.
+violent|adj.|폭력적인|It's a violent movie.|폭력적인 영화다.
+virus|n.|바이러스|My computer has a virus.|내 컴퓨터가 바이러스에 걸렸다.
+visible|adj.|보이는|The mountain is visible from here.|여기서 산이 보인다.
+vision|n.|시력, 비전|He has a clear vision.|그는 확고한 비전이 있다.
+visit|v.|방문하다|I visited my parents.|부모님 댁에 다녀왔다.
+visitor|n.|방문객|We have visitors today.|오늘 손님이 온다.
+visual|adj.|시각적인|It has a strong visual impact.|시각적 효과가 크다.
+vital|adj.|필수적인|Sleep is vital for health.|잠은 건강에 필수적이다.
+voice|n.|목소리|She has a lovely voice.|그녀는 목소리가 아름답다.
+volume|n.|음량, 양|Turn down the volume.|볼륨을 줄여.
+volunteer|n.|자원봉사자|I work as a volunteer.|나는 자원봉사자로 일한다.
+vote|v.|투표하다|Did you vote?|투표했어?
+wage|n.|임금|The minimum wage went up.|최저 임금이 올랐다.
+waist|n.|허리|Turn your waist.|허리를 돌려.
+wait|v.|기다리다|Please wait a minute.|잠깐만 기다려 주세요.
+waiter|n.|웨이터|Ask the waiter.|웨이터에게 물어봐.
+wake|v.|깨다|I wake up at six.|나는 6시에 깬다.
+walk|v.|걷다|I walk to work.|나는 걸어서 출근한다.
+wall|n.|벽|Hang the picture on the wall.|그림을 벽에 걸어.
+wallet|n.|지갑|I lost my wallet.|지갑을 잃어버렸다.
+want|v.|원하다|What do you want?|뭘 원해?
+war|n.|전쟁|The war ended in 1953.|전쟁은 1953년에 끝났다.
+warm|adj.|따뜻한|It's warm today.|오늘은 따뜻하다.
+warn|v.|경고하다|I warned you!|내가 경고했잖아!
+warning|n.|경고|Pay attention to the warning.|경고에 주의해.
+wash|v.|씻다|Wash your hands.|손 씻어.
+waste|n.|낭비, 쓰레기|It's a waste of time.|시간 낭비야.
+watch|v.|보다|Let's watch a movie.|영화 보자.
+water|n.|물|Can I have some water?|물 좀 주실래요?
+wave|n.|파도, 물결|The waves are big today.|오늘 파도가 높다.
+way|n.|길, 방법|Is this the right way?|이 길이 맞아?
+weak|adj.|약한|I feel weak.|힘이 없어.
+weakness|n.|약점|What's your weakness?|당신의 약점은 뭐예요?
+wealth|n.|부|Health is wealth.|건강이 재산이다.
+wealthy|adj.|부유한|He comes from a wealthy family.|그는 부유한 집안 출신이다.
+weapon|n.|무기|He had no weapon.|그는 무기가 없었다.
+wear|v.|입다, 쓰다|I always wear a cap.|나는 항상 모자를 쓴다.
+weather|n.|날씨|How's the weather?|날씨 어때?
+website|n.|웹사이트|Check our website.|우리 웹사이트를 확인하세요.
+wedding|n.|결혼식|I went to my friend's wedding.|친구 결혼식에 갔다.
+week|n.|주|See you next week.|다음 주에 봐.
+weekday|n.|평일|The course is cheaper on weekdays.|평일에는 코스가 더 싸다.
+weekend|n.|주말|What did you do on the weekend?|주말에 뭐 했어?
+weekly|adj.|매주의|We have a weekly meeting.|우리는 매주 회의를 한다.
+weigh|v.|무게가 ~이다|How much do you weigh?|몸무게가 얼마예요?
+weight|n.|무게, 체중|I lost some weight.|살이 좀 빠졌다.
+weird|adj.|이상한|That's weird.|그거 이상하다.
+welcome|v.|환영하다|Welcome to Korea!|한국에 오신 걸 환영해요!
+welfare|n.|복지|Child welfare is important.|아동 복지는 중요하다.
+well|adv.|잘|You did well.|잘했어.
+west|n.|서쪽|The sun sets in the west.|해는 서쪽으로 진다.
+western|adj.|서양의|I like western food.|나는 양식을 좋아한다.
+wet|adj.|젖은|The grass is wet.|잔디가 젖었다.
+what|pron.|무엇|What is this?|이건 뭐야?
+whatever|pron.|무엇이든|Do whatever you want.|하고 싶은 대로 해.
+wheel|n.|바퀴, 핸들|Keep your hands on the wheel.|핸들에서 손을 떼지 마.
+when|adv.|언제|When is your birthday?|생일이 언제야?
+whenever|conj.|~할 때마다|Call me whenever you want.|원할 때 언제든 전화해.
+where|adv.|어디에|Where do you live?|어디 살아?
+whereas|conj.|반면에|I like tea, whereas she likes coffee.|나는 차를 좋아하는 반면 그녀는 커피를 좋아한다.
+wherever|conj.|어디든|Sit wherever you like.|원하는 곳 아무 데나 앉아.
+whether|conj.|~인지 아닌지|I don't know whether he'll come.|그가 올지 모르겠다.
+which|pron.|어느 것|Which one do you want?|어느 걸 원해?
+while|conj.|~하는 동안|I read while I wait.|기다리는 동안 책을 읽는다.
+whisper|v.|속삭이다|She whispered in my ear.|그녀가 내 귀에 속삭였다.
+white|adj.|흰|I want a white shirt.|흰 셔츠를 원해.
+who|pron.|누구|Who is that?|저 사람 누구야?
+whole|adj.|전체의|I ate the whole pizza.|피자를 통째로 다 먹었다.
+whom|pron.|누구를|To whom should I send it?|누구에게 보내야 하나요?
+whose|pron.|누구의|Whose bag is this?|이거 누구 가방이야?
+why|adv.|왜|Why are you late?|왜 늦었어?
+wide|adj.|넓은|The fairway is wide.|페어웨이가 넓다.
+widely|adv.|널리|English is widely spoken.|영어는 널리 쓰인다.
+wife|n.|아내|My wife plays golf too.|아내도 골프를 친다.
+wild|adj.|야생의|There are wild animals here.|여기에 야생 동물이 있다.
+will|modal|~할 것이다|I will call you tomorrow.|내일 전화할게.
+willing|adj.|기꺼이 하는|I'm willing to help.|기꺼이 도울게.
+win|v.|이기다|We won the game!|우리가 경기에서 이겼다!
+wind|n.|바람|The wind is strong today.|오늘 바람이 세다.
+window|n.|창문|Open the window.|창문 열어.
+windy|adj.|바람 부는|It's windy on the course.|코스에 바람이 분다.
+wine|n.|와인|A glass of red wine, please.|레드 와인 한 잔 주세요.
+wing|n.|날개|The bird hurt its wing.|새가 날개를 다쳤다.
+winner|n.|우승자|Who is the winner?|우승자가 누구야?
+winter|n.|겨울|Winter is coming.|겨울이 오고 있다.
+wipe|v.|닦다|Wipe the table.|탁자를 닦아.
+wire|n.|철사, 전선|Don't touch the wire.|전선 만지지 마.
+wise|adj.|현명한|That's a wise decision.|현명한 결정이다.
+wish|v.|바라다|I wish you good luck.|행운을 빌어.
+with|prep.|~와 함께|I played golf with my friends.|친구들과 골프를 쳤다.
+withdraw|v.|인출하다, 철회하다|I withdrew some cash.|현금을 좀 인출했다.
+within|prep.|~ 이내에|I'll reply within a day.|하루 안에 답장할게.
+without|prep.|~ 없이|I can't live without coffee.|나는 커피 없이 못 산다.
+witness|n.|목격자|Was there a witness?|목격자가 있었어?
+woman|n.|여자|Who is that woman?|저 여자는 누구야?
+wonder|v.|궁금하다|I wonder why he left.|그가 왜 떠났는지 궁금하다.
+wonderful|adj.|멋진|We had a wonderful time.|정말 즐거운 시간을 보냈다.
+wood|n.|나무, 우드|I hit my 3 wood.|3번 우드로 쳤다.
+wooden|adj.|나무로 된|It's a wooden table.|나무 탁자다.
+wool|n.|양모|This sweater is made of wool.|이 스웨터는 양모로 만들어졌다.
+word|n.|단어, 말|What does this word mean?|이 단어는 무슨 뜻이야?
+work|v.|일하다, 작동하다|My computer doesn't work.|내 컴퓨터가 작동하지 않는다.
+worker|n.|노동자|He is a hard worker.|그는 열심히 일하는 사람이다.
+working|adj.|일하는, 작동하는|Is the printer working?|프린터 작동해?
+workout|n.|운동|I did a quick workout.|간단히 운동했다.
+workplace|n.|직장|Safety in the workplace is important.|직장 안전은 중요하다.
+workshop|n.|워크숍|I went to a writing workshop.|글쓰기 워크숍에 갔다.
+world|n.|세계|I want to travel the world.|세계를 여행하고 싶다.
+worldwide|adv.|전 세계적으로|It's sold worldwide.|그것은 전 세계에서 팔린다.
+worried|adj.|걱정하는|I'm worried about you.|네가 걱정돼.
+worry|v.|걱정하다|Don't worry.|걱정 마.
+worse|adj.|더 나쁜|The weather got worse.|날씨가 더 나빠졌다.
+worst|adj.|최악의|It was the worst day.|최악의 날이었다.
+worth|adj.|~할 가치가 있는|It's worth trying.|해 볼 만하다.
+would|modal|~할 것이다, ~하고 싶다|I would like some coffee.|커피 좀 주세요.
+wound|n.|상처|The wound is healing.|상처가 낫고 있다.
+wrap|v.|싸다, 포장하다|Can you wrap it as a gift?|선물 포장해 주실래요?
+wrist|n.|손목|I hurt my wrist.|손목을 다쳤다.
+write|v.|쓰다|Write your name here.|여기에 이름을 써.
+writer|n.|작가|She is a famous writer.|그녀는 유명한 작가다.
+writing|n.|쓰기, 글|I'm practicing English writing.|나는 영어 쓰기를 연습하고 있다.
+wrong|adj.|틀린, 잘못된|You're wrong.|네가 틀렸어.
+yard|n.|마당, 야드|The ball went 250 yards.|공이 250야드 날아갔다.
+yeah|adv.|응|Yeah, sure.|응, 그래.
+year|n.|해, 년|Happy New Year!|새해 복 많이 받으세요!
+yell|v.|소리 지르다|Don't yell at me.|나한테 소리 지르지 마.
+yellow|adj.|노란|The flag is yellow.|깃발이 노란색이다.
+yes|adv.|네|Yes, I do.|네, 그래요.
+yesterday|adv.|어제|I played golf yesterday.|어제 골프를 쳤다.
+yet|adv.|아직|I haven't finished yet.|아직 안 끝났어.
+yoga|n.|요가|I do yoga every morning.|나는 매일 아침 요가를 한다.
+young|adj.|젊은|You look young.|젊어 보이세요.
+youth|n.|젊음, 청년|In my youth, I played soccer.|젊었을 때 나는 축구를 했다.
+zero|num.|0|It's below zero today.|오늘은 영하다.
+zone|n.|구역|This is a no-parking zone.|이곳은 주차 금지 구역이다.

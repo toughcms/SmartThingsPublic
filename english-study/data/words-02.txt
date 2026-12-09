@@ -1,0 +1,437 @@
+cab|n.|택시|Let's take a cab.|택시 타자.
+cabinet|n.|수납장, 내각|The cups are in the cabinet.|컵은 수납장에 있다.
+cable|n.|케이블, 전선|Plug in the cable.|케이블을 꽂아.
+cafe|n.|카페|Let's meet at the cafe.|카페에서 만나자.
+cake|n.|케이크|She made a birthday cake.|그녀는 생일 케이크를 만들었다.
+calculate|v.|계산하다|Calculate the total cost.|총비용을 계산해.
+calendar|n.|달력, 일정표|Check your calendar.|일정표를 확인해.
+call|v.|전화하다, 부르다|I'll call you later.|나중에 전화할게.
+calm|adj.|침착한, 고요한|Stay calm.|침착해.
+camera|n.|카메라|I forgot my camera.|카메라를 깜빡했다.
+camp|n.|캠프, 야영지|We went to a summer camp.|우리는 여름 캠프에 갔다.
+campaign|n.|캠페인, 운동|They started a new campaign.|그들은 새 캠페인을 시작했다.
+can|modal|~할 수 있다|Can you swim?|수영할 수 있어요?
+cancel|v.|취소하다|I had to cancel my flight.|비행기를 취소해야 했다.
+cancer|n.|암|He survived cancer.|그는 암을 이겨냈다.
+candidate|n.|후보자|She is the best candidate.|그녀가 최고의 후보다.
+candle|n.|양초|Light the candles.|초에 불을 켜.
+cap|n.|모자|I always wear a cap.|나는 항상 모자를 쓴다.
+capable|adj.|유능한, ~할 수 있는|She is a capable manager.|그녀는 유능한 관리자다.
+capacity|n.|수용력, 용량|The stadium has a capacity of 50,000.|경기장은 5만 명을 수용한다.
+capital|n.|수도, 자본|Seoul is the capital of Korea.|서울은 한국의 수도다.
+captain|n.|선장, 주장|He is the team captain.|그는 팀 주장이다.
+capture|v.|포착하다, 붙잡다|The photo captures the moment.|그 사진은 그 순간을 담고 있다.
+car|n.|자동차|I parked my car outside.|차를 밖에 주차했다.
+card|n.|카드|Can I pay by card?|카드로 계산해도 되나요?
+care|n.|돌봄, 주의|Take care!|잘 지내!
+career|n.|경력, 직업|He had a long career in IT.|그는 IT 분야에서 오래 일했다.
+careful|adj.|조심하는|Be careful!|조심해!
+carefully|adv.|조심스럽게|Drive carefully.|조심해서 운전해.
+careless|adj.|부주의한|It was a careless mistake.|부주의한 실수였다.
+carpet|n.|카펫|The carpet is dirty.|카펫이 더럽다.
+carry|v.|나르다, 들고 다니다|Can you carry this bag?|이 가방 좀 들어 줄래?
+case|n.|경우, 사건, 케이스|In that case, let's go.|그렇다면 가자.
+cash|n.|현금|Do you have cash?|현금 있어요?
+cast|n.|출연진|The cast was amazing.|출연진이 훌륭했다.
+castle|n.|성|We visited an old castle.|우리는 오래된 성을 방문했다.
+cat|n.|고양이|I have two cats.|나는 고양이 두 마리가 있다.
+catch|v.|잡다|Catch the ball!|공 잡아!
+category|n.|범주, 종류|Which category is it in?|그건 어느 범주에 속해요?
+cause|n.|원인|What was the cause of the problem?|문제의 원인이 뭐였어?
+ceiling|n.|천장|The ceiling is very high.|천장이 아주 높다.
+celebrate|v.|축하하다|Let's celebrate your birthday.|네 생일을 축하하자.
+celebration|n.|축하 행사|There was a big celebration.|큰 축하 행사가 있었다.
+cell|n.|세포, 휴대폰|What's your cell number?|휴대폰 번호가 뭐예요?
+center|n.|중심, 센터|It's in the center of town.|시내 중심에 있다.
+central|adj.|중심의|The hotel is very central.|호텔이 아주 중심가에 있다.
+century|n.|세기, 100년|This church is from the 18th century.|이 교회는 18세기에 지어졌다.
+ceremony|n.|의식, 식|The wedding ceremony was beautiful.|결혼식이 아름다웠다.
+certain|adj.|확실한, 어떤|Are you certain?|확실해?
+certainly|adv.|확실히, 물론|Certainly, sir.|물론입니다, 손님.
+chain|n.|사슬, 체인점|It's a coffee chain.|그건 커피 체인점이다.
+chair|n.|의자|Have a chair.|앉으세요.
+chairman|n.|회장, 의장|He is the chairman of the club.|그는 클럽의 회장이다.
+challenge|n.|도전|This job is a real challenge.|이 일은 진짜 도전이다.
+champion|n.|우승자|She is the club champion.|그녀는 클럽 챔피언이다.
+championship|n.|선수권 대회|He won the championship.|그는 선수권 대회에서 우승했다.
+chance|n.|기회, 가능성|Give me one more chance.|한 번만 더 기회를 줘.
+change|v.|바꾸다, 변하다|I changed my mind.|마음을 바꿨어.
+channel|n.|채널|What channel is the game on?|경기가 몇 번 채널에서 해?
+chapter|n.|장, 챕터|Read chapter three.|3장을 읽어.
+character|n.|성격, 등장인물|He has a strong character.|그는 성격이 강하다.
+characteristic|n.|특징|What are its main characteristics?|그것의 주요 특징은 뭐예요?
+charge|n.|요금, 책임|There's no charge for children.|어린이는 무료입니다.
+charity|n.|자선 (단체)|We gave money to charity.|우리는 자선 단체에 돈을 기부했다.
+chart|n.|도표|Look at this chart.|이 도표를 보세요.
+chase|v.|뒤쫓다|The dog chased the cat.|개가 고양이를 쫓았다.
+chat|v.|수다 떨다|We chatted for hours.|우리는 몇 시간 동안 수다를 떨었다.
+cheap|adj.|값싼|This shirt is cheap.|이 셔츠는 싸다.
+cheat|v.|속이다, 부정행위를 하다|He cheated on the test.|그는 시험에서 부정행위를 했다.
+check|v.|확인하다|Check your email.|이메일 확인해.
+cheek|n.|뺨|She kissed his cheek.|그녀는 그의 뺨에 키스했다.
+cheer|v.|환호하다, 응원하다|The fans cheered loudly.|팬들이 크게 환호했다.
+cheerful|adj.|쾌활한|She is always cheerful.|그녀는 항상 쾌활하다.
+cheese|n.|치즈|I love cheese.|나는 치즈를 아주 좋아한다.
+chef|n.|요리사|The chef is from Italy.|그 요리사는 이탈리아 출신이다.
+chemical|n.|화학 물질|Don't touch the chemicals.|화학 물질을 만지지 마.
+chemistry|n.|화학, 궁합|They have great chemistry.|그들은 호흡이 잘 맞는다.
+chest|n.|가슴|I have a pain in my chest.|가슴에 통증이 있다.
+chicken|n.|닭, 닭고기|I ordered fried chicken.|프라이드치킨을 주문했다.
+chief|adj.|주된, 최고의|He is the chief engineer.|그는 수석 엔지니어다.
+child|n.|아이|She has one child.|그녀는 아이가 하나 있다.
+childhood|n.|어린 시절|I had a happy childhood.|나는 행복한 어린 시절을 보냈다.
+chip|n.|칩, 감자튀김|I'll have fish and chips.|피시 앤 칩스로 할게요.
+chocolate|n.|초콜릿|I love dark chocolate.|나는 다크 초콜릿을 좋아한다.
+choice|n.|선택|You made the right choice.|올바른 선택을 했어.
+choose|v.|고르다|Choose one.|하나 골라.
+church|n.|교회|We go to church on Sundays.|우리는 일요일에 교회에 간다.
+cigarette|n.|담배|He quit cigarettes.|그는 담배를 끊었다.
+cinema|n.|영화관|Let's go to the cinema.|영화관에 가자.
+circle|n.|원, 모임|Draw a circle.|원을 그려.
+circumstance|n.|상황, 사정|Under the circumstances, it's fine.|그 상황에서는 괜찮다.
+citizen|n.|시민|He is a Korean citizen.|그는 한국 시민이다.
+city|n.|도시|Seoul is a big city.|서울은 큰 도시다.
+civil|adj.|시민의, 민사의|He is a civil engineer.|그는 토목 기술자다.
+claim|v.|주장하다, 청구하다|He claims he is innocent.|그는 자신이 결백하다고 주장한다.
+class|n.|수업, 반|I have an English class today.|오늘 영어 수업이 있다.
+classic|adj.|고전적인, 전형적인|It's a classic movie.|그건 고전 영화다.
+classroom|n.|교실|The classroom is on the second floor.|교실은 2층에 있다.
+clean|adj.|깨끗한|The room is clean.|방이 깨끗하다.
+clear|adj.|분명한, 맑은|Is that clear?|이해됐어?
+clearly|adv.|분명히|Please speak clearly.|분명하게 말해 주세요.
+clerk|n.|점원, 사무원|Ask the clerk.|점원에게 물어봐.
+clever|adj.|영리한|What a clever idea!|정말 영리한 아이디어다!
+click|v.|클릭하다|Click the link.|링크를 클릭해.
+client|n.|고객, 의뢰인|I'm meeting a client today.|오늘 고객을 만난다.
+climate|n.|기후|The climate here is mild.|이곳 기후는 온화하다.
+climb|v.|오르다|We climbed the mountain.|우리는 산에 올랐다.
+clinic|n.|진료소|I went to the clinic.|진료소에 갔다.
+clock|n.|시계|The clock is fast.|그 시계는 빠르다.
+close|v.|닫다|Please close the door.|문 좀 닫아 줘.
+closed|adj.|닫힌|The store is closed today.|가게가 오늘 문을 닫았다.
+closely|adv.|면밀히, 가까이|Listen closely.|잘 들어.
+cloth|n.|천|Clean it with a soft cloth.|부드러운 천으로 닦아.
+clothes|n.|옷|I need new clothes.|새 옷이 필요해.
+cloud|n.|구름|There isn't a cloud in the sky.|하늘에 구름 한 점 없다.
+cloudy|adj.|흐린|It's cloudy today.|오늘은 흐리다.
+club|n.|클럽, 동호회|I joined a golf club.|골프 동호회에 가입했다.
+clue|n.|단서|I have no clue.|전혀 모르겠어.
+coach|n.|코치|My golf coach is strict.|내 골프 코치는 엄격하다.
+coal|n.|석탄|They used coal for heating.|그들은 난방에 석탄을 썼다.
+coast|n.|해안|We drove along the coast.|우리는 해안을 따라 운전했다.
+coat|n.|코트|Wear a warm coat.|따뜻한 코트를 입어.
+code|n.|코드, 암호|Enter the code.|코드를 입력하세요.
+coffee|n.|커피|I drink coffee every morning.|나는 매일 아침 커피를 마신다.
+coin|n.|동전|I have some coins.|나는 동전이 좀 있다.
+cold|adj.|추운, 차가운|It's cold outside.|밖이 춥다.
+collapse|v.|무너지다|The bridge collapsed.|다리가 무너졌다.
+colleague|n.|동료|She is my colleague.|그녀는 내 동료다.
+collect|v.|모으다|I collect golf balls.|나는 골프공을 모은다.
+collection|n.|수집품|He has a big stamp collection.|그는 우표를 많이 모았다.
+college|n.|대학|My son is in college.|우리 아들은 대학생이다.
+color|n.|색|What's your favorite color?|가장 좋아하는 색이 뭐야?
+column|n.|기둥, 칼럼|I read her column every week.|나는 그녀의 칼럼을 매주 읽는다.
+combination|n.|조합|It's a good combination.|좋은 조합이다.
+combine|v.|결합하다|Combine business with pleasure.|일과 즐거움을 결합해.
+come|v.|오다|Come here, please.|이리 와 주세요.
+comedy|n.|코미디|I like comedy movies.|나는 코미디 영화를 좋아한다.
+comfort|n.|편안함, 위로|Your words are a great comfort.|네 말이 큰 위로가 돼.
+comfortable|adj.|편안한|These shoes are comfortable.|이 신발은 편하다.
+command|n.|명령|Type this command.|이 명령어를 입력해.
+comment|n.|논평, 댓글|Any comments?|의견 있어요?
+commercial|adj.|상업적인|It's a commercial building.|그건 상업용 건물이다.
+commission|n.|수수료, 위원회|The agent takes a 10% commission.|중개인은 10% 수수료를 받는다.
+commit|v.|저지르다, 전념하다|He committed a crime.|그는 범죄를 저질렀다.
+commitment|n.|헌신, 약속|It's a big commitment.|그건 큰 책임이 따르는 일이다.
+committee|n.|위원회|The committee will decide.|위원회가 결정할 것이다.
+common|adj.|흔한, 공통의|It's a common mistake.|흔한 실수다.
+commonly|adv.|흔히|It's commonly used in Korea.|그건 한국에서 흔히 쓰인다.
+communicate|v.|의사소통하다|We communicate by email.|우리는 이메일로 소통한다.
+communication|n.|의사소통|Communication is the key.|소통이 핵심이다.
+community|n.|지역 사회, 공동체|It's a friendly community.|친근한 동네다.
+company|n.|회사|I work for a small company.|나는 작은 회사에서 일한다.
+compare|v.|비교하다|Compare the prices.|가격을 비교해 봐.
+comparison|n.|비교|In comparison, this is cheaper.|비교하면 이게 더 싸다.
+compete|v.|경쟁하다|We compete with big companies.|우리는 큰 회사들과 경쟁한다.
+competition|n.|대회, 경쟁|I entered a golf competition.|골프 대회에 나갔다.
+competitive|adj.|경쟁적인, 경쟁력 있는|The prices are competitive.|가격이 경쟁력 있다.
+complain|v.|불평하다|Stop complaining.|불평 그만해.
+complaint|n.|불만|I want to make a complaint.|불만을 제기하고 싶어요.
+complete|adj.|완전한|The project is complete.|프로젝트가 완료됐다.
+completely|adv.|완전히|I completely forgot.|완전히 잊어버렸어.
+complex|adj.|복잡한|It's a complex problem.|복잡한 문제다.
+complicated|adj.|복잡한|The rules are complicated.|규칙이 복잡하다.
+component|n.|부품, 구성 요소|This component is broken.|이 부품이 고장 났다.
+computer|n.|컴퓨터|I set up a new computer.|새 컴퓨터를 세팅했다.
+concentrate|v.|집중하다|I can't concentrate.|집중이 안 돼.
+concept|n.|개념|The concept is simple.|개념은 간단하다.
+concern|n.|걱정, 관심사|My main concern is money.|내 주된 걱정은 돈이다.
+concerned|adj.|걱정하는|I'm concerned about my health.|건강이 걱정된다.
+concert|n.|콘서트|We went to a concert.|우리는 콘서트에 갔다.
+conclude|v.|결론짓다|We concluded the meeting at five.|우리는 5시에 회의를 마쳤다.
+conclusion|n.|결론|What's your conclusion?|결론이 뭐예요?
+condition|n.|상태, 조건|The car is in good condition.|차 상태가 좋다.
+conduct|v.|수행하다|We conducted a survey.|우리는 설문 조사를 실시했다.
+conference|n.|회의, 학회|I'm going to a conference in Tokyo.|도쿄에서 열리는 학회에 간다.
+confidence|n.|자신감|She has a lot of confidence.|그녀는 자신감이 넘친다.
+confident|adj.|자신감 있는|I'm confident about the test.|시험에 자신 있다.
+confirm|v.|확인하다|Please confirm your booking.|예약을 확인해 주세요.
+conflict|n.|갈등|There's a conflict between them.|그들 사이에 갈등이 있다.
+confuse|v.|혼란스럽게 하다|Don't confuse me.|헷갈리게 하지 마.
+confused|adj.|혼란스러운|I'm a little confused.|조금 헷갈려.
+confusing|adj.|혼란스럽게 하는|The map is confusing.|지도가 헷갈린다.
+congratulate|v.|축하하다|I congratulated him on his win.|그의 우승을 축하했다.
+connect|v.|연결하다|Connect the printer to your PC.|프린터를 PC에 연결해.
+connection|n.|연결|The internet connection is slow.|인터넷 연결이 느리다.
+conscious|adj.|의식하는|I'm conscious of my weight.|나는 몸무게를 신경 쓴다.
+consequence|n.|결과|Think about the consequences.|결과를 생각해 봐.
+consider|v.|고려하다|I'll consider your offer.|제안을 고려해 볼게요.
+considerable|adj.|상당한|It costs a considerable amount.|상당한 비용이 든다.
+consist|v.|구성되다|The team consists of five people.|팀은 다섯 명으로 구성된다.
+constant|adj.|끊임없는|There is constant noise.|끊임없이 시끄럽다.
+constantly|adv.|끊임없이|He is constantly late.|그는 늘 늦는다.
+construct|v.|건설하다|They constructed a new road.|그들은 새 도로를 건설했다.
+construction|n.|건설, 공사|The road is under construction.|도로가 공사 중이다.
+consult|v.|상담하다|Consult your doctor.|의사와 상담하세요.
+consumer|n.|소비자|Consumers want lower prices.|소비자들은 더 낮은 가격을 원한다.
+contact|v.|연락하다|Please contact me by email.|이메일로 연락 주세요.
+contain|v.|포함하다|This drink contains sugar.|이 음료에는 설탕이 들어 있다.
+container|n.|용기, 컨테이너|Put it in a plastic container.|플라스틱 용기에 넣어.
+content|n.|내용|I like the content of this book.|이 책의 내용이 마음에 든다.
+contest|n.|대회|She won the singing contest.|그녀는 노래 대회에서 우승했다.
+context|n.|맥락|You need to understand the context.|맥락을 이해해야 한다.
+continue|v.|계속하다|Please continue.|계속하세요.
+contract|n.|계약(서)|Read the contract carefully.|계약서를 꼼꼼히 읽어.
+contrast|n.|대조|In contrast, she is very calm.|대조적으로 그녀는 아주 침착하다.
+contribute|v.|기여하다|Everyone contributed to the project.|모두가 프로젝트에 기여했다.
+contribution|n.|기여, 기부|Thanks for your contribution.|기여해 줘서 고마워요.
+control|n.|통제, 조절|Everything is under control.|모든 게 잘 통제되고 있어.
+convenient|adj.|편리한|The subway is convenient.|지하철은 편리하다.
+conversation|n.|대화|We had a long conversation.|우리는 오래 대화했다.
+convince|v.|납득시키다|I convinced him to come.|나는 그가 오도록 설득했다.
+cook|v.|요리하다|I cook dinner on weekends.|나는 주말에 저녁을 요리한다.
+cookie|n.|쿠키|She baked cookies.|그녀는 쿠키를 구웠다.
+cool|adj.|시원한, 멋진|That's so cool!|정말 멋지다!
+cooperation|n.|협력|Thank you for your cooperation.|협조해 주셔서 감사합니다.
+cope|v.|대처하다|How do you cope with stress?|스트레스에 어떻게 대처해?
+copy|n.|복사본|Can I get a copy?|사본 한 부 받을 수 있을까요?
+core|n.|핵심|That's the core of the problem.|그게 문제의 핵심이다.
+corner|n.|모퉁이|Turn right at the corner.|모퉁이에서 오른쪽으로 도세요.
+corporate|adj.|기업의|He is a corporate lawyer.|그는 기업 변호사다.
+correct|adj.|정확한, 옳은|That's correct.|맞아요.
+cost|n.|비용|What's the cost?|비용이 얼마예요?
+costume|n.|의상|She wore a Halloween costume.|그녀는 핼러윈 의상을 입었다.
+cottage|n.|작은 시골집|We rented a cottage.|우리는 시골집을 빌렸다.
+cotton|n.|면|This shirt is 100% cotton.|이 셔츠는 면 100%다.
+cough|n.|기침|I have a bad cough.|기침이 심하다.
+could|modal|~할 수 있었다, ~해 주시겠어요|Could you help me?|도와주실 수 있나요?
+council|n.|의회, 협의회|The city council approved it.|시 의회가 그것을 승인했다.
+count|v.|세다|Count to ten.|열까지 세.
+country|n.|나라, 시골|Which country are you from?|어느 나라에서 왔어요?
+countryside|n.|시골|I grew up in the countryside.|나는 시골에서 자랐다.
+county|n.|군, 카운티|He lives in a different county.|그는 다른 군에 산다.
+couple|n.|커플, 두어 개|I'll be back in a couple of days.|이삼일 후에 돌아올게.
+courage|n.|용기|It takes courage to say no.|거절하려면 용기가 필요하다.
+course|n.|과정, 코스|This golf course is beautiful.|이 골프 코스는 아름답다.
+court|n.|법원, 코트|The case went to court.|그 사건은 법정으로 갔다.
+cousin|n.|사촌|My cousin lives in Canada.|내 사촌은 캐나다에 산다.
+cover|v.|덮다, 다루다|Cover the pot.|냄비 뚜껑을 덮어.
+cow|n.|소|The cows are in the field.|소들이 들판에 있다.
+crack|n.|금, 틈|There's a crack in the window.|창문에 금이 갔다.
+crash|n.|충돌, 추락|There was a car crash.|자동차 충돌 사고가 있었다.
+crazy|adj.|미친, 열광하는|He's crazy about golf.|그는 골프에 미쳐 있다.
+cream|n.|크림|Coffee with cream, please.|크림 넣은 커피 주세요.
+create|v.|만들다, 창조하다|She created a new website.|그녀는 새 웹사이트를 만들었다.
+creative|adj.|창의적인|He is very creative.|그는 아주 창의적이다.
+creature|n.|생물|The ocean is full of strange creatures.|바다는 이상한 생물들로 가득하다.
+credit|n.|신용, 외상|Can I pay with a credit card?|신용카드로 결제해도 돼요?
+crew|n.|승무원, 팀|The crew was very friendly.|승무원들이 아주 친절했다.
+crime|n.|범죄|Crime is rising.|범죄가 늘고 있다.
+criminal|n.|범죄자|The criminal was caught.|범인이 잡혔다.
+crisis|n.|위기|The company is in crisis.|회사가 위기에 처했다.
+criteria|n.|기준|What are the criteria?|기준이 뭐예요?
+critical|adj.|비판적인, 중대한|This is a critical moment.|지금은 중대한 순간이다.
+criticism|n.|비판|He can't take criticism.|그는 비판을 받아들이지 못한다.
+criticize|v.|비판하다|Don't criticize others.|남을 비판하지 마.
+crop|n.|농작물|The rice crop was good this year.|올해 쌀농사가 잘됐다.
+cross|v.|건너다|Cross the road carefully.|길을 조심해서 건너.
+crowd|n.|군중|There was a huge crowd.|엄청난 인파가 있었다.
+crowded|adj.|붐비는|The subway was crowded.|지하철이 붐볐다.
+crucial|adj.|결정적인|This is a crucial decision.|이건 결정적인 결정이다.
+cruel|adj.|잔인한|Don't be cruel.|잔인하게 굴지 마.
+cry|v.|울다|The baby is crying.|아기가 울고 있다.
+cultural|adj.|문화의|We have cultural differences.|우리는 문화적 차이가 있다.
+culture|n.|문화|I love Korean culture.|나는 한국 문화를 사랑한다.
+cup|n.|컵|A cup of tea, please.|차 한 잔 주세요.
+cupboard|n.|찬장|The plates are in the cupboard.|접시는 찬장에 있다.
+cure|n.|치료(법)|There's no cure for a cold.|감기에는 치료법이 없다.
+curious|adj.|궁금한|I'm curious about it.|그게 궁금해.
+currency|n.|통화|What currency do they use?|그들은 어떤 통화를 써요?
+current|adj.|현재의|What's your current job?|지금 하는 일이 뭐예요?
+currently|adv.|현재|I'm currently living in Seoul.|나는 현재 서울에 산다.
+curtain|n.|커튼|Open the curtains.|커튼을 열어.
+custom|n.|관습|It's a Korean custom.|그건 한국 관습이다.
+customer|n.|고객|The customer is always right.|고객은 항상 옳다.
+cut|v.|자르다|I cut my finger.|손가락을 베었다.
+cute|adj.|귀여운|What a cute baby!|정말 귀여운 아기다!
+cycle|n.|주기, 순환|It's part of the life cycle.|그건 생명 주기의 일부다.
+dad|n.|아빠|My dad plays golf too.|우리 아빠도 골프를 치신다.
+daily|adj.|매일의|It's part of my daily routine.|그건 내 일과의 일부다.
+damage|n.|손상, 피해|The storm caused a lot of damage.|폭풍이 큰 피해를 입혔다.
+dance|v.|춤추다|Let's dance!|춤추자!
+danger|n.|위험|Danger! Keep out.|위험! 출입 금지.
+dangerous|adj.|위험한|It's dangerous to drive fast.|빨리 운전하는 건 위험하다.
+dare|v.|감히 ~하다|How dare you!|어떻게 감히!
+dark|adj.|어두운|It's getting dark.|어두워지고 있다.
+data|n.|데이터, 자료|We collected a lot of data.|우리는 많은 데이터를 모았다.
+database|n.|데이터베이스|Save it in the database.|데이터베이스에 저장해.
+date|n.|날짜, 데이트|What's the date today?|오늘 며칠이야?
+daughter|n.|딸|My daughter is ten.|우리 딸은 열 살이다.
+day|n.|날, 하루|Have a nice day!|좋은 하루 보내!
+dead|adj.|죽은|My phone is dead.|휴대폰이 꺼졌다.
+deadline|n.|마감 기한|The deadline is Friday.|마감은 금요일이다.
+deal|n.|거래|It's a deal!|그렇게 하자!
+dear|adj.|소중한, ~께|Dear Mr. Kim,|김 선생님께,
+death|n.|죽음|His death was a shock.|그의 죽음은 충격이었다.
+debate|n.|토론|We had a long debate.|우리는 긴 토론을 했다.
+debt|n.|빚|I paid off my debt.|빚을 다 갚았다.
+decade|n.|10년|I've lived here for a decade.|나는 여기서 10년을 살았다.
+decide|v.|결정하다|I decided to quit.|그만두기로 결정했다.
+decision|n.|결정|It was a hard decision.|어려운 결정이었다.
+declare|v.|선언하다, 신고하다|Do you have anything to declare?|신고할 물건 있나요?
+decline|v.|감소하다, 거절하다|Sales declined last year.|작년에 판매가 감소했다.
+decorate|v.|장식하다|We decorated the tree.|우리는 트리를 장식했다.
+decrease|v.|줄다|The price decreased.|가격이 내렸다.
+deep|adj.|깊은|The lake is very deep.|그 호수는 아주 깊다.
+deeply|adv.|깊이|I'm deeply sorry.|정말 죄송합니다.
+defeat|v.|패배시키다|We defeated the champions.|우리가 챔피언을 이겼다.
+defend|v.|방어하다|He defended his opinion.|그는 자기 의견을 옹호했다.
+defense|n.|방어|Our defense was strong.|우리 수비가 강했다.
+define|v.|정의하다|How do you define success?|성공을 어떻게 정의하세요?
+definite|adj.|확실한|We need a definite answer.|확실한 답이 필요하다.
+definitely|adv.|확실히|I'll definitely come.|꼭 갈게.
+definition|n.|정의|Look up the definition.|정의를 찾아봐.
+degree|n.|정도, 학위, 도|It's 30 degrees today.|오늘 30도다.
+delay|n.|지연|Sorry for the delay.|늦어서 죄송합니다.
+delete|v.|삭제하다|Delete the old files.|오래된 파일을 삭제해.
+deliberately|adv.|일부러|He did it deliberately.|그는 그걸 일부러 했다.
+delicious|adj.|맛있는|This is delicious!|이거 맛있다!
+delight|n.|기쁨|To my delight, she agreed.|기쁘게도 그녀가 동의했다.
+delighted|adj.|아주 기쁜|I'm delighted to meet you.|만나서 정말 기뻐요.
+deliver|v.|배달하다|They deliver pizza.|그들은 피자를 배달한다.
+delivery|n.|배달|Is delivery free?|배달은 무료예요?
+demand|n.|수요, 요구|There's a high demand for it.|그것은 수요가 많다.
+democracy|n.|민주주의|Democracy is important.|민주주의는 중요하다.
+demonstrate|v.|보여 주다, 시위하다|Let me demonstrate.|시범을 보여 줄게.
+dentist|n.|치과 의사|I'm going to the dentist.|나는 치과에 간다.
+deny|v.|부인하다|He denied everything.|그는 모든 걸 부인했다.
+department|n.|부서|Which department do you work in?|어느 부서에서 일해요?
+departure|n.|출발|The departure time is 9 a.m.|출발 시간은 오전 9시다.
+depend|v.|의존하다, ~에 달려 있다|It depends on the weather.|날씨에 달려 있다.
+deposit|n.|보증금, 예금|We paid a deposit.|우리는 보증금을 냈다.
+depressed|adj.|우울한|He's been depressed lately.|그는 요즘 우울하다.
+depth|n.|깊이|What's the depth of the pool?|수영장 깊이가 얼마예요?
+describe|v.|묘사하다|Can you describe the man?|그 남자를 묘사해 줄래요?
+description|n.|묘사, 설명|Read the job description.|직무 설명을 읽어 봐.
+desert|n.|사막|It's hot in the desert.|사막은 덥다.
+deserve|v.|~을 받을 만하다|You deserve a break.|넌 쉴 자격이 있어.
+design|n.|디자인|I like the design.|디자인이 마음에 든다.
+designer|n.|디자이너|She is a fashion designer.|그녀는 패션 디자이너다.
+desire|n.|욕망, 바람|He has a strong desire to win.|그는 이기고 싶은 욕구가 강하다.
+desk|n.|책상|My desk is a mess.|내 책상은 엉망이다.
+desperate|adj.|절박한|I'm desperate for coffee.|커피가 너무 마시고 싶어.
+despite|prep.|~에도 불구하고|Despite the rain, we played.|비에도 불구하고 우리는 경기했다.
+destination|n.|목적지|What's your final destination?|최종 목적지가 어디예요?
+destroy|v.|파괴하다|The fire destroyed the house.|화재로 집이 전소됐다.
+detail|n.|세부 사항|Send me the details.|세부 사항을 보내 줘.
+detailed|adj.|상세한|I need a detailed plan.|상세한 계획이 필요해.
+detect|v.|감지하다|The system detected an error.|시스템이 오류를 감지했다.
+detective|n.|탐정, 형사|He is a police detective.|그는 경찰 형사다.
+determine|v.|결정하다, 알아내다|We need to determine the cause.|원인을 알아내야 한다.
+determined|adj.|단단히 결심한|She is determined to win.|그녀는 이기겠다고 굳게 결심했다.
+develop|v.|개발하다, 발전시키다|They developed a new app.|그들은 새 앱을 개발했다.
+development|n.|개발, 발전|The city is under development.|그 도시는 개발 중이다.
+device|n.|장치, 기기|Turn off all devices.|모든 기기를 꺼 주세요.
+diagram|n.|도표, 도해|Look at the diagram.|도표를 보세요.
+dialogue|n.|대화|Read the dialogue aloud.|대화문을 소리 내어 읽어.
+diamond|n.|다이아몬드|She wore a diamond ring.|그녀는 다이아몬드 반지를 꼈다.
+diary|n.|일기|I keep a diary in English.|나는 영어로 일기를 쓴다.
+dictionary|n.|사전|Look it up in the dictionary.|사전에서 찾아봐.
+die|v.|죽다|My old dog died last year.|우리 늙은 개가 작년에 죽었다.
+diet|n.|식단, 다이어트|I'm on a diet.|나는 다이어트 중이다.
+difference|n.|차이|What's the difference?|차이가 뭐예요?
+different|adj.|다른|We have different opinions.|우리는 의견이 다르다.
+difficult|adj.|어려운|English is difficult but fun.|영어는 어렵지만 재미있다.
+difficulty|n.|어려움|I had difficulty sleeping.|잠들기가 힘들었다.
+dig|v.|파다|The dog is digging a hole.|개가 구멍을 파고 있다.
+digital|adj.|디지털의|I bought a digital camera.|디지털카메라를 샀다.
+dinner|n.|저녁 식사|What's for dinner?|저녁 메뉴가 뭐야?
+direct|adj.|직접적인, 직행의|Is there a direct flight?|직항편이 있나요?
+direction|n.|방향|Which direction is the station?|역은 어느 방향이에요?
+directly|adv.|곧장, 직접|Go directly home.|곧장 집으로 가.
+director|n.|감독, 이사|He is a film director.|그는 영화감독이다.
+dirt|n.|먼지, 흙|There's dirt on your shoes.|신발에 흙이 묻었어.
+dirty|adj.|더러운|My car is dirty.|내 차가 더럽다.
+disabled|adj.|장애가 있는|There's parking for disabled people.|장애인 주차 구역이 있다.
+disadvantage|n.|불리한 점|What are the disadvantages?|단점이 뭐예요?
+disagree|v.|동의하지 않다|I disagree with you.|나는 네 의견에 반대야.
+disappear|v.|사라지다|The ball disappeared.|공이 사라졌다.
+disappoint|v.|실망시키다|I won't disappoint you.|실망시키지 않을게.
+disappointed|adj.|실망한|I was disappointed with my score.|내 점수에 실망했다.
+disaster|n.|재난|It was a total disaster.|그건 완전한 재앙이었다.
+discount|n.|할인|Can I get a discount?|할인받을 수 있나요?
+discover|v.|발견하다|We discovered a great restaurant.|우리는 멋진 식당을 발견했다.
+discovery|n.|발견|It was an important discovery.|그것은 중요한 발견이었다.
+discuss|v.|논의하다|Let's discuss it tomorrow.|내일 그걸 논의하자.
+discussion|n.|토론, 논의|We had a long discussion.|우리는 오래 논의했다.
+disease|n.|병|Heart disease is common.|심장병은 흔하다.
+dish|n.|접시, 요리|What's your favorite dish?|가장 좋아하는 요리가 뭐야?
+dislike|v.|싫어하다|I dislike crowded places.|나는 붐비는 곳을 싫어한다.
+dismiss|v.|해고하다, 묵살하다|He was dismissed from his job.|그는 해고되었다.
+display|n.|전시, 화면|The display is too dark.|화면이 너무 어둡다.
+distance|n.|거리|What's the distance to the green?|그린까지 거리가 얼마야?
+distant|adj.|먼|It's a distant memory.|그건 먼 기억이다.
+distinguish|v.|구별하다|Can you distinguish the twins?|그 쌍둥이를 구별할 수 있어?
+district|n.|지구, 구역|It's a business district.|그곳은 업무 지구다.
+disturb|v.|방해하다|Please do not disturb.|방해하지 마세요.
+dive|v.|다이빙하다|He dived into the pool.|그는 수영장으로 뛰어들었다.
+divide|v.|나누다|Divide the cake into four.|케이크를 네 조각으로 나눠.
+division|n.|분할, 부서|He works in the sales division.|그는 영업 부서에서 일한다.
+divorce|n.|이혼|They got a divorce.|그들은 이혼했다.
+do|v.|하다|What do you do?|무슨 일 하세요?
+doctor|n.|의사|You should see a doctor.|병원에 가 봐.
+document|n.|문서|Please sign this document.|이 문서에 서명해 주세요.
+documentary|n.|다큐멘터리|We watched a documentary about China.|우리는 중국에 관한 다큐멘터리를 봤다.
+dog|n.|개|I walk my dog every day.|나는 매일 개를 산책시킨다.
+dollar|n.|달러|It costs ten dollars.|10달러다.
+domestic|adj.|국내의, 가정의|Is it a domestic flight?|국내선이에요?
+dominate|v.|지배하다|They dominated the game.|그들이 경기를 압도했다.
+door|n.|문|Open the door, please.|문 좀 열어 주세요.
+double|adj.|두 배의|I'd like a double room.|더블룸으로 주세요.
+doubt|n.|의심|There's no doubt about it.|그건 의심의 여지가 없다.
+down|adv.|아래로|Sit down, please.|앉으세요.
+download|v.|다운로드하다|Download the app.|앱을 다운로드해.
+downstairs|adv.|아래층에|The kitchen is downstairs.|부엌은 아래층에 있다.
+downtown|adv.|시내에|Let's go downtown.|시내에 가자.
+dozen|n.|12개, 다스|A dozen eggs, please.|달걀 열두 개 주세요.
+draft|n.|초안|Here is the first draft.|여기 초안이에요.
+drag|v.|끌다|Drag the file to the folder.|파일을 폴더로 끌어다 놔.
+drama|n.|드라마, 연극|I watch Korean dramas.|나는 한국 드라마를 본다.
+dramatic|adj.|극적인|There was a dramatic change.|극적인 변화가 있었다.
+draw|v.|그리다|Can you draw a map?|지도 좀 그려 줄래?
+drawer|n.|서랍|It's in the top drawer.|맨 위 서랍에 있다.
+drawing|n.|그림|What a nice drawing!|정말 멋진 그림이다!
+dream|n.|꿈|I had a strange dream.|이상한 꿈을 꿨다.
+dress|n.|드레스, 원피스|She wore a red dress.|그녀는 빨간 원피스를 입었다.
+drink|v.|마시다|What would you like to drink?|뭐 마실래요?
+drive|v.|운전하다|I drive to work.|나는 차로 출근한다.
+driver|n.|운전자, 드라이버|I bought a new driver.|새 드라이버를 샀다.
+drop|v.|떨어뜨리다|I dropped my phone.|휴대폰을 떨어뜨렸다.
+drug|n.|약, 마약|This drug has side effects.|이 약은 부작용이 있다.
+drunk|adj.|술 취한|He was drunk last night.|그는 어젯밤 취했었다.
+dry|adj.|마른, 건조한|The air is very dry.|공기가 아주 건조하다.
+due|adj.|~ 예정인, 기한인|The report is due tomorrow.|보고서는 내일까지다.
+dull|adj.|따분한|The meeting was dull.|회의가 따분했다.
+during|prep.|~ 동안|I slept during the flight.|비행 중에 잤다.
+dust|n.|먼지|The desk is covered in dust.|책상이 먼지투성이다.
+duty|n.|의무, 근무|I'm on duty tonight.|나는 오늘 밤 근무다.

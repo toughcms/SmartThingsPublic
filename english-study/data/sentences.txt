@@ -1,0 +1,150 @@
+1|I wake up at six every morning.|나는 매일 아침 6시에 일어난다.
+1|She drinks coffee after lunch.|그녀는 점심 후에 커피를 마신다.
+1|We are going to the park today.|우리는 오늘 공원에 간다.
+1|My brother lives in Seoul.|내 동생은 서울에 산다.
+1|Can you help me with this bag?|이 가방 좀 도와줄 수 있어요?
+1|I don't like spicy food.|나는 매운 음식을 좋아하지 않는다.
+1|Where is the nearest station?|가장 가까운 역이 어디예요?
+1|It is very cold outside today.|오늘 밖이 아주 춥다.
+1|He plays golf on weekends.|그는 주말에 골프를 친다.
+1|What time does the store open?|가게는 몇 시에 열어요?
+1|I had a sandwich for lunch.|점심으로 샌드위치를 먹었다.
+1|They watched a movie last night.|그들은 어젯밤에 영화를 봤다.
+1|Please close the door.|문 좀 닫아 주세요.
+1|My phone is on the table.|내 전화는 탁자 위에 있다.
+1|I want to learn English.|나는 영어를 배우고 싶다.
+1|How was your weekend?|주말 어땠어요?
+1|We went to the beach last summer.|우리는 지난여름 해변에 갔다.
+1|This is my first trip to China.|이번이 나의 첫 중국 여행이다.
+1|I am tired because I worked late.|늦게까지 일해서 피곤하다.
+1|Do you have a pen?|펜 있어요?
+1|The bus is late again.|버스가 또 늦는다.
+1|I will call you tomorrow.|내일 전화할게요.
+1|She is reading a book now.|그녀는 지금 책을 읽고 있다.
+1|My father cooks dinner on Sundays.|아버지는 일요일마다 저녁을 요리하신다.
+1|It was a beautiful day.|아름다운 날이었다.
+1|I need a cup of water.|물 한 잔이 필요하다.
+1|How much is this shirt?|이 셔츠 얼마예요?
+1|He is taller than his brother.|그는 형보다 키가 크다.
+1|We have a meeting at ten.|우리는 10시에 회의가 있다.
+1|I can't find my keys.|열쇠를 못 찾겠다.
+1|Let's have lunch together.|같이 점심 먹자.
+1|The children are playing outside.|아이들이 밖에서 놀고 있다.
+1|I usually walk to work.|나는 보통 걸어서 출근한다.
+1|Thank you for your help.|도와줘서 고마워요.
+1|What did you do yesterday?|어제 뭐 했어요?
+1|She bought a new car.|그녀는 새 차를 샀다.
+1|I am looking for a hotel.|호텔을 찾고 있어요.
+1|The food here is really good.|여기 음식 정말 맛있다.
+1|Turn left at the corner.|모퉁이에서 왼쪽으로 도세요.
+1|I go to bed at eleven.|나는 11시에 잔다.
+1|My favorite season is fall.|내가 가장 좋아하는 계절은 가을이다.
+1|Is there a bank near here?|이 근처에 은행 있어요?
+1|We played golf in the rain.|우리는 빗속에서 골프를 쳤다.
+1|I forgot my umbrella at home.|집에 우산을 두고 왔다.
+1|Could you speak more slowly?|좀 더 천천히 말씀해 주시겠어요?
+1|He is a very kind person.|그는 아주 친절한 사람이다.
+1|I like to listen to music.|나는 음악 듣는 것을 좋아한다.
+1|The movie starts at seven.|영화는 7시에 시작한다.
+1|My hotel room was very clean.|호텔 방이 아주 깨끗했다.
+1|See you next week.|다음 주에 봐요.
+2|I have been to Shenzhen three times.|나는 선전에 세 번 가 봤다.
+2|I've been playing golf for ten years.|나는 10년째 골프를 치고 있다.
+2|If it rains tomorrow, we will cancel the game.|내일 비가 오면 경기를 취소할 거야.
+2|She asked me where I was from.|그녀는 내가 어디 출신인지 물었다.
+2|I'm looking forward to seeing you again.|다시 만나기를 기대하고 있어요.
+2|The meeting has been moved to Friday.|회의가 금요일로 옮겨졌다.
+2|I used to live near the ocean.|나는 예전에 바다 근처에 살았다.
+2|He was too tired to finish the round.|그는 너무 피곤해서 라운드를 끝내지 못했다.
+2|Do you mind if I open the window?|창문 좀 열어도 될까요?
+2|I didn't expect the ball to go in.|공이 들어갈 줄 몰랐다.
+2|It took me two hours to fix the computer.|컴퓨터를 고치는 데 두 시간 걸렸다.
+2|We should have left earlier.|우리는 더 일찍 출발했어야 했다.
+2|The book that you lent me was great.|네가 빌려준 책은 훌륭했다.
+2|I'm not used to eating spicy food.|나는 매운 음식에 익숙하지 않다.
+2|She has just finished her homework.|그녀는 방금 숙제를 끝냈다.
+2|Could you tell me how to get there?|거기 어떻게 가는지 알려 주시겠어요?
+2|I was about to call you.|막 너한테 전화하려던 참이었어.
+2|The more you practice, the better you get.|연습할수록 더 잘하게 된다.
+2|I'm thinking of buying a new driver.|새 드라이버를 살까 생각 중이다.
+2|He made me laugh all day.|그는 하루 종일 나를 웃게 했다.
+2|I'd rather stay home tonight.|오늘 밤은 차라리 집에 있고 싶다.
+2|This is the best hotel I've ever stayed at.|이곳은 내가 묵어 본 최고의 호텔이다.
+2|You don't have to pay for it.|그건 돈을 낼 필요가 없어요.
+2|I got lost on my way to the hotel.|호텔 가는 길에 길을 잃었다.
+2|The flight was delayed because of the weather.|날씨 때문에 비행기가 지연됐다.
+2|Let me know when you are ready.|준비되면 알려 줘.
+2|I can't wait to try the new course.|새 코스를 빨리 쳐 보고 싶다.
+2|She is good at making people feel comfortable.|그녀는 사람들을 편하게 해 주는 데 능하다.
+2|I have never eaten that kind of food.|나는 그런 음식을 먹어 본 적이 없다.
+2|It's getting harder to wake up early.|일찍 일어나기가 점점 힘들어진다.
+2|We ran out of time before the end.|우리는 끝나기 전에 시간이 다 됐다.
+2|He hasn't called me since last month.|그는 지난달 이후로 내게 전화하지 않았다.
+2|I want you to meet my friend.|내 친구를 만나 봤으면 해.
+2|The new system is easier to use.|새 시스템이 사용하기 더 쉽다.
+2|How long have you worked here?|여기서 일한 지 얼마나 됐어요?
+2|I brought some coffee from home.|집에서 커피를 좀 가져왔다.
+2|I'm sorry for being late.|늦어서 미안해요.
+2|We decided to take a taxi.|우리는 택시를 타기로 했다.
+2|Something is wrong with my laptop.|내 노트북에 뭔가 문제가 있다.
+2|I paid for dinner to celebrate.|축하하려고 저녁을 샀다.
+2|My English is getting better every day.|내 영어가 날마다 나아지고 있다.
+2|It was the third time I visited China.|그것이 내가 세 번째로 중국을 방문한 것이었다.
+2|Have you ever made a hole-in-one?|홀인원 해 본 적 있어요?
+2|I'll let you know as soon as I hear.|소식 듣자마자 알려 줄게.
+2|She seems to be very busy these days.|그녀는 요즘 아주 바빠 보인다.
+2|I spent the whole day cleaning my room.|방 청소하느라 하루를 다 보냈다.
+2|The ball rolled into the hole.|공이 홀 안으로 굴러 들어갔다.
+2|Which one do you recommend?|어느 것을 추천하세요?
+2|I'm working on the problem right now.|지금 그 문제를 해결하는 중이다.
+2|We keep in touch through messages.|우리는 메시지로 연락을 주고받는다.
+3|Had I known about the traffic, I would have left earlier.|교통 상황을 알았더라면 더 일찍 나왔을 텐데.
+3|Not only did he win, but he also broke the record.|그는 이겼을 뿐 아니라 기록도 깼다.
+3|The longer I stayed there, the more I liked her.|그곳에 오래 머물수록 그녀가 더 좋아졌다.
+3|I wish I had studied English harder when I was young.|어릴 때 영어를 더 열심히 공부했으면 좋았을 텐데.
+3|It is said that the city has changed dramatically.|그 도시는 극적으로 변했다고들 한다.
+3|No matter how hard I try, I can't fix my slice.|아무리 노력해도 슬라이스를 못 고치겠다.
+3|The project, which started last year, is finally complete.|작년에 시작한 프로젝트가 마침내 끝났다.
+3|I would appreciate it if you could reply by Friday.|금요일까지 답장 주시면 감사하겠습니다.
+3|Having finished the report, she went home early.|보고서를 끝내고 그녀는 일찍 집에 갔다.
+3|He is said to be the best player in the club.|그는 클럽에서 가장 잘 치는 사람이라고 한다.
+3|It wasn't until midnight that the problem was solved.|자정이 되어서야 문제가 해결됐다.
+3|Rarely have I seen such a beautiful course.|이렇게 아름다운 코스는 거의 본 적이 없다.
+3|I'd like to have the system installed by tomorrow.|내일까지 시스템을 설치해 두고 싶다.
+3|Whatever happens, I'll keep practicing every day.|무슨 일이 있어도 매일 연습할 거야.
+3|She talked as if she had known me for years.|그녀는 나를 몇 년 동안 알아 온 것처럼 말했다.
+3|The company is expected to announce the results soon.|회사는 곧 결과를 발표할 것으로 예상된다.
+3|What surprised me most was how clean the streets were.|가장 놀라웠던 건 거리가 얼마나 깨끗했는가였다.
+3|By the time we arrived, the game had already started.|우리가 도착했을 때 경기는 이미 시작돼 있었다.
+3|I'm considering whether to accept the offer.|그 제안을 받아들일지 고민 중이다.
+3|There is no point in worrying about the past.|지나간 일을 걱정해도 소용없다.
+3|He couldn't help laughing at the joke.|그는 그 농담에 웃지 않을 수 없었다.
+3|Despite the heavy rain, we finished all eighteen holes.|폭우에도 불구하고 우리는 18홀을 다 돌았다.
+3|The data needs to be backed up before the update.|업데이트 전에 데이터를 백업해야 한다.
+3|I've been meaning to tell you something important.|중요한 얘기를 하려고 벼르고 있었어.
+3|Were it not for your help, I would have given up.|네 도움이 없었다면 나는 포기했을 거야.
+3|The hotel was far more comfortable than I had expected.|호텔은 내가 예상했던 것보다 훨씬 편했다.
+3|It's high time we upgraded our computers.|이제 컴퓨터를 업그레이드할 때가 됐다.
+3|She has a way of making everyone feel welcome.|그녀는 모두를 환영받는 기분이 들게 하는 재주가 있다.
+3|The issue should have been dealt with much earlier.|그 문제는 훨씬 더 일찍 처리됐어야 했다.
+3|I can hardly believe that it actually went in.|그게 실제로 들어갔다니 믿기 어렵다.
+3|Once you get used to it, Linux is not that difficult.|일단 익숙해지면 리눅스는 그리 어렵지 않다.
+3|All things considered, it was a successful trip.|모든 것을 고려하면 성공적인 여행이었다.
+3|We need to come up with a better solution.|더 나은 해결책을 생각해 내야 한다.
+3|The longer you put it off, the harder it becomes.|미룰수록 더 어려워진다.
+3|I'll take care of it as long as you send me the file.|파일만 보내 주면 내가 처리할게.
+3|Little did I know that we would never meet again.|우리가 다시는 못 만날 줄은 꿈에도 몰랐다.
+3|He apologized for not having replied sooner.|그는 더 빨리 답하지 못한 것에 대해 사과했다.
+3|It's worth visiting the city at least once.|그 도시는 적어도 한 번은 가 볼 만하다.
+3|The meeting was postponed due to unforeseen circumstances.|예기치 못한 사정으로 회의가 연기됐다.
+3|Provided that the weather is good, we'll tee off at seven.|날씨만 좋으면 7시에 티오프할 거야.
+3|I'd sooner walk than wait an hour for a taxi.|택시를 한 시간 기다리느니 차라리 걷겠다.
+3|What matters is not the score but the people you play with.|중요한 건 점수가 아니라 함께 치는 사람들이다.
+3|Hardly had I sat down when the phone rang.|앉자마자 전화가 울렸다.
+3|She made it clear that she wasn't interested.|그녀는 관심이 없다는 것을 분명히 했다.
+3|The more I learn, the more I realize how little I know.|배울수록 내가 얼마나 모르는지 깨닫는다.
+3|I'm in the middle of reinstalling the operating system.|운영 체제를 다시 설치하는 중이다.
+3|Should you need any help, feel free to contact me.|도움이 필요하시면 언제든 연락 주세요.
+3|It goes without saying that health comes first.|건강이 우선이라는 건 말할 필요도 없다.
+3|He ended up paying for everyone's green fees.|그는 결국 모두의 그린피를 냈다.
+3|Looking back, I should have kept in touch with her.|돌이켜 보면 그녀와 연락을 계속했어야 했다.

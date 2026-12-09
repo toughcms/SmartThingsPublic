@@ -1,0 +1,396 @@
+nail|n.|손톱, 못|I hit the nail with a hammer.|망치로 못을 쳤다.
+naked|adj.|벌거벗은|You can't see it with the naked eye.|그건 맨눈으로 볼 수 없다.
+name|n.|이름|What's your name?|이름이 뭐예요?
+narrow|adj.|좁은|The street is narrow.|길이 좁다.
+nation|n.|국가|The whole nation watched the game.|온 국민이 경기를 봤다.
+national|adj.|국가의|It's a national holiday.|국경일이다.
+native|adj.|원어민의, 출신의|She is a native speaker.|그녀는 원어민이다.
+natural|adj.|자연스러운, 자연의|It's natural to feel nervous.|긴장하는 건 자연스러운 일이다.
+naturally|adv.|자연스럽게|Speak naturally.|자연스럽게 말해.
+nature|n.|자연, 본성|I love nature.|나는 자연을 사랑한다.
+near|prep.|~ 가까이|I live near the station.|나는 역 근처에 산다.
+nearby|adj.|근처의|Is there a pharmacy nearby?|근처에 약국 있어요?
+nearly|adv.|거의|I nearly forgot.|거의 잊을 뻔했다.
+neat|adj.|깔끔한|Her desk is always neat.|그녀의 책상은 항상 깔끔하다.
+necessarily|adv.|반드시|Expensive isn't necessarily better.|비싸다고 반드시 좋은 건 아니다.
+necessary|adj.|필요한|Is it necessary to book?|예약이 필요한가요?
+neck|n.|목|My neck is stiff.|목이 뻐근하다.
+need|v.|필요하다|I need help.|도움이 필요해.
+needle|n.|바늘|I need a needle and thread.|바늘과 실이 필요해.
+negative|adj.|부정적인|Don't be so negative.|너무 부정적으로 굴지 마.
+neglect|v.|소홀히 하다|Don't neglect your health.|건강을 소홀히 하지 마.
+negotiate|v.|협상하다|We negotiated a better price.|더 나은 가격으로 협상했다.
+neighbor|n.|이웃|My neighbor is very kind.|내 이웃은 아주 친절하다.
+neighborhood|n.|동네|It's a quiet neighborhood.|조용한 동네다.
+neither|det.|둘 다 아닌|Neither answer is correct.|두 답 다 틀렸다.
+nephew|n.|조카(남)|My nephew is in college.|내 조카는 대학생이다.
+nerve|n.|신경, 용기|He lost his nerve.|그는 용기를 잃었다.
+nervous|adj.|긴장한|I'm nervous about the speech.|발표 때문에 긴장된다.
+net|n.|그물, 네트|The ball hit the net.|공이 네트에 맞았다.
+network|n.|네트워크|The network is down.|네트워크가 다운됐다.
+never|adv.|결코 ~않다|I've never been to Japan.|나는 일본에 가 본 적이 없다.
+nevertheless|adv.|그럼에도 불구하고|It was hard. Nevertheless, we finished.|힘들었지만 그럼에도 우리는 끝냈다.
+new|adj.|새로운|I bought a new computer.|새 컴퓨터를 샀다.
+newly|adv.|새로|It's a newly built hotel.|새로 지은 호텔이다.
+news|n.|뉴스, 소식|I have good news.|좋은 소식이 있어.
+newspaper|n.|신문|I read the newspaper every morning.|나는 매일 아침 신문을 읽는다.
+next|adj.|다음의|See you next week.|다음 주에 봐.
+nice|adj.|좋은, 멋진|Have a nice day!|좋은 하루 보내!
+niece|n.|조카(여)|My niece is five years old.|내 조카는 다섯 살이다.
+night|n.|밤|Good night!|잘 자!
+nightmare|n.|악몽|I had a nightmare.|악몽을 꿨다.
+nobody|pron.|아무도 ~않다|Nobody knows.|아무도 몰라.
+nod|v.|고개를 끄덕이다|He nodded in agreement.|그는 동의한다고 고개를 끄덕였다.
+noise|n.|소음|What's that noise?|저 소리 뭐야?
+noisy|adj.|시끄러운|The street is noisy.|길이 시끄럽다.
+none|pron.|아무것도 ~않다|None of my friends play golf.|내 친구 중 아무도 골프를 안 친다.
+nonsense|n.|말도 안 되는 소리|That's nonsense!|말도 안 돼!
+noon|n.|정오|Let's meet at noon.|정오에 만나자.
+normal|adj.|보통의, 정상의|It's normal to make mistakes.|실수하는 건 정상이다.
+normally|adv.|보통|I normally get up at six.|나는 보통 6시에 일어난다.
+north|n.|북쪽|We drove north.|우리는 북쪽으로 운전했다.
+northern|adj.|북쪽의|It's cold in the northern area.|북부 지역은 춥다.
+nose|n.|코|My nose is running.|콧물이 난다.
+not|adv.|~ 아니다|I'm not hungry.|배 안 고파.
+note|n.|메모, 음표|I left you a note.|너한테 메모를 남겼어.
+nothing|pron.|아무것도|There's nothing in the box.|상자에 아무것도 없다.
+notice|v.|알아차리다|Did you notice anything?|뭐 눈치챈 거 있어?
+notion|n.|개념|I have no notion of what he means.|그가 무슨 뜻인지 전혀 모르겠다.
+novel|n.|소설|I'm reading a novel.|나는 소설을 읽고 있다.
+now|adv.|지금|I'm busy now.|지금 바빠.
+nowadays|adv.|요즘|Nowadays everyone uses smartphones.|요즘은 모두 스마트폰을 쓴다.
+nowhere|adv.|어디에도 ~않다|There's nowhere to park.|주차할 곳이 없다.
+nuclear|adj.|핵의|It's a nuclear power plant.|그건 원자력 발전소다.
+number|n.|숫자, 번호|What's your phone number?|전화번호가 뭐예요?
+nurse|n.|간호사|My sister is a nurse.|내 여동생은 간호사다.
+nut|n.|견과|I'm allergic to nuts.|나는 견과류 알레르기가 있다.
+obey|v.|따르다, 복종하다|Obey the rules.|규칙을 지켜.
+object|n.|물체, 목적|What's that object?|저 물체는 뭐야?
+objective|n.|목표|What's our main objective?|우리의 주요 목표는 뭐야?
+obligation|n.|의무|You have no obligation to buy.|구매할 의무는 없습니다.
+observe|v.|관찰하다|Observe the professionals.|프로들을 관찰해.
+obtain|v.|얻다|You must obtain a visa.|비자를 받아야 한다.
+obvious|adj.|명백한|The answer is obvious.|답은 뻔하다.
+obviously|adv.|분명히|Obviously, he was lying.|분명히 그는 거짓말을 했다.
+occasion|n.|경우, 행사|It's a special occasion.|특별한 날이다.
+occasionally|adv.|가끔|I occasionally eat out.|나는 가끔 외식한다.
+occupation|n.|직업|What's your occupation?|직업이 뭐예요?
+occupy|v.|차지하다|Is this seat occupied?|이 자리 주인 있어요?
+occur|v.|발생하다|When did the accident occur?|사고가 언제 일어났어?
+ocean|n.|바다|I swam in the ocean.|바다에서 수영했다.
+odd|adj.|이상한, 홀수의|That's odd.|그거 이상하네.
+of|prep.|~의|He is a friend of mine.|그는 내 친구다.
+off|adv.|떨어져, 꺼진|Turn off the TV.|TV 꺼.
+offend|v.|기분을 상하게 하다|I didn't mean to offend you.|기분 상하게 할 생각은 없었어.
+offense|n.|위반, 모욕|No offense, but you're wrong.|기분 나빠하지 마, 근데 네가 틀렸어.
+offer|n.|제안|I accepted the job offer.|나는 일자리 제안을 받아들였다.
+office|n.|사무실|I'm still at the office.|아직 사무실이야.
+officer|n.|장교, 경찰관|Ask the police officer.|경찰관에게 물어봐.
+official|adj.|공식적인|It's the official website.|공식 웹사이트다.
+often|adv.|자주|I often go to China.|나는 중국에 자주 간다.
+oil|n.|기름|Change the engine oil.|엔진 오일을 갈아.
+okay|adj.|괜찮은|Is everything okay?|다 괜찮아?
+old|adj.|늙은, 오래된|How old are you?|몇 살이에요?
+on|prep.|~ 위에|The book is on the table.|책은 탁자 위에 있다.
+once|adv.|한 번, 한때|I play golf once a week.|나는 일주일에 한 번 골프를 친다.
+one|num.|하나|I have one brother.|나는 형제가 한 명 있다.
+onion|n.|양파|No onions, please.|양파는 빼 주세요.
+online|adv.|온라인으로|I bought it online.|그걸 온라인으로 샀다.
+only|adv.|오직, 단지|It's only 5 dollars.|겨우 5달러다.
+onto|prep.|~ 위로|The cat jumped onto the table.|고양이가 탁자 위로 뛰어올랐다.
+open|adj.|열린|Is the store open?|가게 문 열었어?
+opening|n.|개막, 개점|We went to the grand opening.|우리는 개업식에 갔다.
+openly|adv.|공공연하게|She spoke openly about it.|그녀는 그것에 대해 터놓고 말했다.
+opera|n.|오페라|Opera is not my cup of tea.|오페라는 내 취향이 아니다.
+operate|v.|작동하다, 수술하다|How do you operate this machine?|이 기계는 어떻게 작동해요?
+operation|n.|수술, 작전|He had an operation on his knee.|그는 무릎 수술을 받았다.
+operator|n.|교환원, 운영자|Ask the operator.|교환원에게 물어봐.
+opinion|n.|의견|In my opinion, it's too expensive.|내 생각엔 너무 비싸.
+opponent|n.|상대|My opponent played very well.|내 상대는 아주 잘 쳤다.
+opportunity|n.|기회|This is a great opportunity.|이건 좋은 기회다.
+oppose|v.|반대하다|Many people opposed the plan.|많은 사람이 그 계획에 반대했다.
+opposite|adj.|반대의|The bank is on the opposite side.|은행은 반대편에 있다.
+opposition|n.|반대|There was strong opposition.|강한 반대가 있었다.
+option|n.|선택권|We have two options.|우리에게는 두 가지 선택지가 있다.
+or|conj.|또는|Tea or coffee?|차 아니면 커피?
+orange|n.|오렌지|I'd like an orange juice.|오렌지 주스 주세요.
+order|v.|주문하다|Are you ready to order?|주문하시겠어요?
+ordinary|adj.|평범한|It was an ordinary day.|평범한 하루였다.
+organization|n.|조직, 단체|It's a non-profit organization.|비영리 단체다.
+organize|v.|준비하다, 정리하다|I organized a golf event.|나는 골프 행사를 준비했다.
+origin|n.|기원|What's the origin of this word?|이 단어의 기원이 뭐야?
+original|adj.|원래의, 독창적인|That's an original idea.|독창적인 아이디어다.
+originally|adv.|원래|I'm originally from Busan.|나는 원래 부산 출신이다.
+other|adj.|다른|Do you have any other questions?|다른 질문 있어요?
+otherwise|adv.|그렇지 않으면|Hurry, otherwise we'll be late.|서둘러, 안 그러면 늦어.
+ought to|modal|~해야 한다|You ought to see a doctor.|병원에 가 보는 게 좋겠어.
+out|adv.|밖으로|Let's eat out.|외식하자.
+outcome|n.|결과|What was the outcome?|결과가 어떻게 됐어?
+outdoor|adj.|야외의|I like outdoor sports.|나는 야외 스포츠를 좋아한다.
+outer|adj.|외부의|Remove the outer layer.|겉껍질을 벗겨.
+outside|adv.|밖에서|Let's wait outside.|밖에서 기다리자.
+outstanding|adj.|뛰어난|She is an outstanding player.|그녀는 뛰어난 선수다.
+oven|n.|오븐|Put it in the oven.|오븐에 넣어.
+over|prep.|~ 위에, ~을 넘어|The ball went over the fence.|공이 울타리를 넘어갔다.
+overall|adv.|전반적으로|Overall, it was a good trip.|전반적으로 좋은 여행이었다.
+overcome|v.|극복하다|She overcame her fear.|그녀는 두려움을 극복했다.
+overseas|adv.|해외로|He works overseas.|그는 해외에서 일한다.
+owe|v.|빚지다|I owe you one.|신세 졌어.
+own|adj.|자신의|I have my own room.|나는 내 방이 있다.
+owner|n.|주인|Who is the owner of this car?|이 차 주인이 누구예요?
+pace|n.|속도|Walk at your own pace.|자기 속도에 맞춰 걸어.
+pack|v.|짐을 싸다|I packed some ramen.|라면을 좀 챙겼다.
+package|n.|소포, 패키지|A package came for you.|너한테 소포가 왔어.
+page|n.|페이지|Turn to page 10.|10페이지를 펴.
+pain|n.|통증|I have a pain in my back.|허리에 통증이 있다.
+painful|adj.|아픈, 고통스러운|It was a painful experience.|고통스러운 경험이었다.
+paint|v.|칠하다, 그리다|We painted the wall white.|우리는 벽을 하얗게 칠했다.
+painting|n.|그림|This painting is beautiful.|이 그림은 아름답다.
+pair|n.|한 쌍|I bought a pair of shoes.|신발 한 켤레를 샀다.
+palace|n.|궁전|We visited the old palace.|우리는 고궁을 방문했다.
+pale|adj.|창백한|You look pale.|너 창백해 보여.
+pan|n.|프라이팬|Heat the pan first.|먼저 팬을 달궈.
+panel|n.|패널, 판|Check the control panel.|제어판을 확인해.
+panic|n.|공포, 공황|Don't panic!|당황하지 마!
+paper|n.|종이, 신문|I need a piece of paper.|종이 한 장 필요해.
+parent|n.|부모|My parents live in Daegu.|우리 부모님은 대구에 사신다.
+park|n.|공원|Let's walk in the park.|공원에서 산책하자.
+parking|n.|주차|Is parking free?|주차는 무료예요?
+part|n.|부분|This is the best part.|여기가 제일 좋은 부분이야.
+participant|n.|참가자|There were 100 participants.|참가자가 100명이었다.
+participate|v.|참가하다|I'll participate in the tournament.|나는 그 대회에 참가할 것이다.
+particular|adj.|특정한|Is there a particular reason?|특별한 이유가 있어?
+particularly|adv.|특히|I'm not particularly hungry.|별로 배고프지 않아.
+partly|adv.|부분적으로|It's partly my fault.|그건 부분적으로 내 잘못이다.
+partner|n.|파트너|He is my golf partner.|그는 내 골프 파트너다.
+party|n.|파티, 정당|We're having a party tonight.|오늘 밤 파티를 한다.
+pass|v.|지나가다, 통과하다|I passed the exam.|시험에 합격했다.
+passage|n.|통로, 구절|Read this passage.|이 구절을 읽어.
+passenger|n.|승객|All passengers must show their tickets.|모든 승객은 표를 보여 줘야 한다.
+passion|n.|열정|Golf is my passion.|골프는 나의 열정이다.
+passionate|adj.|열정적인|The people are passionate.|사람들이 열정적이다.
+passport|n.|여권|Don't forget your passport.|여권 잊지 마.
+password|n.|비밀번호|I forgot my password.|비밀번호를 잊어버렸다.
+past|n.|과거|Forget the past.|과거는 잊어.
+path|n.|길|Follow the path.|그 길을 따라가.
+patience|n.|인내심|Golf requires patience.|골프는 인내심이 필요하다.
+patient|n.|환자|The patient is recovering.|그 환자는 회복 중이다.
+pattern|n.|패턴, 무늬|I like this pattern.|이 무늬가 마음에 든다.
+pause|v.|잠시 멈추다|He paused for a moment.|그는 잠시 멈췄다.
+pay|v.|지불하다|I'll pay for dinner.|저녁은 내가 낼게.
+payment|n.|지불|Payment is due today.|오늘이 납부 기한이다.
+peace|n.|평화|We want peace.|우리는 평화를 원한다.
+peaceful|adj.|평화로운|It's a peaceful village.|평화로운 마을이다.
+peak|n.|정상, 절정|We reached the peak.|우리는 정상에 올랐다.
+pen|n.|펜|Can I borrow your pen?|펜 좀 빌려도 될까?
+penalty|n.|벌칙, 벌타|I got a one-stroke penalty.|1벌타를 받았다.
+pencil|n.|연필|Write with a pencil.|연필로 써.
+people|n.|사람들|Many people came.|많은 사람이 왔다.
+pepper|n.|후추, 고추|Add salt and pepper.|소금과 후추를 넣어.
+per|prep.|~당|It's $100 per person.|1인당 100달러다.
+percent|n.|퍼센트|Ninety percent of people agree.|90퍼센트의 사람들이 동의한다.
+percentage|n.|비율|What percentage passed?|몇 퍼센트가 통과했어?
+perfect|adj.|완벽한|Your English is perfect.|네 영어는 완벽해.
+perfectly|adv.|완벽하게|It fits perfectly.|완벽하게 맞는다.
+perform|v.|공연하다, 수행하다|The band performed well.|밴드가 공연을 잘했다.
+performance|n.|성과, 공연|His performance was great.|그의 성과는 훌륭했다.
+perhaps|adv.|아마도|Perhaps you're right.|아마 네 말이 맞을 거야.
+period|n.|기간|It was a difficult period.|힘든 시기였다.
+permanent|adj.|영구적인|Is it a permanent job?|정규직이에요?
+permission|n.|허락|You need permission to enter.|들어가려면 허락이 필요하다.
+permit|v.|허락하다|Smoking is not permitted.|흡연은 허용되지 않는다.
+person|n.|사람|She is a kind person.|그녀는 친절한 사람이다.
+personal|adj.|개인적인|Can I ask a personal question?|개인적인 질문 해도 될까요?
+personality|n.|성격|She has a warm personality.|그녀는 성격이 따뜻하다.
+personally|adv.|개인적으로|Personally, I like it.|개인적으로 난 좋아.
+perspective|n.|관점|Try to see it from my perspective.|내 관점에서 봐 줘.
+persuade|v.|설득하다|I persuaded him to come.|그가 오도록 설득했다.
+pet|n.|애완동물|Do you have any pets?|애완동물 키워요?
+phase|n.|단계|It's the first phase of the project.|프로젝트의 첫 단계다.
+phenomenon|n.|현상|It's a natural phenomenon.|자연 현상이다.
+philosophy|n.|철학|What's your philosophy of life?|당신의 인생 철학은 뭐예요?
+phone|n.|전화|My phone is ringing.|전화가 울린다.
+photo|n.|사진|Can you take a photo of us?|우리 사진 좀 찍어 줄래요?
+photographer|n.|사진작가|He is a professional photographer.|그는 전문 사진작가다.
+phrase|n.|구, 표현|Learn useful phrases.|유용한 표현을 배워.
+physical|adj.|신체의|Golf is good physical exercise.|골프는 좋은 신체 운동이다.
+piano|n.|피아노|She plays the piano.|그녀는 피아노를 친다.
+pick|v.|고르다, 집다|Pick a card.|카드를 한 장 골라.
+picture|n.|그림, 사진|Look at this picture.|이 사진을 봐.
+pie|n.|파이|I baked an apple pie.|사과 파이를 구웠다.
+piece|n.|조각|A piece of cake, please.|케이크 한 조각 주세요.
+pile|n.|더미|There's a pile of papers on my desk.|책상에 서류가 산더미다.
+pill|n.|알약|Take two pills a day.|하루에 두 알 드세요.
+pilot|n.|조종사|He is an airline pilot.|그는 여객기 조종사다.
+pin|n.|핀, 깃대|The ball stopped near the pin.|공이 핀 가까이 멈췄다.
+pink|adj.|분홍색의|She wore a pink dress.|그녀는 분홍 드레스를 입었다.
+pipe|n.|관, 파이프|The water pipe broke.|수도관이 터졌다.
+pitch|n.|음높이, 경기장|The players are on the pitch.|선수들이 경기장에 있다.
+pity|n.|유감|What a pity!|정말 안됐다!
+place|n.|장소|This is a nice place.|여기 좋은 곳이네.
+plain|adj.|평범한, 무늬 없는|I like plain T-shirts.|나는 무늬 없는 티셔츠를 좋아한다.
+plan|n.|계획|What's your plan for today?|오늘 계획이 뭐야?
+plane|n.|비행기|The plane landed.|비행기가 착륙했다.
+planet|n.|행성|Save the planet.|지구를 지키자.
+planning|n.|계획 수립|It needs careful planning.|신중한 계획이 필요하다.
+plant|n.|식물, 공장|Water the plants.|화초에 물 줘.
+plastic|n.|플라스틱|Use less plastic.|플라스틱을 덜 써.
+plate|n.|접시|Pass me a plate.|접시 하나 건네줘.
+platform|n.|승강장, 플랫폼|The train leaves from platform 3.|열차는 3번 승강장에서 출발한다.
+play|v.|놀다, 경기하다|Let's play golf.|골프 치자.
+player|n.|선수|He is a great golf player.|그는 훌륭한 골프 선수다.
+pleasant|adj.|즐거운, 쾌적한|It was a pleasant evening.|즐거운 저녁이었다.
+please|adv.|제발, 부디|Please sit down.|앉으세요.
+pleased|adj.|기쁜|I'm pleased to meet you.|만나서 반갑습니다.
+pleasure|n.|기쁨|It's my pleasure.|천만에요.
+plenty|n.|많음, 풍부|We have plenty of time.|시간은 충분해.
+plot|n.|줄거리|The plot was boring.|줄거리가 지루했다.
+plus|prep.|더하기|Two plus two is four.|2 더하기 2는 4다.
+pocket|n.|주머니|It's in my pocket.|내 주머니에 있어.
+poem|n.|시|She wrote a poem.|그녀는 시를 썼다.
+poet|n.|시인|He is a famous poet.|그는 유명한 시인이다.
+poetry|n.|시|I enjoy reading poetry.|나는 시 읽기를 즐긴다.
+point|n.|요점, 점수|What's your point?|요점이 뭐야?
+poison|n.|독|This plant is poison.|이 식물은 독이 있다.
+pole|n.|기둥, 극|The flag is on a pole.|깃발이 깃대에 달려 있다.
+police|n.|경찰|Call the police!|경찰을 불러!
+policy|n.|정책|What's the refund policy?|환불 정책이 어떻게 돼요?
+polite|adj.|예의 바른|She is always polite.|그녀는 항상 예의 바르다.
+political|adj.|정치적인|I don't talk about political issues.|나는 정치 이야기를 하지 않는다.
+politician|n.|정치인|He is a politician.|그는 정치인이다.
+politics|n.|정치|I'm not interested in politics.|나는 정치에 관심이 없다.
+poll|n.|여론 조사|The poll shows he is winning.|여론 조사에 따르면 그가 이기고 있다.
+pollution|n.|오염|Air pollution is bad today.|오늘 대기 오염이 심하다.
+pool|n.|수영장|The hotel has a pool.|호텔에 수영장이 있다.
+poor|adj.|가난한, 형편없는|My score was poor today.|오늘 내 점수는 형편없었다.
+pop|n.|팝 음악|I like K-pop.|나는 케이팝을 좋아한다.
+popular|adj.|인기 있는|Golf is popular in Korea.|골프는 한국에서 인기 있다.
+population|n.|인구|What's the population of Seoul?|서울 인구가 얼마예요?
+port|n.|항구|The ship is in port.|배가 항구에 있다.
+portrait|n.|초상화|She painted his portrait.|그녀는 그의 초상화를 그렸다.
+position|n.|위치, 직책|What's your position in the company?|회사에서 직책이 뭐예요?
+positive|adj.|긍정적인|Stay positive.|긍정적으로 생각해.
+possess|v.|소유하다|He possesses great talent.|그는 대단한 재능을 지녔다.
+possession|n.|소유물|Keep your possessions safe.|소지품을 안전하게 보관하세요.
+possibility|n.|가능성|There's a possibility of rain.|비 올 가능성이 있다.
+possible|adj.|가능한|Is it possible?|그게 가능해?
+possibly|adv.|아마, 혹시|Could you possibly help me?|혹시 도와주실 수 있나요?
+post|v.|게시하다, 부치다|I posted the photos online.|사진을 온라인에 올렸다.
+poster|n.|포스터|There's a poster on the wall.|벽에 포스터가 붙어 있다.
+pot|n.|냄비, 화분|Put the pot on the stove.|냄비를 레인지에 올려.
+potato|n.|감자|I love baked potatoes.|나는 구운 감자를 좋아한다.
+potential|n.|잠재력|He has great potential.|그는 잠재력이 크다.
+pound|n.|파운드|It costs ten pounds.|10파운드다.
+pour|v.|붓다, 쏟아지다|It's pouring outside.|밖에 비가 쏟아진다.
+poverty|n.|가난|Many people live in poverty.|많은 사람이 가난하게 산다.
+powder|n.|가루|Add a spoon of powder.|가루 한 숟가락을 넣어.
+power|n.|힘, 전력|The power went out.|전기가 나갔다.
+powerful|adj.|강력한|It's a powerful engine.|강력한 엔진이다.
+practical|adj.|실용적인|It's a practical gift.|실용적인 선물이다.
+practice|n.|연습|Practice makes perfect.|연습이 완벽을 만든다.
+praise|v.|칭찬하다|The coach praised my swing.|코치가 내 스윙을 칭찬했다.
+pray|v.|기도하다|I'll pray for you.|너를 위해 기도할게.
+precisely|adv.|정확히|That's precisely the point.|바로 그게 요점이야.
+predict|v.|예측하다|Nobody can predict the future.|아무도 미래를 예측할 수 없다.
+prefer|v.|선호하다|I prefer tea to coffee.|나는 커피보다 차를 더 좋아한다.
+preference|n.|선호|Do you have a preference?|원하는 게 있으세요?
+pregnant|adj.|임신한|She is pregnant.|그녀는 임신했다.
+preparation|n.|준비|Preparation is the key.|준비가 핵심이다.
+prepare|v.|준비하다|I need to prepare for the meeting.|회의 준비를 해야 해.
+prepared|adj.|준비된|Are you prepared?|준비됐어?
+prescription|n.|처방전|I need a prescription for this.|이건 처방전이 필요해요.
+presence|n.|존재, 참석|Thanks for your presence.|참석해 주셔서 감사합니다.
+present|n.|선물, 현재|This is a present for you.|이건 너를 위한 선물이야.
+presentation|n.|발표|I have a presentation tomorrow.|내일 발표가 있다.
+preserve|v.|보존하다|We must preserve nature.|자연을 보존해야 한다.
+president|n.|대통령, 회장|He is the president of the club.|그는 클럽 회장이다.
+press|v.|누르다|Press the button.|버튼을 눌러.
+pressure|n.|압박, 압력|I work well under pressure.|나는 압박 속에서도 일을 잘한다.
+presumably|adv.|아마|Presumably, he's at home.|아마 그는 집에 있을 거야.
+pretend|v.|~인 척하다|He pretended to be asleep.|그는 자는 척했다.
+pretty|adv.|꽤|I'm pretty tired.|꽤 피곤해.
+prevent|v.|막다, 예방하다|Wash your hands to prevent colds.|감기 예방을 위해 손을 씻어.
+previous|adj.|이전의|I met him on a previous trip.|이전 여행에서 그를 만났다.
+previously|adv.|이전에|I previously worked in China.|나는 이전에 중국에서 일했다.
+price|n.|가격|What's the price?|가격이 얼마예요?
+pride|n.|자부심|He takes pride in his work.|그는 자기 일에 자부심을 느낀다.
+priest|n.|신부, 사제|The priest gave a speech.|신부님이 연설을 했다.
+primary|adj.|주된, 초등의|My primary goal is health.|나의 주된 목표는 건강이다.
+prime|adj.|주요한, 최고의|It's a prime location.|최고의 위치다.
+prince|n.|왕자|The prince married a princess.|왕자는 공주와 결혼했다.
+princess|n.|공주|She looks like a princess.|그녀는 공주처럼 보인다.
+principal|n.|교장|The principal gave a speech.|교장 선생님이 연설했다.
+principle|n.|원칙|It's against my principles.|그건 내 원칙에 어긋난다.
+print|v.|인쇄하다|Can you print this?|이거 인쇄해 줄래?
+printer|n.|프린터|The printer is out of paper.|프린터에 종이가 떨어졌다.
+priority|n.|우선순위|Safety is our top priority.|안전이 최우선이다.
+prison|n.|감옥|He spent five years in prison.|그는 감옥에서 5년을 보냈다.
+prisoner|n.|죄수|The prisoner escaped.|죄수가 탈출했다.
+privacy|n.|사생활|Respect my privacy.|내 사생활을 존중해 줘.
+private|adj.|사적인|This is a private party.|이건 비공개 파티다.
+prize|n.|상|I won first prize.|1등 상을 받았다.
+probably|adv.|아마|It will probably rain.|아마 비가 올 거야.
+problem|n.|문제|No problem.|문제없어.
+procedure|n.|절차|Follow the procedure.|절차를 따르세요.
+proceed|v.|진행하다|Please proceed to gate 5.|5번 게이트로 가 주세요.
+process|n.|과정|It's a long process.|긴 과정이다.
+produce|v.|생산하다|The factory produces cars.|그 공장은 자동차를 생산한다.
+producer|n.|생산자, 제작자|He's a movie producer.|그는 영화 제작자다.
+product|n.|제품|This is our new product.|이것이 우리 신제품이다.
+production|n.|생산|Production increased by 10%.|생산이 10% 늘었다.
+profession|n.|직업|He's a lawyer by profession.|그의 직업은 변호사다.
+professional|adj.|전문적인, 프로의|He's a professional golfer.|그는 프로 골퍼다.
+professor|n.|교수|She is a professor at the university.|그녀는 그 대학의 교수다.
+profile|n.|프로필|Update your profile.|프로필을 업데이트해.
+profit|n.|이익|We made a profit this year.|올해 이익을 냈다.
+program|n.|프로그램|Install the program.|프로그램을 설치해.
+progress|n.|진전|I'm making good progress.|잘 진행되고 있어.
+project|n.|프로젝트|We started a new project.|우리는 새 프로젝트를 시작했다.
+promise|v.|약속하다|I promise I'll come.|꼭 오겠다고 약속할게.
+promote|v.|승진시키다, 홍보하다|She was promoted to manager.|그녀는 매니저로 승진했다.
+promotion|n.|승진, 판촉|Congratulations on your promotion!|승진 축하해!
+prompt|adj.|신속한|Thanks for your prompt reply.|빠른 답장 감사합니다.
+proof|n.|증거|Do you have any proof?|증거 있어?
+proper|adj.|적절한|Use the proper tools.|적절한 도구를 써.
+properly|adv.|제대로|I couldn't sleep properly.|제대로 잠을 못 잤다.
+property|n.|재산, 부동산|This is private property.|이곳은 사유지다.
+proportion|n.|비율|A large proportion of people agree.|많은 비율의 사람들이 동의한다.
+proposal|n.|제안|They accepted our proposal.|그들은 우리 제안을 받아들였다.
+propose|v.|제안하다, 청혼하다|He proposed to her.|그는 그녀에게 청혼했다.
+prospect|n.|전망|The prospects are good.|전망이 좋다.
+protect|v.|보호하다|Wear a hat to protect your skin.|피부를 보호하려면 모자를 써.
+protection|n.|보호|Use sun protection.|자외선 차단제를 써.
+protest|n.|시위, 항의|There was a protest downtown.|시내에서 시위가 있었다.
+proud|adj.|자랑스러운|I'm proud of you.|네가 자랑스러워.
+prove|v.|증명하다|Can you prove it?|증명할 수 있어?
+provide|v.|제공하다|The hotel provides breakfast.|호텔은 아침 식사를 제공한다.
+provided|conj.|~라면|You can go, provided you finish your work.|일을 끝낸다면 가도 돼.
+public|adj.|공공의|Take public transport.|대중교통을 이용해.
+publication|n.|출판|The date of publication is May.|출판일은 5월이다.
+publish|v.|출판하다|She published a book.|그녀는 책을 출판했다.
+pull|v.|당기다|Pull the door.|문을 당겨.
+pump|n.|펌프|The water pump is broken.|물 펌프가 고장 났다.
+punish|v.|벌주다|He was punished for lying.|그는 거짓말해서 벌을 받았다.
+pupil|n.|학생, 동공|The teacher has 30 pupils.|그 선생님은 학생이 30명이다.
+purchase|v.|구매하다|I purchased it online.|그걸 온라인으로 구매했다.
+pure|adj.|순수한|It's pure gold.|순금이다.
+purple|adj.|보라색의|She has a purple bag.|그녀는 보라색 가방이 있다.
+purpose|n.|목적|What's the purpose of your visit?|방문 목적이 뭐예요?
+pursue|v.|추구하다|Pursue your dreams.|꿈을 좇아.
+push|v.|밀다|Push the button.|버튼을 눌러.
+put|v.|놓다|Put it on the table.|탁자 위에 놔.
+puzzle|n.|퍼즐|I like jigsaw puzzles.|나는 직소 퍼즐을 좋아한다.
+qualification|n.|자격|What are your qualifications?|어떤 자격을 갖추셨나요?
+qualify|v.|자격을 얻다|He qualified for the final.|그는 결승 진출 자격을 얻었다.
+quality|n.|품질|The quality is very good.|품질이 아주 좋다.
+quantity|n.|양|Quality is more important than quantity.|양보다 질이 중요하다.
+quarter|n.|4분의 1, 15분|It's a quarter past nine.|9시 15분이다.
+queen|n.|여왕|The queen visited Korea.|여왕이 한국을 방문했다.
+question|n.|질문|Can I ask a question?|질문해도 될까요?
+quick|adj.|빠른|Let's have a quick lunch.|간단히 점심 먹자.
+quickly|adv.|빨리|Come quickly!|빨리 와!
+quiet|adj.|조용한|Please be quiet.|조용히 해 주세요.
+quietly|adv.|조용히|He closed the door quietly.|그는 문을 조용히 닫았다.
+quit|v.|그만두다|I quit smoking.|담배를 끊었다.
+quite|adv.|꽤|It's quite expensive.|꽤 비싸다.
+quote|n.|인용, 견적|Can you give me a quote?|견적 좀 내 주실래요?

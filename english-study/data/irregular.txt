@@ -1,0 +1,151 @@
+arise|arose|arisen|생기다
+awake|awoke|awoken|깨다
+be|was/were|been|~이다, 있다
+bear|bore|born(e)|참다, 낳다
+beat|beat|beaten|이기다, 때리다
+become|became|become|~이 되다
+begin|began|begun|시작하다
+bend|bent|bent|구부리다
+bet|bet|bet|내기하다
+bind|bound|bound|묶다
+bite|bit|bitten|물다
+bleed|bled|bled|피가 나다
+blow|blew|blown|불다
+break|broke|broken|깨다
+breed|bred|bred|기르다
+bring|brought|brought|가져오다
+broadcast|broadcast|broadcast|방송하다
+build|built|built|짓다
+burn|burned/burnt|burned/burnt|타다
+burst|burst|burst|터지다
+buy|bought|bought|사다
+cast|cast|cast|던지다, 배역을 정하다
+catch|caught|caught|잡다
+choose|chose|chosen|고르다
+cling|clung|clung|매달리다
+come|came|come|오다
+cost|cost|cost|비용이 들다
+creep|crept|crept|살금살금 가다
+cut|cut|cut|자르다
+deal|dealt|dealt|다루다
+dig|dug|dug|파다
+dive|dived/dove|dived|다이빙하다
+do|did|done|하다
+draw|drew|drawn|그리다
+dream|dreamed/dreamt|dreamed/dreamt|꿈꾸다
+drink|drank|drunk|마시다
+drive|drove|driven|운전하다
+eat|ate|eaten|먹다
+fall|fell|fallen|떨어지다
+feed|fed|fed|먹이다
+feel|felt|felt|느끼다
+fight|fought|fought|싸우다
+find|found|found|찾다
+fit|fit/fitted|fit/fitted|맞다
+flee|fled|fled|달아나다
+fly|flew|flown|날다
+forbid|forbade|forbidden|금지하다
+forecast|forecast|forecast|예보하다
+forget|forgot|forgotten|잊다
+forgive|forgave|forgiven|용서하다
+freeze|froze|frozen|얼다
+get|got|got/gotten|얻다
+give|gave|given|주다
+go|went|gone|가다
+grind|ground|ground|갈다
+grow|grew|grown|자라다
+hang|hung|hung|걸다
+have|had|had|가지다
+hear|heard|heard|듣다
+hide|hid|hidden|숨다
+hit|hit|hit|치다
+hold|held|held|잡다
+hurt|hurt|hurt|다치게 하다
+keep|kept|kept|유지하다
+kneel|knelt|knelt|무릎 꿇다
+know|knew|known|알다
+lay|laid|laid|놓다
+lead|led|led|이끌다
+lean|leaned/leant|leaned/leant|기대다
+leap|leaped/leapt|leaped/leapt|뛰어오르다
+learn|learned/learnt|learned/learnt|배우다
+leave|left|left|떠나다
+lend|lent|lent|빌려주다
+let|let|let|~하게 하다
+lie|lay|lain|눕다
+light|lit|lit|불을 켜다
+lose|lost|lost|잃다
+make|made|made|만들다
+mean|meant|meant|의미하다
+meet|met|met|만나다
+mislead|misled|misled|오해하게 하다
+mistake|mistook|mistaken|오해하다
+overcome|overcame|overcome|극복하다
+oversleep|overslept|overslept|늦잠 자다
+overtake|overtook|overtaken|추월하다
+pay|paid|paid|지불하다
+prove|proved|proven|증명하다
+put|put|put|놓다
+quit|quit|quit|그만두다
+read|read|read|읽다
+rid|rid|rid|없애다
+ride|rode|ridden|타다
+ring|rang|rung|울리다
+rise|rose|risen|오르다
+run|ran|run|달리다
+say|said|said|말하다
+see|saw|seen|보다
+seek|sought|sought|찾다
+sell|sold|sold|팔다
+send|sent|sent|보내다
+set|set|set|놓다
+sew|sewed|sewn|바느질하다
+shake|shook|shaken|흔들다
+shine|shone|shone|빛나다
+shoot|shot|shot|쏘다
+show|showed|shown|보여 주다
+shrink|shrank|shrunk|줄어들다
+shut|shut|shut|닫다
+sing|sang|sung|노래하다
+sink|sank|sunk|가라앉다
+sit|sat|sat|앉다
+sleep|slept|slept|자다
+slide|slid|slid|미끄러지다
+smell|smelled/smelt|smelled/smelt|냄새 맡다
+speak|spoke|spoken|말하다
+speed|sped|sped|속도를 내다
+spell|spelled/spelt|spelled/spelt|철자를 쓰다
+spend|spent|spent|쓰다
+spill|spilled/spilt|spilled/spilt|쏟다
+spin|spun|spun|돌다
+spit|spat|spat|뱉다
+split|split|split|나누다
+spoil|spoiled/spoilt|spoiled/spoilt|망치다
+spread|spread|spread|퍼지다
+spring|sprang|sprung|튀어 오르다
+stand|stood|stood|서다
+steal|stole|stolen|훔치다
+stick|stuck|stuck|붙다
+sting|stung|stung|쏘다
+strike|struck|struck|치다
+strive|strove|striven|노력하다
+swear|swore|sworn|맹세하다
+sweep|swept|swept|쓸다
+swim|swam|swum|수영하다
+swing|swung|swung|휘두르다
+take|took|taken|가져가다
+teach|taught|taught|가르치다
+tear|tore|torn|찢다
+tell|told|told|말해 주다
+think|thought|thought|생각하다
+throw|threw|thrown|던지다
+understand|understood|understood|이해하다
+undertake|undertook|undertaken|떠맡다
+upset|upset|upset|속상하게 하다
+wake|woke|woken|깨다
+wear|wore|worn|입다
+weep|wept|wept|울다
+win|won|won|이기다
+wind|wound|wound|감다
+withdraw|withdrew|withdrawn|인출하다
+write|wrote|written|쓰다

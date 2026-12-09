@@ -1,0 +1,222 @@
+above|prep.|~ 위에|The light is above the table.|전등은 탁자 위에 있다.
+actress|n.|여배우|She is a famous actress.|그녀는 유명한 여배우다.
+afterward|adv.|나중에, 그 후에|We had coffee afterward.|우리는 그 후에 커피를 마셨다.
+alright|adj.|괜찮은|Are you alright?|괜찮아?
+apology|n.|사과|Please accept my apology.|제 사과를 받아 주세요.
+appetite|n.|식욕|I have no appetite today.|오늘은 입맛이 없다.
+awesome|adj.|굉장한|That was awesome!|정말 굉장했어!
+backpack|n.|배낭|I carry a backpack to work.|나는 배낭을 메고 출근한다.
+baggage|n.|짐, 수하물|Where is the baggage claim?|수하물 찾는 곳이 어디예요?
+bakery|n.|빵집|There's a bakery near my house.|우리 집 근처에 빵집이 있다.
+balcony|n.|발코니|We had breakfast on the balcony.|우리는 발코니에서 아침을 먹었다.
+banana|n.|바나나|I eat a banana before golf.|나는 골프 전에 바나나를 먹는다.
+basement|n.|지하실|The gym is in the basement.|헬스장은 지하에 있다.
+basketball|n.|농구|My son plays basketball.|우리 아들은 농구를 한다.
+beginner|n.|초보자|This course is for beginners.|이 과정은 초보자용이다.
+beverage|n.|음료|Beverages are free.|음료는 무료다.
+bike|n.|자전거|I ride my bike to the park.|나는 자전거를 타고 공원에 간다.
+bless|v.|축복하다|Bless you!|(재채기한 사람에게) 몸조심해!
+boost|v.|높이다, 북돋우다|Coffee boosts my energy.|커피는 내 기운을 북돋운다.
+bore|v.|지루하게 하다|His speech bored everyone.|그의 연설은 모두를 지루하게 했다.
+boundary|n.|경계|The ball went out of bounds past the boundary.|공이 경계선을 넘어 OB가 났다.
+brake|n.|브레이크|Hit the brakes!|브레이크 밟아!
+bride|n.|신부|The bride looked beautiful.|신부가 아름다웠다.
+bubble|n.|거품|The kids blew bubbles.|아이들이 비눗방울을 불었다.
+bucket|n.|양동이|A bucket of balls, please.|공 한 바구니 주세요.
+bug|n.|벌레, 버그|There's a bug in the program.|프로그램에 버그가 있다.
+burden|n.|부담|I don't want to be a burden.|부담이 되고 싶지 않아.
+burger|n.|햄버거|Let's grab a burger.|햄버거 먹자.
+butterfly|n.|나비|I have butterflies in my stomach.|긴장돼서 가슴이 두근거려.
+cabin|n.|오두막, 객실|We rented a cabin in the mountains.|우리는 산속 오두막을 빌렸다.
+calorie|n.|칼로리|This drink has no calories.|이 음료는 칼로리가 없다.
+campus|n.|캠퍼스|The campus is beautiful.|캠퍼스가 아름답다.
+candy|n.|사탕|The kids love candy.|아이들은 사탕을 좋아한다.
+carrot|n.|당근|Rabbits like carrots.|토끼는 당근을 좋아한다.
+cart|n.|카트|We rode in a golf cart.|우리는 골프 카트를 탔다.
+cartoon|n.|만화|My kids watch cartoons.|우리 아이들은 만화를 본다.
+casual|adj.|평상시의, 격식 없는|Wear casual clothes.|편한 옷을 입어.
+catalog|n.|카탈로그|Look at the catalog.|카탈로그를 봐.
+caution|n.|주의|Use caution on wet roads.|젖은 도로에서는 주의하세요.
+cave|n.|동굴|We explored a cave.|우리는 동굴을 탐험했다.
+celebrity|n.|유명 인사|I saw a celebrity at the airport.|공항에서 연예인을 봤다.
+chaos|n.|혼돈|The airport was in chaos.|공항은 아수라장이었다.
+charm|n.|매력|She has a lot of charm.|그녀는 매력이 넘친다.
+charming|adj.|매력적인|What a charming village!|정말 매력적인 마을이다!
+cherry|n.|체리|I love cherry blossoms.|나는 벚꽃을 좋아한다.
+chew|v.|씹다|Chew your food well.|음식을 잘 씹어.
+chin|n.|턱|Keep your chin up.|기운 내.
+chopsticks|n.|젓가락|Can you use chopsticks?|젓가락 쓸 줄 알아요?
+clap|v.|박수 치다|Everyone clapped.|모두가 박수를 쳤다.
+clarify|v.|명확히 하다|Could you clarify that?|그걸 명확히 설명해 주실래요?
+closet|n.|옷장|Hang it in the closet.|옷장에 걸어.
+comic|adj.|웃기는, 만화의|I read comic books.|나는 만화책을 읽는다.
+commute|v.|통근하다|I commute by subway.|나는 지하철로 통근한다.
+compact|adj.|소형의|It's a compact car.|소형차다.
+compliment|n.|칭찬|Thanks for the compliment.|칭찬 고마워요.
+compromise|n.|타협|We reached a compromise.|우리는 타협에 이르렀다.
+confess|v.|고백하다|I have to confess something.|고백할 게 있어.
+confront|v.|맞서다|You need to confront the problem.|문제에 맞서야 해.
+convert|v.|전환하다|Convert dollars into won.|달러를 원화로 바꿔.
+cooperate|v.|협력하다|We need to cooperate.|우리는 협력해야 한다.
+corn|n.|옥수수|I like grilled corn.|나는 구운 옥수수를 좋아한다.
+corporation|n.|기업|It's a large corporation.|대기업이다.
+couch|n.|소파|I fell asleep on the couch.|소파에서 잠들었다.
+counter|n.|계산대|Pay at the counter.|계산대에서 결제하세요.
+crawl|v.|기어가다|The baby is crawling.|아기가 기어 다닌다.
+crown|n.|왕관|The queen wore a crown.|여왕은 왕관을 썼다.
+cruise|n.|크루즈 여행|We went on a cruise.|우리는 크루즈 여행을 갔다.
+crush|n.|홀딱 반함|I had a crush on her.|나는 그녀에게 반했었다.
+cuisine|n.|요리|I love Italian cuisine.|나는 이탈리아 요리를 좋아한다.
+curiosity|n.|호기심|Curiosity helps you learn.|호기심은 배움에 도움이 된다.
+curve|n.|곡선|The road has a sharp curve.|도로에 급커브가 있다.
+cushion|n.|쿠션|Put a cushion behind your back.|등 뒤에 쿠션을 대.
+dairy|n.|유제품|I can't eat dairy.|나는 유제품을 못 먹는다.
+deer|n.|사슴|We saw a deer on the course.|코스에서 사슴을 봤다.
+dessert|n.|디저트|What's for dessert?|디저트는 뭐야?
+dolphin|n.|돌고래|We saw dolphins in the sea.|바다에서 돌고래를 봤다.
+dot|n.|점|Connect the dots.|점들을 이어.
+drum|n.|북, 드럼|He plays the drums.|그는 드럼을 연주한다.
+duck|n.|오리|There are ducks in the pond.|연못에 오리가 있다.
+elbow|n.|팔꿈치|Keep your left elbow straight.|왼쪽 팔꿈치를 펴.
+elephant|n.|코끼리|Elephants are huge.|코끼리는 거대하다.
+eyebrow|n.|눈썹|She raised her eyebrows.|그녀는 눈썹을 치켜올렸다.
+fake|adj.|가짜의|That's a fake bag.|그건 가짜 가방이다.
+fame|n.|명성|He found fame and fortune.|그는 명성과 부를 얻었다.
+farewell|n.|작별|We had a farewell party.|우리는 송별회를 했다.
+feather|n.|깃털|It's as light as a feather.|깃털처럼 가볍다.
+fist|n.|주먹|He hit the table with his fist.|그는 주먹으로 탁자를 쳤다.
+flour|n.|밀가루|Mix the flour and eggs.|밀가루와 달걀을 섞어.
+fog|n.|안개|The fog was thick this morning.|오늘 아침 안개가 짙었다.
+folder|n.|폴더|Save it in this folder.|이 폴더에 저장해.
+forehead|n.|이마|He kissed her forehead.|그는 그녀의 이마에 입을 맞췄다.
+fountain|n.|분수|Let's meet by the fountain.|분수 옆에서 만나자.
+frog|n.|개구리|I can hear frogs at night.|밤에 개구리 소리가 들린다.
+garlic|n.|마늘|Korean food uses a lot of garlic.|한국 음식에는 마늘이 많이 들어간다.
+gear|n.|장비, 기어|I bought new golf gear.|새 골프 장비를 샀다.
+ghost|n.|유령|Do you believe in ghosts?|유령을 믿어?
+giant|adj.|거대한|It's a giant company.|거대 기업이다.
+glue|n.|접착제|Use glue to fix it.|접착제로 붙여.
+goat|n.|염소|The goat is eating grass.|염소가 풀을 먹고 있다.
+gossip|n.|소문, 험담|Don't listen to gossip.|소문에 귀 기울이지 마.
+grape|n.|포도|I bought some grapes.|포도를 좀 샀다.
+grill|v.|굽다|Let's grill some meat.|고기를 좀 굽자.
+hammer|n.|망치|Pass me the hammer.|망치 좀 건네줘.
+handbag|n.|핸드백|She lost her handbag.|그녀는 핸드백을 잃어버렸다.
+handsome|adj.|잘생긴|He is very handsome.|그는 아주 잘생겼다.
+harbor|n.|항구|The boats are in the harbor.|배들이 항구에 있다.
+helmet|n.|헬멧|Wear a helmet when you ride.|탈 때는 헬멧을 써.
+hip|n.|엉덩이, 골반|Turn your hips.|골반을 돌려.
+homeless|adj.|집 없는|We helped homeless people.|우리는 노숙인들을 도왔다.
+honeymoon|n.|신혼여행|We went to Hawaii on our honeymoon.|우리는 하와이로 신혼여행을 갔다.
+hook|n.|고리, 훅|My ball hooked to the left.|내 공이 왼쪽으로 훅이 났다.
+hug|v.|껴안다|Give me a hug.|안아 줘.
+hunger|n.|배고픔|Many children suffer from hunger.|많은 아이들이 굶주림에 시달린다.
+jar|n.|병, 단지|Open the jar.|병을 열어.
+jog|v.|조깅하다|I jog every morning.|나는 매일 아침 조깅한다.
+jungle|n.|정글|It's like a jungle out there.|밖은 정글 같아.
+kettle|n.|주전자|I brought an electric kettle.|전기 주전자를 챙겨 갔다.
+kite|n.|연|The kids are flying kites.|아이들이 연을 날리고 있다.
+ladder|n.|사다리|Climb the ladder carefully.|사다리를 조심해서 올라가.
+laundry|n.|세탁물|I need to do the laundry.|빨래를 해야 해.
+lawn|n.|잔디밭|He is mowing the lawn.|그는 잔디를 깎고 있다.
+leak|v.|새다|The roof is leaking.|지붕이 샌다.
+lettuce|n.|상추|Wrap the meat in lettuce.|고기를 상추에 싸.
+lion|n.|사자|The lion is the king of animals.|사자는 동물의 왕이다.
+lobby|n.|로비|Meet me in the hotel lobby.|호텔 로비에서 만나.
+locker|n.|사물함|Put your bag in the locker.|가방을 사물함에 넣어.
+lung|n.|폐|Smoking damages your lungs.|흡연은 폐를 손상시킨다.
+mango|n.|망고|This mango is sweet.|이 망고는 달다.
+medal|n.|메달|He won a gold medal.|그는 금메달을 땄다.
+melon|n.|멜론|I like melon.|나는 멜론을 좋아한다.
+microwave|n.|전자레인지|Heat it in the microwave.|전자레인지에 데워.
+mint|n.|박하, 민트|Do you want a mint?|민트 사탕 줄까?
+monkey|n.|원숭이|The monkey climbed the tree.|원숭이가 나무에 올라갔다.
+mosquito|n.|모기|I got bitten by a mosquito.|모기에 물렸다.
+motorcycle|n.|오토바이|He rides a motorcycle.|그는 오토바이를 탄다.
+mushroom|n.|버섯|Add some mushrooms.|버섯을 좀 넣어.
+napkin|n.|냅킨|Can I have a napkin?|냅킨 좀 주실래요?
+necklace|n.|목걸이|He gave her a necklace.|그는 그녀에게 목걸이를 줬다.
+noodle|n.|국수, 면|I brought instant noodles.|라면을 가져갔다.
+pajamas|n.|잠옷|I'm still in my pajamas.|나 아직 잠옷 차림이야.
+pancake|n.|팬케이크|I had pancakes for breakfast.|아침으로 팬케이크를 먹었다.
+parcel|n.|소포|I sent a parcel to China.|중국으로 소포를 보냈다.
+peach|n.|복숭아|Peaches are sweet in summer.|여름에는 복숭아가 달다.
+peanut|n.|땅콩|I'm allergic to peanuts.|나는 땅콩 알레르기가 있다.
+perfume|n.|향수|What perfume are you wearing?|무슨 향수 뿌렸어?
+pillow|n.|베개|Can I have another pillow?|베개 하나 더 주실래요?
+pizza|n.|피자|Let's order pizza.|피자 시키자.
+pond|n.|연못|My ball went into the pond.|내 공이 연못에 빠졌다.
+puppy|n.|강아지|We got a new puppy.|우리는 새 강아지를 데려왔다.
+purse|n.|지갑, 핸드백|She left her purse in the taxi.|그녀는 택시에 지갑을 두고 내렸다.
+rabbit|n.|토끼|My daughter has a pet rabbit.|우리 딸은 토끼를 키운다.
+rainbow|n.|무지개|Look, a rainbow!|봐, 무지개야!
+referee|n.|심판|The referee blew the whistle.|심판이 호루라기를 불었다.
+rhythm|n.|리듬|Keep a smooth rhythm in your swing.|스윙의 리듬을 부드럽게 유지해.
+rubber|n.|고무|The ball is made of rubber.|공은 고무로 만들어졌다.
+salmon|n.|연어|I ordered grilled salmon.|연어구이를 주문했다.
+sausage|n.|소시지|I had sausages and eggs.|소시지와 달걀을 먹었다.
+scarf|n.|목도리|Wear a scarf. It's cold.|목도리 해. 추워.
+scissors|n.|가위|Where are the scissors?|가위 어디 있어?
+seafood|n.|해산물|I love seafood.|나는 해산물을 좋아한다.
+shampoo|n.|샴푸|We're out of shampoo.|샴푸가 떨어졌다.
+shorts|n.|반바지|I wore shorts on the course.|코스에서 반바지를 입었다.
+shrimp|n.|새우|I'm allergic to shrimp.|나는 새우 알레르기가 있다.
+ski|v.|스키를 타다|Do you ski?|스키 타요?
+skip|v.|건너뛰다|Don't skip breakfast.|아침 거르지 마.
+slipper|n.|슬리퍼|Wear slippers in the house.|집에서는 슬리퍼를 신어.
+sneeze|v.|재채기하다|I keep sneezing.|계속 재채기가 나.
+soccer|n.|축구|My son plays soccer.|우리 아들은 축구를 한다.
+sofa|n.|소파|Sit on the sofa.|소파에 앉아.
+spider|n.|거미|There's a spider on the wall.|벽에 거미가 있다.
+squirrel|n.|다람쥐|A squirrel took my snack.|다람쥐가 내 간식을 가져갔다.
+stadium|n.|경기장|The stadium was full.|경기장이 꽉 찼다.
+stew|n.|찌개, 스튜|Kimchi stew is my favorite.|김치찌개를 제일 좋아한다.
+strawberry|n.|딸기|I bought strawberries.|딸기를 샀다.
+sunglasses|n.|선글라스|Don't forget your sunglasses.|선글라스 잊지 마.
+sunrise|n.|일출|We watched the sunrise.|우리는 일출을 봤다.
+sunset|n.|일몰|The sunset was beautiful.|노을이 아름다웠다.
+sweat|v.|땀 흘리다|I sweat a lot in summer.|나는 여름에 땀을 많이 흘린다.
+tiger|n.|호랑이|The tiger is a symbol of Korea.|호랑이는 한국의 상징이다.
+toothbrush|n.|칫솔|I forgot my toothbrush.|칫솔을 깜빡했다.
+tray|n.|쟁반|Put the cups on the tray.|컵을 쟁반에 올려.
+turkey|n.|칠면조|We had turkey for dinner.|저녁으로 칠면조를 먹었다.
+turtle|n.|거북|The turtle walks slowly.|거북은 느리게 걷는다.
+vase|n.|꽃병|Put the flowers in a vase.|꽃을 꽃병에 꽂아.
+violin|n.|바이올린|She plays the violin.|그녀는 바이올린을 연주한다.
+vitamin|n.|비타민|I take vitamins every day.|나는 매일 비타민을 먹는다.
+wardrobe|n.|옷장|My wardrobe is full.|내 옷장은 꽉 찼다.
+watermelon|n.|수박|Watermelon is great in summer.|여름엔 수박이 최고다.
+whale|n.|고래|We saw a whale from the boat.|배에서 고래를 봤다.
+whistle|n.|호루라기|The referee blew his whistle.|심판이 호루라기를 불었다.
+wolf|n.|늑대|The wolf howled at the moon.|늑대가 달을 보고 울었다.
+yogurt|n.|요구르트|I eat yogurt every morning.|나는 매일 아침 요구르트를 먹는다.
+zoo|n.|동물원|We took the kids to the zoo.|우리는 아이들을 동물원에 데려갔다.
+ankle|n.|발목|I twisted my ankle.|발목을 삐었다.
+athlete|n.|운동선수|He is a professional athlete.|그는 프로 운동선수다.
+auction|n.|경매|They sold it at an auction.|그들은 그것을 경매로 팔았다.
+banner|n.|현수막|There's a big banner at the entrance.|입구에 큰 현수막이 있다.
+barrier|n.|장벽|Language can be a barrier.|언어가 장벽이 될 수 있다.
+bias|n.|편견|We need to avoid bias.|편견을 피해야 한다.
+bleed|v.|피가 나다|My nose is bleeding.|코피가 난다.
+blend|v.|섞다|Blend the fruit and milk.|과일과 우유를 갈아 섞어.
+bully|v.|괴롭히다|Don't bully others.|다른 사람을 괴롭히지 마.
+bump|v.|부딪치다|I bumped into an old friend.|옛 친구와 우연히 마주쳤다.
+cease|v.|중단하다|The factory ceased production.|공장은 생산을 중단했다.
+cite|v.|인용하다|Cite your sources.|출처를 밝혀.
+civilian|n.|민간인|Many civilians were hurt.|많은 민간인이 다쳤다.
+classify|v.|분류하다|Classify the files by date.|파일을 날짜별로 분류해.
+compensate|v.|보상하다|They will compensate you for the delay.|지연에 대해 보상해 줄 것이다.
+competent|adj.|유능한|She is a competent lawyer.|그녀는 유능한 변호사다.
+comprehend|v.|이해하다|I can't comprehend it.|그걸 이해할 수가 없다.
+conscience|n.|양심|I have a clear conscience.|나는 양심에 거리낄 게 없다.
+consecutive|adj.|연속적인|It rained for three consecutive days.|사흘 연속 비가 왔다.
+conserve|v.|아끼다, 보존하다|Conserve energy.|에너지를 아껴.
+contradict|v.|모순되다, 반박하다|His story contradicts the facts.|그의 이야기는 사실과 모순된다.
+controversy|n.|논란|The decision caused controversy.|그 결정은 논란을 일으켰다.
+convey|v.|전달하다|It's hard to convey my feelings in English.|영어로 내 감정을 전하기 어렵다.
+coordinate|v.|조정하다|She coordinates the events.|그녀는 행사를 조율한다.
+correspond|v.|일치하다, 서신을 주고받다|The data doesn't correspond.|데이터가 일치하지 않는다.
+corrupt|adj.|부패한|The officials were corrupt.|관리들이 부패했다.
+courtesy|n.|예의|It's common courtesy.|그건 기본 예의다.
+credible|adj.|믿을 수 있는|Is the source credible?|그 출처는 믿을 만해?
+crisp|adj.|바삭한, 상쾌한|The air is crisp this morning.|오늘 아침 공기가 상쾌하다.

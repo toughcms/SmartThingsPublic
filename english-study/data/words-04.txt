@@ -1,0 +1,371 @@
+ice|n.|얼음|Can I have some ice?|얼음 좀 주실래요?
+idea|n.|생각, 아이디어|That's a great idea!|좋은 생각이야!
+ideal|adj.|이상적인|It's the ideal place for golf.|골프 치기에 이상적인 장소다.
+identify|v.|확인하다, 알아보다|Can you identify the problem?|문제를 찾아낼 수 있어?
+identity|n.|신원, 정체성|Please show proof of identity.|신분증을 보여 주세요.
+if|conj.|만약 ~라면|If it rains, we'll stay home.|비가 오면 집에 있을 거야.
+ignore|v.|무시하다|Don't ignore me.|날 무시하지 마.
+ill|adj.|아픈|She is ill in bed.|그녀는 아파서 누워 있다.
+illegal|adj.|불법의|Parking here is illegal.|여기 주차하는 건 불법이다.
+illness|n.|병|He recovered from his illness.|그는 병에서 회복했다.
+image|n.|이미지, 영상|The image is blurry.|이미지가 흐릿하다.
+imagination|n.|상상력|Children have great imagination.|아이들은 상상력이 풍부하다.
+imagine|v.|상상하다|Imagine you're on a beach.|해변에 있다고 상상해 봐.
+immediate|adj.|즉각적인|We need an immediate answer.|즉각적인 답이 필요하다.
+immediately|adv.|즉시|Call me immediately.|즉시 전화해.
+immigrant|n.|이민자|Many immigrants live here.|이곳에는 이민자가 많이 산다.
+impact|n.|영향|It had a big impact on me.|그것은 나에게 큰 영향을 주었다.
+implement|v.|실행하다|We will implement the plan.|우리는 그 계획을 실행할 것이다.
+imply|v.|암시하다|What are you implying?|무슨 뜻으로 하는 말이야?
+import|n.|수입|Oil is a major import.|석유는 주요 수입품이다.
+importance|n.|중요성|I know the importance of health.|나는 건강의 중요성을 안다.
+important|adj.|중요한|This meeting is important.|이 회의는 중요하다.
+impose|v.|부과하다|They imposed a new tax.|그들은 새 세금을 부과했다.
+impossible|adj.|불가능한|Nothing is impossible.|불가능한 건 없다.
+impress|v.|감명을 주다|Your English impressed me.|네 영어 실력에 감탄했어.
+impressed|adj.|감명받은|I was impressed by the view.|경치에 감탄했다.
+impression|n.|인상|First impressions are important.|첫인상은 중요하다.
+impressive|adj.|인상적인|Your score is impressive.|네 점수는 인상적이야.
+improve|v.|향상시키다|I want to improve my English.|영어 실력을 늘리고 싶다.
+improvement|n.|향상|There's a big improvement.|크게 나아졌다.
+in|prep.|~ 안에|The keys are in my bag.|열쇠는 내 가방 안에 있다.
+incident|n.|사건|There was an incident at the airport.|공항에서 사건이 있었다.
+include|v.|포함하다|Breakfast is included.|조식이 포함되어 있다.
+including|prep.|~을 포함하여|Ten people came, including me.|나를 포함해 열 명이 왔다.
+income|n.|소득|My income is not high.|내 소득은 높지 않다.
+increase|v.|증가하다|Prices increased this year.|올해 물가가 올랐다.
+increasingly|adv.|점점 더|It's increasingly popular.|그것은 점점 더 인기를 얻고 있다.
+incredible|adj.|믿을 수 없는|The view was incredible.|경치가 믿을 수 없을 정도였다.
+indeed|adv.|정말, 실제로|It was indeed a great day.|정말 멋진 날이었다.
+independent|adj.|독립적인|She is very independent.|그녀는 아주 독립적이다.
+index|n.|색인, 지수|Check the index at the back.|뒤쪽의 색인을 확인해.
+indicate|v.|나타내다|The sign indicates danger.|그 표지판은 위험을 나타낸다.
+individual|n.|개인|Each individual is different.|개인은 저마다 다르다.
+indoor|adj.|실내의|There's an indoor golf range.|실내 골프 연습장이 있다.
+industrial|adj.|산업의|It's an industrial area.|그곳은 산업 지역이다.
+industry|n.|산업|He works in the car industry.|그는 자동차 산업에서 일한다.
+inevitable|adj.|피할 수 없는|Change is inevitable.|변화는 피할 수 없다.
+infection|n.|감염|I have an ear infection.|귀에 염증이 생겼다.
+influence|n.|영향(력)|He has a lot of influence.|그는 영향력이 크다.
+inform|v.|알리다|Please inform me of any changes.|변경 사항이 있으면 알려 주세요.
+informal|adj.|격식 없는|It's an informal meeting.|격식 없는 모임이다.
+information|n.|정보|I need more information.|정보가 더 필요하다.
+ingredient|n.|재료|What are the ingredients?|재료가 뭐예요?
+initial|adj.|처음의|My initial reaction was surprise.|처음 반응은 놀람이었다.
+initially|adv.|처음에|Initially, I didn't like it.|처음에는 그게 싫었다.
+initiative|n.|계획, 주도권|Take the initiative.|먼저 나서서 해.
+injure|v.|다치게 하다|He injured his back.|그는 허리를 다쳤다.
+injured|adj.|부상당한|Two people were injured.|두 명이 다쳤다.
+injury|n.|부상|He has a knee injury.|그는 무릎 부상이 있다.
+innocent|adj.|무죄의, 순진한|He is innocent.|그는 무죄다.
+innovation|n.|혁신|Innovation is the key to success.|혁신이 성공의 열쇠다.
+input|n.|입력, 의견|Thanks for your input.|의견 고마워요.
+insect|n.|곤충|I hate insects.|나는 벌레가 싫다.
+inside|prep.|~ 안에|Let's go inside.|안으로 들어가자.
+insight|n.|통찰력|He has great insight.|그는 통찰력이 뛰어나다.
+insist|v.|주장하다|He insisted on paying.|그는 자기가 내겠다고 고집했다.
+inspect|v.|점검하다|They inspected the car.|그들은 차를 점검했다.
+inspiration|n.|영감|Nature is my inspiration.|자연이 내 영감의 원천이다.
+inspire|v.|영감을 주다|Your story inspired me.|네 이야기에 감명받았어.
+install|v.|설치하다|I installed Ubuntu.|나는 우분투를 설치했다.
+instance|n.|사례|For instance, I play golf.|예를 들어, 나는 골프를 친다.
+instant|adj.|즉석의|I brought instant noodles.|라면을 가져갔다.
+instead|adv.|대신에|Let's have tea instead.|대신 차를 마시자.
+institute|n.|기관, 연구소|He works at a research institute.|그는 연구소에서 일한다.
+institution|n.|기관|It's a financial institution.|그건 금융 기관이다.
+instruction|n.|지시, 설명서|Read the instructions first.|먼저 설명서를 읽어.
+instructor|n.|강사|My golf instructor is great.|내 골프 강사는 훌륭하다.
+instrument|n.|악기, 기구|Do you play an instrument?|악기 연주해요?
+insurance|n.|보험|Do you have travel insurance?|여행자 보험 있어요?
+intelligent|adj.|똑똑한|She is very intelligent.|그녀는 아주 똑똑하다.
+intend|v.|의도하다|I intend to retire next year.|나는 내년에 은퇴할 생각이다.
+intense|adj.|강렬한|The heat was intense.|더위가 강렬했다.
+intention|n.|의도|I had no intention of hurting you.|너를 상처 줄 의도는 없었어.
+interest|n.|관심, 이자|I have an interest in history.|나는 역사에 관심이 있다.
+interested|adj.|관심 있는|Are you interested in golf?|골프에 관심 있어요?
+interesting|adj.|흥미로운|That's an interesting idea.|흥미로운 생각이다.
+internal|adj.|내부의|It's an internal problem.|그건 내부 문제다.
+international|adj.|국제적인|It's an international company.|그건 국제적인 회사다.
+internet|n.|인터넷|The internet is down.|인터넷이 안 된다.
+interpret|v.|해석하다, 통역하다|Can you interpret for me?|통역 좀 해 줄 수 있어?
+interrupt|v.|방해하다, 끼어들다|Sorry to interrupt.|말씀 중에 죄송합니다.
+interview|n.|면접, 인터뷰|I have a job interview.|면접이 있다.
+into|prep.|~ 안으로|The ball rolled into the cup.|공이 컵 안으로 굴러 들어갔다.
+introduce|v.|소개하다|Let me introduce myself.|제 소개를 할게요.
+introduction|n.|소개, 도입|Read the introduction first.|서문을 먼저 읽어.
+invent|v.|발명하다|Who invented the phone?|누가 전화를 발명했지?
+invention|n.|발명(품)|It was a great invention.|그것은 위대한 발명이었다.
+invest|v.|투자하다|I invested in stocks.|나는 주식에 투자했다.
+investigate|v.|조사하다|The police are investigating.|경찰이 조사하고 있다.
+investigation|n.|조사|The investigation is ongoing.|조사가 진행 중이다.
+investment|n.|투자|It's a good investment.|좋은 투자다.
+invitation|n.|초대(장)|Thanks for the invitation.|초대해 줘서 고마워.
+invite|v.|초대하다|I invited him to dinner.|그를 저녁 식사에 초대했다.
+involve|v.|포함하다, 관련시키다|The job involves travel.|그 일은 출장이 따른다.
+involved|adj.|관련된|Who else was involved?|또 누가 관련됐어?
+iron|n.|철, 다리미, 아이언|I hit a 7 iron.|7번 아이언으로 쳤다.
+island|n.|섬|Jeju is a beautiful island.|제주는 아름다운 섬이다.
+issue|n.|문제, 사안|That's a big issue.|그건 큰 문제다.
+item|n.|항목, 물품|How many items do you have?|물건이 몇 개예요?
+jacket|n.|재킷|Take a jacket. It's cold.|재킷 챙겨. 추워.
+jail|n.|감옥|He went to jail.|그는 감옥에 갔다.
+jam|n.|잼, 혼잡|We were stuck in a traffic jam.|우리는 교통 체증에 갇혔다.
+jeans|n.|청바지|I usually wear jeans.|나는 주로 청바지를 입는다.
+jewelry|n.|보석류|She loves jewelry.|그녀는 보석을 좋아한다.
+job|n.|일, 직업|I like my job.|나는 내 일이 좋다.
+join|v.|가입하다, 함께하다|Can I join you?|같이 해도 될까?
+joint|adj.|공동의|It's a joint project.|공동 프로젝트다.
+joke|n.|농담|He told a funny joke.|그는 웃긴 농담을 했다.
+journalist|n.|기자|She is a journalist.|그녀는 기자다.
+journey|n.|여행, 여정|Have a safe journey.|안전한 여행 되세요.
+joy|n.|기쁨|She cried with joy.|그녀는 기뻐서 울었다.
+judge|v.|판단하다|Don't judge people by their looks.|외모로 사람을 판단하지 마.
+juice|n.|주스|Orange juice, please.|오렌지 주스 주세요.
+jump|v.|뛰다|The kids jumped into the pool.|아이들이 수영장으로 뛰어들었다.
+junior|adj.|하급의, 손아래의|He is a junior manager.|그는 하급 관리자다.
+jury|n.|배심원단|The jury found him guilty.|배심원단은 그에게 유죄를 선고했다.
+just|adv.|막, 그저|I just arrived.|막 도착했어.
+justice|n.|정의|They fought for justice.|그들은 정의를 위해 싸웠다.
+justify|v.|정당화하다|You can't justify that.|그건 정당화할 수 없어.
+keen|adj.|열정적인|He's a keen golfer.|그는 열성적인 골퍼다.
+keep|v.|유지하다, 계속하다|Keep going!|계속해!
+key|n.|열쇠, 핵심|I lost my car key.|차 키를 잃어버렸다.
+keyboard|n.|키보드|The keyboard isn't working.|키보드가 작동하지 않는다.
+kick|v.|차다|He kicked the ball.|그는 공을 찼다.
+kid|n.|아이|How are your kids?|아이들은 잘 지내요?
+kill|v.|죽이다|Smoking can kill you.|흡연은 목숨을 앗아갈 수 있다.
+kilometer|n.|킬로미터|It's two kilometers away.|2킬로미터 떨어져 있다.
+kind|adj.|친절한|You're very kind.|정말 친절하시네요.
+king|n.|왕|He is the king of the country.|그는 그 나라의 왕이다.
+kiss|v.|키스하다|She kissed her baby.|그녀는 아기에게 입을 맞췄다.
+kitchen|n.|부엌|Mom is in the kitchen.|엄마는 부엌에 계신다.
+knee|n.|무릎|My knee hurts.|무릎이 아프다.
+knife|n.|칼|Be careful with the knife.|칼 조심해.
+knock|v.|두드리다|Someone is knocking on the door.|누가 문을 두드리고 있다.
+know|v.|알다|I don't know.|몰라요.
+knowledge|n.|지식|He has a lot of knowledge.|그는 지식이 많다.
+lab|n.|실험실|She works in a lab.|그녀는 실험실에서 일한다.
+label|n.|라벨, 상표|Read the label.|라벨을 읽어 봐.
+labor|n.|노동|Labor costs are rising.|인건비가 오르고 있다.
+lack|n.|부족|I'm tired from lack of sleep.|잠이 부족해서 피곤하다.
+lady|n.|숙녀, 여성|Ladies and gentlemen!|신사 숙녀 여러분!
+lake|n.|호수|We walked around the lake.|우리는 호수 주변을 걸었다.
+lamp|n.|램프, 전등|Turn on the lamp.|전등을 켜.
+land|v.|착륙하다, 떨어지다|The ball landed on the green.|공이 그린에 떨어졌다.
+landscape|n.|풍경|The landscape is beautiful.|풍경이 아름답다.
+lane|n.|차선, 골목|Stay in the right lane.|오른쪽 차선을 유지해.
+language|n.|언어|How many languages do you speak?|몇 개 언어를 해요?
+laptop|n.|노트북|I bought a new laptop.|새 노트북을 샀다.
+large|adj.|큰|I'd like a large coffee.|큰 사이즈 커피로 주세요.
+largely|adv.|주로|It's largely my fault.|그건 주로 내 잘못이다.
+last|adj.|지난, 마지막의|I saw her last week.|지난주에 그녀를 봤다.
+late|adj.|늦은|Sorry, I'm late.|늦어서 미안해요.
+lately|adv.|최근에|I've been busy lately.|요즘 바빴어.
+later|adv.|나중에|See you later.|나중에 봐.
+latest|adj.|최신의|This is the latest model.|이게 최신 모델이다.
+laugh|v.|웃다|Don't laugh at me.|나를 비웃지 마.
+launch|v.|출시하다|They launched a new product.|그들은 신제품을 출시했다.
+law|n.|법|It's against the law.|그건 법에 어긋난다.
+lawyer|n.|변호사|I need a lawyer.|변호사가 필요하다.
+lay|v.|놓다, 눕히다|Lay the baby on the bed.|아기를 침대에 눕혀.
+layer|n.|층|Wear several layers.|옷을 여러 겹 입어.
+lazy|adj.|게으른|Don't be lazy.|게으름 피우지 마.
+lead|v.|이끌다|She leads the team.|그녀가 팀을 이끈다.
+leader|n.|지도자|He is a good leader.|그는 좋은 리더다.
+leadership|n.|리더십|She showed great leadership.|그녀는 뛰어난 리더십을 보여 줬다.
+leaf|n.|잎|The leaves are turning red.|잎이 빨갛게 물들고 있다.
+league|n.|리그|They play in the top league.|그들은 최상위 리그에서 뛴다.
+lean|v.|기대다|Don't lean on the door.|문에 기대지 마.
+learn|v.|배우다|I'm learning English.|나는 영어를 배우고 있다.
+least|adv.|가장 적게|At least try it.|적어도 시도는 해 봐.
+leather|n.|가죽|It's a leather bag.|그건 가죽 가방이다.
+leave|v.|떠나다, 남기다|I leave the office at six.|나는 6시에 퇴근한다.
+lecture|n.|강의|The lecture was long.|강의가 길었다.
+left|adj.|왼쪽의|Turn left here.|여기서 왼쪽으로 돌아.
+leg|n.|다리|I broke my leg.|다리가 부러졌다.
+legal|adj.|법률의, 합법적인|Is it legal?|그거 합법이야?
+leisure|n.|여가|What do you do in your leisure time?|여가 시간에 뭐 해요?
+lemon|n.|레몬|Tea with lemon, please.|레몬 넣은 차 주세요.
+lend|v.|빌려주다|Can you lend me your car?|차 좀 빌려줄래?
+length|n.|길이|What's the length of this hole?|이 홀의 길이가 얼마야?
+less|adv.|더 적게|I want to eat less sugar.|설탕을 덜 먹고 싶다.
+lesson|n.|수업, 교훈|I take golf lessons.|나는 골프 레슨을 받는다.
+let|v.|~하게 하다|Let me help you.|내가 도와줄게.
+letter|n.|편지, 글자|I wrote a letter to her.|그녀에게 편지를 썼다.
+level|n.|수준|What's your English level?|영어 수준이 어느 정도예요?
+library|n.|도서관|I borrowed a book from the library.|도서관에서 책을 빌렸다.
+license|n.|면허|I have a driver's license.|나는 운전면허가 있다.
+lid|n.|뚜껑|Put the lid on the pot.|냄비에 뚜껑을 덮어.
+lie|v.|눕다, 거짓말하다|Don't lie to me.|나한테 거짓말하지 마.
+life|n.|삶, 생명|Life is short.|인생은 짧다.
+lifestyle|n.|생활 방식|He has a healthy lifestyle.|그는 건강한 생활 방식을 갖고 있다.
+lift|v.|들어 올리다|Can you lift this box?|이 상자 들 수 있어?
+light|n.|빛, 전등|Turn off the light.|불 꺼.
+lightly|adv.|가볍게|Hold the club lightly.|클럽을 가볍게 잡아.
+like|v.|좋아하다|I like playing golf.|나는 골프 치는 걸 좋아한다.
+likely|adj.|~할 것 같은|It's likely to rain.|비가 올 것 같다.
+limit|n.|한계, 제한|What's the speed limit?|제한 속도가 얼마예요?
+limited|adj.|제한된|We have limited time.|시간이 한정되어 있다.
+line|n.|선, 줄|Please wait in line.|줄 서서 기다려 주세요.
+link|n.|링크, 연결|Click the link.|링크를 클릭해.
+lip|n.|입술|My lips are dry.|입술이 건조하다.
+liquid|n.|액체|No liquids on the plane.|기내에 액체는 안 됩니다.
+list|n.|목록|Make a shopping list.|장보기 목록을 만들어.
+listen|v.|듣다|Listen to me.|내 말 들어 봐.
+literature|n.|문학|She studied English literature.|그녀는 영문학을 공부했다.
+little|adj.|작은, 조금|I speak a little English.|나는 영어를 조금 한다.
+live|v.|살다|Where do you live?|어디 살아요?
+lively|adj.|활기찬|The market was lively.|시장이 활기찼다.
+living|n.|생계|What do you do for a living?|무슨 일 하세요?
+load|n.|짐, 양|I have a heavy work load.|업무량이 많다.
+loan|n.|대출|I got a bank loan.|은행 대출을 받았다.
+local|adj.|지역의, 현지의|Try the local food.|현지 음식을 먹어 봐.
+locate|v.|위치시키다, 찾다|The hotel is located downtown.|호텔은 시내에 있다.
+location|n.|위치|What's the exact location?|정확한 위치가 어디예요?
+lock|v.|잠그다|Did you lock the door?|문 잠갔어?
+logical|adj.|논리적인|That's a logical answer.|논리적인 답이다.
+lonely|adj.|외로운|I feel lonely sometimes.|가끔 외로워.
+long|adj.|긴|It's a long story.|얘기가 길어.
+look|v.|보다|Look at this!|이것 좀 봐!
+loose|adj.|헐거운|This shirt is loose.|이 셔츠는 헐렁하다.
+lord|n.|주인, 영주|He's the lord of the castle.|그는 그 성의 영주다.
+lose|v.|잃다, 지다|I lost my wallet.|지갑을 잃어버렸다.
+loss|n.|손실|The company had a big loss.|회사가 큰 손실을 봤다.
+lost|adj.|길을 잃은|I think we're lost.|우리 길을 잃은 것 같아.
+lot|n.|많음|Thanks a lot!|정말 고마워!
+loud|adj.|시끄러운|The music is too loud.|음악이 너무 시끄럽다.
+loudly|adv.|큰 소리로|Don't talk so loudly.|그렇게 크게 말하지 마.
+love|v.|사랑하다|I love you.|사랑해.
+lovely|adj.|사랑스러운, 멋진|What a lovely day!|정말 멋진 날이야!
+low|adj.|낮은|The price is very low.|가격이 아주 낮다.
+lower|v.|낮추다|Lower your voice.|목소리 좀 낮춰.
+luck|n.|운|Good luck!|행운을 빌어!
+lucky|adj.|운이 좋은|You're so lucky!|넌 정말 운이 좋다!
+luggage|n.|짐, 수하물|My luggage is lost.|내 짐이 분실됐다.
+lunch|n.|점심|Let's have lunch together.|같이 점심 먹자.
+machine|n.|기계|The machine is broken.|기계가 고장 났다.
+mad|adj.|화난, 미친|Are you mad at me?|나한테 화났어?
+magazine|n.|잡지|I read a golf magazine.|골프 잡지를 읽는다.
+magic|n.|마법|It's like magic.|마법 같아.
+mail|n.|우편|Did you check the mail?|우편물 확인했어?
+main|adj.|주된|What's the main problem?|주된 문제가 뭐야?
+mainly|adv.|주로|I mainly work from home.|나는 주로 재택근무를 한다.
+maintain|v.|유지하다|Maintain a good posture.|좋은 자세를 유지해.
+maintenance|n.|유지 보수|The course is closed for maintenance.|코스가 정비로 문을 닫았다.
+major|adj.|주요한|It's a major problem.|그건 중대한 문제다.
+majority|n.|대다수|The majority agreed.|대다수가 동의했다.
+make|v.|만들다|I'll make coffee.|커피 만들게.
+male|adj.|남성의|Most golfers here are male.|여기 골퍼 대부분은 남성이다.
+mall|n.|쇼핑몰|Let's go to the mall.|쇼핑몰에 가자.
+man|n.|남자|Who is that man?|저 남자는 누구야?
+manage|v.|관리하다, 해내다|I managed to finish on time.|제시간에 겨우 끝냈다.
+management|n.|경영, 관리|He works in management.|그는 경영진에서 일한다.
+manager|n.|관리자|Can I speak to the manager?|매니저와 얘기할 수 있을까요?
+manner|n.|방식, 예절|He has good manners.|그는 예의가 바르다.
+manufacture|v.|제조하다|They manufacture cars.|그들은 자동차를 제조한다.
+many|det.|많은|How many people are coming?|몇 명이나 와?
+map|n.|지도|Look at the map.|지도를 봐.
+march|v.|행진하다|The soldiers marched.|군인들이 행진했다.
+mark|n.|표시, 점수|Put a mark here.|여기에 표시해.
+market|n.|시장|We went to the night market.|우리는 야시장에 갔다.
+marketing|n.|마케팅|She works in marketing.|그녀는 마케팅 일을 한다.
+marriage|n.|결혼|They have a happy marriage.|그들은 행복한 결혼 생활을 한다.
+married|adj.|결혼한|Are you married?|결혼하셨어요?
+marry|v.|결혼하다|Will you marry me?|나랑 결혼해 줄래?
+mass|n.|덩어리, 대량|There was a mass of people.|사람들이 엄청 많았다.
+massive|adj.|거대한|It was a massive project.|거대한 프로젝트였다.
+master|v.|숙달하다|It takes years to master golf.|골프를 마스터하려면 몇 년이 걸린다.
+match|n.|경기, 성냥|We won the match.|우리가 경기에서 이겼다.
+material|n.|재료, 자료|What material is this?|이건 무슨 재질이에요?
+math|n.|수학|I'm bad at math.|나는 수학을 못한다.
+matter|v.|중요하다|It doesn't matter.|상관없어.
+maximum|adj.|최대의|The maximum speed is 100.|최고 속도는 100이다.
+may|modal|~일지도 모른다, ~해도 된다|May I come in?|들어가도 될까요?
+maybe|adv.|아마|Maybe next time.|아마 다음에.
+mayor|n.|시장|The mayor opened the event.|시장이 행사를 개막했다.
+meal|n.|식사|Enjoy your meal.|맛있게 드세요.
+mean|v.|의미하다|What do you mean?|무슨 뜻이야?
+meaning|n.|의미|What's the meaning of this word?|이 단어 뜻이 뭐야?
+means|n.|수단|Email is the best means of contact.|이메일이 가장 좋은 연락 수단이다.
+meanwhile|adv.|그동안에|Meanwhile, I'll make dinner.|그동안 나는 저녁을 할게.
+measure|v.|측정하다|Measure the distance.|거리를 측정해.
+measurement|n.|치수, 측정|Take my measurements.|제 치수를 재 주세요.
+meat|n.|고기|I don't eat much meat.|나는 고기를 많이 먹지 않는다.
+mechanic|n.|정비공|The mechanic fixed my car.|정비공이 내 차를 고쳤다.
+media|n.|미디어|The media loves the story.|언론이 그 이야기를 좋아한다.
+medical|adj.|의료의|I need medical help.|의료 도움이 필요해요.
+medicine|n.|약|Take this medicine.|이 약을 먹어.
+medium|adj.|중간의|I'd like a medium coffee.|중간 사이즈 커피 주세요.
+meet|v.|만나다|Nice to meet you.|만나서 반가워요.
+meeting|n.|회의|I have a meeting at ten.|10시에 회의가 있다.
+member|n.|회원|I'm a member of the golf club.|나는 골프 클럽 회원이다.
+membership|n.|회원 자격|How much is the membership?|회원권이 얼마예요?
+memory|n.|기억, 메모리|I have a bad memory.|나는 기억력이 나쁘다.
+mental|adj.|정신의|Mental health is important.|정신 건강은 중요하다.
+mention|v.|언급하다|Don't mention it.|천만에요.
+menu|n.|메뉴|Can I see the menu?|메뉴 좀 볼 수 있을까요?
+mess|n.|엉망|My room is a mess.|내 방은 엉망이다.
+message|n.|메시지|Leave a message.|메시지를 남겨.
+metal|n.|금속|It's made of metal.|그건 금속으로 만들어졌다.
+method|n.|방법|This method works well.|이 방법은 효과가 좋다.
+meter|n.|미터|It was a 167-meter par 3.|167미터 파3였다.
+middle|n.|중간|It's in the middle of the room.|방 한가운데에 있다.
+midnight|n.|자정|I went to bed at midnight.|자정에 잤다.
+might|modal|~일지도 모른다|It might rain later.|이따가 비가 올지도 몰라.
+mild|adj.|온화한, 순한|The weather is mild.|날씨가 온화하다.
+military|adj.|군대의|He did military service.|그는 군 복무를 했다.
+milk|n.|우유|I drink milk every day.|나는 매일 우유를 마신다.
+million|num.|100만|The city has 10 million people.|그 도시 인구는 천만 명이다.
+mind|n.|마음, 정신|I changed my mind.|마음이 바뀌었어.
+mine|pron.|내 것|This bag is mine.|이 가방은 내 거야.
+minimum|adj.|최소의|What's the minimum age?|최소 나이가 몇 살이에요?
+minister|n.|장관, 목사|He is the prime minister.|그는 총리다.
+minor|adj.|사소한|It's a minor problem.|사소한 문제다.
+minority|n.|소수|Only a minority agreed.|소수만 동의했다.
+minute|n.|분|Wait a minute.|잠깐만 기다려.
+mirror|n.|거울|Look in the mirror.|거울을 봐.
+miss|v.|놓치다, 그리워하다|I missed the bus.|버스를 놓쳤다.
+missing|adj.|없어진, 실종된|My key is missing.|내 열쇠가 없어졌다.
+mission|n.|임무|Our mission is to help people.|우리의 임무는 사람들을 돕는 것이다.
+mistake|n.|실수|I made a mistake.|실수했어.
+mix|v.|섞다|Mix the flour and water.|밀가루와 물을 섞어.
+mixed|adj.|섞인|I have mixed feelings.|감정이 복잡하다.
+mixture|n.|혼합물|It's a mixture of two colors.|두 가지 색의 혼합이다.
+mobile|adj.|이동식의|What's your mobile number?|휴대폰 번호가 뭐예요?
+mode|n.|방식, 모드|Put your phone in silent mode.|휴대폰을 무음 모드로 해.
+model|n.|모델, 모형|What model is your car?|네 차는 무슨 모델이야?
+modern|adj.|현대의|Shenzhen is a modern city.|선전은 현대적인 도시다.
+modest|adj.|겸손한|He's very modest.|그는 아주 겸손하다.
+mom|n.|엄마|My mom cooks well.|우리 엄마는 요리를 잘하신다.
+moment|n.|순간|Just a moment, please.|잠시만요.
+money|n.|돈|I don't have much money.|돈이 별로 없다.
+monitor|n.|모니터|I need a bigger monitor.|더 큰 모니터가 필요하다.
+month|n.|달, 월|I'll see you next month.|다음 달에 봐요.
+mood|n.|기분|I'm in a good mood.|기분이 좋아.
+moon|n.|달|The moon is bright tonight.|오늘 밤 달이 밝다.
+moral|adj.|도덕적인|It's a moral question.|그건 도덕적인 문제다.
+more|adv.|더|I need more time.|시간이 더 필요해.
+moreover|adv.|게다가|Moreover, it's free.|게다가 무료다.
+morning|n.|아침|Good morning!|좋은 아침!
+mortgage|n.|주택 담보 대출|We paid off the mortgage.|우리는 주택 대출을 다 갚았다.
+most|adv.|가장|What do you like most?|뭐가 제일 좋아?
+mostly|adv.|대부분|I mostly eat at home.|나는 대부분 집에서 먹는다.
+mother|n.|어머니|My mother is 70.|우리 어머니는 70세시다.
+motivation|n.|동기 부여|I need some motivation.|동기 부여가 필요해.
+motor|n.|모터|The motor is too loud.|모터가 너무 시끄럽다.
+mountain|n.|산|We climbed a mountain.|우리는 산에 올랐다.
+mouse|n.|쥐, 마우스|My mouse isn't working.|마우스가 작동하지 않는다.
+mouth|n.|입|Open your mouth.|입을 벌려.
+move|v.|움직이다, 이사하다|We moved to Seoul.|우리는 서울로 이사했다.
+movement|n.|움직임|Watch his body movement.|그의 몸 움직임을 봐.
+movie|n.|영화|Let's watch a movie.|영화 보자.
+much|adv.|많이|Thank you very much.|정말 고마워요.
+mud|n.|진흙|My shoes are covered in mud.|신발이 진흙투성이다.
+murder|n.|살인|He was arrested for murder.|그는 살인 혐의로 체포됐다.
+muscle|n.|근육|I pulled a muscle.|근육이 땅겼다.
+museum|n.|박물관|Let's visit the museum.|박물관에 가 보자.
+music|n.|음악|I love music.|나는 음악을 사랑한다.
+musical|adj.|음악의|She is very musical.|그녀는 음악적 재능이 있다.
+musician|n.|음악가|He is a famous musician.|그는 유명한 음악가다.
+must|modal|~해야 한다|You must wear a seat belt.|안전벨트를 매야 한다.
+mystery|n.|미스터리|It's a mystery to me.|그건 나에게 수수께끼다.

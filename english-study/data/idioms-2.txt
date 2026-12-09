@@ -1,0 +1,210 @@
+abide by|3|(규칙을) 따르다|You must abide by the rules.|규칙을 따라야 한다.
+account for|3|설명하다, 차지하다|Exports account for 40% of sales.|수출이 매출의 40%를 차지한다.
+act up|3|말썽을 부리다|My computer is acting up again.|컴퓨터가 또 말썽이다.
+back down|3|물러서다|He refused to back down.|그는 물러서기를 거부했다.
+back out|3|(약속에서) 빠지다|He backed out of the deal.|그는 거래에서 손을 뗐다.
+bounce back|3|회복하다|She bounced back quickly.|그녀는 빨리 회복했다.
+branch out|3|사업을 확장하다|They branched out into China.|그들은 중국으로 사업을 확장했다.
+brush up on|3|다시 공부하다|I need to brush up on my English.|영어를 다시 다듬어야 한다.
+butt in|3|끼어들다|Sorry to butt in.|끼어들어서 미안해요.
+carry out|3|수행하다|We carried out the plan.|우리는 계획을 실행했다.
+chip in|3|돈을 보태다|Let's all chip in for a gift.|다 같이 돈을 모아 선물 사자.
+crack down on|3|단속하다|Police cracked down on drunk driving.|경찰이 음주 운전을 단속했다.
+cut back|3|줄이다|We need to cut back on spending.|지출을 줄여야 한다.
+dig into|3|파고들다|Let's dig into the data.|데이터를 파고들어 보자.
+draw up|3|작성하다|Our lawyer drew up the contract.|우리 변호사가 계약서를 작성했다.
+dwell on|3|곱씹다|Don't dwell on the past.|과거에 연연하지 마.
+fall apart|3|무너지다, 엉망이 되다|The plan fell apart.|계획이 무산됐다.
+fall through|3|무산되다|The deal fell through.|거래가 무산됐다.
+fend off|3|막아 내다|She fended off the questions.|그녀는 질문을 피해 갔다.
+follow up|3|후속 조치하다|I'll follow up with an email.|이메일로 후속 연락드릴게요.
+get at|3|의도하다|What are you getting at?|무슨 말을 하려는 거야?
+iron out|3|해결하다|We need to iron out the details.|세부 사항을 조율해야 한다.
+kick off|3|시작하다|Let's kick off the meeting.|회의를 시작합시다.
+lay out|3|설명하다, 배치하다|He laid out his plan.|그는 계획을 설명했다.
+narrow down|3|좁히다|Let's narrow down the options.|선택지를 좁혀 보자.
+opt out|3|빠지다|You can opt out anytime.|언제든지 빠질 수 있다.
+phase out|3|단계적으로 폐지하다|They are phasing out plastic bags.|비닐봉지를 단계적으로 없애고 있다.
+pull off|3|해내다|We pulled it off!|우리가 해냈어!
+rule out|3|배제하다|We can't rule out rain.|비 올 가능성을 배제할 수 없다.
+scale back|3|축소하다|They scaled back the project.|그들은 프로젝트를 축소했다.
+step down|3|사임하다|The CEO stepped down.|CEO가 사임했다.
+step up|3|강화하다, 나서다|You need to step up your game.|실력을 끌어올려야 해.
+stick around|3|머무르다|Stick around for dinner.|저녁까지 있다 가.
+touch base|3|연락하다|Let's touch base next week.|다음 주에 연락합시다.
+weigh in|3|의견을 내다|Can I weigh in on this?|이 건에 의견을 내도 될까요?
+wind down|3|긴장을 풀다|I read to wind down at night.|밤에 긴장을 풀려고 책을 읽는다.
+wrap up|3|마무리하다|Let's wrap up the meeting.|회의를 마무리합시다.
+zone out|3|멍해지다|Sorry, I zoned out.|미안, 잠깐 멍 때렸어.
+add fuel to the fire|3|불난 집에 부채질하다|Don't add fuel to the fire.|불난 집에 부채질하지 마.
+against the clock|3|시간에 쫓겨|We're working against the clock.|우리는 시간에 쫓기며 일하고 있다.
+at the drop of a hat|3|즉시, 주저 없이|He'd play golf at the drop of a hat.|그는 언제든 바로 골프를 치러 갈 거다.
+back to the drawing board|3|처음부터 다시|The plan failed. Back to the drawing board.|계획이 실패했어. 처음부터 다시.
+bite off more than you can chew|3|감당 못 할 일을 맡다|Don't bite off more than you can chew.|감당 못 할 일은 맡지 마.
+bite the bullet|3|어려운 일을 감수하다|I bit the bullet and went to the dentist.|이를 악물고 치과에 갔다.
+break the bank|3|큰돈이 들다|A cup of coffee won't break the bank.|커피 한 잔에 큰돈 드는 거 아니야.
+burn the midnight oil|3|밤늦게까지 일하다|I burned the midnight oil on the report.|보고서 때문에 밤늦게까지 일했다.
+by the book|3|원칙대로|He does everything by the book.|그는 모든 걸 원칙대로 한다.
+call it quits|3|그만두다|After 30 years, he called it quits.|30년 만에 그는 일을 그만뒀다.
+cut corners|3|대충 하다|Don't cut corners on safety.|안전 문제는 대충 하지 마.
+cut someone some slack|3|좀 봐주다|Cut him some slack. He's new.|좀 봐줘. 신입이잖아.
+down the road|3|나중에, 앞으로|We may expand down the road.|나중에 확장할 수도 있다.
+drop the ball|3|실수하다|I dropped the ball on that project.|그 프로젝트에서 내가 실수했다.
+fly off the handle|3|버럭 화를 내다|He flew off the handle at the waiter.|그는 웨이터에게 버럭 화를 냈다.
+get the picture|3|이해하다|I get the picture.|무슨 말인지 알겠어.
+get the wrong end of the stick|3|오해하다|You got the wrong end of the stick.|너 오해했어.
+go back to the drawing board|3|원점에서 다시 시작하다|We need to go back to the drawing board.|원점에서 다시 시작해야 한다.
+go with the flow|3|흐름에 맡기다|Just relax and go with the flow.|긴장 풀고 흐름에 맡겨.
+hands down|3|틀림없이, 확실히|It's hands down the best course.|그곳이 틀림없이 최고의 코스다.
+have a chip on your shoulder|3|불만을 품다|He has a chip on his shoulder.|그는 늘 불만에 차 있다.
+hit the books|3|열심히 공부하다|I need to hit the books tonight.|오늘 밤엔 공부해야 해.
+hit the ground running|3|곧바로 힘차게 시작하다|She hit the ground running at her new job.|그녀는 새 직장에서 곧바로 성과를 냈다.
+in the loop|3|정보를 공유받는|Keep me in the loop.|진행 상황을 계속 알려 줘.
+keep your fingers crossed|3|행운을 빌다|Keep your fingers crossed for me.|나를 위해 행운을 빌어 줘.
+leave no stone unturned|3|샅샅이 찾다|We left no stone unturned.|우리는 샅샅이 찾아봤다.
+let sleeping dogs lie|3|긁어 부스럼 만들지 마라|Just let sleeping dogs lie.|괜히 긁어 부스럼 만들지 마.
+make a long story short|3|간단히 말하면|To make a long story short, I quit.|간단히 말하면, 나 그만뒀어.
+not rocket science|3|어려운 일이 아니다|It's not rocket science.|그렇게 어려운 거 아니야.
+off the top of my head|3|얼른 생각나는 대로|Off the top of my head, about 50.|얼른 생각하기로는 50개쯤.
+on thin ice|3|위태로운 상황인|You're on thin ice with the boss.|너 상사한테 위태로운 상황이야.
+out of the woods|3|위기를 벗어난|We're not out of the woods yet.|아직 위기를 벗어난 건 아니야.
+pull your weight|3|제 몫을 하다|Everyone must pull their weight.|모두 제 몫을 해야 한다.
+put all your eggs in one basket|3|한 곳에 모든 걸 걸다|Don't put all your eggs in one basket.|한 곳에 다 걸지 마.
+raise the bar|3|기준을 높이다|This new phone raised the bar.|이 새 폰이 기준을 높였다.
+rock the boat|3|평지풍파를 일으키다|Don't rock the boat.|괜히 분란 일으키지 마.
+see the light|3|깨닫다|He finally saw the light.|그가 마침내 깨달았다.
+sit on the fence|3|중립을 지키다|You can't sit on the fence forever.|언제까지 중립만 지킬 순 없어.
+steal the show|3|주목을 독차지하다|Her hole-in-one stole the show.|그녀의 홀인원이 주목을 독차지했다.
+take the plunge|3|과감히 결정하다|I finally took the plunge and bought it.|드디어 과감히 그걸 샀다.
+think outside the box|3|틀에서 벗어나 생각하다|We need to think outside the box.|틀에서 벗어나 생각해야 한다.
+throw in the towel|3|포기하다|Don't throw in the towel yet.|아직 포기하지 마.
+tie the knot|3|결혼하다|They tied the knot last May.|그들은 지난 5월에 결혼했다.
+under the table|3|은밀하게, 뒷거래로|He was paid under the table.|그는 뒷돈을 받았다.
+up to speed|3|최신 정보를 아는|Let me bring you up to speed.|최근 상황을 알려 줄게.
+water under the bridge|3|이미 지난 일|Don't worry. It's water under the bridge.|걱정 마. 다 지난 일이야.
+when pigs fly|3|절대 그럴 리 없다|He'll quit smoking when pigs fly.|그가 담배를 끊을 리가 없지.
+your call|3|네가 결정할 일|It's your call.|네가 정해.
+a dime a dozen|3|흔해 빠진|Cheap golf balls are a dime a dozen.|싸구려 골프공은 흔해 빠졌다.
+a far cry from|3|~와 거리가 먼|This is a far cry from what I expected.|이건 내가 기대한 것과 거리가 멀다.
+a fish out of water|3|물 밖에 나온 물고기, 어색한 처지|I felt like a fish out of water at the party.|파티에서 완전히 어색했다.
+add insult to injury|3|설상가상으로|To add insult to injury, it started to rain.|설상가상으로 비까지 오기 시작했다.
+all ears|1|귀 기울여 듣는|Tell me. I'm all ears.|말해 봐. 다 듣고 있어.
+all set|1|준비가 다 된|Are you all set?|준비 다 됐어?
+as usual|1|평소처럼|He was late as usual.|그는 평소처럼 늦었다.
+at first|1|처음에는|At first, I didn't like golf.|처음에는 골프가 싫었다.
+at last|1|마침내|At last, we arrived.|마침내 도착했다.
+at least|1|적어도|At least try it.|적어도 해 봐.
+at once|1|즉시|Come here at once!|당장 이리 와!
+by the way|1|그런데|By the way, how's your wife?|그런데 아내분은 잘 지내?
+for a while|1|잠시 동안|Let's rest for a while.|잠시 쉬자.
+for example|1|예를 들어|For example, I play golf on weekends.|예를 들어 나는 주말에 골프를 친다.
+for good|2|영원히|He left Korea for good.|그는 한국을 영영 떠났다.
+from now on|1|지금부터|From now on, I'll study every day.|지금부터 매일 공부할 거야.
+in a hurry|1|서둘러|Sorry, I'm in a hurry.|미안, 급해서.
+in advance|2|미리|Book the tee time in advance.|티 타임을 미리 예약해.
+in fact|1|사실은|In fact, I've never been there.|사실 거기 가 본 적 없어.
+in time|1|늦지 않게|We arrived just in time.|우리는 딱 맞춰 도착했다.
+on time|1|정각에|The plane left on time.|비행기가 정시에 떠났다.
+on purpose|2|일부러|He did it on purpose.|그는 그걸 일부러 했다.
+on sale|1|할인 중인|These clubs are on sale.|이 클럽들은 할인 중이다.
+out of order|2|고장 난|The elevator is out of order.|엘리베이터가 고장 났다.
+so far|1|지금까지|So far, so good.|지금까지는 좋아.
+take a break|1|휴식하다|Let's take a break.|좀 쉬자.
+take a look|1|한번 보다|Take a look at this.|이것 좀 봐.
+take a picture|1|사진을 찍다|Can you take a picture of us?|우리 사진 좀 찍어 줄래요?
+take a walk|1|산책하다|Let's take a walk after dinner.|저녁 먹고 산책하자.
+take turns|2|교대로 하다|Let's take turns driving.|번갈아 운전하자.
+make sure|1|확실히 하다|Make sure you lock the door.|문 꼭 잠가.
+make sense|1|이해가 되다|That makes sense.|그거 말 되네.
+make a decision|1|결정하다|I have to make a decision.|결정을 내려야 해.
+make a mistake|1|실수하다|Everyone makes mistakes.|누구나 실수한다.
+make friends|1|친구를 사귀다|It's easy to make friends on the course.|코스에서는 친구를 사귀기 쉽다.
+make money|1|돈을 벌다|He makes a lot of money.|그는 돈을 많이 번다.
+pay attention|1|주의를 기울이다|Pay attention to the teacher.|선생님 말씀에 집중해.
+have fun|1|즐겁게 보내다|Have fun on your trip!|여행 즐겁게 다녀와!
+have a good time|1|좋은 시간을 보내다|We had a good time in Shenzhen.|선전에서 즐거운 시간을 보냈다.
+change my mind|1|마음을 바꾸다|I changed my mind.|마음이 바뀌었어.
+do me a favor|1|부탁을 들어주다|Can you do me a favor?|부탁 하나 들어줄래?
+feel like|1|~하고 싶다|I feel like having pizza.|피자 먹고 싶어.
+get used to|2|~에 익숙해지다|I'm getting used to Linux.|리눅스에 익숙해지고 있다.
+had better|2|~하는 게 좋겠다|You'd better hurry.|서두르는 게 좋겠어.
+used to|2|~하곤 했다|I used to smoke.|나는 담배를 피우곤 했다.
+would rather|2|차라리 ~하겠다|I'd rather stay home.|차라리 집에 있을래.
+can't help|2|~하지 않을 수 없다|I can't help laughing.|웃지 않을 수가 없어.
+can't wait|1|몹시 기대되다|I can't wait to see you.|빨리 보고 싶어.
+no wonder|2|당연하다|No wonder you're tired.|피곤할 만하네.
+no way|1|말도 안 돼, 절대 안 돼|No way! That's amazing.|말도 안 돼! 대단하다.
+not at all|1|전혀요, 천만에요|Not at all. Have a seat.|천만에요. 앉으세요.
+of course|1|물론|Of course you can.|물론 되지.
+sooner or later|2|조만간|Sooner or later, you'll understand.|조만간 이해하게 될 거야.
+little by little|1|조금씩|My English is improving little by little.|내 영어가 조금씩 늘고 있다.
+over and over|2|반복해서|I practiced the putt over and over.|그 퍼트를 반복해서 연습했다.
+more or less|2|대략|It's more or less finished.|대략 끝났어.
+once and for all|3|완전히, 마지막으로|Let's solve this once and for all.|이 문제를 완전히 끝내자.
+sick and tired|2|진절머리 나는|I'm sick and tired of waiting.|기다리는 거 지긋지긋해.
+safe and sound|2|무사히|They arrived safe and sound.|그들은 무사히 도착했다.
+first things first|2|중요한 것부터|First things first, let's eat.|중요한 것부터, 일단 먹자.
+here and there|2|여기저기|I looked here and there.|여기저기 찾아봤다.
+now and then|2|가끔|I play tennis now and then.|가끔 테니스를 친다.
+pros and cons|2|장단점|Let's weigh the pros and cons.|장단점을 따져 보자.
+ups and downs|2|기복, 흥망성쇠|Life has its ups and downs.|인생에는 기복이 있다.
+trial and error|3|시행착오|I learned golf by trial and error.|시행착오를 겪으며 골프를 배웠다.
+give it a shot|2|한번 해 보다|I've never tried it, but I'll give it a shot.|해 본 적 없지만 한번 해 볼게.
+give me a break|2|그만 좀 해|Oh, give me a break!|아, 그만 좀 해!
+go for it|1|한번 해 봐|You want to try? Go for it!|해 보고 싶어? 해 봐!
+good for you|1|잘됐다|You passed? Good for you!|합격했어? 잘됐다!
+got it|1|알겠어|Got it. Thanks.|알겠어. 고마워.
+I owe you one|2|신세 졌어|Thanks for the ride. I owe you one.|태워 줘서 고마워. 신세 졌다.
+it's about time|2|진작 그랬어야지|It's about time you got here.|이제야 왔구나.
+it's up in the air|2|아직 미정이다|Our plan is still up in the air.|우리 계획은 아직 미정이다.
+keep it up|1|계속 잘해|Great job! Keep it up.|잘했어! 계속 그렇게 해.
+my bad|2|내 잘못이야|Oops, my bad.|아이고, 내 잘못이야.
+never mind|1|신경 쓰지 마|Never mind. It's not important.|신경 쓰지 마. 중요한 거 아니야.
+no problem|1|문제없어|"Thanks!" "No problem."|"고마워!" "괜찮아."
+same here|1|나도 그래|"I'm tired." "Same here."|"피곤해." "나도."
+suit yourself|2|좋을 대로 해|Suit yourself. I'm going.|좋을 대로 해. 난 갈게.
+that's it|1|그게 다야, 바로 그거야|That's it for today.|오늘은 여기까지야.
+the sooner the better|2|빠를수록 좋다|Reply soon. The sooner the better.|빨리 답해 줘. 빠를수록 좋아.
+what a shame|1|정말 아쉽다|You missed it? What a shame!|놓쳤어? 정말 아쉽다!
+you bet|2|물론이지|"Are you coming?" "You bet!"|"올 거야?" "물론이지!"
+you never know|2|혹시 모르잖아|Buy a ticket. You never know.|복권 사 봐. 혹시 모르잖아.
+a piece of advice|1|조언 한마디|Let me give you a piece of advice.|조언 하나 해 줄게.
+back on track|2|정상 궤도로 돌아온|The project is back on track.|프로젝트가 정상 궤도로 돌아왔다.
+behind schedule|2|예정보다 늦은|We're behind schedule.|일정보다 늦어졌다.
+bent out of shape|3|몹시 화난|Don't get bent out of shape.|너무 화내지 마.
+born and raised|2|나고 자란|I was born and raised in Seoul.|나는 서울에서 나고 자랐다.
+by heart|2|외워서|I know the song by heart.|그 노래를 다 외우고 있다.
+by chance|2|우연히|We met by chance.|우리는 우연히 만났다.
+in charge of|2|~을 책임지는|Who is in charge of this project?|이 프로젝트 책임자가 누구야?
+in common|2|공통으로|We have a lot in common.|우리는 공통점이 많다.
+in person|2|직접|I'd like to meet you in person.|직접 뵙고 싶어요.
+in the middle of|1|~하는 중에|I'm in the middle of a meeting.|회의 중이에요.
+on the other hand|2|반면에|On the other hand, it's expensive.|반면에 그건 비싸다.
+on the way|1|가는 길에|I'll buy coffee on the way.|가는 길에 커피 살게.
+out of breath|2|숨이 찬|I'm out of breath.|숨이 차.
+out of shape|2|몸 상태가 안 좋은|I'm out of shape these days.|요즘 몸이 엉망이야.
+out of stock|2|품절인|That model is out of stock.|그 모델은 품절이다.
+under control|2|통제되고 있는|Everything is under control.|모든 게 잘 통제되고 있어.
+under pressure|2|압박을 받는|I work well under pressure.|나는 압박 속에서도 일을 잘한다.
+up to date|2|최신의|Keep your software up to date.|소프트웨어를 최신으로 유지해.
+on second thought|2|다시 생각해 보니|On second thought, I'll stay.|다시 생각해 보니 남을게.
+at the end of the day|3|결국에는|At the end of the day, it's your choice.|결국엔 네 선택이야.
+in the nick of time|3|아슬아슬하게 때맞춰|We caught the flight in the nick of time.|아슬아슬하게 비행기를 탔다.
+on the dot|2|정각에|The tee time is at 7 on the dot.|티 타임은 7시 정각이다.
+on the house|2|가게에서 무료로 주는|The dessert is on the house.|디저트는 서비스입니다.
+on the rocks|3|파탄 직전인, 얼음을 넣은|Their marriage is on the rocks.|그들의 결혼 생활은 파탄 직전이다.
+out of the question|3|불가능한|Playing in this storm is out of the question.|이 폭풍에 치는 건 불가능해.
+up and running|3|가동 중인|The new computer is up and running.|새 컴퓨터가 잘 돌아간다.
+a drop in the bucket|3|새 발의 피|Ten dollars is a drop in the bucket.|10달러는 새 발의 피다.
+actions speak louder than words|3|말보다 행동이 중요하다|Actions speak louder than words.|말보다 행동이 중요하다.
+barking up the wrong tree|3|헛다리 짚다|You're barking up the wrong tree.|너 헛다리 짚고 있어.
+blow off steam|3|화를 풀다|I hit balls to blow off steam.|화를 풀려고 공을 친다.
+call it even|3|비긴 걸로 하다|You paid for lunch, so let's call it even.|네가 점심 샀으니 비긴 걸로 하자.
+cry over spilled milk|3|이미 엎질러진 물을 두고 슬퍼하다|Don't cry over spilled milk.|엎질러진 물이야, 속상해하지 마.
+get a second wind|3|다시 힘이 나다|I got a second wind on the back nine.|후반 9홀에서 다시 힘이 났다.
+go down in flames|3|처참하게 실패하다|The project went down in flames.|그 프로젝트는 처참하게 실패했다.
+in the same league|3|같은 수준인|He's not in the same league as Tiger.|그는 타이거와 같은 급이 아니다.
+keep a low profile|3|눈에 띄지 않게 지내다|He's keeping a low profile these days.|그는 요즘 조용히 지낸다.
+make ends meet|2|겨우 먹고살다|It's hard to make ends meet.|먹고살기 힘들다.
+on the ball|3|빈틈없는, 유능한|Our new manager is really on the ball.|새 매니저는 정말 빈틈없다.
+take it with a grain of salt|3|걸러 듣다|Take his advice with a grain of salt.|그의 조언은 걸러 들어.

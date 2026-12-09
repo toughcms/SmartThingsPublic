@@ -7613,7 +7613,7 @@ c035ec63	Do or do not. There is no try.
 f61acc45	Carpe diem. Seize the day, boys. Make your lives extraordinary.
 a29ac190	After all, tomorrow is another day.
 54cf1fd9	The greatest thing you'll ever learn is just to love and be loved in return.
-8e5ff07d	You is kind, you is smart, you is important.
+4f7cf094	Keep calm and carry on.
 ad804a16	Every day is a new beginning.
 91c4b1bf	Smile, it's free therapy.
 c530634b	A smile is the shortest distance between two people.
@@ -7751,7 +7751,7 @@ d0fc7507	Everything will be okay in the end. If it's not okay, it's not the end.
 7a5fafa1	All you need is love.
 8524be46	Let it be.
 ff3e1d20	The answer, my friend, is blowin' in the wind.
-af55f2d4	Don't worry about a thing, 'cause every little thing gonna be all right.
+21a2626f	Love the life you live. Live the life you love.
 1eb21eb2	One good thing about music, when it hits you, you feel no pain.
 c0d6737d	You never know how strong you are until being strong is your only choice.
 25543cef	I'm not afraid of storms, for I'm learning how to sail my ship.

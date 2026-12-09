@@ -11,7 +11,7 @@ The most important shot in golf is the next one.|Ben Hogan|골프에서 가장 �
 Golf is a game that is played on a five-inch course: the distance between your ears.|Bobby Jones|골프는 5인치 코스에서 하는 경기다. 바로 두 귀 사이의 거리다.
 The more I practice, the better I get.|Proverb|연습할수록 나아진다.
 Every champion was once a contender that refused to give up.|Rocky Balboa|모든 챔피언은 한때 포기를 거부한 도전자였다.
-It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.|Rocky Balboa|중요한 건 얼마나 세게 치느냐가 아니라, 얼마나 세게 맞고도 계속 앞으로 나아갈 수 있느냐다.
+It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.|Rocky Balboa|중요한 건 얼마나 세게 치느냐가 아니라, 얼마나 세게 맞고도 계속 앞으로 나아갈 수 있느냐다. (ain't는 isn't의 구어체)
 Great minds discuss ideas; average minds discuss events; small minds discuss people.|Eleanor Roosevelt|위대한 사람은 생각을 논하고, 평범한 사람은 사건을 논하며, 작은 사람은 사람을 논한다.
 You must do the thing you think you cannot do.|Eleanor Roosevelt|할 수 없다고 생각하는 일을 해야 한다.
 The purpose of life is to live it, to taste experience to the utmost.|Eleanor Roosevelt|삶의 목적은 삶을 사는 것, 경험을 최대한 맛보는 것이다.
@@ -34,8 +34,8 @@ Everything will be okay in the end. If it's not okay, it's not the end.|John Len
 Imagine all the people living life in peace.|John Lennon|모든 사람이 평화롭게 사는 것을 상상해 보라.
 All you need is love.|The Beatles|당신에게 필요한 것은 사랑뿐이다.
 Let it be.|The Beatles|그대로 두어라.
-The answer, my friend, is blowin' in the wind.|Bob Dylan|친구여, 그 답은 바람 속에 날리고 있다네.
-Don't worry about a thing, 'cause every little thing gonna be all right.|Bob Marley|아무 걱정 마, 모든 작은 일들이 다 괜찮아질 테니까.
+The answer, my friend, is blowin' in the wind.|Bob Dylan|친구여, 그 답은 바람 속에 날리고 있다네. (blowin'은 blowing의 구어체)
+Love the life you live. Live the life you love.|Bob Marley|당신이 사는 삶을 사랑하고, 사랑하는 삶을 살아라.
 One good thing about music, when it hits you, you feel no pain.|Bob Marley|음악의 좋은 점 하나는, 음악이 당신을 칠 때 아프지 않다는 것이다.
 You never know how strong you are until being strong is your only choice.|Bob Marley|강해지는 것만이 유일한 선택이 될 때까지 당신이 얼마나 강한지 결코 모른다.
 I'm not afraid of storms, for I'm learning how to sail my ship.|Louisa May Alcott|나는 폭풍이 두렵지 않다. 배를 모는 법을 배우고 있으니까.

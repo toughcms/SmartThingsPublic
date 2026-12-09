@@ -554,7 +554,7 @@ document.addEventListener('pointerdown',e=>{
  clearTimeout(lpT);lpT=setTimeout(()=>{c.dataset.lp='1';showTip(c)},450);
 });
 ['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,e=>{
- clearTimeout(lpT);if(lpTip&&ev!=='pointerleave'){clearTimeout(lpH);lpH=setTimeout(hideTip,1400)}
+ clearTimeout(lpT);if(lpTip&&ev!=='pointerleave'){clearTimeout(lpH);hideTip()} // 손을 떼면 바로 사라짐
 },true));
 document.addEventListener('contextmenu',e=>{if(e.target.closest('.chip'))e.preventDefault()});
 document.addEventListener('scroll',hideTip,{passive:true});

@@ -297,11 +297,11 @@ function drawOrder(){
   '<div class="row" style="justify-content:center">'+(o.wrong.length?'<button class="primary" data-act="oretry">틀린 문장 다시 풀기 '+o.wrong.length+'</button><button data-act="oagain">다시 풀기</button>':'<button class="primary" data-act="oagain">다시 풀기</button>')+'</div></div>';return}
  const x=o.list[o.i],tk=x.en.split(' ');
  o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>tk[v]===tk[i])&&tries++<5)o.mix=shuffle(o.mix);
- o.picked=[];o.checked=false;o.missed=false;
+ o.picked=[];o.checked=false;o.missed=false;o.busy=false;
  body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+LV[o.lv]+' '+(o.i+1)+' / '+o.list.length+'</span></div>')+
  '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
  '<div class="slot" id="slot" aria-label="내가 만든 문장"></div><div class="pool" id="pool"></div>'+
- '<div class="row"><button class="primary" data-act="check">확인</button><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':'')+'</div><div id="ores"></div>';
+ '<div class="row"><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':'')+'</div><div id="ores"></div>';
  drawChips();
 }
 function drawChips(){
@@ -317,16 +317,19 @@ function checkOrder(force){
  const last=o.mode==='quiz'&&o.i+1>=o.list.length;
  if(ok){o.checked=true;if(o.mode==='quiz'&&!o.missed)o.score++;
   $('#slot').classList.add('ok');$('#ores').innerHTML='<div class="res ok"><h3>정답이에요 👍</h3></div>';say(en);
-  const keep=o;setTimeout(()=>{if(ord===keep&&keep.checked){nextOrder()}},1300);return}
+  const keep=o;o.t=setTimeout(()=>{if(ord===keep&&keep.checked){nextOrder()}},1300);return}
  if(!force&&!o.missed){o.missed=true;if(o.mode==='quiz')o.wrong.push(x);
-  $('#slot').classList.add('no');$('#ores').innerHTML='<div class="res"><h3>아쉬워요. 한 번 더 해 보세요 🙂</h3></div>';
-  setTimeout(()=>{if(ord===o&&!o.checked){o.picked=[];$('#slot').classList.remove('no');drawChips()}},900);return}
+  $('#slot').classList.add('no');$('#ores').innerHTML='<div class="res"><h3>아쉬워요. 한 번 더 해 보세요 🙂</h3></div>';$('#ores').scrollIntoView({block:'nearest',behavior:'smooth'});
+  o.busy=true;setTimeout(()=>{if(ord===o&&!o.checked){o.busy=false;o.picked=[];$('#slot').classList.remove('no');drawChips()}},1000);return}
  o.checked=true;if(o.mode==='quiz'&&!o.missed){o.missed=true;o.wrong.push(x)}
  $('#slot').classList.add(force?'ok':'no');
- $('#ores').innerHTML='<div class="res"><h3>정답</h3><p><b>'+esc(en)+'</b></p><div class="row">'+sayBtn(en)+'<button class="primary" data-act="onext">'+(last?'결과 보기':'다음 문장 →')+'</button></div></div>';
- $('[data-act=onext]').focus();
+ $('#ores').innerHTML='<div class="res"><h3>'+(force?'정답':'아쉬워요. 정답은')+'</h3><p><b>'+esc(en)+'</b></p><div class="row">'+sayBtn(en)+'<button class="primary" data-act="onext">'+(last?'결과 보기':'다음 문장 →')+'</button></div>'+(force?'':'<p class="mut" style="font-size:13px">잠시 후 자동으로 넘어가요</p>')+'</div>';
+ $('[data-act=onext]').focus();$('#ores').scrollIntoView({block:'nearest',behavior:'smooth'});
+ if(!force){say(en);const keep=o;o.t=setTimeout(()=>{if(ord===keep&&keep.checked)nextOrder()},3500)}
 }
-function nextOrder(){ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder()}
+// 단어를 모두 놓으면 자동으로 채점
+function autoCheck(){const o=ord;if(o.picked.length===o.tk.length&&!o.checked&&!o.busy){o.busy=true;setTimeout(()=>{if(ord===o){o.busy=false;checkOrder(false)}},250)}}
+function nextOrder(){clearTimeout(ord.t);ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder()}
 
 /* ---------- 라우터와 이벤트 ---------- */
 const ROUTES={home,words,verbs,idioms,order,review};
@@ -348,8 +351,8 @@ document.addEventListener('click',e=>{
  if(b.dataset.f){s.f=b.dataset.f;return redraw()}
  if(b.dataset.opt!==undefined){answer(+b.dataset.opt);return}
  if(b.dataset.v){verbRow(b);return}
- if(b.dataset.pick!==undefined){const o=ord;if(o.checked)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips()}return}
- if(b.dataset.un!==undefined){const o=ord;if(o.checked)return;o.picked.splice(+b.dataset.un,1);drawChips();return}
+ if(b.dataset.pick!==undefined){const o=ord;if(o.checked||o.busy)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips();autoCheck()}return}
+ if(b.dataset.un!==undefined){const o=ord;if(o.checked||o.busy)return;o.picked.splice(+b.dataset.un,1);drawChips();return}
  switch(b.dataset.act){
   case 'next':clearTimeout(quiz.t);quiz.i++;drawQuiz();break;
   case 'retry':{const z=quiz;startQuiz(z.key.replace(/r?$/,'r'),z.title.replace(/ · 틀린 문제$/,'')+' · 틀린 문제',shuffle(z.wrong).map(q=>{const o=optsWith(q.opts[q.ans],q.opts.filter((x,k)=>k!==q.ans));return Object.assign({},q,o)}));break}
@@ -362,7 +365,7 @@ document.addEventListener('click',e=>{
   case 'reset':if(!ord.checked){ord.picked=[];drawChips();$('#ores').innerHTML=''}break;
   case 'hint':{const o=ord;if(o.checked)return;let k=0;while(k<o.picked.length&&o.tk[o.picked[k]]===o.tk[k])k++;
    const want=o.tk[k];if(want===undefined)return;const used=new Set(o.picked.slice(0,k));
-   const ti=o.tk.findIndex((t,i)=>t===want&&!used.has(i));o.picked=[...o.picked.slice(0,k),ti];drawChips();break}
+   const ti=o.tk.findIndex((t,i)=>t===want&&!used.has(i));o.picked=[...o.picked.slice(0,k),ti];drawChips();autoCheck();break}
   case 'show':checkOrder(true);break;
   case 'onext':nextOrder();break;
   case 'oagain':order();break;

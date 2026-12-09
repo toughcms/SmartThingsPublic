@@ -525,5 +525,9 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('hashchange',route);
 route();
+// 브라우저가 옛 화면을 기억하고 있으면, 서버의 최신 화면을 받아 한 번 새로고침합니다.
+if(location.protocol==='https:'){const V=(document.querySelector('script[src^="app.js"]')||{}).src||'',mine=(V.match(/v=(\d+)/)||[])[1];
+ fetch('index.html',{cache:'reload'}).then(r=>r.text()).then(h=>{const live=(h.match(/app\.js\?v=(\d+)/)||[])[1];
+  if(live&&mine&&live!==mine&&sessionStorage.getItem('reloadedFor')!==live){sessionStorage.setItem('reloadedFor',live);location.reload()}}).catch(()=>{})}
 if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}
 }

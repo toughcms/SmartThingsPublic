@@ -38,7 +38,7 @@ for L in (1, 2, 3):  # alphabetical inside each level for learning
 
 # ---- verbs
 irr = {r[0]: r for r in rows('irregular.txt', 4)}
-DBL = set('stop plan drop admit commit prefer occur refer regret control ban chat drag grab hug jog nod rob rub skip slip step ship shop tap trap wrap beg fit permit submit transfer omit equip rot pat pop plug scan slam'.split())
+DBL = set('clap stop plan drop admit commit prefer occur refer regret control ban chat drag grab hug jog nod rob rub skip slip step ship shop tap trap wrap beg fit permit submit transfer omit equip rot pat pop plug scan slam'.split())
 def reg(b):
     if b in DBL: return b + b[-1] + 'ed'
     if b.endswith('e'): return b + 'd'

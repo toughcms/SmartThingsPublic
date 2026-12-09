@@ -540,7 +540,9 @@ function hideTip(){if(lpTip){lpTip.remove();lpTip=null}}
 function showTip(chip){
  clearTimeout(lpH);hideTip();const m=wordMeaning(chip.textContent);
  lpTip=document.createElement('div');lpTip.className='tip';lpTip.setAttribute('role','tooltip');
- lpTip.innerHTML=m?'<b>'+esc(m.en)+'</b>'+(m.pos?' <span>'+esc(m.pos)+'</span>':'')+(m.en!==m.form?' <span>('+esc(m.form)+')</span>':'')+'<br>'+esc(m.ko):'<b>'+esc(chip.textContent)+'</b><br>사전에 없는 단어예요';
+ const form=chip.textContent.toLowerCase().replace(/[^a-z']/g,'').replace(/^'+|'+$/g,''),IP=window.IPA||{},ph=IP[form]||(m&&IP[m.en.toLowerCase()]);
+ const phHTML=ph?'<div class="ph">/'+esc(ph)+'/</div>':'';
+ lpTip.innerHTML=m?'<b>'+esc(m.en)+'</b>'+(m.pos?' <span>'+esc(m.pos)+'</span>':'')+(m.en!==m.form?' <span>('+esc(m.form)+')</span>':'')+phHTML+esc(m.ko):'<b>'+esc(chip.textContent)+'</b>'+phHTML+'사전에 없는 단어예요';
  document.body.appendChild(lpTip);
  const r=chip.getBoundingClientRect(),tw=lpTip.offsetWidth,th=lpTip.offsetHeight;
  let x=r.left+r.width/2-tw/2;x=Math.max(8,Math.min(x,innerWidth-tw-8));

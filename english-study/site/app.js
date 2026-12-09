@@ -42,7 +42,8 @@ function record(key,score,total,wrongIds,rightIds){
 }
 function streak(){let n=0;const d=new Date();if(!P.days[today()])d.setDate(d.getDate()-1);
  while(P.days[ymd(d)]){n++;d.setDate(d.getDate()-1)}return n}
-const wrongOf=(prefix,map,lv)=>Object.keys(P.wrong).filter(k=>k.startsWith(prefix)&&map.has(k)&&(!lv||map.get(k).lv===lv)).map(k=>map.get(k));
+const wrongOf=(prefix,map,lv)=>Object.keys(P.wrong).sort((a,b)=>P.wrong[b]-P.wrong[a]).filter(k=>k.startsWith(prefix)&&map.has(k)&&(!lv||map.get(k).lv===lv)).map(k=>map.get(k));
+const focus=list=>shuffle(list.slice(0,20)).slice(0,10); // 많이 틀린 20개 중 10문제
 const doneDays=lv=>{let n=0;for(let d=1;d<=days(lv);d++)if((P.best['w'+lv+'-'+d]||0)>=80)n++;return n};
 
 function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
@@ -59,7 +60,7 @@ let quiz=null;
 /* ---------- 홈 ---------- */
 function home(){
  const t=I[dayNo()%I.length],w=WL[P.lv][dayNo()%WL[P.lv].length];
- const totalPlays=Object.values(P.plays).reduce((a,b)=>a+b,0),nWrong=Object.keys(P.wrong).length;
+ const totalPlays=Object.values(P.plays).reduce((a,b)=>a+b,0),nWrong=Object.keys(P.wrong).filter(k=>wById.has(k)||vById.has(k)||iById.has(k)).length;
  const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
  const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 (불규칙 '+V.filter(v=>v.irr).length+')','v'],
   ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
@@ -68,7 +69,7 @@ function home(){
  '<div class="today"><div class="lab">오늘의 표현</div><div class="en">'+esc(t.en)+'</div><div>'+esc(t.ko)+'</div><div class="mut" style="font-size:14px;margin-top:6px">'+esc(t.ex)+'</div>'+
  '<div class="lab" style="margin-top:12px">오늘의 '+LV[P.lv]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
  '<div class="stats"><div><b>'+streak()+'일</b>연속 학습</div><div><b>'+totalPlays+'회</b>퀴즈 완료</div><div><b>'+(P.days[today()]||0)+'회</b>오늘 퀴즈</div><div><b>'+nWrong+'개</b>복습할 오답</div></div>'+
- '<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
+ (nWrong?'<a class="tile revt" href="#review"><b>오답 집중 퀴즈 →</b><span class="mut">틀린 문제 '+nWrong+'개를 많이 틀린 순서로 복습해요</span></a>':'')+'<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
  '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
   return '<a class="tile" href="#'+r+'"><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+(b?b+'점':'—')+'</div><span class="mut" style="font-size:13px">퀴즈 최고 점수</span><div class="bar"><i style="width:'+b+'%"></i></div></a>'}).join('')+'</div>'+
  '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
@@ -78,6 +79,7 @@ function home(){
 // q: {id, lab, prompt(html), sent, sayText, opts:[text], ans:index, ex:[lines], review:[a,b]}
 function startQuiz(key,title,qs){
  if(!qs.length){$('#qbox').innerHTML='<p class="mut">문제가 없어요.</p>';return}
+ qs.forEach(q=>{q.missed=false});clearTimeout(quiz&&quiz.t);
  quiz={key,title,qs,i:0,score:0,wrong:[],right:[],answered:false};drawQuiz()}
 function drawQuiz(){
  const z=quiz,box=$('#qbox');if(!box)return;
@@ -86,7 +88,7 @@ function drawQuiz(){
   const pct=Math.round(z.score/z.qs.length*100);
   box.innerHTML='<div class="done"><div class="mut">'+esc(z.title)+' 결과</div><div class="big">'+z.score+' / '+z.qs.length+'</div><div>'+(pct===100?'완벽해요! 🎉':pct>=80?'잘했어요! 👏':'틀린 문제는 오답 복습에 모아 뒀어요 💪')+'</div>'+
   (z.wrong.length?'<ul class="wrong">'+z.wrong.map(q=>'<li><b>'+esc(q.review[0])+'</b> · '+esc(q.review[1])+'</li>').join('')+'</ul>':'')+
-  '<div class="row" style="justify-content:center"><button class="primary" data-act="again">다시 풀기</button>'+(z.next?'<button data-act="nextday">다음 Day →</button>':'')+'<button data-act="tolearn">학습으로</button></div></div>';
+  '<div class="row" style="justify-content:center"><button'+(z.wrong.length?'':' class="primary"')+' data-act="again">다시 풀기</button>'+(z.wrong.length?'<button class="primary" data-act="retry">틀린 문제 다시 풀기 '+z.wrong.length+'</button>':'')+(z.next?'<button data-act="nextday">다음 Day →</button>':'')+'<button data-act="tolearn">학습으로</button></div></div>';
   return}
  const q=z.qs[z.i];z.answered=false;
  box.innerHTML='<div class="qhead"><span>'+esc(z.title)+'</span><span>'+(z.i+1)+' / '+z.qs.length+' · 맞힌 문제 '+z.score+'</span></div><div class="prog"><i style="width:'+(z.i/z.qs.length*100)+'%"></i></div>'+
@@ -94,10 +96,21 @@ function drawQuiz(){
  '<div class="opts">'+q.opts.map((o,i)=>'<button data-opt="'+i+'"><span class="mut" style="font-size:13px">'+(i+1)+'</span> '+esc(o)+'</button>').join('')+'</div><div id="qres"></div>';
 }
 function answer(i){
- const z=quiz,q=z.qs[z.i];if(z.answered)return;z.answered=true;
- const ok=i===q.ans;if(ok){z.score++;z.right.push(q)}else z.wrong.push(q);
- document.querySelectorAll('.opts button').forEach((b,k)=>{b.disabled=true;if(k===q.ans)b.classList.add('ok');if(k===i&&!ok)b.classList.add('no')});
- $('#qres').innerHTML='<div class="res"><h3>'+(ok?'정답이에요 👍':'아쉬워요. 정답: '+esc(q.opts[q.ans]))+'</h3>'+q.ex.filter(Boolean).map(l=>'<p>'+esc(l)+'</p>').join('')+'<div class="row"><button class="primary" data-act="next">'+(z.i+1<z.qs.length?'다음 문제 →':'결과 보기')+'</button></div></div>';
+ const z=quiz,q=z.qs[z.i];if(z.answered)return;
+ const btns=document.querySelectorAll('.opts button'),btn=btns[i];if(!btn||btn.disabled)return;
+ if(i===q.ans){
+  z.answered=true;
+  if(!q.missed){z.score++;z.right.push(q)}
+  btns.forEach(b=>b.disabled=true);btn.classList.add('ok');
+  $('#qres').innerHTML='<div class="res ok"><h3>'+(q.missed?'맞았어요! 오답 복습에 넣어 둘게요':'정답이에요 👍')+'</h3></div>';
+  clearTimeout(z.t);z.t=setTimeout(()=>{if(quiz===z){z.i++;drawQuiz()}},q.missed?1100:650);
+  return}
+ btn.disabled=true;btn.classList.add('no');
+ if(!q.missed){q.missed=true;z.wrong.push(q);
+  $('#qres').innerHTML='<div class="res"><h3>아쉬워요. 한 번 더 골라 보세요 🙂</h3></div>';$('#qres').scrollIntoView({block:'nearest',behavior:'smooth'});return}
+ z.answered=true;
+ btns.forEach((b,k)=>{b.disabled=true;if(k===q.ans)b.classList.add('ok')});
+ $('#qres').innerHTML='<div class="res"><h3>정답: '+esc(q.opts[q.ans])+'</h3>'+q.ex.filter(Boolean).map(l=>'<p>'+esc(l)+'</p>').join('')+'<div class="row"><button class="primary" data-act="next">'+(z.i+1<z.qs.length?'다음 문제 →':'결과 보기')+'</button></div></div>';
  $('[data-act=next]').focus();
 }
 const uniq=a=>a.filter((x,i)=>a.indexOf(x)===i);
@@ -135,7 +148,7 @@ function words(){
   if(d<days(lv))quiz.next=true;
  }else{
   $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 단어에 틀린 문제가 없어요. 퀴즈를 풀면 틀린 단어가 여기에 모여요.</p>';
-  if(wrong.length)startQuiz('wr'+lv,LV[lv]+' 오답 복습',pickN(wrong,10).map((w,n)=>wordQ(w,n,WL[lv])));
+  if(wrong.length)startQuiz('wr'+lv,LV[lv]+' 오답 복습',focus(wrong).map((w,n)=>wordQ(w,n,WL[lv])));
  }
 }
 
@@ -181,7 +194,7 @@ function verbs(){
   startQuiz('v'+lv+s.f,LV[lv]+' 동사 퀴즈',pickN(list,10).map((v,n)=>verbQ(v,n,lvl)));
  }else{
   $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 동사에 틀린 문제가 없어요.</p>';
-  if(wrong.length)startQuiz('vr'+lv,LV[lv]+' 동사 오답 복습',pickN(wrong,10).map((v,n)=>verbQ(v,n,lvl)));
+  if(wrong.length)startQuiz('vr'+lv,LV[lv]+' 동사 오답 복습',focus(wrong).map((v,n)=>verbQ(v,n,lvl)));
  }
 }
 function verbRow(tr){
@@ -223,8 +236,18 @@ function idioms(){
   startQuiz('i'+lv,LV[lv]+' 숙어 퀴즈',pickN(list,10).map((x,n)=>idiomQ(x,n,list)));
  }else{
   $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 표현에 틀린 문제가 없어요.</p>';
-  if(wrong.length)startQuiz('ir'+lv,LV[lv]+' 숙어 오답 복습',pickN(wrong,10).map((x,n)=>idiomQ(x,n,list)));
+  if(wrong.length)startQuiz('ir'+lv,LV[lv]+' 숙어 오답 복습',focus(wrong).map((x,n)=>idiomQ(x,n,list)));
  }
+}
+
+/* ---------- 오답 집중 퀴즈 ---------- */
+function review(){
+ const all=Object.keys(P.wrong).sort((a,b)=>P.wrong[b]-P.wrong[a]).filter(k=>wById.has(k)||vById.has(k)||iById.has(k));
+ main.innerHTML='<div class="view"><h1>오답 집중 퀴즈</h1><p class="lead">단어 · 동사 · 숙어에서 틀린 문제를 많이 틀린 순서로 모아 10문제씩 풀어요. 맞히면 오답 목록에서 빠져요.</p><div id="body"></div></div>';
+ if(!all.length){$('#body').innerHTML='<p class="mut">아직 틀린 문제가 없어요. 퀴즈를 풀면 틀린 문제가 여기에 모여요.</p><div class="row"><a class="btnlink" href="#words">단어 퀴즈 풀러 가기</a></div>';return}
+ $('#body').innerHTML='<p class="mut" style="margin:0 0 10px">모인 오답 '+all.length+'개</p><div id="qbox"></div>';
+ const qs=focus(all).map((k,n)=>wById.has(k)?wordQ(wById.get(k),n,WL[wById.get(k).lv]):vById.has(k)?verbQ(vById.get(k),n,V.filter(v=>v.lv===vById.get(k).lv)):idiomQ(iById.get(k),n,I.filter(x=>x.lv===iById.get(k).lv)));
+ startQuiz('rv','오답 집중',qs);
 }
 
 /* ---------- 문장 배열 ---------- */
@@ -244,10 +267,10 @@ function drawOrder(){
   record('o'+o.lv,o.score,o.list.length,[],[]);
   body.innerHTML='<div class="done"><div class="mut">'+LV[o.lv]+' 문장 배열 퀴즈 결과</div><div class="big">'+o.score+' / '+o.list.length+'</div>'+
   (o.wrong.length?'<ul class="wrong">'+o.wrong.map(x=>'<li><b>'+esc(x.en)+'</b><br><span class="mut">'+esc(x.ko)+'</span></li>').join('')+'</ul>':'<div>완벽해요! 🎉</div>')+
-  '<div class="row" style="justify-content:center"><button class="primary" data-act="oagain">다시 풀기</button></div></div>';return}
+  '<div class="row" style="justify-content:center">'+(o.wrong.length?'<button class="primary" data-act="oretry">틀린 문장 다시 풀기 '+o.wrong.length+'</button><button data-act="oagain">다시 풀기</button>':'<button class="primary" data-act="oagain">다시 풀기</button>')+'</div></div>';return}
  const x=o.list[o.i],tk=x.en.split(' ');
  o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>tk[v]===tk[i])&&tries++<5)o.mix=shuffle(o.mix);
- o.picked=[];o.checked=false;
+ o.picked=[];o.checked=false;o.missed=false;
  body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+LV[o.lv]+' '+(o.i+1)+' / '+o.list.length+'</span></div>')+
  '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
  '<div class="slot" id="slot" aria-label="내가 만든 문장"></div><div class="pool" id="pool"></div>'+
@@ -261,17 +284,25 @@ function drawChips(){
 }
 function checkOrder(force){
  const o=ord;if(o.checked)return;
- const built=o.picked.map(i=>o.tk[i]).join(' '),en=o.list[o.i].en;
+ const built=o.picked.map(i=>o.tk[i]).join(' '),x=o.list[o.i],en=x.en;
  if(!force&&o.picked.length<o.tk.length){$('#ores').innerHTML='<p class="mut">단어를 모두 놓아 주세요.</p>';return}
- const ok=!force&&built===en;o.checked=true;
- if(o.mode==='quiz'){if(ok)o.score++;else o.wrong.push(o.list[o.i])}
- $('#slot').classList.add(ok?'ok':'no');
- $('#ores').innerHTML='<div class="res"><h3>'+(ok?'정답이에요 👍':force?'정답':'아쉬워요. 정답은')+'</h3><p><b>'+esc(en)+'</b></p><div class="row">'+sayBtn(en)+'<button class="primary" data-act="onext">'+(o.mode==='quiz'&&o.i+1>=o.list.length?'결과 보기':'다음 문장 →')+'</button></div></div>';
+ const ok=!force&&built===en;
+ const last=o.mode==='quiz'&&o.i+1>=o.list.length;
+ if(ok){o.checked=true;if(o.mode==='quiz'&&!o.missed)o.score++;
+  $('#slot').classList.add('ok');$('#ores').innerHTML='<div class="res ok"><h3>정답이에요 👍</h3></div>';say(en);
+  const keep=o;setTimeout(()=>{if(ord===keep&&keep.checked){nextOrder()}},1300);return}
+ if(!force&&!o.missed){o.missed=true;if(o.mode==='quiz')o.wrong.push(x);
+  $('#slot').classList.add('no');$('#ores').innerHTML='<div class="res"><h3>아쉬워요. 한 번 더 해 보세요 🙂</h3></div>';
+  setTimeout(()=>{if(ord===o&&!o.checked){o.picked=[];$('#slot').classList.remove('no');drawChips()}},900);return}
+ o.checked=true;if(o.mode==='quiz'&&!o.missed){o.missed=true;o.wrong.push(x)}
+ $('#slot').classList.add(force?'ok':'no');
+ $('#ores').innerHTML='<div class="res"><h3>정답</h3><p><b>'+esc(en)+'</b></p><div class="row">'+sayBtn(en)+'<button class="primary" data-act="onext">'+(last?'결과 보기':'다음 문장 →')+'</button></div></div>';
  $('[data-act=onext]').focus();
 }
+function nextOrder(){ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder()}
 
 /* ---------- 라우터와 이벤트 ---------- */
-const ROUTES={home,words,verbs,idioms,order};
+const ROUTES={home,words,verbs,idioms,order,review};
 const cur=()=>{const r=(location.hash||'#home').slice(1);return ROUTES[r]?r:'home'};
 function route(){
  const r=cur();
@@ -283,7 +314,7 @@ document.addEventListener('click',e=>{
  const g=e.target.closest('[data-golv]');if(g){P.lv=+g.dataset.golv;save();return}
  const b=e.target.closest('button,[data-act],tr[data-v]');if(!b)return;
  if(b.dataset.say){say(b.dataset.say);return}
- const r=cur(),s=st[r];
+ const r=cur(),s=st[r]||{};
  if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
  if(b.dataset.day){s.day[P.lv]=+b.dataset.day;s.q='';return redraw()}
  if(b.dataset.tab){s.tab=b.dataset.tab;redraw();if(r==='words'&&s.tab==='quiz')window.scrollTo(0,0);return}
@@ -293,7 +324,8 @@ document.addEventListener('click',e=>{
  if(b.dataset.pick!==undefined){const o=ord;if(o.checked)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips()}return}
  if(b.dataset.un!==undefined){const o=ord;if(o.checked)return;o.picked.splice(+b.dataset.un,1);drawChips();return}
  switch(b.dataset.act){
-  case 'next':quiz.i++;drawQuiz();break;
+  case 'next':clearTimeout(quiz.t);quiz.i++;drawQuiz();break;
+  case 'retry':{const z=quiz;startQuiz(z.key.replace(/r?$/,'r'),z.title.replace(/ · 틀린 문제$/,'')+' · 틀린 문제',shuffle(z.wrong).map(q=>{const o=optsWith(q.opts[q.ans],q.opts.filter((x,k)=>k!==q.ans));return Object.assign({},q,o)}));break}
   case 'again':redraw();break;
   case 'nextday':st.words.day[P.lv]++;st.words.tab='learn';redraw();window.scrollTo(0,0);break;
   case 'tolearn':s.tab='learn';redraw();break;
@@ -305,8 +337,9 @@ document.addEventListener('click',e=>{
    const want=o.tk[k];if(want===undefined)return;const used=new Set(o.picked.slice(0,k));
    const ti=o.tk.findIndex((t,i)=>t===want&&!used.has(i));o.picked=[...o.picked.slice(0,k),ti];drawChips();break}
   case 'show':checkOrder(true);break;
-  case 'onext':ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder();break;
+  case 'onext':nextOrder();break;
   case 'oagain':order();break;
+  case 'oretry':ord={list:shuffle(ord.wrong),i:0,mode:'quiz',score:0,wrong:[],lv:ord.lv};drawOrder();break;
  }
 });
 document.addEventListener('keydown',e=>{

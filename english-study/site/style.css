@@ -139,3 +139,7 @@ h2{font-size:19px;margin:28px 0 10px}
 .days button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .wc .ex b{color:var(--ink)}
 @media(max-width:860px){.grid.g3{grid-template-columns:minmax(0,1fr)}}
+.res.ok{background:color-mix(in srgb,var(--mint) 40%,transparent);border-color:var(--mintdeep)}
+.tile.revt{margin-top:16px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tile.revt .mut{color:inherit;opacity:.75}
+.btnlink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}

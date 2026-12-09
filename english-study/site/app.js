@@ -354,8 +354,17 @@ function quotes(){
  seg('tab',[['read','명언 읽기'],['learn','배열 연습'],['quiz','배열 퀴즈 10문제']],s.tab,true)+'<div id="body"></div></div>';
  if(s.tab==='read'){ord=null;return readQuote()}
  const rl=readList(),quizMode=s.tab==='quiz';
- $('#body').insertAdjacentHTML('beforebegin','<p class="mut" style="font-size:13px;margin:0 0 10px">읽은 명언 '+(qIdx()+1)+'개 중 배열하기 알맞은 '+rl.length+'개로 '+(quizMode?'퀴즈를 내요.':'연습해요.')+'</p>');
- ord={list:quizMode?pickN(rl,10):rl.slice().reverse(),i:quizMode?0:0,mode:quizMode?'quiz':'learn',score:0,wrong:[],lv:4};
+ let list;
+ if(quizMode){
+  // 509개 전체를 무작위 순서로 한 바퀴 돌 때까지 겹치지 않게 10개씩 냅니다.
+  const ids=new Set(Q.map(q=>q.id));
+  P.qq=(P.qq||[]).filter(id=>ids.has(id));
+  if(P.qq.length<10)P.qq=P.qq.concat(shuffle(Q.map(q=>q.id).filter(id=>!P.qq.includes(id))));
+  const take=P.qq.slice(0,10);P.qq=P.qq.slice(10);save();
+  const byId=new Map(Q.map(q=>[q.id,q]));list=take.map(id=>byId.get(id));
+ }else list=rl.slice().reverse();
+ $('#body').insertAdjacentHTML('beforebegin','<p class="mut" style="font-size:13px;margin:0 0 10px">'+(quizMode?'명언 '+Q.length+'개 전체에서 무작위로 10문제 (한 바퀴 돌 때까지 같은 명언은 다시 나오지 않아요 · 남은 명언 '+P.qq.length+'개)':'읽은 명언 '+(qIdx()+1)+'개 중 배열하기 알맞은 '+rl.length+'개로 연습해요.')+'</p>');
+ ord={list,i:0,mode:quizMode?'quiz':'learn',score:0,wrong:[],lv:4};
  drawOrder();
 }
 function readQuote(){

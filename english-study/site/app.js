@@ -53,12 +53,20 @@ let voices=[];
 const enVoices=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang))}catch(e){voices=[]}return voices};
 function pickVoice(){
  const vs=voices.length?voices:enVoices();if(!vs.length)return null;
- if(P.voice){const v=vs.find(x=>x.name===P.voice);if(v)return v}
- for(const n of FEMALE){const v=vs.find(x=>x.name.includes(n)&&!/grandma/i.test(x.name)&&(!/male/i.test(x.name)||/female/i.test(x.name)));if(v)return v}
+  for(const n of FEMALE){const v=vs.find(x=>x.name.includes(n)&&!/grandma/i.test(x.name)&&(!/male/i.test(x.name)||/female/i.test(x.name)));if(v)return v}
  return vs.find(x=>/en[-_]US/i.test(x.lang)&&!MALE.test(x.name))||vs.find(x=>!MALE.test(x.name))||vs[0];
 }
 try{speechSynthesis.addEventListener('voiceschanged',()=>{enVoices();const el=document.getElementById('voicesel');if(el)el.outerHTML=voiceSel()})}catch(e){}
-function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.9;u.pitch=1.05;speechSynthesis.speak(u)}catch(e){}}
+// 발음: 원어민 여성 음성(Samantha)으로 미리 녹음한 audio/<키>.m4a 를 재생하고, 파일이 없을 때만 기기 음성을 씁니다.
+const akey=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+const player=new Audio();player.preload='auto';
+function ttsSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+function say(t){
+ t=String(t).trim();try{speechSynthesis.cancel()}catch(e){}
+ player.onerror=()=>ttsSay(t);
+ player.src='audio/'+akey(t)+'.m4a';
+ const p=player.play();if(p&&p.catch)p.catch(err=>{if(err&&err.name!=='AbortError')ttsSay(t)});
+}
 function voiceSel(){
  const vs=voices.length?voices:enVoices(),cur=pickVoice();
  if(!vs.length)return '<span id="voicesel" class="mut">이 기기에서는 목소리를 고를 수 없어요.</span>';
@@ -91,7 +99,7 @@ function home(){
  (nWrong?'<a class="tile revt" href="#review"><b>오답 집중 퀴즈 →</b><span class="mut">틀린 문제 '+nWrong+'개를 많이 틀린 순서로 복습해요</span></a>':'')+'<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
  '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
   return '<a class="tile" href="#'+r+'"><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+(b?b+'점':'—')+'</div><span class="mut" style="font-size:13px">퀴즈 최고 점수</span><div class="bar"><i style="width:'+b+'%"></i></div></a>'}).join('')+'</div>'+
- '<h2>발음 목소리</h2><div class="row voice" style="margin-top:0;align-items:center">'+voiceSel()+'<button data-say="Nice to meet you. Let\'s study English together.">🔊 들어 보기</button></div>' + '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
+ '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
 }
 
 /* ---------- 공통 퀴즈 ---------- */

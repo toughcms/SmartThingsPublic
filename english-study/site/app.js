@@ -490,6 +490,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.f){s.f=b.dataset.f;return redraw()}
  if(b.dataset.opt!==undefined){answer(+b.dataset.opt);return}
  if(b.dataset.v){verbRow(b);return}
+ if(b.dataset.lp){delete b.dataset.lp;return} // 길게 눌러 뜻을 본 경우에는 단어를 놓지 않음
  if(b.dataset.pick!==undefined){const o=ord;if(o.checked||o.busy)return;const ti=+b.dataset.pick;if(!o.picked.includes(ti)){o.picked.push(ti);drawChips();autoCheck()}return}
  if(b.dataset.un!==undefined){const o=ord;if(o.checked||o.busy)return;o.picked.splice(+b.dataset.un,1);drawChips();return}
  switch(b.dataset.act){
@@ -523,6 +524,40 @@ document.addEventListener('keydown',e=>{
  if(e.target.tagName==='INPUT')return;
  if(quiz&&!quiz.answered&&/^[1-4]$/.test(e.key)&&document.querySelector('.opts')){answer(+e.key-1)}
 });
+/* 문장 배열: 단어를 길게 누르면 뜻 보기 */
+function wordMeaning(tok){
+ const t=tok.toLowerCase().replace(/[^a-z']/g,'').replace(/^'+|'+$/g,'');if(!t)return null;
+ const look=k=>{const w=wById.get('w:'+k);if(w)return{en:w.en,ko:w.ko,pos:w.pos};const f=(typeof VF!=='undefined')&&VF.get(k);if(f)return{en:f.v.base,ko:f.v.ko,pos:'v.'};return null};
+ const base=t.replace(/'(s|re|ve|ll|d|m|t)$/,'');
+ const tries=[t,base,base.replace(/ies$/,'y'),base.replace(/es$/,''),base.replace(/s$/,''),base.replace(/ly$/,''),base.replace(/ily$/,'y'),base.replace(/er$/,''),base.replace(/est$/,'')];
+ for(const k of tries){if(k&&k.length>1||k==='i'||k==='a'){const r=look(k);if(r)return Object.assign(r,{form:t})}}
+ const SMALL={i:'나',a:'하나의',an:'하나의',the:'그 (정해진 것 앞에)',is:'~이다 (be)',are:'~이다 (be)',am:'~이다 (be)',was:'~이었다 (be 과거)',were:'~이었다 (be 과거)',be:'~이다, 있다',been:'be의 과거분사',my:'나의',your:'너의',his:'그의',her:'그녀의',its:'그것의',our:'우리의',their:'그들의',me:'나를',him:'그를',them:'그들을',us:'우리를',it:'그것',we:'우리',they:'그들',you:'너, 당신',he:'그',she:'그녀',not:'~아니다',no:'아니, 없는',and:'그리고',or:'또는',but:'그러나',if:'만약 ~라면',so:'그래서, 아주',than:'~보다',that:'저것, ~라는 것',this:'이것',who:'누구, ~하는 사람',what:'무엇, ~하는 것',which:'어느 것',when:'언제, ~할 때',where:'어디',why:'왜',how:'어떻게',will:'~할 것이다',can:'~할 수 있다',must:'~해야 한다',should:'~해야 한다',may:'~일지도 모른다',would:'~할 것이다',could:'~할 수 있었다',do:'하다',does:'하다',did:'했다',has:'가지다 (have)',had:'가졌다 (have 과거)'};
+ if(SMALL[base])return{en:base,ko:SMALL[base],pos:'',form:t};
+ return null;
+}
+let lpT=null,lpTip=null,lpH=null;
+function hideTip(){if(lpTip){lpTip.remove();lpTip=null}}
+function showTip(chip){
+ clearTimeout(lpH);hideTip();const m=wordMeaning(chip.textContent);
+ lpTip=document.createElement('div');lpTip.className='tip';lpTip.setAttribute('role','tooltip');
+ lpTip.innerHTML=m?'<b>'+esc(m.en)+'</b>'+(m.pos?' <span>'+esc(m.pos)+'</span>':'')+(m.en!==m.form?' <span>('+esc(m.form)+')</span>':'')+'<br>'+esc(m.ko):'<b>'+esc(chip.textContent)+'</b><br>사전에 없는 단어예요';
+ document.body.appendChild(lpTip);
+ const r=chip.getBoundingClientRect(),tw=lpTip.offsetWidth,th=lpTip.offsetHeight;
+ let x=r.left+r.width/2-tw/2;x=Math.max(8,Math.min(x,innerWidth-tw-8));
+ let y=r.top-th-10;if(y<8)y=r.bottom+10;
+ lpTip.style.left=x+'px';lpTip.style.top=(y+scrollY)+'px';
+ try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
+}
+document.addEventListener('pointerdown',e=>{
+ document.querySelectorAll('.chip[data-lp]').forEach(x=>x.removeAttribute('data-lp'));
+ const c=e.target.closest('.chip');if(!c)return;
+ clearTimeout(lpT);lpT=setTimeout(()=>{c.dataset.lp='1';showTip(c)},450);
+});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,e=>{
+ clearTimeout(lpT);if(lpTip&&ev!=='pointerleave'){clearTimeout(lpH);lpH=setTimeout(hideTip,1400)}
+},true));
+document.addEventListener('contextmenu',e=>{if(e.target.closest('.chip'))e.preventDefault()});
+document.addEventListener('scroll',hideTip,{passive:true});
 window.addEventListener('hashchange',route);
 route();
 // 브라우저가 옛 화면을 기억하고 있으면, 서버의 최신 화면을 받아 한 번 새로고침합니다.

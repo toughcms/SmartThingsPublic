@@ -81,7 +81,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn',i:{1:0,2:0,3:0}}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn'}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -91,7 +91,7 @@ function home(){
  const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
  const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 (불규칙 '+V.filter(v=>v.irr).length+')','v'],
   ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
-  ['order','문장 배열','뒤섞인 문장 맞추기 '+S.length+'개','o']];
+  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o']];
  main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>빈도순 필수 단어 3,000개와 일상 표현 500개. 하루 Day 1개씩 배우고 퀴즈로 복습하세요.</p></div>'+
  '<div class="today"><div class="lab">오늘의 표현</div><div class="en">'+esc(t.en)+'</div><div>'+esc(t.ko)+'</div><div class="mut" style="font-size:14px;margin-top:6px">'+esc(t.ex)+'</div>'+
  '<div class="lab" style="margin-top:12px">오늘의 '+LV[P.lv]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
@@ -279,17 +279,31 @@ function review(){
 
 /* ---------- 문장 배열 ---------- */
 let ord=null;
+// 오늘의 문장 30개: 레벨마다 고정된 무작위 순서를 하루 30개씩 잘라 씁니다 (10일이면 300개를 한 바퀴).
+const PER_DAY=30;
+const seeded=(a,seed)=>{a=a.slice();let t=seed>>>0;const r=()=>{t=t+0x6D2B79F5>>>0;let x=Math.imul(t^t>>>15,1|t);x^=x+Math.imul(x^x>>>7,61|x);return((x^x>>>14)>>>0)/4294967296};for(let i=a.length-1;i>0;i--){const j=r()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const ORDER_POOL={};
+function todaySet(lv){
+ if(!ORDER_POOL[lv])ORDER_POOL[lv]=seeded(S.filter(x=>x.lv===lv),20261209+lv);
+ const pool=ORDER_POOL[lv],n=Math.ceil(pool.length/PER_DAY);
+ if(!P.ord||P.ord.date!==today())P.ord={date:today(),i:{},extra:{}};
+ const k=((dayNo()+(P.ord.extra[lv]||0))%n+n)%n;
+ return{list:pool.slice(k*PER_DAY,k*PER_DAY+PER_DAY),set:k+1,sets:n};
+}
 function order(){
- const s=st.order,lv=P.lv,pool=S.filter(x=>x.lv===lv);
+ const s=st.order,lv=P.lv,t=todaySet(lv);
  if(s.tab==='review')s.tab='learn';
- main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">뒤섞인 단어를 눌러 올바른 순서로 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p>'+
- lvSeg()+seg('tab',[['learn','학습'],['quiz','퀴즈']],s.tab,true)+'<div id="body"></div></div>';
+ main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">레벨마다 300문장 중 매일 무작위로 30문장이 나와요. 단어를 모두 놓으면 바로 채점돼요.</p>'+
+ lvSeg()+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']],s.tab,true)+
+ '<div class="row" style="margin:0 0 12px;align-items:center"><span class="mut" style="font-size:14px">'+LV[lv]+' 세트 '+t.set+' / '+t.sets+'</span><button data-act="oset" style="min-height:36px;font-size:14px">다른 30문장 →</button></div><div id="body"></div></div>';
  const quizMode=s.tab==='quiz';
- ord={list:quizMode?pickN(pool,10):pool,i:quizMode?0:s.i[lv]%pool.length,mode:quizMode?'quiz':'learn',score:0,wrong:[],lv};
+ ord={list:quizMode?pickN(t.list,10):t.list,i:quizMode?0:Math.min(P.ord.i[lv]||0,t.list.length),mode:quizMode?'quiz':'learn',score:0,wrong:[],lv};
  drawOrder();
 }
 function drawOrder(){
  const o=ord,body=$('#body');
+ if(o.mode==='learn'&&o.i>=o.list.length){
+  body.innerHTML='<div class="done"><div class="big">🎉</div><div>오늘의 30문장을 모두 마쳤어요!</div><div class="row" style="justify-content:center"><button class="primary" data-tab="quiz">퀴즈 10문제 풀기</button><button data-act="oset">다른 30문장 →</button><button data-act="orestart">처음부터 다시</button></div></div>';return}
  if(o.mode==='quiz'&&o.i>=o.list.length){
   record('o'+o.lv,o.score,o.list.length,[],[]);
   body.innerHTML='<div class="done"><div class="mut">'+LV[o.lv]+' 문장 배열 퀴즈 결과</div><div class="big">'+o.score+' / '+o.list.length+'</div>'+
@@ -329,7 +343,7 @@ function checkOrder(force){
 }
 // 단어를 모두 놓으면 자동으로 채점
 function autoCheck(){const o=ord;if(o.picked.length===o.tk.length&&!o.checked&&!o.busy){o.busy=true;setTimeout(()=>{if(ord===o){o.busy=false;checkOrder(false)}},250)}}
-function nextOrder(){clearTimeout(ord.t);ord.i++;if(ord.mode==='learn'){if(ord.i>=ord.list.length)ord.i=0;st.order.i[ord.lv]=ord.i}drawOrder()}
+function nextOrder(){clearTimeout(ord.t);ord.i++;if(ord.mode==='learn'){P.ord.i[ord.lv]=ord.i;save()}drawOrder()}
 
 /* ---------- 라우터와 이벤트 ---------- */
 const ROUTES={home,words,verbs,idioms,order,review};
@@ -369,6 +383,8 @@ document.addEventListener('click',e=>{
   case 'show':checkOrder(true);break;
   case 'onext':nextOrder();break;
   case 'oagain':order();break;
+  case 'oset':clearTimeout(ord&&ord.t);todaySet(P.lv);P.ord.extra[P.lv]=(P.ord.extra[P.lv]||0)+1;P.ord.i[P.lv]=0;save();st.order.tab='learn';order();break;
+  case 'orestart':P.ord.i[P.lv]=0;save();order();break;
   case 'oretry':ord={list:shuffle(ord.wrong),i:0,mode:'quiz',score:0,wrong:[],lv:ord.lv};drawOrder();break;
  }
 });

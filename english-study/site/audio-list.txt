@@ -7310,5 +7310,511 @@ ee02b46b	I'm in the middle of reinstalling the operating system.
 814e0475	It goes without saying that health comes first.
 7a7bc2ed	He ended up paying for everyone's green fees.
 1c09f3ec	Looking back, I should have kept in touch with her.
+239f36a2	The only way to do great work is to love what you do.
+c744dc4e	Stay hungry, stay foolish.
+86656019	Life is what happens when you're busy making other plans.
+80215710	In the middle of difficulty lies opportunity.
+f6d65421	Imagination is more important than knowledge.
+384b24b9	Life is like riding a bicycle. To keep your balance, you must keep moving.
+da6d0bb1	Try not to become a man of success, but rather try to become a man of value.
+f8374da0	The only thing we have to fear is fear itself.
+43f91260	Be the change that you wish to see in the world.
+cd68437d	The weak can never forgive. Forgiveness is the attribute of the strong.
+2672a199	Live as if you were to die tomorrow. Learn as if you were to live forever.
+949d4e08	I have a dream.
+c6405a6d	Darkness cannot drive out darkness; only light can do that.
+b89d31f6	The time is always right to do what is right.
+51aad7e0	It always seems impossible until it's done.
+2eb45d12	Education is the most powerful weapon which you can use to change the world.
+d87952ab	Success is not final, failure is not fatal: it is the courage to continue that counts.
+4649c6ef	Never, never, never give up.
+4801abb0	A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.
+183a5caf	To be, or not to be, that is the question.
+a4c813d2	All the world's a stage.
+9520497c	The course of true love never did run smooth.
+665eb05e	Love all, trust a few, do wrong to none.
+3307d055	We know what we are, but know not what we may be.
+9ec2adc4	The unexamined life is not worth living.
+db20781b	I know that I know nothing.
+4404153a	Knowing yourself is the beginning of all wisdom.
+bc620ceb	Happiness depends upon ourselves.
+c2a45a49	Patience is bitter, but its fruit is sweet.
+d789ee7f	I think, therefore I am.
+0350c6fe	Knowledge is power.
+f180aeec	The journey of a thousand miles begins with one step.
+fa8b8324	When I let go of what I am, I become what I might be.
+67dab64b	It does not matter how slowly you go as long as you do not stop.
+ec340451	Our greatest glory is not in never falling, but in rising every time we fall.
+4dd7ef47	Real knowledge is to know the extent of one's ignorance.
+b368610c	Everything has beauty, but not everyone sees it.
+f5cd30fc	The mind is everything. What you think you become.
+54b1cb06	Peace comes from within. Do not seek it without.
+66eb6b75	Well done is better than well said.
+a48cfd08	An investment in knowledge pays the best interest.
+751adb40	Early to bed and early to rise makes a man healthy, wealthy, and wise.
+03760008	Lost time is never found again.
+12f325d0	Tell me and I forget. Teach me and I remember. Involve me and I learn.
+ddf69807	I have not failed. I've just found 10,000 ways that won't work.
+0af749a5	Genius is one percent inspiration and ninety-nine percent perspiration.
+5ab153bb	Whether you think you can or you think you can't, you're right.
+e15d1028	Coming together is a beginning; keeping together is progress; working together is success.
+4de0e280	Quality means doing it right when no one is looking.
+1bff0fb3	The best way to predict the future is to create it.
+63a3408e	What gets measured gets managed.
+deccf92e	Do what you can, with what you have, where you are.
+54691f24	Believe you can and you're halfway there.
+b4862bbc	Comparison is the thief of joy.
+f5d3da93	Ask not what your country can do for you; ask what you can do for your country.
+6051ee25	Change is the law of life.
+871f3fad	Whatever you are, be a good one.
+51b746bf	The best thing about the future is that it comes one day at a time.
+184303da	Give me six hours to chop down a tree and I will spend the first four sharpening the axe.
+eb2d80b0	The future belongs to those who believe in the beauty of their dreams.
+6155c9c6	No one can make you feel inferior without your consent.
+293070f2	Do one thing every day that scares you.
+b58e4122	Two roads diverged in a wood, and I took the one less traveled by.
+46a29702	In three words I can sum up everything I've learned about life: it goes on.
+e2250ca7	Be yourself; everyone else is already taken.
+bdac7841	We are all in the gutter, but some of us are looking at the stars.
+9a22e069	To live is the rarest thing in the world. Most people exist, that is all.
+249736e1	Experience is simply the name we give our mistakes.
+ee90df9d	The secret of getting ahead is getting started.
+e9d0aad3	Kindness is the language which the deaf can hear and the blind can see.
+f8547dfb	If you tell the truth, you don't have to remember anything.
+ce6de394	Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do.
+5d653b21	What lies behind us and what lies before us are tiny matters compared to what lies within us.
+5f11d24c	Do not go where the path may lead; go instead where there is no path and leave a trail.
+13dfdcce	Nothing great was ever achieved without enthusiasm.
+cde3f61b	Go confidently in the direction of your dreams.
+8e77c29b	Not all those who wander are lost.
+9d4bced9	All we have to decide is what to do with the time that is given us.
+eb56a506	It does not do to dwell on dreams and forget to live.
+fd0676af	It is our choices that show what we truly are, far more than our abilities.
+46aba12b	Happiness can be found even in the darkest of times, if one only remembers to turn on the light.
+01af1651	Rock bottom became the solid foundation on which I rebuilt my life.
+f9c09a30	It's kind of fun to do the impossible.
+4ee4b503	All our dreams can come true, if we have the courage to pursue them.
+f42a6358	The way to get started is to quit talking and begin doing.
+7a04de8e	You miss one hundred percent of the shots you don't take.
+8f0c6fcb	I've failed over and over and over again in my life. And that is why I succeed.
+7b8a7112	Talent wins games, but teamwork and intelligence win championships.
+eeeefe5f	Float like a butterfly, sting like a bee.
+a6b71ef8	Don't count the days; make the days count.
+5bb2e9c1	It ain't over till it's over.
+acd4797e	Hard work beats talent when talent doesn't work hard.
+89aab76d	The harder I work, the luckier I get.
+e37af677	Champions keep playing until they get it right.
+f4409bd4	The more I practice, the luckier I get.
+18836b91	Golf is a game of inches.
+8804c316	You must expect the unexpected.
+7e103e81	Where there is a will, there is a way.
+e1b775e2	Time is money.
+e6278202	Honesty is the best policy.
+c556a208	Better late than never.
+5a63cb54	Rome was not built in a day.
+0dacb2fa	No pain, no gain.
+b853a85e	Every cloud has a silver lining.
+0507019d	A friend in need is a friend indeed.
+688089d5	The early bird catches the worm.
+80bf0e94	Don't judge a book by its cover.
+bff5a996	When in Rome, do as the Romans do.
+5af19f65	Two heads are better than one.
+46f8e55e	Look before you leap.
+f8910acb	All good things come to those who wait.
+a5a964ef	There is no place like home.
+7a60daeb	Knowledge is a treasure, but practice is the key to it.
+c90a1d92	Slow and steady wins the race.
+acbd39ff	No act of kindness, no matter how small, is ever wasted.
+2bead0cc	Little by little, one travels far.
+0eb7f75b	A journey is best measured in friends, rather than miles.
+0bb4dd6d	The world is a book, and those who do not travel read only one page.
+f7835f28	Travel makes one modest. You see what a tiny place you occupy in the world.
+971e1f8d	To travel is to live.
+131d1d58	Where there is love there is life.
+4c3c9ac0	The best and most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.
+cbe1a302	Alone we can do so little; together we can do so much.
+2652f8ee	Life is either a daring adventure or nothing at all.
+02ef9528	Optimism is the faith that leads to achievement.
+da1af4a6	Keep your face to the sunshine and you cannot see a shadow.
+9fb0dedb	The greatest glory in living lies not in never falling, but in rising every time we fall.
+ad09ab1f	A winner is a dreamer who never gives up.
+5a5753f1	Everything you can imagine is real.
+78a16454	Every child is an artist. The problem is how to remain an artist once we grow up.
+7414cb60	Action is the foundational key to all success.
+44f4e819	Simplicity is the ultimate sophistication.
+8e0ca1a5	Learning never exhausts the mind.
+ad4eb000	I am still learning.
+1fd289ca	If I have seen further, it is by standing on the shoulders of giants.
+1997350c	Nothing in life is to be feared, it is only to be understood.
+ddec6ac8	Be less curious about people and more curious about ideas.
+3fed5a3a	The important thing is not to stop questioning.
+91390ac3	A person who never made a mistake never tried anything new.
+7632748a	Logic will get you from A to B. Imagination will take you everywhere.
+0ad331b1	Look deep into nature, and then you will understand everything better.
+a6ee525b	Intelligence is the ability to adapt to change.
+371a31cc	Remember to look up at the stars and not down at your feet.
+243b3433	However difficult life may seem, there is always something you can do and succeed at.
+5891eca3	Somewhere, something incredible is waiting to be known.
+c2aa70d8	That's one small step for man, one giant leap for mankind.
+18b9c1c9	Houston, we have a problem.
+7851cfaa	The best preparation for tomorrow is doing your best today.
+46ea8236	Dream big and dare to fail.
+6d6b9fcd	You are never too old to set another goal or to dream a new dream.
+feb2cd0f	Act as if what you do makes a difference. It does.
+f4241554	The greatest discovery of my generation is that a human being can alter his life by altering his attitudes.
+897a899e	What you do today can improve all your tomorrows.
+d67a1e1b	Opportunities don't happen. You create them.
+a517d3ec	Don't watch the clock; do what it does. Keep going.
+c76ab4fb	Start where you are. Use what you have. Do what you can.
+c9412498	Success is walking from failure to failure with no loss of enthusiasm.
+007de692	Attitude is a little thing that makes a big difference.
+58524fe0	We make a living by what we get, but we make a life by what we give.
+2c9d5f06	If you're going through hell, keep going.
+68f8f494	The price of greatness is responsibility.
+c0c6c3c7	Continuous effort, not strength or intelligence, is the key to unlocking our potential.
+1ac50745	Don't let yesterday take up too much of today.
+e749c65d	Even if you're on the right track, you'll get run over if you just sit there.
+6fe79bba	You can't use up creativity. The more you use, the more you have.
+43efbc66	People will forget what you said, but people will never forget how you made them feel.
+592cd208	If you don't like something, change it. If you can't change it, change your attitude.
+47049e8d	Nothing will work unless you do.
+d9b75707	Try to be a rainbow in someone's cloud.
+ca9e59dc	The question isn't who is going to let me; it's who is going to stop me.
+3d845216	Life isn't about finding yourself. Life is about creating yourself.
+1ebc1651	Progress is impossible without change.
+003a593c	We don't stop playing because we grow old; we grow old because we stop playing.
+93100cf1	The two most important days in your life are the day you are born and the day you find out why.
+04165d32	Courage is resistance to fear, mastery of fear, not absence of fear.
+188a7aa4	Good friends, good books, and a sleepy conscience: this is the ideal life.
+7fbbb022	Whoever is happy will make others happy too.
+3294646f	How wonderful it is that nobody need wait a single moment before starting to improve the world.
+b26d9d04	Think left and think right and think low and think high. Oh, the thinks you can think up if only you try!
+43181826	The more that you read, the more things you will know.
+caeb22e4	Don't cry because it's over. Smile because it happened.
+7c400ade	Today you are you! That is truer than true!
+94e3ec30	You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose.
+bfef328b	What is essential is invisible to the eye.
+8bd33c81	A goal without a plan is just a wish.
+1f37eaf8	It is the time you have spent on your rose that makes your rose so important.
+11924f61	All grown-ups were once children, but only few of them remember it.
+9ce4804d	Life is really simple, but we insist on making it complicated.
+5ab47614	Choose a job you love, and you will never have to work a day in your life.
+9a087652	Wherever you go, go with all your heart.
+54e342de	He who learns but does not think is lost.
+59456d51	The man who moves a mountain begins by carrying away small stones.
+49e967a7	A good teacher can inspire hope and instill a love of learning.
+7007493b	The beautiful thing about learning is that nobody can take it away from you.
+437d070a	Education is not the filling of a pail, but the lighting of a fire.
+48506717	Live as if you were living a second time.
+a3b02ad7	When we are no longer able to change a situation, we are challenged to change ourselves.
+9c664fb4	Turn your wounds into wisdom.
+222dc07d	The biggest adventure you can take is to live the life of your dreams.
+08754640	Be thankful for what you have; you'll end up having more.
+5ac16a1e	Your time is limited, so don't waste it living someone else's life.
+f27f2ef3	Innovation distinguishes between a leader and a follower.
+4e6e9bc9	Have the courage to follow your heart and intuition.
+54968100	Design is not just what it looks like and feels like. Design is how it works.
+963900ce	Success is a lousy teacher. It seduces smart people into thinking they can't lose.
+0ee8e1d5	Your most unhappy customers are your greatest source of learning.
+3ad4f68f	When something is important enough, you do it even if the odds are not in your favor.
+ab2a0f15	Price is what you pay. Value is what you get.
+af6890fc	It takes twenty years to build a reputation and five minutes to ruin it.
+70f9d729	Someone is sitting in the shade today because someone planted a tree a long time ago.
+796d4c72	The best investment you can make is in yourself.
+a7c0d20e	Your brand is what other people say about you when you're not in the room.
+21fcf397	If you never try, you'll never know.
+485738a1	The best time to plant a tree was twenty years ago. The second best time is now.
+416084a5	Fall seven times, stand up eight.
+63c2b1e5	A smooth sea never made a skilled sailor.
+93f094a8	Laughter is the best medicine.
+e27678dd	An apple a day keeps the doctor away.
+856fea59	Where words fail, music speaks.
+7f819845	Music gives a soul to the universe, wings to the mind, flight to the imagination.
+26943d29	Wise men speak because they have something to say; fools because they have to say something.
+4994364a	Be kind, for everyone you meet is fighting a hard battle.
+93337fc3	The beginning is the most important part of the work.
+0ebfbd6c	We are what we repeatedly do. Excellence, then, is not an act, but a habit.
+d1d8abce	Quality is not an act, it is a habit.
+0de96a13	It is during our darkest moments that we must focus to see the light.
+1d557bbe	Friendship is a single soul dwelling in two bodies.
+b4e364ab	There is nothing permanent except change.
+3ee85099	No man ever steps in the same river twice.
+c801bf2a	He who has a why to live can bear almost any how.
+a448bc26	That which does not kill us makes us stronger.
+5c89677b	Without music, life would be a mistake.
+6034cb12	Life can only be understood backwards; but it must be lived forwards.
+0063a4c6	Man is condemned to be free.
+f27beca0	In the depth of winter, I finally learned that within me there lay an invincible summer.
+cdb1d8a7	Don't walk behind me; I may not lead. Walk beside me and just be my friend.
+04334de0	The only true wisdom is in knowing you know nothing.
+224c93a4	Wonder is the beginning of wisdom.
+0f3eed4f	He who is not contented with what he has, would not be contented with what he would like to have.
+821d8a82	We suffer more often in imagination than in reality.
+15654f29	Luck is what happens when preparation meets opportunity.
+9557ab39	It is not that we have a short time to live, but that we waste a lot of it.
+239053dc	While we are postponing, life speeds by.
+0ccdbcb8	The happiness of your life depends upon the quality of your thoughts.
+fa118434	Waste no more time arguing what a good man should be. Be one.
+ae51f39a	Very little is needed to make a happy life.
+22408bf8	It's not what happens to you, but how you react to it that matters.
+5d8dde7e	First say to yourself what you would be; and then do what you have to do.
+4745e74f	Wealth consists not in having great possessions, but in having few wants.
+6aa82b38	Knowing others is intelligence; knowing yourself is true wisdom.
+b9453d35	Nature does not hurry, yet everything is accomplished.
+f761734a	Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.
+25608266	Be content with what you have; rejoice in the way things are.
+85dc84e0	Victorious warriors win first and then go to war.
+1360df2d	Know your enemy and know yourself, and you can fight a hundred battles without disaster.
+bb9ca86b	In the midst of chaos, there is also opportunity.
+8672db7b	Holding on to anger is like drinking poison and expecting the other person to die.
+055445f6	Three things cannot be long hidden: the sun, the moon, and the truth.
+f6fcb55d	Health is the greatest gift, contentment the greatest wealth.
+8e77f721	Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.
+6a8a37f3	Thousands of candles can be lighted from a single candle.
+4ae95e65	Yesterday is history, tomorrow is a mystery, but today is a gift.
+931572b9	Life is 10% what happens to us and 90% how we react to it.
+606559e2	It is never too late to be what you might have been.
+443673a7	Keep your eyes on the stars, and your feet on the ground.
+8f71d171	Nobody cares how much you know, until they know how much you care.
+3a79ee79	The only person you are destined to become is the person you decide to be.
+8da6e263	To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.
+5f1df4cf	Write it on your heart that every day is the best day in the year.
+c386f38b	For every minute you are angry you lose sixty seconds of happiness.
+e814d3f9	Adopt the pace of nature: her secret is patience.
+59a15d35	It is not the mountain we conquer but ourselves.
+5dea2856	Because it's there.
+32e341e4	The woods are lovely, dark and deep, but I have promises to keep.
+424eddfe	Hope is the thing with feathers that perches in the soul.
+8257aba4	Tell me, what is it you plan to do with your one wild and precious life?
+964045e6	I took a deep breath and listened to the old brag of my heart: I am, I am, I am.
+b61006d4	There is no greater agony than bearing an untold story inside you.
+55c30d9d	A reader lives a thousand lives before he dies.
+8417b6a7	So many books, so little time.
+86ec55e3	Once you learn to read, you will be forever free.
+76527803	Reading is to the mind what exercise is to the body.
+3bec5977	There is no friend as loyal as a book.
+35488363	The world breaks everyone, and afterward, many are strong at the broken places.
+200299c8	Courage is grace under pressure.
+ca140af2	The best way to find out if you can trust somebody is to trust them.
+b7717906	A man can be destroyed but not defeated.
+dcf5fef4	It was the best of times, it was the worst of times.
+c71e1ed1	No one is useless in this world who lightens the burdens of another.
+3d6b46d3	Whatever you do, do it well.
+39788641	Laughter is timeless, imagination has no age, and dreams are forever.
+5ae0ee2e	If you can dream it, you can do it.
+b524d06e	Hakuna matata. It means no worries.
+d79d01b1	Just keep swimming.
+f834c2f3	To infinity and beyond!
+7f324884	Life is like a box of chocolates. You never know what you're gonna get.
+f9e8684c	May the Force be with you.
+c035ec63	Do or do not. There is no try.
+99ffa255	With great power comes great responsibility.
+14a22371	Why do we fall? So we can learn to pick ourselves up.
+f61acc45	Carpe diem. Seize the day, boys. Make your lives extraordinary.
+a29ac190	After all, tomorrow is another day.
+54cf1fd9	The greatest thing you'll ever learn is just to love and be loved in return.
+8e5ff07d	You is kind, you is smart, you is important.
+ad804a16	Every day is a new beginning.
+91c4b1bf	Smile, it's free therapy.
+c530634b	A smile is the shortest distance between two people.
+675097de	Even the darkest night will end and the sun will rise.
+ee2a49d1	To love another person is to see the face of God.
+f7595d7b	Love is composed of a single soul inhabiting two bodies.
+54f05d8a	The best thing to hold onto in life is each other.
+bb139184	Nothing is impossible. The word itself says I'm possible!
+69576e16	As you grow older, you will discover that you have two hands, one for helping yourself, the other for helping others.
+28dbcce3	Love recognizes no barriers.
+453a9fe8	We accept the love we think we deserve.
+1830c9ba	Love is not only something you feel, it is something you do.
+d300f4c0	Where there is love there is no darkness.
+36ff620b	You know you're in love when you can't fall asleep because reality is finally better than your dreams.
+102d76cb	The heart wants what it wants.
+0a957b0b	Family is not an important thing. It's everything.
+e6134588	The love of a family is life's greatest blessing.
+1e218213	Other things may change us, but we start and end with the family.
+f3c64a22	A friend is someone who knows all about you and still loves you.
+8f5659fc	Walking with a friend in the dark is better than walking alone in the light.
+9e316fa2	Friendship is born at that moment when one person says to another: What! You too?
+3c6753d4	You can make more friends in two months by becoming interested in other people than you can in two years by trying to get other people interested in you.
+a7ebac56	Remember that a person's name is to that person the sweetest sound in any language.
+da480037	Most of the important things in the world have been accomplished by people who have kept on trying when there seemed to be no hope at all.
+1b7ca04c	If you want to lift yourself up, lift up someone else.
+ef0b1157	The best way to cheer yourself up is to try to cheer somebody else up.
+eee436e7	We rise by lifting others.
+fb43ebdc	How far that little candle throws his beams! So shines a good deed in a weary world.
+c2dfa29f	Kind words can be short and easy to speak, but their echoes are truly endless.
+c4ab64c1	If you judge people, you have no time to love them.
+f9df529e	Not all of us can do great things. But we can do small things with great love.
+f25a8fce	Peace begins with a smile.
+9e73a613	Spread love everywhere you go.
+3e2ab207	An eye for an eye only ends up making the whole world blind.
+a8576f48	Strength does not come from physical capacity. It comes from an indomitable will.
+d0b6f367	Happiness is when what you think, what you say, and what you do are in harmony.
+6df96998	The future depends on what you do today.
+0ba3faf4	First they ignore you, then they laugh at you, then they fight you, then you win.
+c3870817	Faith is taking the first step even when you don't see the whole staircase.
+87850b3a	If you can't fly then run, if you can't run then walk, if you can't walk then crawl, but whatever you do you have to keep moving forward.
+b02d385b	Injustice anywhere is a threat to justice everywhere.
+a59c8e1c	Our lives begin to end the day we become silent about things that matter.
+995e3b69	Everyone thinks of changing the world, but no one thinks of changing himself.
+c4ca1e57	The two most powerful warriors are patience and time.
+a4e7e3ee	All happy families are alike; each unhappy family is unhappy in its own way.
+c112d15b	Beauty will save the world.
+f8014991	The soul is healed by being with children.
+9d6ee13e	Whatever you can do, or dream you can, begin it. Boldness has genius, power, and magic in it.
+8b856431	Knowing is not enough; we must apply. Willing is not enough; we must do.
+6f348ad7	Treat people as if they were what they ought to be and you help them become what they are capable of being.
+782c5f5b	Music is the universal language of mankind.
+3c234d50	Into each life some rain must fall.
+10089c24	Hope is a waking dream.
+2bee2f09	Once you choose hope, anything's possible.
+9aa640fc	We must accept finite disappointment, but never lose infinite hope.
+09441ff9	When you have a dream, you've got to grab it and never let go.
+ed643974	Dreams don't work unless you do.
+418c7e06	A dream doesn't become reality through magic; it takes sweat, determination, and hard work.
+474e809b	There are no secrets to success. It is the result of preparation, hard work, and learning from failure.
+7845c3b8	Success usually comes to those who are too busy to be looking for it.
+1b56a140	It's not what you look at that matters, it's what you see.
+da3f8d46	Our life is frittered away by detail. Simplify, simplify.
+6c9d976c	The only impossible journey is the one you never begin.
+aa35dbe3	Setting goals is the first step in turning the invisible into the visible.
+54fd07b6	You don't have to be great to start, but you have to start to be great.
+95b7acfa	People often say that motivation doesn't last. Well, neither does bathing. That's why we recommend it daily.
+0fb71dfa	Your attitude, not your aptitude, will determine your altitude.
+0d4aea82	If you can't explain it simply, you don't understand it well enough.
+3fa967fa	Insanity is doing the same thing over and over again and expecting different results.
+ba643e4a	Strive not to be a success, but rather to be of value.
+ce906cf5	Learn from yesterday, live for today, hope for tomorrow.
+37df0d64	The man who does not read has no advantage over the man who cannot read.
+f1b886aa	Do not wait to strike till the iron is hot; but make it hot by striking.
+c45654a4	Do not wait; the time will never be just right.
+f9708085	Whatever the mind can conceive and believe, it can achieve.
+4ffdd017	Patience, persistence and perspiration make an unbeatable combination for success.
+3512f6f2	Great things are done by a series of small things brought together.
+406809ee	I dream my painting and I paint my dream.
+2742eaaa	If you hear a voice within you say you cannot paint, then by all means paint, and that voice will be silenced.
+e0fdb7db	What would life be if we had no courage to attempt anything?
+d46d7507	Creativity takes courage.
+148bb2bc	Art washes away from the soul the dust of everyday life.
+550e91cf	I never dreamed about success. I worked for it.
+1104f102	Don't be afraid to give up the good to go for the great.
+a4645c47	The secret of success is to do the common thing uncommonly well.
+58eeac6b	If you really look closely, most overnight successes took a long time.
+b9be15aa	The biggest risk is not taking any risk.
+4483d6d7	Done is better than perfect.
+87d7a78c	What would you do if you weren't afraid?
+06055322	Chase the vision, not the money; the money will end up following you.
+16d2948f	If you are not embarrassed by the first version of your product, you've launched too late.
+b0ebb32e	Ideas are easy. Implementation is hard.
+0e05c9ad	Make each day your masterpiece.
+431a2596	Things turn out best for the people who make the best of the way things turn out.
+80bf8e4d	Do not let what you cannot do interfere with what you can do.
+e5f22728	It's not whether you get knocked down, it's whether you get up.
+76aff6c2	Winners never quit and quitters never win.
+04411570	Perfection is not attainable, but if we chase perfection we can catch excellence.
+bee14feb	You can't put a limit on anything. The more you dream, the farther you get.
+0c041135	Some people want it to happen, some wish it would happen, others make it happen.
+c0ea0d00	Excellence is not a singular act but a habit.
+88431b0f	I hated every minute of training, but I said, don't quit. Suffer now and live the rest of your life as a champion.
+8a0815ea	Impossible is just a big word thrown around by small men.
+3b20dae5	He who is not courageous enough to take risks will accomplish nothing in life.
+1d2cdcfa	The more difficult the victory, the greater the happiness in winning.
+ac49b1bf	Success is no accident. It is hard work, perseverance, learning, studying, sacrifice and most of all, love of what you are doing.
+a46d6cdb	You have to fight to reach your dream.
+4780f888	Talent without working hard is nothing.
+f76828c6	Golf is deceptively simple and endlessly complicated.
+5b49beb4	The most important shot in golf is the next one.
+aa6ec2d8	Golf is a game that is played on a five-inch course: the distance between your ears.
+104568a7	The more I practice, the better I get.
+b2c9fd60	Every champion was once a contender that refused to give up.
+0449d7bb	It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.
+9b822b37	Great minds discuss ideas; average minds discuss events; small minds discuss people.
+ccfb3b01	You must do the thing you think you cannot do.
+e3facbb9	The purpose of life is to live it, to taste experience to the utmost.
+87f99f22	If opportunity doesn't knock, build a door.
+55851e83	The pessimist complains about the wind; the optimist expects it to change; the realist adjusts the sails.
+6188f982	The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires.
+b2fad651	Feeling gratitude and not expressing it is like wrapping a present and not giving it.
+fe46816c	Gratitude turns what we have into enough.
+ab470e83	Enjoy the little things, for one day you may look back and realize they were the big things.
+594653ef	Happiness is not something ready made. It comes from your own actions.
+8f52f736	If you want others to be happy, practice compassion. If you want to be happy, practice compassion.
+3bab89e8	Be kind whenever possible. It is always possible.
+e18e0c02	Remember that not getting what you want is sometimes a wonderful stroke of luck.
+7bb30130	The purpose of our lives is to be happy.
+072265b1	Happiness is a direction, not a place.
+eada8530	Happiness is not having what you want. It is appreciating what you have.
+717a23ea	The secret of happiness is not in doing what one likes, but in liking what one does.
+568764b7	Count your age by friends, not years. Count your life by smiles, not tears.
+d0fc7507	Everything will be okay in the end. If it's not okay, it's not the end.
+55089822	Imagine all the people living life in peace.
+7a5fafa1	All you need is love.
+8524be46	Let it be.
+ff3e1d20	The answer, my friend, is blowin' in the wind.
+af55f2d4	Don't worry about a thing, 'cause every little thing gonna be all right.
+1eb21eb2	One good thing about music, when it hits you, you feel no pain.
+c0d6737d	You never know how strong you are until being strong is your only choice.
+25543cef	I'm not afraid of storms, for I'm learning how to sail my ship.
+492acdef	Life shrinks or expands in proportion to one's courage.
+4c727bcc	Courage doesn't always roar. Sometimes courage is the quiet voice at the end of the day saying, I will try again tomorrow.
+bba5c844	You gain strength, courage and confidence by every experience in which you really stop to look fear in the face.
+e4932082	Fear is only as deep as the mind allows.
+9a0caf47	Do the thing you fear and the death of fear is certain.
+8766ab96	The cave you fear to enter holds the treasure you seek.
+e33c47b5	Follow your bliss and the universe will open doors where there were only walls.
+c30a4d1f	When you want something, all the universe conspires in helping you to achieve it.
+768401ac	It's the possibility of having a dream come true that makes life interesting.
+e725e2c5	One day you will wake up and there won't be any more time to do the things you've always wanted. Do it now.
+1652e3fe	Be brave. Take risks. Nothing can substitute experience.
+cfc08621	You are braver than you believe, stronger than you seem, and smarter than you think.
+01e7f2f7	Sometimes the smallest things take up the most room in your heart.
+2e193320	How lucky I am to have something that makes saying goodbye so hard.
+7addcd73	Doing nothing often leads to the very best of something.
+a32e748e	It's no use going back to yesterday, because I was a different person then.
+392541bb	If you don't know where you are going, any road will get you there.
+43b35779	Why, sometimes I've believed as many as six impossible things before breakfast.
+23a3626f	Who in the world am I? Ah, that's the great puzzle.
+5da21aa2	Second star to the right, and straight on till morning.
+1f4380a6	All you need is faith, trust, and a little bit of pixie dust.
+d87d446b	Some people care too much. I think it's called love.
+a129d0c0	It is only with the heart that one can see rightly.
+aff1ebb7	Stars can't shine without darkness.
+4275f0b6	Every moment is a fresh beginning.
+b4e043cd	Only those who will risk going too far can possibly find out how far one can go.
+5fc61236	Hold fast to dreams, for if dreams die, life is a broken-winged bird that cannot fly.
+b6b79378	I have learned that people will forget what you said.
+1a7dde63	You may not control all the events that happen to you, but you can decide not to be reduced by them.
+ef039ccb	Success is liking yourself, liking what you do, and liking how you do it.
+d5ee3b99	In order to be irreplaceable one must always be different.
+8c7ad1e0	The best things in life are free. The second best are very expensive.
+0eaa4cf0	Elegance is not standing out, but being remembered.
+f6b1c35a	Life is not measured by the number of breaths we take, but by the moments that take our breath away.
+873ec67f	In the end, it's not the years in your life that count. It's the life in your years.
+a68cedaa	Age is an issue of mind over matter. If you don't mind, it doesn't matter.
+36737309	You only live once, but if you do it right, once is enough.
+34481822	Life is short, and it is up to you to make it sweet.
+6adf5be1	Good things take time.
+0586d0e8	Time flies like an arrow.
+df249f20	Time and tide wait for no man.
+439d9a01	Today is the first day of the rest of your life.
+8b97a2c5	Time you enjoy wasting is not wasted time.
+62bb94db	The bad news is time flies. The good news is you're the pilot.
+3634a557	Never leave till tomorrow that which you can do today.
+7f674c65	Either write something worth reading or do something worth writing.
+762a1fa2	By failing to prepare, you are preparing to fail.
+546b8b54	Energy and persistence conquer all things.
+f2d5b4b7	Failure is simply the opportunity to begin again, this time more intelligently.
+2af3aa83	When everything seems to be going against you, remember that the airplane takes off against the wind.
+e8ec86fe	Obstacles are those frightful things you see when you take your eyes off your goal.
+fa23a165	Anyone who stops learning is old, whether at twenty or eighty.
+372ccfd5	Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time.
+a3ad14ce	Many of life's failures are people who did not realize how close they were to success when they gave up.
+c5f28427	There is no substitute for hard work.
+94f1b441	Opportunity is missed by most people because it is dressed in overalls and looks like work.
+7561b252	Failure is the key to success; each mistake teaches us something.
+8a755de3	Mistakes are proof that you are trying.
+5e54644a	It's fine to celebrate success, but it is more important to heed the lessons of failure.
+60fb1856	Only those who dare to fail greatly can ever achieve greatly.
+82ec03dc	Failure will never overtake me if my determination to succeed is strong enough.
 2a150324	Hello! This is my voice.
 603f289d	Nice to meet you. Let's study English together.

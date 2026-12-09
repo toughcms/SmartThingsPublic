@@ -144,3 +144,20 @@ h2{font-size:19px;margin:28px 0 10px}
 .tile.revt .mut{color:inherit;opacity:.75}
 .btnlink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
 .voice select{font:inherit;font-size:15px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);max-width:100%}
+
+/* 명언 */
+.qts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.qt{border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative}
+.qt .en{font:500 18px/1.45 var(--en);margin:0 40px 6px 0}
+.qt .en b{color:var(--mintdeep)}
+.qt .au{margin:0;font-size:13px;color:var(--mut)}
+.qt .ko{margin:8px 0 0;font-size:14px}
+.qt .say{position:absolute;top:12px;right:12px}
+.qcard .qau{font-size:14px;opacity:.75;display:block;margin-top:6px}
+.qcard.read .q{font-size:clamp(22px,4.4vw,32px);line-height:1.4}
+.qcard.read .q span{border-radius:6px;padding:0 2px;transition:background .2s}
+.qcard.read .q span.hit{background:rgba(31,138,82,.25)}
+.qcard.read .q span.miss{background:rgba(161,25,27,.22)}
+.qcard .rko{margin:10px 0 0;font-size:16px;cursor:pointer}
+.qcard .rko.hidden{color:transparent;background:rgba(255,255,255,.55);border-radius:8px;user-select:none}
+#rmic.on{background:var(--badink);color:#fff;border-color:var(--badink)}

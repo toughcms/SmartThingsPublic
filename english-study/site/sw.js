@@ -1,6 +1,6 @@
 // 홈 화면 앱용 서비스 워커
 // 항상 인터넷에서 최신 파일을 먼저 받고, 인터넷이 끊겼을 때만 마지막으로 본 화면을 보여줍니다.
-const CACHE = 'study-app-v8';
+const CACHE = 'study-app-v10';
 
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(

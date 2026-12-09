@@ -76,7 +76,7 @@ function voiceSel(){
 document.addEventListener('change',e=>{if(e.target.id==='voicesel'){P.voice=e.target.value;save();say('Hello! This is my voice.')}});
 const sayBtn=t=>'<button class="say" data-say="'+esc(t)+'" aria-label="발음 듣기">🔊</button>';
 const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(String(k)===String(cur))+'">'+l+'</button>').join('')+'</div>';
-const lvSeg=()=>seg('lv',[[1,'초급'],[2,'중급'],[3,'고급']],P.lv);
+const lvSeg=()=>seg('lv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등']],P.lv);
 const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['review','오답 복습'+(nWrong?' '+nWrong:'')]],cur,true);
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 

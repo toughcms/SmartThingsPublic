@@ -1,0 +1,232 @@
+# 드라마 대본 (직접 쓴 창작 장면) 1 — 시트콤·직장·병원·법정·가족 등 미국 드라마 스타일
+@ d01 | Roommates · Ep.1 "The Dishes" | 시트콤 | 룸메이트끼리 설거지 문제로 티격태격해요. | NICK:m, HANNAH:f
+HANNAH | Nick, whose turn is it to do the dishes? | 닉, 설거지 누구 차례야?
+NICK | Technically, it's yours. | 엄밀히 말하면 네 차례지.
+HANNAH | I did them yesterday! | 나 어제 했잖아!
+NICK | Yeah, but I took out the trash. | 응, 근데 내가 쓰레기 버렸잖아.
+HANNAH | That was one bag. There are twenty plates in here. | 그건 한 봉지였잖아. 여기 접시가 스무 개야.
+NICK | Okay, how about this? I wash, you dry. | 좋아, 이건 어때? 내가 씻고 네가 말려.
+HANNAH | Deal. And you're cleaning the bathroom this weekend. | 좋아. 그리고 이번 주말에 화장실 청소는 네가 해.
+NICK | Wait, how did that happen? | 잠깐, 어쩌다 그렇게 된 거야?
+HANNAH | You'll figure it out. | 생각해 보면 알 거야.
+! whose turn is it | 누구 차례야
+! technically | 엄밀히 말하면
+! take out the trash | 쓰레기를 내다 버리다
+! figure it out | 알아내다, 이해하다
+
+@ d02 | Roommates · Ep.2 "The Date" | 시트콤 | 룸메이트가 첫 데이트를 앞두고 옷을 골라 달래요. | HANNAH:f, NICK:m
+HANNAH | Okay, be honest. The red dress or the black one? | 좋아, 솔직하게 말해. 빨간 원피스야, 검은 거야?
+NICK | Where are you going? | 어디 가는데?
+HANNAH | A fancy Italian restaurant. It's our first date. | 고급 이탈리안 레스토랑. 첫 데이트야.
+NICK | Black. Red is too much for a first date. | 검은 거. 첫 데이트에 빨간 건 너무 과해.
+HANNAH | Too much? I thought red was confident. | 과하다고? 빨간색이 자신감 있어 보인다고 생각했는데.
+NICK | It is. But you'll spill pasta sauce on it. You always do. | 그렇긴 해. 근데 너 거기에 파스타 소스 흘릴 거야. 늘 그러잖아.
+HANNAH | That happened one time! | 그거 딱 한 번이었어!
+NICK | Three times. I was there for all of them. | 세 번이야. 내가 그때마다 옆에 있었어.
+HANNAH | Fine. Black it is. | 알았어. 검은 걸로 할게.
+NICK | Good choice. Text me if he's weird. | 좋은 선택이야. 그 남자 이상하면 문자해.
+! be honest | 솔직하게 말해
+! too much | 너무 과한
+! ~ it is. | ~로 하자/결정이다.
+! text someone | ~에게 문자를 보내다
+
+@ d03 | The Office Life · "Monday Meeting" | 직장 코미디 | 월요일 아침 회의, 아무도 준비를 안 해 왔어요. | MANAGER:m, LISA:f
+MANAGER | Good morning, team! Who wants to start with updates? | 좋은 아침이에요, 여러분! 누가 진행 상황부터 말해 볼까요?
+LISA | I can go first. The client loved our proposal. | 제가 먼저 할게요. 고객이 우리 제안서를 아주 좋아했어요.
+MANAGER | That's fantastic! When do they want to sign? | 대단하네요! 언제 계약하고 싶대요?
+LISA | Well, they loved it, but they want a lower price. | 음, 좋아하긴 했는데, 가격을 낮춰 달래요.
+MANAGER | How much lower? | 얼마나 낮게요?
+LISA | About half. | 절반 정도요.
+MANAGER | So they didn't love it. | 그럼 좋아한 게 아니네요.
+LISA | They loved the idea of it. | 제안서의 아이디어는 좋아했죠.
+MANAGER | Let's touch base after lunch and come up with a plan. | 점심 먹고 다시 얘기해서 계획을 세워 봅시다.
+! go first | 먼저 하다
+! sign | 계약하다, 서명하다
+! touch base | 잠깐 연락하다, 이야기를 나누다
+! come up with | (생각·계획을) 내놓다
+
+@ d04 | The Office Life · "The Printer" | 직장 코미디 | 고장 난 프린터 때문에 사무실이 난리예요. | KEVIN:m, LISA:f
+KEVIN | Is the printer broken again? | 프린터 또 고장 났어?
+LISA | It says "paper jam," but there's no paper in it. | "용지 걸림"이라는데 안에 종이가 하나도 없어.
+KEVIN | Did you try turning it off and on again? | 껐다가 다시 켜 봤어?
+LISA | Three times. | 세 번이나.
+KEVIN | Let me take a look. I'm good with machines. | 내가 한번 볼게. 나 기계 잘 다뤄.
+LISA | Since when? | 언제부터?
+KEVIN | Since right now. Hand me that screwdriver. | 지금부터. 그 드라이버 좀 줘.
+LISA | Kevin, maybe we should call IT. | 케빈, IT팀을 부르는 게 좋겠어.
+KEVIN | Oops. Yeah, call IT. And maybe don't tell them about me. | 앗. 그래, IT 불러. 그리고 나에 대해선 말하지 마.
+! turn it off and on again | 껐다가 다시 켜다
+! take a look | 한번 보다
+! be good with | ~을 잘 다루다
+! Since when? | 언제부터? (의심·놀람)
+
+@ d05 | Grace Hospital · "Bad News" | 메디컬 드라마 | 의사가 환자 가족에게 수술 결과를 알려요. | DR. MILLER:m, MRS. GREEN:f
+GREEN | Doctor, how is he? Is my husband okay? | 선생님, 어때요? 남편은 괜찮나요?
+MILLER | The surgery went well. He's in recovery now. | 수술은 잘 끝났습니다. 지금 회복실에 계세요.
+GREEN | Oh, thank God. Can I see him? | 아, 다행이다. 남편을 볼 수 있나요?
+MILLER | In about an hour, when he wakes up. | 한 시간쯤 뒤에 깨어나시면요.
+GREEN | Will he be able to walk again? | 다시 걸을 수 있을까요?
+MILLER | It's too early to say. But I'm hopeful. | 아직 말하기엔 이릅니다. 하지만 희망적이에요.
+GREEN | Please be honest with me. | 솔직하게 말씀해 주세요.
+MILLER | I am. It'll be a long road, but he's strong. | 솔직하게 말씀드리는 겁니다. 긴 과정이 되겠지만, 그분은 강하세요.
+GREEN | Thank you, Doctor. For everything. | 고맙습니다, 선생님. 모든 것에 대해서요.
+! go well | 잘 되다
+! in recovery | 회복실에 있는, 회복 중인
+! It's too early to say. | 아직 말하기엔 일러요.
+! a long road | 긴 과정, 먼 길
+
+@ d06 | Grace Hospital · "First Day" | 메디컬 드라마 | 첫 출근한 인턴이 선배 의사에게 혼나요. | DR. SHAW:f, DR. PATEL:m
+SHAW | You're late, Dr. Patel. | 늦었군요, 파텔 선생.
+PATEL | I got lost. This hospital is huge. | 길을 잃었어요. 이 병원 정말 크네요.
+SHAW | Patients don't care about excuses. Follow me. | 환자는 변명에 관심 없어요. 따라와요.
+PATEL | Yes, ma'am. Where are we going? | 네, 선생님. 어디 가는 거예요?
+SHAW | Rounds. You have twelve patients. Learn their names. | 회진이요. 환자가 열두 명이에요. 이름을 외워요.
+PATEL | All twelve? By when? | 열두 명 다요? 언제까지요?
+SHAW | By lunch. And Patel? Never say "I don't know" in front of a patient. | 점심때까지요. 그리고 파텔? 환자 앞에서 절대 "모르겠어요"라고 하지 말아요.
+PATEL | What do I say instead? | 대신 뭐라고 해요?
+SHAW | "Let me find out." Then you find out. | "알아보겠습니다." 그리고 실제로 알아내요.
+! get lost | 길을 잃다
+! Yes, ma'am. | 네, 선생님 (여성에게 공손하게)
+! by when | 언제까지
+! find out | 알아내다
+
+@ d07 | Justice Partners · "The Deal" | 법정 드라마 | 변호사가 의뢰인에게 합의를 권해요. | ATTORNEY:f, CLIENT:m
+ATTORNEY | They're offering a settlement. Fifty thousand dollars. | 상대편이 합의를 제안했어요. 5만 달러요.
+CLIENT | That's it? They ruined my business! | 그게 다예요? 그쪽이 제 사업을 망쳤다고요!
+ATTORNEY | I know. But a trial could take two years. | 알아요. 하지만 재판은 2년이 걸릴 수도 있어요.
+CLIENT | And if we win? | 그리고 우리가 이기면요?
+ATTORNEY | Maybe more. If we lose, you get nothing. | 더 받을 수도 있죠. 지면 한 푼도 못 받고요.
+CLIENT | What would you do in my shoes? | 제 입장이라면 어떻게 하시겠어요?
+ATTORNEY | Honestly? I'd counter at a hundred and see what they say. | 솔직히요? 10만으로 역제안하고 반응을 보겠어요.
+CLIENT | Okay. Let's do that. | 좋아요. 그렇게 하죠.
+ATTORNEY | I'll call them today. Don't get your hopes up too high. | 오늘 연락할게요. 너무 큰 기대는 하지 마세요.
+! settlement | 합의(금)
+! in my shoes | 내 입장이라면
+! counter | 역제안하다
+! get one's hopes up | 기대를 걸다, 기대에 부풀다
+
+@ d08 | Justice Partners · "Late Night" | 법정 드라마 | 재판 전날 밤, 두 변호사가 사무실에 남아 있어요. | RYAN:m, JESS:f
+RYAN | You're still here? It's almost midnight. | 아직 여기 있어? 거의 자정이야.
+JESS | I can't stop reading this file. Something doesn't add up. | 이 파일을 계속 읽게 돼. 뭔가 앞뒤가 안 맞아.
+RYAN | What do you mean? | 무슨 뜻이야?
+JESS | The witness says she saw him at eight. But the store closed at seven. | 증인은 8시에 그를 봤다고 하는데, 가게는 7시에 문을 닫았어.
+RYAN | Maybe she got the time wrong. | 시간을 착각했나 보지.
+JESS | Or maybe she's lying. | 아니면 거짓말을 하는 거거나.
+RYAN | That's a big accusation. | 그건 큰 의혹인데.
+JESS | That's why I need proof before tomorrow. | 그래서 내일 전에 증거가 필요해.
+RYAN | Okay. I'll order pizza. We're pulling an all-nighter. | 알았어. 피자 시킬게. 오늘 밤새자.
+! doesn't add up | 앞뒤가 안 맞다
+! get the time wrong | 시간을 착각하다
+! accusation | 비난, 혐의 제기
+! pull an all-nighter | 밤을 새우다
+
+@ d09 | Family Matters · "Grounded" | 가족 시트콤 | 통금 시간을 어긴 십대 딸과 엄마의 대화. | MOM:f, ASHLEY:f
+MOM | Do you know what time it is? | 지금 몇 시인지 알아?
+ASHLEY | Mom, I can explain. | 엄마, 설명할 수 있어요.
+MOM | It's one in the morning. Your curfew is eleven. | 새벽 1시야. 네 통금은 11시고.
+ASHLEY | My phone died, and Kelly's car wouldn't start. | 폰 배터리가 나갔고, 켈리 차 시동이 안 걸렸어요.
+MOM | You could have borrowed someone's phone. | 다른 사람 폰을 빌릴 수도 있었잖아.
+ASHLEY | I didn't think of that. | 그 생각을 못 했어요.
+MOM | I was worried sick, Ashley. | 걱정돼서 죽는 줄 알았어, 애슐리.
+ASHLEY | I'm sorry. Really. | 죄송해요. 진심으로요.
+MOM | You're grounded for a week. No phone, no friends. | 일주일 외출 금지야. 폰도 친구도 안 돼.
+ASHLEY | A week? That's so unfair! | 일주일이요? 너무 불공평해요!
+MOM | Do you want to make it two? | 2주로 해 줄까?
+! curfew | 통금 시간
+! My phone died. | 폰 배터리가 다 됐어.
+! worried sick | 걱정돼서 속이 타는
+! be grounded | 외출 금지를 당하다
+
+@ d10 | Family Matters · "Grandpa's Phone" | 가족 시트콤 | 손자가 할아버지에게 스마트폰 쓰는 법을 가르쳐요. | GRANDPA:m, ETHAN:m
+GRANDPA | Ethan, this phone hates me. | 이선, 이 전화기가 나를 싫어하는구나.
+ETHAN | It doesn't hate you, Grandpa. What's wrong? | 할아버지를 싫어하는 게 아니에요. 뭐가 문제예요?
+GRANDPA | I'm trying to call your aunt, but it keeps taking pictures. | 네 고모한테 전화하려는데 자꾸 사진을 찍잖니.
+ETHAN | You're pressing the camera button. The green one is for calls. | 카메라 버튼을 누르고 계세요. 초록색이 전화예요.
+GRANDPA | Why don't they just put "phone" on it? | 왜 그냥 "전화"라고 써 놓지 않는 거냐?
+ETHAN | Good question. Here, let me show you. | 좋은 질문이에요. 자, 보여 드릴게요.
+GRANDPA | And how do I see the pictures I took? | 그리고 내가 찍은 사진은 어떻게 보니?
+ETHAN | Tap here. Wow, you took two hundred pictures of your ceiling. | 여기 누르세요. 와, 천장 사진을 이백 장이나 찍으셨네요.
+GRANDPA | It's a nice ceiling. | 멋진 천장이잖니.
+! keep -ing | 계속 ~하다
+! Let me show you. | 보여 줄게.
+! tap | (화면을) 가볍게 누르다
+! Good question. | 좋은 질문이야.
+
+@ d11 | Lincoln High · "The Test" | 하이틴 | 시험 결과를 받은 두 친구가 이야기해요. | JAYDEN:m, OLIVIA:f
+OLIVIA | What did you get on the math test? | 수학 시험 몇 점 받았어?
+JAYDEN | Don't ask. | 묻지 마.
+OLIVIA | That bad? | 그렇게 안 좋아?
+JAYDEN | Let's just say my parents aren't going to be happy. | 우리 부모님이 좋아하지 않으실 거라고만 해 두자.
+OLIVIA | I can tutor you if you want. | 원하면 내가 과외해 줄게.
+JAYDEN | Really? You'd do that? | 정말? 그래 줄 거야?
+OLIVIA | Sure. But you have to help me with history. | 물론. 대신 너는 나 역사 좀 도와줘야 해.
+JAYDEN | History is the only thing I'm good at. | 역사는 내가 유일하게 잘하는 거야.
+OLIVIA | Perfect. It's a win-win. | 완벽해. 서로 좋은 거네.
+! What did you get on ~? | ~에서 몇 점 받았어?
+! Let's just say ~ | ~라고만 해 두자
+! tutor | 과외하다, 개인 지도하다
+! win-win | 모두에게 이득인
+
+@ d12 | Lincoln High · "Prom Night" | 하이틴 | 무도회 파트너를 구하지 못한 친구를 위로해요. | MASON:m, CHLOE:f
+CHLOE | Did you ask anyone to prom yet? | 무도회에 누구 초대했어?
+MASON | I asked three people. All of them said no. | 세 명한테 물어봤어. 다 거절했어.
+CHLOE | Ouch. I'm sorry. | 아이고. 안됐다.
+MASON | Maybe I'll just stay home and watch movies. | 그냥 집에서 영화나 볼까 봐.
+CHLOE | No way. You're coming with our group. | 절대 안 돼. 우리 무리랑 같이 가.
+MASON | Won't that be weird? | 그거 이상하지 않을까?
+CHLOE | Half of us don't have dates. It'll be fun. | 우리 중 절반은 파트너가 없어. 재밌을 거야.
+MASON | Okay. Thanks, Chloe. You're a good friend. | 좋아. 고마워, 클로이. 넌 좋은 친구야.
+CHLOE | I know. Now, let's go find you a tie. | 알아. 자, 이제 넥타이 사러 가자.
+! ask someone to prom | ~에게 무도회 파트너를 신청하다
+! Ouch. | 아야, 아이고 (안타까울 때)
+! No way. | 절대 안 돼.
+! a date | 데이트 상대, 파트너
+
+@ d13 | City Precinct · "The Witness" | 수사물 | 형사가 목격자를 조심스럽게 설득해요. | DET. LEE:f, WITNESS:m
+LEE | I just need to know what you saw. | 당신이 본 것만 알면 돼요.
+WITNESS | I didn't see anything. | 아무것도 못 봤어요.
+LEE | You were standing right across the street. | 바로 길 건너편에 서 계셨잖아요.
+WITNESS | Look, I don't want any trouble. | 저기요, 저는 어떤 문제에도 휘말리고 싶지 않아요.
+LEE | I understand. Nobody will know you talked to me. | 이해해요. 저랑 얘기한 건 아무도 모를 거예요.
+WITNESS | You promise? | 약속하세요?
+LEE | You have my word. | 약속할게요.
+WITNESS | It was a tall man. Gray jacket. He drove off in a blue truck. | 키 큰 남자였어요. 회색 재킷. 파란 트럭을 타고 떠났어요.
+LEE | Did you see the license plate? | 번호판은 봤어요?
+WITNESS | Just the first two letters. K and R. | 앞 두 글자만요. K랑 R이요.
+LEE | That's a big help. Thank you. | 큰 도움이 됐어요. 고마워요.
+! across the street | 길 건너편에
+! I don't want any trouble. | 문제 일으키고 싶지 않아요.
+! You have my word. | 약속할게요.
+! drive off | 차를 몰고 떠나다
+
+@ d14 | City Precinct · "Partners" | 수사물 | 사이가 안 좋던 두 형사가 처음으로 서로를 인정해요. | DET. LEE:f, DET. BROOKS:m
+BROOKS | Nice work today, Lee. | 오늘 잘했어, 리.
+LEE | Was that a compliment? From you? | 그거 칭찬이야? 당신이?
+BROOKS | Don't get used to it. | 익숙해지지는 마.
+LEE | I thought you didn't like working with me. | 당신은 나랑 일하는 걸 싫어하는 줄 알았는데.
+BROOKS | I didn't. You talk too much and you drive too fast. | 싫었지. 넌 말이 너무 많고 운전이 너무 빨라.
+LEE | And now? | 그럼 지금은?
+BROOKS | You still do. But you're a good cop. | 여전히 그래. 하지만 넌 좋은 경찰이야.
+LEE | Thanks, Brooks. That means a lot. | 고마워, 브룩스. 그 말 정말 힘이 돼.
+BROOKS | Coffee's on me tomorrow. Don't be late. | 내일 커피는 내가 살게. 늦지 마.
+! Nice work. | 잘했어.
+! Don't get used to it. | (이번만이니까) 익숙해지지 마.
+! That means a lot. | 그 말 정말 큰 의미가 있어.
+! ~ is on me. | ~는 내가 낼게.
+
+@ d15 | Small Town · "The Diner" | 휴먼 드라마 | 작은 마을 식당 주인과 단골손님의 아침 대화. | ROSE:f, HANK:m
+ROSE | Morning, Hank. The usual? | 좋은 아침이에요, 행크. 늘 드시던 걸로요?
+HANK | You know me too well, Rose. | 날 너무 잘 아는군, 로즈.
+ROSE | Two eggs, bacon, and black coffee. Coming right up. | 계란 두 개, 베이컨, 블랙커피. 바로 나갑니다.
+HANK | Did you hear the factory is closing? | 공장이 문을 닫는다는 얘기 들었어?
+ROSE | I heard. Half the town works there. | 들었어요. 마을 사람 절반이 거기서 일하잖아요.
+HANK | My son included. I don't know what he'll do. | 내 아들도 포함해서. 그 애가 뭘 할지 모르겠어.
+ROSE | This town has been through hard times before. | 이 마을은 전에도 힘든 시기를 겪었잖아요.
+HANK | That's true. We always find a way. | 맞아. 우린 늘 방법을 찾아냈지.
+ROSE | Breakfast is on the house today. | 오늘 아침은 서비스예요.
+HANK | Rose, you don't have to do that. | 로즈, 그럴 필요 없어.
+ROSE | I know. I want to. | 알아요. 제가 하고 싶어서요.
+! The usual? | 늘 드시던 걸로요?
+! Coming right up. | 바로 나갑니다.
+! go through | (힘든 일을) 겪다
+! on the house | (가게에서) 무료로 제공하는

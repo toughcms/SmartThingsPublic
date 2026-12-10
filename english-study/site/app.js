@@ -64,7 +64,7 @@ function ttsSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtter
 function say(t,rate){
  t=String(t).trim();try{speechSynthesis.cancel()}catch(e){}
  player.playbackRate=rate||1;player.defaultPlaybackRate=rate||1;try{player.preservesPitch=true}catch(e){}
- player.onerror=()=>ttsSay(t);
+ player.onended=null;player.onerror=()=>ttsSay(t);
  player.src='audio/'+akey(t)+'.m4a';
  const p=player.play();if(p&&p.catch)p.catch(err=>{if(err&&err.name!=='AbortError')ttsSay(t)});
 }
@@ -82,7 +82,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn'},quotes:{tab:'read'}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn'},quotes:{tab:'read'},scripts:{kind:'movie',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -92,13 +92,14 @@ function home(){
  const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
  const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 (불규칙 '+V.filter(v=>v.irr).length+')','v'],
   ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
-  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q']];
+  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q'],['scripts','영화 · 드라마 대본','미국식 일상 대화 장면 '+SC.length+'개 · 듣기 · 번역','s']];
  main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>필수 단어 3,000개, 일상 표현 500개, 명언 '+Q.length+'개. 하루 Day 1개씩 배우고 퀴즈로 복습하세요.</p></div>'+
  '<div class="today"><div class="lab">오늘의 명언</div><div class="en">'+esc(t.en)+'</div><div class="mut" style="font-size:14px">— '+esc(t.author)+'</div><div style="font-size:14px;margin-top:6px">'+esc(t.ko)+'</div>'+
  '<div class="lab" style="margin-top:12px">오늘의 '+LV[hl]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
  '<div class="stats"><div><b>'+streak()+'일</b>연속 학습</div><div><b>'+totalPlays+'회</b>퀴즈 완료</div><div><b>'+(P.days[today()]||0)+'회</b>오늘 퀴즈</div><div><b>'+nWrong+'개</b>복습할 오답</div></div>'+
  (nWrong?'<a class="tile revt" href="#review"><b>오답 집중 퀴즈 →</b><span class="mut">틀린 문제 '+nWrong+'개를 많이 틀린 순서로 복습해요</span></a>':'')+'<h2>단어 마스터 코스</h2><div class="grid g3">'+lvBox+'</div>'+
- '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
+ '<h2>더 공부하기</h2><div class="grid g3">'+tiles.map(([r,n,d,p])=>{if(p==='s'){const nr=Object.keys(P.sc||{}).length;return '<a class="tile" href="#scripts"><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+nr+' / '+SC.length+'</div><span class="mut" style="font-size:13px">읽은 대본</span><div class="bar"><i style="width:'+(nr/SC.length*100)+'%"></i></div></a>'}
+  const b=Math.max(0,...Object.keys(P.best).filter(k=>k[0]===p).map(k=>P.best[k]));
   return '<a class="tile" href="#'+r+'"'+''+'><b>'+n+'</b><span class="mut">'+d+'</span><div class="n">'+(b?b+'점':'—')+'</div><span class="mut" style="font-size:13px">퀴즈 최고 점수</span><div class="bar"><i style="width:'+b+'%"></i></div></a>'}).join('')+'</div>'+
  '<p class="mut" style="font-size:13px;margin-top:20px">Day 퀴즈에서 80점 이상이면 그 Day가 완료로 표시돼요. 학습 기록은 이 기기의 브라우저에 저장돼요.</p></div>';
 }
@@ -398,6 +399,57 @@ function micQuote(){
  try{rec.start()}catch(e){rec=null}
 }
 
+/* ---------- 영화 · 드라마 대본 ---------- */
+const SC=window.SCRIPTS||[];
+// 여자 인물은 문장 그대로의 키(Samantha), 남자 인물은 'm|'를 붙인 키(남성 음성)로 녹음해 두었어요.
+const scKey=l=>akey(l[1]==='m'?'m|'+l[2]:l[2]);
+let scPlay=null;
+function scStop(){
+ if(scPlay){scPlay=null;player.onended=null;try{player.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
+ document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on'));
+ const b=$('#scall');if(b)b.textContent='▶ 전체 듣기';
+}
+function sayLine(l,onend){
+ const t=l[2];try{speechSynthesis.cancel()}catch(e){}
+ player.playbackRate=1;player.defaultPlaybackRate=1;player.onended=onend||null;
+ player.onerror=()=>{ // 녹음 파일이 없으면 기기 음성으로
+  try{const u=new SpeechSynthesisUtterance(t);const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';u.rate=.9;if(onend)u.onend=onend;speechSynthesis.speak(u)}catch(e){if(onend)setTimeout(onend,1500)}};
+ player.src='audio/'+scKey(l)+'.m4a';
+ const p=player.play();if(p&&p.catch)p.catch(err=>{if(err&&err.name!=='AbortError')player.onerror()});
+}
+function scPlayFrom(i){
+ const sc=SC.find(x=>x.id===st.scripts.open);
+ document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on'));
+ if(!sc||!scPlay)return;
+ if(i>=sc.lines.length)return scStop();
+ scPlay.i=i;const el=document.querySelector('.ln[data-i="'+i+'"]');
+ if(el){el.classList.add('on');const r=el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-90)el.scrollIntoView({block:'center',behavior:'smooth'})}
+ sayLine(sc.lines[i],()=>setTimeout(()=>{if(scPlay&&scPlay.i===i)scPlayFrom(i+1)},350));
+}
+const wds=t=>t.split(' ').map(w=>'<span class="wd">'+esc(w)+'</span>').join(' ');
+function scripts(){
+ const s=st.scripts;scStop();
+ if(s.open)return scriptView();
+ const list=SC.filter(x=>x.kind===s.kind),read=P.sc||{},nr=list.filter(x=>read[x.id]).length;
+ const cnt=k=>SC.filter(x=>x.kind===k).length;
+ main.innerHTML='<div class="view"><h1>영화 · 드라마 대본</h1><p class="lead">미국 영화·드라마 스타일로 새로 쓴 장면 '+SC.length+'개예요. 원어민 음성으로 듣고, 번역을 보였다 가리며 일상 대화를 익혀요. 단어를 길게 누르면 뜻과 발음이 나와요.</p>'+
+ seg('kind',[['movie','🎬 영화 '+cnt('movie')],['drama','📺 드라마 '+cnt('drama')]],s.kind,true)+
+ '<p class="mut" style="font-size:13px;margin:-4px 0 12px">읽은 대본 '+nr+' / '+list.length+'</p><div class="scs">'+
+ list.map((x,k)=>'<button class="sct'+(read[x.id]?' done':'')+'" data-sc="'+x.id+'"><span class="no">'+(k+1)+'</span><span class="g">'+esc(x.genre)+(read[x.id]?' · ✓ 읽음':'')+'</span><b>'+esc(x.title)+'</b><span class="mut">'+esc(x.desc)+'</span></button>').join('')+'</div></div>';
+}
+function scriptView(){
+ const s=st.scripts,sc=SC.find(x=>x.id===s.open);if(!sc){s.open=null;return scripts()}
+ P.sc=P.sc||{};if(!P.sc[sc.id]){P.sc[sc.id]=1;save()}
+ const list=SC.filter(x=>x.kind===sc.kind),k=list.indexOf(sc),prev=list[k-1],next=list[k+1],kn=sc.kind==='movie'?'영화':'드라마';
+ main.innerHTML='<div class="view sc'+(s.ko?' showko':'')+'"><button class="back" data-act="scback">← '+kn+' 목록</button>'+
+ '<div class="schead"><span class="g">'+(sc.kind==='movie'?'🎬 ':'📺 ')+esc(sc.genre)+' · '+kn+' '+(k+1)+' / '+list.length+'</span><h1>'+esc(sc.title)+'</h1><p class="lead">'+esc(sc.desc)+'</p></div>'+
+ '<div class="row scbar"><button class="primary" data-act="scall" id="scall">▶ 전체 듣기</button><button data-act="scko" id="scko" aria-pressed="'+!!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button></div>'+
+ '<p class="mut" style="font-size:13px;margin:0 0 12px">단어를 길게 누르면 뜻과 발음이 나와요. 🔊를 누르면 그 대사만 들어요.</p>'+
+ '<div class="lines">'+sc.lines.map((l,i)=>'<div class="ln '+l[1]+'" data-i="'+i+'"><div class="sp">'+esc(l[0])+'</div><div class="tx"><p class="en">'+wds(l[2])+'</p><p class="ko">'+esc(l[3])+'</p></div><button class="say" data-act="scline" data-i="'+i+'" aria-label="이 대사 듣기">🔊</button></div>').join('')+'</div>'+
+ (sc.ex.length?'<h2>핵심 표현</h2><div class="scex">'+sc.ex.map(e=>'<div><b>'+wds(e[0])+'</b><span>'+esc(e[1])+'</span></div>').join('')+'</div>':'')+
+ '<div class="row" style="justify-content:space-between;margin-top:20px">'+(prev?'<button data-sc="'+prev.id+'">← 이전 대본</button>':'<span></span>')+(next?'<button class="primary" data-sc="'+next.id+'">다음 대본 →</button>':'<button class="primary" data-act="scback">목록으로</button>')+'</div></div>';
+}
+
 /* ---------- 오답 집중 퀴즈 ---------- */
 function review(){
  const all=Object.keys(P.wrong).sort((a,b)=>P.wrong[b]-P.wrong[a]).filter(k=>wById.has(k)||vById.has(k)||iById.has(k)||qById.qw.has(k)||qById.qv.has(k)||qById.qi.has(k));
@@ -479,12 +531,12 @@ function autoCheck(){const o=ord;if(o.picked.length===o.tk.length&&!o.checked&&!
 function nextOrder(){clearTimeout(ord.t);ord.i++;if(ord.mode==='learn'&&ord.lv!==4){P.ord.i[ord.lv]=ord.i;save()}drawOrder()}
 
 /* ---------- 라우터와 이벤트 ---------- */
-const ROUTES={home,words,verbs,idioms,order,review,quotes};
+const ROUTES={home,words,verbs,idioms,order,review,quotes,scripts};
 const cur=()=>{const r=(location.hash||'#home').slice(1);return ROUTES[r]?r:'home'};
 function route(){
  const r=cur();
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));
- quiz=null;ROUTES[r]();window.scrollTo(0,0);
+ quiz=null;if(r!=='scripts')scStop();ROUTES[r]();window.scrollTo(0,0);
 }
 const redraw=()=>{quiz=null;ROUTES[cur()]()};
 document.addEventListener('click',e=>{
@@ -493,6 +545,8 @@ document.addEventListener('click',e=>{
  if(b.dataset.say){say(b.dataset.say);return}
  const r=cur(),s=st[r]||{};
  if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
+ if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
+ if(b.dataset.sc){st.scripts.open=b.dataset.sc;redraw();window.scrollTo(0,0);return}
  if(b.dataset.qset){s.qset=+b.dataset.qset;s.qq='';return redraw()}
  if(b.dataset.day){s.day[P.lv]=+b.dataset.day;s.q='';return redraw()}
  if(b.dataset.tab){s.tab=b.dataset.tab;redraw();if(r==='words'&&s.tab==='quiz')window.scrollTo(0,0);return}
@@ -505,6 +559,10 @@ document.addEventListener('click',e=>{
  switch(b.dataset.act){
   case 'next':clearTimeout(quiz.t);quiz.i++;drawQuiz();break;
   case 'rslow':say(Q[qIdx()].en,.7);break;
+  case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
+  case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
+  case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(sc.lines[i],()=>el&&el.classList.remove('on'))}break}
   case 'rmic':micQuote();break;
   case 'rko':case 'rkotoggle':st.quotes.hideKo=!st.quotes.hideKo;readQuote();break;
   case 'rprev':P.qr=Math.max(0,qIdx()-1);save();readQuote();break;
@@ -560,14 +618,14 @@ function showTip(chip){
  try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
 }
 document.addEventListener('pointerdown',e=>{
- document.querySelectorAll('.chip[data-lp]').forEach(x=>x.removeAttribute('data-lp'));
- const c=e.target.closest('.chip');if(!c)return;
+ document.querySelectorAll('.chip[data-lp],.wd[data-lp]').forEach(x=>x.removeAttribute('data-lp'));
+ const c=e.target.closest('.chip,.wd');if(!c)return;
  clearTimeout(lpT);lpT=setTimeout(()=>{c.dataset.lp='1';showTip(c)},450);
 });
 ['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,e=>{
  clearTimeout(lpT);if(lpTip&&ev!=='pointerleave'){clearTimeout(lpH);hideTip()} // 손을 떼면 바로 사라짐
 },true));
-document.addEventListener('contextmenu',e=>{if(e.target.closest('.chip'))e.preventDefault()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('.chip,.wd'))e.preventDefault()});
 document.addEventListener('scroll',hideTip,{passive:true});
 window.addEventListener('hashchange',route);
 route();

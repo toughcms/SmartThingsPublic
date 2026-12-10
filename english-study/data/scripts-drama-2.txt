@@ -1,0 +1,227 @@
+# 드라마 대본 (직접 쓴 창작 장면) 2
+@ d16 | Small Town · "New in Town" | 휴먼 드라마 | 도시에서 이사 온 사람이 이웃과 처음 인사해요. | NEIGHBOR:f, PAUL:m
+NEIGHBOR | Hi there! You must be the new neighbor. I'm Betty. | 안녕하세요! 새로 이사 온 이웃이시군요. 저는 베티예요.
+PAUL | Nice to meet you, Betty. I'm Paul. We moved in on Saturday. | 만나서 반가워요, 베티. 저는 폴이에요. 토요일에 이사 왔어요.
+NEIGHBOR | I baked you an apple pie. Welcome to the neighborhood! | 사과 파이를 구워 왔어요. 동네에 온 걸 환영해요!
+PAUL | Wow, that's so nice of you. Nobody did that in the city. | 와, 정말 친절하시네요. 도시에선 아무도 이런 걸 안 해 줬어요.
+NEIGHBOR | Well, things are different around here. | 음, 여기는 좀 달라요.
+PAUL | I'm starting to see that. | 이제 좀 알 것 같아요.
+NEIGHBOR | If you need anything, I'm right next door. | 필요한 거 있으면 저 바로 옆집에 있어요.
+PAUL | Thanks. Actually, do you know a good mechanic? | 고마워요. 그런데 혹시 괜찮은 정비사 아세요?
+NEIGHBOR | My husband, Frank. He'll fix anything for a slice of pie. | 제 남편 프랭크요. 파이 한 조각이면 뭐든 고쳐 줄 거예요.
+! You must be ~ | ~이시군요 (추측)
+! move in | 이사 오다
+! That's so nice of you. | 정말 친절하시네요.
+! right next door | 바로 옆집에
+
+@ d17 | The Startup · "Pitch Day" | 직장 드라마 | 신입 사원이 처음으로 아이디어를 발표해요. | BOSS:f, DANNY:m
+BOSS | Danny, you said you had an idea. The floor is yours. | 대니, 아이디어가 있다고 했죠. 말해 봐요.
+DANNY | Thanks. So, what if our app reminded people to drink water? | 감사합니다. 그러니까, 우리 앱이 사람들에게 물 마시라고 알려 주면 어떨까요?
+BOSS | There are already a hundred apps like that. | 그런 앱은 이미 백 개는 있어요.
+DANNY | Right, but ours would use your calendar. Busy day, more reminders. | 맞아요, 하지만 우리 건 일정표를 이용해요. 바쁜 날엔 알림을 더 많이 주는 거죠.
+BOSS | Hmm. That's actually not bad. | 흠. 그거 사실 나쁘지 않네요.
+DANNY | Really? | 정말요?
+BOSS | Put together a short plan by Friday. Keep it simple. | 금요일까지 짧은 계획서를 만들어 봐요. 간단하게.
+DANNY | I won't let you down. | 실망시키지 않을게요.
+BOSS | I know you won't. That's why I hired you. | 그럴 거라는 거 알아요. 그래서 당신을 뽑은 거예요.
+! The floor is yours. | 이제 당신이 말할 차례예요.
+! What if ~? | ~하면 어떨까?
+! put together | (자료·계획을) 만들다, 준비하다
+! let someone down | ~를 실망시키다
+
+@ d18 | The Startup · "Burnout" | 직장 드라마 | 동료가 너무 무리하는 친구를 걱정해요. | SOFIA:f, DANNY:m
+SOFIA | Danny, you look exhausted. When did you last sleep? | 대니, 너 완전 지쳐 보여. 마지막으로 잔 게 언제야?
+DANNY | I slept for three hours. I'm fine. | 세 시간 잤어. 괜찮아.
+SOFIA | Three hours isn't fine. You're going to burn out. | 세 시간은 괜찮은 게 아니야. 그러다 번아웃 와.
+DANNY | The launch is next week. I can rest after that. | 출시가 다음 주야. 그 뒤에 쉬면 돼.
+SOFIA | That's what you said last month. | 지난달에도 그렇게 말했어.
+DANNY | Did I? | 내가 그랬어?
+SOFIA | Take tonight off. I'll finish the slides. | 오늘 밤은 쉬어. 슬라이드는 내가 마무리할게.
+DANNY | You'd do that for me? | 날 위해 그래 줄 거야?
+SOFIA | Of course. We're a team. Now go home. | 당연하지. 우린 팀이잖아. 이제 집에 가.
+! exhausted | 녹초가 된, 지친
+! burn out | 번아웃되다, 완전히 지치다
+! take ~ off | (시간을) 쉬다
+! We're a team. | 우린 한 팀이야.
+
+@ d19 | Kingdom of Ash · "The Council" | 판타지 | 젊은 여왕이 전쟁을 앞두고 신하와 대화해요. | QUEEN:f, ADVISOR:m
+ADVISOR | Your Majesty, the enemy army is three days away. | 폐하, 적군이 사흘 거리에 있습니다.
+QUEEN | How many soldiers do they have? | 병사가 몇 명이나 되죠?
+ADVISOR | Ten thousand. We have barely four. | 만 명입니다. 우리는 겨우 사천이고요.
+QUEEN | Then we won't fight them in the open field. | 그럼 넓은 들판에서 싸우지 않겠어요.
+ADVISOR | What do you have in mind? | 무슨 생각이 있으십니까?
+QUEEN | The mountain pass. Only a few can go through at once. | 산길이요. 한 번에 몇 명만 지나갈 수 있죠.
+ADVISOR | Clever. Your father would have been proud. | 영리하십니다. 선왕께서 자랑스러워하셨을 겁니다.
+QUEEN | My father lost the last war. I don't plan to. | 아버지는 지난 전쟁에서 졌어요. 나는 질 생각이 없어요.
+ADVISOR | Then I'll prepare the troops. | 그럼 군대를 준비시키겠습니다.
+! Your Majesty | 폐하
+! barely | 겨우, 간신히
+! What do you have in mind? | 무슨 생각이 있어요?
+! would have been proud | 자랑스러워했을 것이다
+
+@ d20 | Kingdom of Ash · "The Traitor" | 판타지 | 기사가 친구의 배신을 알게 돼요. | SIR ROLAND:m, ELARA:f
+ELARA | Roland, I have to tell you something, and you won't like it. | 롤랜드, 할 말이 있는데, 좋아하지 않을 거야.
+ROLAND | Just say it. | 그냥 말해.
+ELARA | Someone has been sending our plans to the enemy. | 누군가 우리 계획을 적에게 보내고 있었어.
+ROLAND | Who? | 누가?
+ELARA | I found these letters in Marcus's room. | 마커스 방에서 이 편지들을 발견했어.
+ROLAND | No. Marcus is my oldest friend. | 아니야. 마커스는 내 가장 오랜 친구야.
+ELARA | I'm sorry. I didn't want to believe it either. | 미안해. 나도 믿고 싶지 않았어.
+ROLAND | There has to be an explanation. | 무슨 이유가 있을 거야.
+ELARA | Then ask him yourself. But be careful. | 그럼 직접 물어봐. 하지만 조심해.
+! you won't like it | 마음에 안 들 거야
+! Just say it. | 그냥 말해.
+! There has to be ~ | ~이 틀림없이 있을 거야
+! ask him yourself | 직접 그에게 물어봐
+
+@ d21 | Love, Again · "The Reunion" | 로맨스 드라마 | 10년 만에 우연히 옛 연인을 만나요. | LUCAS:m, ELLA:f
+LUCAS | Ella? Is that you? | 엘라? 너 맞아?
+ELLA | Lucas! Oh my gosh. It's been, what, ten years? | 루카스! 세상에. 그게, 10년쯤 됐나?
+LUCAS | Ten years this spring. You look great. | 올봄이면 10년이야. 좋아 보인다.
+ELLA | So do you. What are you doing in Chicago? | 너도. 시카고엔 웬일이야?
+LUCAS | I live here now. I moved for work two years ago. | 지금 여기 살아. 2년 전에 일 때문에 이사 왔어.
+ELLA | Small world. I just moved here last month. | 세상 좁다. 나 지난달에 막 이사 왔어.
+LUCAS | Do you have time for a coffee? | 커피 한잔할 시간 있어?
+ELLA | I have a meeting, but... I can be a little late. | 회의가 있긴 한데… 조금 늦어도 돼.
+LUCAS | I know a great place around the corner. | 모퉁이 근처에 좋은 데 알아.
+! Is that you? | 너 맞아?
+! Small world. | 세상 좁네.
+! have time for | ~할 시간이 있다
+! around the corner | 모퉁이를 돌면, 아주 가까이에
+
+@ d22 | Love, Again · "The Question" | 로맨스 드라마 | 오래 사귄 연인이 미래에 대해 이야기해요. | ELLA:f, LUCAS:m
+ELLA | Can I ask you something serious? | 진지한 거 하나 물어봐도 돼?
+LUCAS | Sure. What's up? | 그럼. 무슨 일이야?
+ELLA | Where do you see us in five years? | 5년 뒤에 우리가 어떻게 되어 있을 것 같아?
+LUCAS | Wow, okay. That is serious. | 와, 좋아. 진짜 진지하네.
+ELLA | You don't have to answer right now. | 지금 당장 대답 안 해도 돼.
+LUCAS | No, I want to. Honestly, I see us together. Maybe a house, a dog. | 아니, 대답하고 싶어. 솔직히 우리가 함께 있는 게 보여. 집이랑 강아지도 있고.
+ELLA | A dog? You're allergic to dogs. | 강아지? 너 개 알레르기 있잖아.
+LUCAS | Then a fish. I'm flexible. | 그럼 물고기. 난 유연해.
+ELLA | I love you, you know that? | 사랑해, 알지?
+LUCAS | I know. I love you too. | 알아. 나도 사랑해.
+! Can I ask you something? | 뭐 하나 물어봐도 돼?
+! What's up? | 무슨 일이야?
+! be allergic to | ~에 알레르기가 있다
+! flexible | 융통성 있는, 유연한
+
+@ d23 | Firehouse 9 · "The Call" | 소방 드라마 | 출동 신고를 받은 소방대원들이 급히 준비해요. | CAPTAIN:m, JESSIE:f
+CAPTAIN | Listen up! Apartment fire on Fifth Street. Let's move! | 잘 들어! 5번가 아파트 화재다. 움직여!
+JESSIE | How many people are inside? | 안에 몇 명이나 있어요?
+CAPTAIN | Unknown. Could be a family on the third floor. | 모른다. 3층에 한 가족이 있을 수도 있어.
+JESSIE | I'll take the ladder. | 제가 사다리를 맡을게요.
+CAPTAIN | Stay with your partner. No heroes today. | 짝이랑 붙어 있어. 오늘 영웅 놀이는 없다.
+JESSIE | Copy that, Captain. | 알겠습니다, 대장님.
+CAPTAIN | Everybody comes home tonight. That's the only rule. | 오늘 밤 모두 집에 돌아간다. 그게 유일한 규칙이야.
+JESSIE | Everybody comes home. | 모두 집에 돌아간다.
+! Listen up! | 잘 들어!
+! Let's move! | 움직이자, 출발!
+! Copy that. | 알겠다, 수신 완료. (무전 표현)
+! No heroes. | 혼자 무리하지 마라.
+
+@ d24 | Firehouse 9 · "After the Fire" | 소방 드라마 | 화재 진압 후 대원들이 서로를 위로해요. | JESSIE:f, MIKE:m
+MIKE | You did great in there, Jessie. | 거기서 정말 잘했어, 제시.
+JESSIE | I froze for a second on the stairs. | 계단에서 잠깐 얼어붙었어.
+MIKE | Everyone does sometimes. What matters is you kept going. | 누구나 가끔 그래. 중요한 건 네가 계속 나아갔다는 거야.
+JESSIE | That little girl was so scared. | 그 꼬마 여자애 정말 무서워했어.
+MIKE | And now she's safe because of you. | 그리고 이제 너 덕분에 안전하지.
+JESSIE | I keep thinking, what if we had been one minute late? | 계속 생각나. 우리가 1분만 늦었으면 어땠을까?
+MIKE | Don't go there. We weren't late. | 그런 생각 하지 마. 우린 늦지 않았어.
+JESSIE | You're right. Thanks, Mike. | 맞아. 고마워, 마이크.
+MIKE | Come on. The chief is making chili. | 가자. 서장님이 칠리 만들고 계셔.
+! What matters is ~ | 중요한 건 ~라는 거야
+! keep going | 계속 나아가다
+! because of you | 너 덕분에, 너 때문에
+! Don't go there. | 그런 생각 하지 마.
+
+@ d25 | The Neighbors · "Too Loud" | 시트콤 | 위층 이웃의 소음 때문에 항의하러 가요. | KAREN:f, TODD:m
+KAREN | Hi. I live downstairs. Could you keep it down a little? | 안녕하세요. 아래층 사는데요. 조금만 조용히 해 주실 수 있을까요?
+TODD | Oh, sorry! Was the music too loud? | 아, 죄송해요! 음악이 너무 컸나요?
+KAREN | It's not the music. It sounds like someone is bowling up here. | 음악이 아니에요. 위에서 누가 볼링 치는 소리 같아요.
+TODD | Ah. That's my workout. I jump rope every night. | 아. 그거 제 운동이에요. 매일 밤 줄넘기를 해요.
+KAREN | At eleven p.m.? | 밤 11시에요?
+TODD | It's the only time I have. | 그때밖에 시간이 없어서요.
+KAREN | Could you maybe do it in the morning? Or on a mat? | 혹시 아침에 하시거나 매트 위에서 하실 수 있을까요?
+TODD | A mat is a great idea. I'll get one tomorrow. | 매트 좋은 생각이네요. 내일 하나 살게요.
+KAREN | Thank you so much. | 정말 감사해요.
+TODD | Sorry again. Want some cookies? I bake when I can't sleep. | 다시 한번 죄송해요. 쿠키 드실래요? 잠 안 올 때 구워요.
+! keep it down | 조용히 하다
+! workout | 운동
+! jump rope | 줄넘기하다
+! Sorry again. | 다시 한번 미안해요.
+
+@ d26 | The Neighbors · "Lost Package" | 시트콤 | 택배가 엉뚱한 집으로 배달됐어요. | TODD:m, KAREN:f
+TODD | Karen, I think this package is yours. It came to my door. | 캐런, 이 택배 당신 거 같아요. 우리 집 앞에 왔더라고요.
+KAREN | Oh, thank you! I've been waiting for this all week. | 아, 고마워요! 일주일 내내 이거 기다렸어요.
+TODD | What's in it? It's really heavy. | 안에 뭐가 들었어요? 정말 무겁던데요.
+KAREN | Bowling balls. | 볼링공이요.
+TODD | You're kidding. | 농담이죠.
+KAREN | Just one. I joined a bowling league. | 딱 하나예요. 볼링 리그에 가입했거든요.
+TODD | So now you know how it feels. | 이제 그 기분 아시겠네요.
+KAREN | Don't worry. I won't practice at home. | 걱정 마세요. 집에서는 연습 안 할게요.
+TODD | That's what I said about jumping rope. | 저도 줄넘기에 대해 그렇게 말했죠.
+! be waiting for | ~을 기다리고 있다
+! You're kidding. | 농담이지.
+! join | 가입하다
+! know how it feels | 그 기분을 알다
+
+@ d27 | Station Zero · "Alarm" | SF 드라마 | 우주 정거장에서 경보가 울려요. | COMMANDER:f, ENGINEER:m
+COMMANDER | What's that alarm? Talk to me. | 저 경보는 뭐야? 상황 보고해.
+ENGINEER | We've got a small leak in section four. | 4구역에 작은 누출이 있습니다.
+COMMANDER | How small is small? | 작다는 게 얼마나 작은데?
+ENGINEER | Small enough to fix. Big enough to worry about. | 고칠 수 있을 만큼 작고, 걱정할 만큼 큽니다.
+COMMANDER | Seal off section four. Is anyone in there? | 4구역을 봉쇄해. 안에 누구 있어?
+ENGINEER | No, it's empty. Sealing it now. | 아니요, 비어 있습니다. 지금 봉쇄합니다.
+COMMANDER | How long to repair it? | 수리하는 데 얼마나 걸려?
+ENGINEER | Two hours, if nothing else breaks. | 다른 게 고장 나지 않으면 두 시간이요.
+COMMANDER | Make it one. And keep me posted. | 한 시간 안에 해. 그리고 계속 보고해.
+! Talk to me. | 상황을 말해 봐.
+! seal off | 봉쇄하다
+! How long to ~? | ~하는 데 얼마나 걸려?
+! keep me posted | 계속 소식 알려 줘
+
+@ d28 | Station Zero · "Message from Home" | SF 드라마 | 우주 대원이 가족의 영상 메시지를 받아요. | MAYA:f, ENGINEER:m
+ENGINEER | Maya, you have a video message from Earth. | 마야, 지구에서 영상 메시지가 왔어.
+MAYA | It must be my daughter. It's her birthday today. | 분명 내 딸일 거야. 오늘이 걔 생일이거든.
+ENGINEER | Do you want some privacy? | 혼자 있고 싶어?
+MAYA | No, stay. I could use the company. | 아니, 있어 줘. 누가 같이 있어 주면 좋겠어.
+ENGINEER | How old is she now? | 이제 몇 살이야?
+MAYA | Seven. I missed her last two birthdays. | 일곱 살. 지난 두 번의 생일을 놓쳤어.
+ENGINEER | She'll understand one day. You're doing something amazing. | 언젠가 이해할 거야. 넌 대단한 일을 하고 있잖아.
+MAYA | I hope so. Okay, play it. | 그러길 바라. 좋아, 틀어 줘.
+! privacy | 사생활, 혼자만의 시간
+! I could use ~ | ~가 있으면 좋겠어, ~가 필요해
+! the company | (함께 있어 주는) 동행, 곁
+! one day | 언젠가
+
+@ d29 | Chef's Table · "The Critic" | 요리 드라마 | 유명 음식 평론가가 식당에 왔어요. | OWNER:m, SERVER:f
+SERVER | Chef, the food critic from the Times just sat down at table six. | 셰프님, 타임스의 음식 평론가가 방금 6번 테이블에 앉았어요.
+OWNER | Are you sure it's her? | 그 사람 확실해?
+SERVER | She's wearing sunglasses indoors and taking notes. | 실내에서 선글라스를 끼고 메모를 하고 있어요.
+OWNER | That's her. Okay, nobody panic. | 그 사람 맞네. 좋아, 다들 당황하지 마.
+SERVER | You're the one panicking, Chef. | 당황하신 건 셰프님이에요.
+OWNER | What did she order? | 뭘 주문했어?
+SERVER | The special. And a glass of water. | 오늘의 특선요리요. 그리고 물 한 잔이요.
+OWNER | Make sure the water is perfect. | 물이 완벽한지 확인해.
+SERVER | Chef, it's water. | 셰프님, 그냥 물이에요.
+OWNER | Then make it the best water she's ever had! | 그럼 그 사람이 마셔 본 최고의 물로 만들어!
+! sit down | 앉다
+! Nobody panic. | 다들 당황하지 마.
+! the special | 오늘의 특선 메뉴
+! make sure | 반드시 ~하도록 하다, 확인하다
+
+@ d30 | Chef's Table · "Five Stars" | 요리 드라마 | 평론 기사가 나온 다음 날 아침이에요. | SERVER:f, OWNER:m
+SERVER | Chef! The review is out! | 셰프님! 리뷰가 나왔어요!
+OWNER | I can't look. Just tell me. Is it bad? | 못 보겠어. 그냥 말해 줘. 안 좋아?
+SERVER | "The best meal I've had all year." | "올해 먹어 본 최고의 식사."
+OWNER | Are you serious? | 진심이야?
+SERVER | Five stars, Chef. Five! | 별 다섯 개예요, 셰프님. 다섯 개!
+OWNER | Did she say anything about the water? | 물에 대해서는 뭐라고 했어?
+SERVER | "Even the water was excellent." | "물조차도 훌륭했다."
+OWNER | I told you! Details matter! | 내가 말했지! 디테일이 중요하다니까!
+SERVER | Our phones are ringing off the hook. We're booked for a month. | 전화가 쉴 새 없이 울려요. 한 달 치 예약이 꽉 찼어요.
+OWNER | Then let's get cooking. | 그럼 요리 시작하자.
+! The review is out. | 리뷰가 나왔다.
+! Are you serious? | 진심이야?
+! ring off the hook | (전화가) 쉴 새 없이 울리다
+! be booked | 예약이 차다

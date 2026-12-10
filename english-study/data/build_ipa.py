@@ -53,6 +53,9 @@ def main():
         m = re.search(r'window\.' + name + r'=(.*?);\n', src)
         for row in json.loads(m.group(1)):
             texts += [x for x in row if isinstance(x, str)]
+    sj = open(os.path.join(SITE, 'scripts.js'), encoding='utf-8').read()
+    for sc in json.loads(re.search(r'window\.SCRIPTS=(.*?);\n', sj).group(1)):
+        texts += [l[2] for l in sc['lines']] + [e[0] for e in sc['ex']]
     toks = set()
     for t in texts:
         for w in re.findall(r"[A-Za-z][A-Za-z']*", t):

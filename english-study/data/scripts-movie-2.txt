@@ -1,0 +1,246 @@
+# 영화 대본 (직접 쓴 창작 장면) 2
+@ m16 | Wedding Crashers | 로맨틱 코미디 | 결혼식 피로연에서 신랑 들러리가 연설을 망칠 뻔해요. | MAX:m, CLAIRE:f
+CLAIRE | You look pale. Are you okay? | 얼굴이 창백해. 괜찮아?
+MAX | I have to give a speech in five minutes, and I lost my notes. | 5분 뒤에 연설해야 하는데 메모를 잃어버렸어.
+CLAIRE | Just speak from the heart. | 그냥 진심으로 말해.
+MAX | My heart doesn't have any jokes. | 내 진심엔 농담이 하나도 없는데.
+CLAIRE | You don't need jokes. Tell them how they met. | 농담은 필요 없어. 두 사람이 어떻게 만났는지 얘기해.
+MAX | They met at a bus stop in the rain. He gave her his umbrella. | 비 오는 날 버스 정류장에서 만났지. 그가 그녀에게 우산을 줬어.
+CLAIRE | See? That's a great story. | 봐? 멋진 이야기잖아.
+MAX | And then he got sick for a week. | 그리고 그는 일주일 동안 아팠어.
+CLAIRE | Maybe leave that part out. | 그 부분은 빼는 게 좋겠다.
+MAX | Good call. Okay, wish me luck. | 좋은 생각이야. 좋아, 행운을 빌어 줘.
+CLAIRE | You've got this. | 넌 할 수 있어.
+! speak from the heart | 진심으로 말하다
+! leave out | 빼다, 생략하다
+! Good call. | 좋은 판단이야.
+! You've got this. | 넌 할 수 있어.
+
+@ m17 | Lost in the Jungle | 어드벤처 | 비행기 불시착 후 정글에서 살아남아야 해요. | JACK:m, ROSA:f
+ROSA | Is everyone okay? Is anyone hurt? | 다들 괜찮아요? 다친 사람 있어요?
+JACK | Just a few scratches. Where are we? | 몇 군데 긁힌 정도예요. 여기가 어디죠?
+ROSA | Somewhere in the middle of nowhere. | 외딴 어딘가요.
+JACK | The radio is broken. We need a plan. | 무전기가 고장 났어요. 계획이 필요해요.
+ROSA | First, water. We can last weeks without food, but only days without water. | 우선 물이에요. 음식 없이는 몇 주를 버티지만, 물 없이는 며칠밖에 못 버텨요.
+JACK | I think I heard a river that way. | 저쪽에서 강물 소리를 들은 것 같아요.
+ROSA | Good. We'll go together. Nobody wanders off alone. | 좋아요. 다 같이 가요. 아무도 혼자 떨어지지 말고요.
+JACK | How do you know all this? | 이런 걸 다 어떻게 알아요?
+ROSA | I watched a lot of survival shows. | 생존 프로그램을 많이 봤거든요.
+JACK | That's not as comforting as you think. | 생각만큼 안심이 되진 않네요.
+! in the middle of nowhere | 아무것도 없는 외딴곳에
+! last | (얼마 동안) 버티다, 지속되다
+! wander off | (무리에서) 떨어져 헤매다
+! comforting | 위안이 되는
+
+@ m18 | The New Kid | 성장 | 전학 온 첫날, 점심시간에 혼자 앉은 아이에게 말을 걸어요. | OWEN:m, GRACE:f
+GRACE | Is anyone sitting here? | 여기 누구 앉아?
+OWEN | No. Go ahead. | 아니. 앉아.
+GRACE | You're new, right? I'm Grace. | 너 새로 왔지? 난 그레이스야.
+OWEN | Owen. We just moved here from Texas. | 오언이야. 텍사스에서 막 이사 왔어.
+GRACE | Texas! Do you ride horses? | 텍사스! 말 타?
+OWEN | That's the first thing everyone asks. No, I don't. | 다들 그걸 제일 먼저 물어보더라. 아니, 안 타.
+GRACE | Sorry. That was a dumb question. | 미안. 바보 같은 질문이었네.
+OWEN | It's fine. At least you talked to me. | 괜찮아. 적어도 너는 나한테 말을 걸었잖아.
+GRACE | First days are the worst. It gets better, I promise. | 첫날이 제일 힘들어. 점점 나아져, 약속해.
+OWEN | Thanks. Do you want my cookie? | 고마워. 내 쿠키 먹을래?
+GRACE | Now we're friends. | 이제 우리 친구야.
+! Is anyone sitting here? | 여기 자리 있어요?
+! Go ahead. | 그렇게 해, 어서 해.
+! It gets better. | 점점 나아져.
+! at least | 적어도
+
+@ m19 | Hostage Call | 스릴러 | 협상가가 인질범과 전화로 대화해요. | NEGOTIATOR:f, VOICE:m
+NEGOTIATOR | This is Laura. Who am I talking to? | 로라예요. 누구와 얘기하고 있는 거죠?
+VOICE | It doesn't matter who I am. | 내가 누군지는 중요하지 않아.
+NEGOTIATOR | It matters to me. I want to help you get out of this. | 저한테는 중요해요. 이 상황에서 나오도록 돕고 싶어요.
+VOICE | Nobody can help me now. | 이제 아무도 날 도울 수 없어.
+NEGOTIATOR | Let's take it one step at a time. Is everyone inside safe? | 한 단계씩 해 봐요. 안에 있는 사람들은 모두 안전한가요?
+VOICE | For now. | 지금은.
+NEGOTIATOR | Good. What do you need right now? | 좋아요. 지금 당장 뭐가 필요해요?
+VOICE | I need you to listen. Nobody ever listens. | 당신이 들어 줬으면 해. 아무도 들어 주질 않아.
+NEGOTIATOR | I'm listening. I'm not going anywhere. | 듣고 있어요. 어디 안 가요.
+VOICE | My name is Tom. | 내 이름은 톰이야.
+NEGOTIATOR | Thank you, Tom. Let's talk. | 고마워요, 톰. 얘기해 봐요.
+! It doesn't matter. | 상관없어, 중요하지 않아.
+! one step at a time | 한 번에 한 단계씩
+! for now | 지금은, 당분간은
+! I'm not going anywhere. | 난 어디 안 가. (곁에 있을게)
+
+@ m20 | The Robot Who Wanted a Name | 애니메이션 | 청소 로봇이 소녀에게 이름을 지어 달라고 해요. | ROBOT:m, ELLIE:f
+ELLIE | Hey, little robot. What's your name? | 안녕, 꼬마 로봇. 이름이 뭐야?
+ROBOT | My model number is KX-two-seven-four. | 제 모델 번호는 KX-274예요.
+ELLIE | That's not a name. That's a password. | 그건 이름이 아니야. 비밀번호지.
+ROBOT | Then I do not have a name. | 그럼 저는 이름이 없어요.
+ELLIE | Everyone deserves a name. Can I give you one? | 누구나 이름이 있어야 해. 내가 하나 지어 줘도 돼?
+ROBOT | Yes, please. I would like that very much. | 네, 부탁해요. 정말 좋겠어요.
+ELLIE | Hmm. You're small, you're shiny, and you like cleaning. | 음. 넌 작고, 반짝이고, 청소를 좋아하지.
+ROBOT | Cleaning is my favorite thing in the world. | 청소는 세상에서 제가 제일 좋아하는 거예요.
+ELLIE | How about "Sparky"? | "스파키" 어때?
+ROBOT | Sparky. I am Sparky. Thank you, friend. | 스파키. 저는 스파키예요. 고마워요, 친구.
+! deserve | ~을 받을 자격이 있다
+! I would like that. | 그거 좋겠어요.
+! How about ~? | ~는 어때?
+! my favorite thing in the world | 세상에서 제일 좋아하는 것
+
+@ m21 | The Comeback | 음악 | 은퇴한 가수가 다시 무대에 서기로 해요. | RAY:m, JUNE:f
+JUNE | They want you to headline the festival, Ray. | 축제 메인 무대를 맡아 달래요, 레이.
+RAY | I haven't sung in public in ten years. | 나 10년 동안 사람들 앞에서 노래 안 했어.
+JUNE | Your fans haven't forgotten you. | 팬들은 당신을 잊지 않았어요.
+RAY | My voice isn't what it used to be. | 내 목소리는 예전 같지 않아.
+JUNE | Nobody's is. That's what makes it real. | 누구나 그래요. 그래서 진짜인 거예요.
+RAY | What if I freeze up on stage? | 무대에서 얼어붙으면 어떡해?
+JUNE | Then you take a breath and start again. | 그럼 숨 한 번 쉬고 다시 시작하면 돼요.
+RAY | You make it sound so easy. | 아주 쉬운 것처럼 말하네.
+JUNE | It's not easy. But it's worth it. | 쉽지 않죠. 하지만 그럴 가치가 있어요.
+RAY | Okay. One song. Just one. | 좋아. 한 곡. 딱 한 곡만.
+JUNE | That's all I'm asking. | 그거면 충분해요.
+! headline | (공연에서) 메인 출연자가 되다
+! not what it used to be | 예전 같지 않다
+! freeze up | 얼어붙다, 굳어 버리다
+! be worth it | 그럴 만한 가치가 있다
+
+@ m22 | Mistaken Identity | 코미디 | 같은 이름 때문에 엉뚱한 사람이 공항에서 VIP 대접을 받아요. | DRIVER:m, MRS. LOPEZ:f
+DRIVER | Mrs. Lopez? Welcome! The car is right this way. | 로페즈 부인이세요? 환영합니다! 차는 이쪽입니다.
+MRS. LOPEZ | A car? For me? I was going to take the bus. | 차요? 저를 위해서요? 버스 타려고 했는데요.
+DRIVER | The bus? You're joking. You're the keynote speaker. | 버스요? 농담하시는 거죠. 기조연설자시잖아요.
+MRS. LOPEZ | I'm a what? | 제가 뭐라고요?
+DRIVER | Your speech is at noon. Everyone's very excited. | 연설은 정오예요. 다들 아주 기대하고 있어요.
+MRS. LOPEZ | I think there's been a mix-up. I'm a dentist. | 뭔가 착오가 있는 것 같아요. 저는 치과 의사예요.
+DRIVER | Oh no. You're not Dr. Maria Lopez, the scientist? | 이런. 과학자이신 마리아 로페즈 박사님이 아니세요?
+MRS. LOPEZ | I'm Maria Lopez, the dentist. | 저는 치과 의사 마리아 로페즈예요.
+DRIVER | Well, this is awkward. | 음, 난처하네요.
+MRS. LOPEZ | Can I still have a ride to my hotel? | 그래도 호텔까지 태워 주실 수 있나요?
+! right this way | 바로 이쪽입니다 (안내할 때)
+! You're joking. | 농담이죠.
+! a mix-up | 착오, 혼동
+! This is awkward. | 난처하네요, 어색하네요.
+
+@ m23 | The Long Night Shift | 메디컬 | 응급실 의사 두 명이 바쁜 밤을 보내요. | CHEN:f, WALSH:m
+WALSH | How many patients are waiting? | 대기 환자가 몇 명이야?
+CHEN | Twenty-three, and the ambulance is bringing two more. | 스물셋, 그리고 구급차가 두 명 더 데려오고 있어.
+WALSH | It's going to be a long night. | 긴 밤이 되겠군.
+CHEN | When was the last time you ate something? | 마지막으로 뭐 먹은 게 언제야?
+WALSH | Does coffee count? | 커피도 쳐줘?
+CHEN | No. Go grab a sandwich. I'll cover for you. | 아니. 가서 샌드위치 하나 먹어. 내가 대신 봐 줄게.
+WALSH | Are you sure? You've been here longer than me. | 정말? 너 나보다 더 오래 있었잖아.
+CHEN | I had a granola bar an hour ago. I'm good. | 한 시간 전에 그래놀라 바 먹었어. 난 괜찮아.
+WALSH | Thanks. I owe you one. | 고마워. 신세 졌어.
+CHEN | You owe me about fifty. Now go! | 쉰 번쯤 졌지. 얼른 가!
+! Does ~ count? | ~도 포함돼? 쳐줘?
+! cover for someone | ~의 일을 대신 봐 주다
+! I'm good. | 난 괜찮아.
+! I owe you one. | 신세 졌어, 하나 빚졌어.
+
+@ m24 | Back to the Farm | 가족 드라마 | 도시에서 성공한 아들이 오랜만에 시골집에 돌아와요. | SON:m, MOM:f
+MOM | Look who finally decided to come home. | 누가 드디어 집에 오기로 했나 보자.
+SON | Hi, Mom. Sorry it's been so long. | 엄마, 안녕하세요. 너무 오랜만이라 죄송해요.
+MOM | Three years, Michael. Three Christmases. | 3년이야, 마이클. 크리스마스가 세 번이나 지났어.
+SON | I know. Work has been crazy. | 알아요. 일이 정신없었어요.
+MOM | Work is always crazy. Family is what's left when work is gone. | 일은 늘 정신없지. 일이 끝나도 남는 게 가족이야.
+SON | You're right. I came to make up for it. | 맞아요. 그거 만회하려고 왔어요.
+MOM | Well, you can start by fixing the fence. | 그럼 울타리 고치는 것부터 시작하렴.
+SON | Some things never change. | 어떤 건 절대 안 변하네요.
+MOM | And some things do. Come here and give me a hug. | 그리고 어떤 건 변하지. 이리 와서 안아 주렴.
+! Look who's here. | 이게 누구야. (반가움·비꼼)
+! It's been so long. | 정말 오랜만이야.
+! make up for | ~을 만회하다, 보상하다
+! Some things never change. | 어떤 건 절대 안 변해.
+
+@ m25 | The Underdog | 복싱 | 시합 전날, 트레이너가 겁먹은 선수를 다독여요. | MICKEY:m, TONY:m
+TONY | Everyone says I don't stand a chance tomorrow. | 다들 내가 내일 이길 가능성이 없대요.
+MICKEY | Everyone said that about you last year too. | 작년에도 다들 너한테 그렇게 말했지.
+TONY | And I lost last year. | 그리고 작년에 졌잖아요.
+MICKEY | You lost on points. You went all twelve rounds. | 판정패였지. 12라운드를 다 버텼어.
+TONY | He's undefeated, Mickey. | 그 사람은 무패예요, 미키.
+MICKEY | Nobody's undefeated forever. | 영원한 무패는 없어.
+TONY | What if I get knocked down? | 다운당하면 어떡해요?
+MICKEY | Then you get back up. That's the whole job. | 그럼 다시 일어나는 거야. 그게 일의 전부야.
+TONY | You make it sound simple. | 간단한 것처럼 말하네요.
+MICKEY | It is simple. It's just not easy. Now get some sleep. | 간단해. 쉽지 않을 뿐이지. 이제 잠 좀 자.
+! not stand a chance | 가능성이 전혀 없다
+! lose on points | 판정패하다
+! get back up | 다시 일어나다
+! get some sleep | 잠을 좀 자다
+
+@ m26 | The Haunted Hotel | 미스터리 | 호텔 직원이 손님에게 이상한 방 이야기를 해요. | CLERK:m, GUEST:f
+GUEST | I'd like to check in, please. I have a reservation. | 체크인하고 싶어요. 예약했어요.
+CLERK | Of course. Name, please? | 물론이죠. 성함이요?
+GUEST | Olivia Stone. | 올리비아 스톤이요.
+CLERK | Ah, Ms. Stone. You're in room 313. | 아, 스톤 씨. 313호실입니다.
+GUEST | Is something wrong? You look worried. | 뭐가 잘못됐나요? 걱정스러워 보이는데요.
+CLERK | It's nothing. Just... don't open the closet after midnight. | 아무것도 아니에요. 그냥… 자정 넘어서 옷장은 열지 마세요.
+GUEST | Excuse me? Why not? | 네? 왜요?
+CLERK | Hotel policy. | 호텔 규정이에요.
+GUEST | Can I get a different room? | 다른 방으로 바꿀 수 있나요?
+CLERK | I'm afraid we're fully booked tonight. | 죄송하지만 오늘 밤은 만실이에요.
+GUEST | Of course you are. | 당연히 그렇겠죠.
+! check in | (호텔에) 체크인하다
+! It's nothing. | 아무것도 아니에요.
+! I'm afraid ~ | 죄송하지만 ~ (유감을 부드럽게 말할 때)
+! fully booked | 예약이 꽉 찬
+
+@ m27 | Startup Dreams | 드라마 | 창업한 두 친구가 투자자 미팅을 앞두고 다퉈요. | ALEX:m, PRIYA:f
+PRIYA | We need to cut the presentation down to ten minutes. | 발표를 10분으로 줄여야 해.
+ALEX | Ten minutes? We have so much to show them. | 10분? 보여 줄 게 얼마나 많은데.
+PRIYA | Investors have short attention spans. Less is more. | 투자자들은 집중력이 짧아. 적을수록 좋아.
+ALEX | Fine. What should we cut? | 알았어. 뭘 빼야 해?
+PRIYA | The part about your childhood dream. | 네 어린 시절 꿈 이야기 부분.
+ALEX | That's the heart of the story! | 그게 이야기의 핵심이야!
+PRIYA | It's sweet, but they care about numbers. | 감동적이긴 한데, 그 사람들은 숫자에 관심이 있어.
+ALEX | Can we keep thirty seconds of it? | 30초만 남기면 안 될까?
+PRIYA | Twenty. Final offer. | 20초. 마지막 제안이야.
+ALEX | Deal. You drive a hard bargain. | 좋아. 너 협상 정말 깐깐하다.
+! cut down to | ~로 줄이다
+! Less is more. | 적을수록 좋다, 단순한 게 낫다
+! Final offer. | 마지막 제안이야.
+! drive a hard bargain | 깐깐하게 흥정하다
+
+@ m28 | Message in a Bottle | 로맨스 | 해변에서 오래된 병 속 편지를 발견해요. | NORA:f, SAM:m
+NORA | Sam, look! There's a letter inside this bottle. | 샘, 봐! 이 병 안에 편지가 있어.
+SAM | No way. Open it! | 말도 안 돼. 열어 봐!
+NORA | It's dated nineteen eighty-five. "To whoever finds this." | 1985년이라고 적혀 있어. "이걸 발견하는 누구에게."
+SAM | What does it say? | 뭐라고 써 있어?
+NORA | "I'm leaving for the war tomorrow. If I don't come back, tell Ruth I loved her." | "내일 전쟁터로 떠납니다. 내가 돌아오지 못하면 루스에게 사랑했다고 전해 주세요."
+SAM | That gave me chills. | 소름 돋았어.
+NORA | There's an address at the bottom. It's in this town. | 맨 아래에 주소가 있어. 이 동네야.
+SAM | You're not thinking what I think you're thinking. | 설마 내가 생각하는 걸 생각하는 건 아니지.
+NORA | We have to find Ruth. | 우리 루스를 찾아야 해.
+SAM | I knew you'd say that. Let's go. | 그렇게 말할 줄 알았어. 가자.
+! No way. | 말도 안 돼, 설마.
+! give someone chills | 소름 돋게 하다
+! You're not thinking what I think you're thinking. | 설마 내 생각이랑 같은 걸 생각하는 건 아니지?
+! I knew you'd say that. | 그렇게 말할 줄 알았어.
+
+@ m29 | The Final Exam | 캠퍼스 코미디 | 기말고사 전날 밤, 룸메이트가 벼락치기를 해요. | JOSH:m, TINA:f
+TINA | Josh, it's two a.m. Why are you still up? | 조시, 새벽 2시야. 왜 아직 안 자?
+JOSH | My final is at nine, and I haven't opened the book. | 기말고사가 9시인데 책을 한 번도 안 펴 봤어.
+TINA | The whole semester? | 한 학기 내내?
+JOSH | I was going to start last week. Then I got distracted. | 지난주에 시작하려고 했지. 그런데 딴짓을 했어.
+TINA | By what? | 뭐 때문에?
+JOSH | Video games, mostly. | 주로 비디오 게임.
+TINA | You're unbelievable. What's the subject? | 너 정말 대단하다. 과목이 뭔데?
+JOSH | Psychology. Can you help me? | 심리학. 좀 도와줄 수 있어?
+TINA | I took that class last year. I'll quiz you. | 나 작년에 그 수업 들었어. 내가 문제 내 줄게.
+JOSH | You're a lifesaver. | 넌 내 생명의 은인이야.
+TINA | You're buying me breakfast. | 대신 아침 사.
+! still up | 아직 안 자고 깨어 있는
+! get distracted | 딴짓하다, 정신이 팔리다
+! quiz someone | ~에게 문제를 내다
+! You're a lifesaver. | 정말 큰 도움이야, 생명의 은인이야.
+
+@ m30 | Goodbye, Old Friend | 드라마 | 오랜 단짝이 다른 도시로 떠나는 날이에요. | MEG:f, CHRIS:m
+CHRIS | So this is it, huh? | 그러니까 이제 진짜구나?
+MEG | Yeah. The moving truck leaves in an hour. | 응. 이삿짐 트럭이 한 시간 뒤에 떠나.
+CHRIS | I can't believe you're really going. | 네가 진짜 간다니 믿기지 않아.
+MEG | It's only six hours away. | 여섯 시간 거리밖에 안 돼.
+CHRIS | Six hours is far when you're used to living next door. | 바로 옆집에 사는 게 익숙하면 여섯 시간은 멀어.
+MEG | We'll video chat every week. | 매주 영상 통화하자.
+CHRIS | Promise? | 약속해?
+MEG | Promise. And you have to visit me this summer. | 약속해. 그리고 너 이번 여름에 꼭 놀러 와야 해.
+CHRIS | Try and stop me. | 말려도 갈 거야.
+MEG | Don't make me cry. I just did my makeup. | 울리지 마. 방금 화장했단 말이야.
+CHRIS | Come here. You'll always be my best friend. | 이리 와. 넌 언제나 내 가장 친한 친구야.
+! So this is it. | 이제 진짜 (끝·시작)이구나.
+! I can't believe ~ | ~라니 믿기지 않아
+! be used to -ing | ~에 익숙하다
+! Try and stop me. | 말려 봐라, 난 꼭 할 거야.

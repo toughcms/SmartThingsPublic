@@ -1,0 +1,251 @@
+# 영화 대본 (직접 쓴 창작 장면) — 형식:
+# @ id | 제목 | 장르 | 장면 설명 | 인물:성별(m/f), ...
+# 인물 | 영어 대사 | 한국어 번역
+# ! 핵심 표현 | 뜻
+@ m01 | The Wrong Latte | 로맨틱 코미디 | 카페에서 커피가 뒤바뀐 두 사람이 처음 만나요. | EMMA:f, JAKE:m
+EMMA | Excuse me, I think you grabbed my latte. | 실례지만, 제 라테를 가져가신 것 같아요.
+JAKE | Oh, really? It says "Emily" on the cup. | 아, 그래요? 컵에 "에밀리"라고 쓰여 있는데요.
+EMMA | Yeah, they always get my name wrong. It's Emma. | 네, 여기선 늘 제 이름을 틀려요. 에마예요.
+JAKE | Then this one must be mine. "Jack." Close enough. | 그럼 이게 제 거겠네요. "잭"이라. 비슷하네요.
+EMMA | Close enough? Your name's not Jack? | 비슷하다고요? 이름이 잭이 아니에요?
+JAKE | It's Jake. But I've stopped fighting it. | 제이크예요. 그런데 이젠 그냥 포기했어요.
+EMMA | Ha! I know the feeling. Same time every morning? | 하! 그 기분 알아요. 매일 아침 이 시간에 와요?
+JAKE | Pretty much. I can't function without caffeine. | 거의요. 카페인 없이는 아무것도 못 하거든요.
+EMMA | Me neither. Well, see you tomorrow, "Jack." | 저도요. 그럼 내일 봐요, "잭."
+JAKE | Looking forward to it, "Emily." | 기대할게요, "에밀리."
+! get someone's name wrong | 누군가의 이름을 틀리게 말하다/쓰다
+! close enough | 그 정도면 비슷해, 거의 맞아
+! I know the feeling. | 그 기분 알아요.
+! look forward to | ~을 기대하다
+
+@ m02 | No Time to Lose | 액션 | 폭탄 해체를 앞둔 두 요원이 시간을 다투고 있어요. | RIVERA:f, COLE:m
+RIVERA | How much time do we have? | 시간이 얼마나 남았어?
+COLE | Two minutes, tops. | 길어야 2분이야.
+RIVERA | Okay, stay calm. Which wire do I cut? | 좋아, 침착하자. 어느 선을 잘라야 해?
+COLE | The manual says the blue one. | 설명서에는 파란 선이래.
+RIVERA | There are two blue wires! | 파란 선이 두 개야!
+COLE | Of course there are. Hang on, let me think. | 역시 그렇겠지. 잠깐만, 생각 좀 해 볼게.
+RIVERA | Think faster, Cole! | 더 빨리 생각해, 콜!
+COLE | The thin one. Cut the thin one. | 얇은 거. 얇은 걸 잘라.
+RIVERA | Are you sure? | 확실해?
+COLE | No. But we're out of options. | 아니. 하지만 다른 방법이 없어.
+RIVERA | Here goes nothing. | 에라 모르겠다, 간다.
+COLE | It stopped. You did it! | 멈췄어. 해냈어!
+RIVERA | We did it. Now let's get out of here. | 우리가 해낸 거지. 이제 여기서 나가자.
+! tops | 많아야, 최대로 잡아도
+! hang on | 잠깐 기다려
+! be out of options | 다른 방법이 없다
+! Here goes nothing. | 밑져야 본전이다, 에라 모르겠다 (해 보자)
+
+@ m03 | The Last Dance | 청춘 | 졸업 파티에서 오랜 친구에게 춤을 청해요. | MIA:f, LEO:m
+LEO | Hey, are you having a good time? | 야, 재미있게 놀고 있어?
+MIA | It's okay. I'm not really a party person. | 그럭저럭. 나 원래 파티 체질이 아니잖아.
+LEO | I know. That's why I came to check on you. | 알아. 그래서 너 괜찮은지 보러 왔지.
+MIA | That's sweet. Where's your date? | 다정하네. 네 파트너는 어디 갔어?
+LEO | She's dancing with her friends. We came as friends anyway. | 친구들이랑 춤추고 있어. 어차피 우린 친구로 같이 온 거야.
+MIA | Oh. I didn't know that. | 아. 그건 몰랐네.
+LEO | So, this is the last song of the night. | 그러니까, 이게 오늘 밤 마지막 곡이야.
+MIA | Are you asking me to dance? | 지금 나한테 춤추자는 거야?
+LEO | I'm trying to. I'm just really bad at this. | 그러려고 하는 중이야. 이런 거에 정말 서툴러서.
+MIA | You're not that bad. Come on, before I change my mind. | 그렇게 서툴지 않아. 가자, 내 마음 바뀌기 전에.
+! a party person | 파티를 좋아하는 사람
+! check on someone | ~가 괜찮은지 확인하다
+! be bad at | ~을 잘 못하다
+! change one's mind | 마음을 바꾸다
+
+@ m04 | First Day on Mars | SF | 화성 기지에 도착한 신입 대원이 기지를 안내받아요. | HALE:f, NOAH:m
+HALE | Welcome to Ares Base. How was the trip? | 아레스 기지에 온 걸 환영해요. 오는 길은 어땠어요?
+NOAH | Long. Seven months is a long time to be stuck in a can. | 길었어요. 7개월 동안 깡통 안에 갇혀 있는 건 긴 시간이죠.
+HALE | You'll get used to small spaces here, too. | 여기서도 좁은 공간에 익숙해질 거예요.
+NOAH | Is that the greenhouse over there? | 저기 있는 게 온실인가요?
+HALE | Yes. We grow most of our own food. Potatoes, mostly. | 네. 식량 대부분을 직접 길러요. 주로 감자요.
+NOAH | I hope you like potatoes, then. | 그럼 감자를 좋아하셔야겠네요.
+HALE | I used to. Now I dream about pizza. | 예전엔 좋아했죠. 지금은 피자 꿈을 꿔요.
+NOAH | What's the most important rule here? | 여기서 가장 중요한 규칙은 뭔가요?
+HALE | Never go outside alone. Always check your oxygen. | 절대 혼자 밖에 나가지 말 것. 항상 산소를 확인할 것.
+NOAH | Got it. Anything else? | 알겠습니다. 또 있나요?
+HALE | Yes. Don't touch my coffee. | 네. 내 커피에 손대지 말 것.
+! be stuck in | ~에 갇히다, 꼼짝 못 하다
+! get used to | ~에 익숙해지다
+! used to | 예전에는 ~했다
+! Got it. | 알겠어요.
+
+@ m05 | The Big Game | 스포츠 | 결승전 하프타임, 감독이 지고 있는 팀에게 말해요. | COACH:m, TYLER:m
+COACH | Sit down, everybody. Look at me. | 모두 앉아. 나를 봐.
+TYLER | Coach, we're down by fourteen. | 코치님, 14점 차로 지고 있어요.
+COACH | I can read a scoreboard, Tyler. | 나도 점수판은 읽을 줄 안다, 타일러.
+TYLER | Sorry, Coach. | 죄송합니다, 코치님.
+COACH | Listen. They're bigger than us. They're faster than us. | 잘 들어. 저 팀은 우리보다 덩치가 크고 빠르다.
+COACH | But nobody in this building works harder than you. | 하지만 이 경기장에서 너희보다 열심히 하는 사람은 없어.
+TYLER | So what do we do? | 그럼 저희는 어떻게 해요?
+COACH | We stop playing scared. We play our game. | 겁먹고 뛰는 걸 그만두는 거다. 우리 경기를 하는 거야.
+TYLER | And if we still lose? | 그래도 지면요?
+COACH | Then we lose with our heads up. Now get out there! | 그럼 고개를 들고 지는 거다. 자, 나가!
+! be down by | (점수가) ~만큼 뒤지다
+! play scared | 겁을 먹고 소극적으로 하다
+! with one's head up | 당당하게, 고개를 들고
+! get out there | (경기장·현장에) 나가라
+
+@ m06 | The Inside Job | 범죄 · 하이스트 | 은행 금고를 노리는 팀이 마지막 계획을 점검해요. | VIC:m, NINA:f
+VIC | Okay, let's go over the plan one more time. | 좋아, 계획을 한 번 더 점검하자.
+NINA | Again? We've done this ten times. | 또? 벌써 열 번은 했잖아.
+VIC | And we'll do it eleven. One mistake and we're done. | 그럼 열한 번 하는 거지. 실수 하나면 우린 끝이야.
+NINA | Fine. At nine, I turn off the cameras. | 알았어. 9시에 내가 카메라를 끈다.
+VIC | For how long? | 얼마 동안?
+NINA | Ninety seconds. Not a second more. | 90초. 1초도 더는 안 돼.
+VIC | That's cutting it close. | 아슬아슬한데.
+NINA | That's the best I can do. Take it or leave it. | 그게 내 최선이야. 싫으면 말고.
+VIC | I'll take it. And if something goes wrong? | 그걸로 하지. 그리고 뭔가 잘못되면?
+NINA | Then we walk away. No money is worth prison. | 그럼 손 떼는 거야. 감옥 갈 만한 돈은 없어.
+! go over | 검토하다, 점검하다
+! cut it close | (시간 등을) 아슬아슬하게 하다
+! Take it or leave it. | 싫으면 그만둬라. (더 이상 조건 없음)
+! walk away | 손을 떼다, 그만두다
+
+@ m07 | Something in the Basement | 공포 | 이사 온 첫날 밤, 지하실에서 소리가 들려요. | SARAH:f, DAN:m
+SARAH | Did you hear that? | 방금 그 소리 들었어?
+DAN | Hear what? | 뭘 들어?
+SARAH | It came from the basement. Like someone knocking. | 지하실에서 났어. 누가 노크하는 것 같았어.
+DAN | It's an old house. Old houses make noises. | 오래된 집이잖아. 오래된 집은 소리가 나기 마련이야.
+SARAH | Three knocks, then nothing? That's not the pipes. | 세 번 두드리고 아무것도 없다고? 그건 파이프 소리가 아니야.
+DAN | Okay, okay. I'll go check it out. | 알았어, 알았어. 내가 가서 확인해 볼게.
+SARAH | Take the flashlight. And be careful. | 손전등 가져가. 그리고 조심해.
+DAN | It's probably just a raccoon. | 아마 그냥 너구리일 거야.
+SARAH | Dan? Dan, say something! | 댄? 댄, 뭐라고 말 좀 해!
+DAN | It's fine! It's just the washing machine. Who leaves a washing machine on? | 괜찮아! 그냥 세탁기야. 누가 세탁기를 켜 놓고 간 거야?
+SARAH | We don't have a washing machine. | 우리 세탁기 없잖아.
+! check it out | 확인해 보다, 살펴보다
+! make noises | 소리를 내다
+! Say something! | 뭐라고 말 좀 해!
+
+@ m08 | Road Trip | 로드 무비 | 대륙 횡단 여행 중 두 자매가 길을 잃어요. | KATE:f, JENNY:f
+KATE | We should have been there an hour ago. | 한 시간 전에 도착했어야 했는데.
+JENNY | Relax. We're taking the scenic route. | 진정해. 경치 좋은 길로 가는 중이잖아.
+KATE | The scenic route? We're lost, Jenny. | 경치 좋은 길? 우리 길 잃었어, 제니.
+JENNY | Lost is a strong word. We're exploring. | 길을 잃었다는 건 너무 센 표현이야. 탐험 중이라고.
+KATE | My phone has no signal. Do you have a map? | 내 폰은 신호가 안 잡혀. 지도 있어?
+JENNY | Who carries a map anymore? | 요즘 누가 지도를 갖고 다녀?
+KATE | People who don't want to get lost! | 길을 잃고 싶지 않은 사람들이지!
+JENNY | Look, there's a diner. Let's ask for directions. | 봐, 저기 식당이 있어. 길을 물어보자.
+KATE | And get some pie while we're at it. | 간 김에 파이도 좀 먹고.
+JENNY | See? This trip is going great. | 봐? 이번 여행 아주 잘 되고 있잖아.
+! take the scenic route | 경치 좋은 (돌아가는) 길로 가다
+! a strong word | 지나치게 센 표현
+! ask for directions | 길을 묻다
+! while we're at it | 하는 김에
+
+@ m09 | Objection! | 법정 드라마 | 신참 변호사가 첫 재판에서 증인을 심문해요. | PARK:f, GRANT:m
+PARK | Mr. Grant, where were you on the night of June 3rd? | 그랜트 씨, 6월 3일 밤에 어디 계셨습니까?
+GRANT | I was at home, watching TV. | 집에서 TV를 보고 있었습니다.
+PARK | Alone? | 혼자서요?
+GRANT | Yes, alone. | 네, 혼자요.
+PARK | What were you watching? | 무엇을 보고 계셨나요?
+GRANT | I don't remember. Some game show. | 기억이 안 나요. 무슨 퀴즈 쇼였어요.
+PARK | Interesting. Your phone records show you were downtown at ten p.m. | 흥미롭군요. 휴대폰 기록에는 밤 10시에 시내에 있었다고 나오는데요.
+GRANT | My phone must have been wrong. | 제 휴대폰이 잘못됐나 보죠.
+PARK | Your phone was wrong? And your credit card too? | 휴대폰이 잘못됐다고요? 신용카드도요?
+GRANT | I want to talk to my lawyer. | 변호사와 얘기하고 싶습니다.
+PARK | No further questions, Your Honor. | 더 이상 질문 없습니다, 재판장님.
+! phone records | 통화(위치) 기록
+! must have been | ~였음이 틀림없다
+! No further questions. | 더 이상 질문 없습니다.
+! Your Honor | 재판장님 (판사를 부르는 말)
+
+@ m10 | The Lost Puppy | 가족 | 아이가 길 잃은 강아지를 집에 데려와요. | LILY:f, DAD:m
+LILY | Dad, can we keep him? Please? | 아빠, 얘 키우면 안 돼요? 제발요?
+DAD | Whoa, where did this little guy come from? | 워, 이 꼬마는 어디서 왔니?
+LILY | I found him behind the store. He was all alone. | 가게 뒤에서 찾았어요. 혼자 있었어요.
+DAD | He might belong to somebody, sweetheart. | 누군가의 강아지일 수도 있단다, 얘야.
+LILY | He doesn't have a collar. | 목걸이가 없어요.
+DAD | Let's put up some signs first. If no one calls, we'll talk. | 먼저 전단지를 붙이자. 아무도 연락이 없으면 그때 얘기하자.
+LILY | Does that mean maybe? | 그 말은 어쩌면이라는 거예요?
+DAD | It means we'll see. | 두고 보자는 뜻이야.
+LILY | "We'll see" always means yes! | "두고 보자"는 항상 "응"이라는 뜻이잖아요!
+DAD | Don't push your luck, kiddo. | 너무 욕심 부리지 마라, 꼬마야.
+! belong to | ~의 것이다, ~에 속하다
+! put up signs | 전단지·표지판을 붙이다
+! We'll see. | 두고 보자, 생각해 보자.
+! push one's luck | 운을 너무 믿다, 지나치게 욕심 부리다
+
+@ m11 | The Interview | 드라메디 | 꿈의 회사 면접에서 긴장한 지원자가 실수를 연발해요. | HAYES:m, ZOE:f
+HAYES | So, Zoe, tell me a little about yourself. | 그래요, 조이 씨, 자기소개를 조금 해 주세요.
+ZOE | Sure! I'm a hard worker, and I'm a fast learner. | 네! 저는 열심히 일하고, 배우는 게 빨라요.
+HAYES | Good. Why do you want to work here? | 좋아요. 여기서 일하고 싶은 이유는요?
+ZOE | Honestly, I've been a fan of your company since college. | 솔직히 대학 때부터 이 회사 팬이었어요.
+HAYES | What's your biggest weakness? | 가장 큰 약점은 뭔가요?
+ZOE | I talk too much when I'm nervous. Like right now. | 긴장하면 말이 너무 많아져요. 지금처럼요.
+HAYES | I hadn't noticed. | 눈치 못 챘는데요.
+ZOE | That's very kind of you to say. | 그렇게 말씀해 주시니 정말 친절하시네요.
+HAYES | Do you have any questions for me? | 저에게 질문 있나요?
+ZOE | Just one. When can I start? | 하나만요. 언제부터 일할 수 있나요?
+HAYES | I like your confidence. We'll be in touch. | 자신감이 마음에 드네요. 연락드릴게요.
+! a fast learner | 빨리 배우는 사람
+! That's kind of you. | 친절하시네요.
+! be in touch | 연락하다
+! Tell me about yourself. | 자기소개를 해 주세요.
+
+@ m12 | Snowed In | 로맨스 | 폭설로 산장에 갇힌 두 사람이 이야기를 나눠요. | ANNA:f, BEN:m
+BEN | The roads are closed until tomorrow morning. | 길이 내일 아침까지 막혔대요.
+ANNA | Great. Just great. I had a meeting tonight. | 좋네요. 정말 좋아요. 오늘 밤에 회의가 있었는데.
+BEN | Look on the bright side. There's a fireplace. | 좋은 쪽으로 생각해요. 벽난로가 있잖아요.
+ANNA | And no Wi-Fi. | 그리고 와이파이는 없고요.
+BEN | Maybe that's a good thing. When was the last time you just talked to someone? | 그게 오히려 좋을지도요. 마지막으로 누군가와 그냥 이야기해 본 게 언제예요?
+ANNA | I talk to people all day. | 저는 하루 종일 사람들이랑 얘기해요.
+BEN | About work. I mean really talked. | 일 얘기죠. 진짜 대화 말이에요.
+ANNA | Fair point. Okay, what do you want to talk about? | 일리 있네요. 좋아요, 무슨 얘기 하고 싶어요?
+BEN | Let's start easy. What did you want to be when you were a kid? | 쉬운 것부터 하죠. 어릴 때 꿈이 뭐였어요?
+ANNA | A pilot. I wanted to see the whole world. | 조종사요. 온 세상을 보고 싶었거든요.
+BEN | So what happened? | 그런데 어떻게 된 거예요?
+ANNA | Life happened. | 사는 게 바빠서요.
+! look on the bright side | 좋은 쪽으로 생각하다
+! Fair point. | 일리 있네요.
+! start easy | 쉬운 것부터 시작하다
+! Life happened. | 살다 보니 그렇게 됐어요.
+
+@ m13 | The Rookie Cop | 경찰 액션 | 베테랑 형사와 신참이 첫 잠복근무를 해요. | ROSS:m, KIM:f
+KIM | How long do we have to sit here? | 여기 얼마나 앉아 있어야 해요?
+ROSS | As long as it takes. | 필요한 만큼.
+KIM | We've been here for five hours. | 벌써 다섯 시간째예요.
+ROSS | Welcome to police work, rookie. It's ninety percent waiting. | 경찰 일에 온 걸 환영한다, 신참. 90퍼센트는 기다림이야.
+KIM | And the other ten percent? | 나머지 10퍼센트는요?
+ROSS | Paperwork. | 서류 작업.
+KIM | That's not what they show in the movies. | 영화에서 보여 주는 거랑 다르네요.
+ROSS | Heads up. Black van, two o'clock. | 주목. 검은 밴, 2시 방향.
+KIM | That's our guy. Should we move in? | 우리가 찾던 놈이에요. 들어갈까요?
+ROSS | Not yet. Let's see where he goes. Patience. | 아직. 어디로 가는지 보자. 인내심을 가져.
+! as long as it takes | 필요한 만큼 (오래)
+! Heads up. | 주의해, 주목.
+! move in | (체포하러) 접근하다, 들이닥치다
+! That's our guy. | 저 사람이 우리가 찾던 사람이야.
+
+@ m14 | Kitchen Wars | 코미디 | 유명 레스토랑 주방에서 새 셰프가 첫 근무를 해요. | MARCO:m, AMY:f
+MARCO | You're the new cook? You're late. | 네가 새 요리사야? 늦었어.
+AMY | I'm five minutes early. | 5분 일찍 왔는데요.
+MARCO | In my kitchen, early is on time and on time is late. | 내 주방에서는 일찍 오는 게 정시고, 정시는 지각이야.
+AMY | Got it, Chef. Where do you want me? | 알겠습니다, 셰프. 어디서 일할까요?
+MARCO | Onions. Fifty pounds of them. | 양파. 50파운드.
+AMY | Fifty pounds? | 50파운드요?
+MARCO | Is there a problem? | 문제 있나?
+AMY | No problem at all. I love onions. | 전혀요. 저 양파 좋아해요.
+MARCO | Everyone cries on their first day. Don't take it personally. | 다들 첫날엔 울어. 개인적으로 받아들이지 마.
+AMY | Are we talking about the onions or about you? | 양파 얘기예요, 셰프님 얘기예요?
+MARCO | Both. Now get to work. | 둘 다. 이제 일해.
+! on time | 정각에, 제시간에
+! Where do you want me? | 제가 어디서 (무엇을) 하면 될까요?
+! take it personally | 기분 나쁘게 받아들이다
+! get to work | 일을 시작하다
+
+@ m15 | The Time Machine | SF 코미디 | 과학자가 친구에게 시간 여행 기계를 보여 줘요. | DOC:m, SAM:f
+DOC | Sam, you're not going to believe this. I built a time machine. | 샘, 믿지 못할 거야. 내가 타임머신을 만들었어.
+SAM | You built a time machine in your garage? | 차고에서 타임머신을 만들었다고?
+DOC | Well, where else would I build it? | 그럼 어디서 만들겠어?
+SAM | Does it actually work? | 진짜 작동해?
+DOC | I sent my cat five minutes into the future. | 내 고양이를 5분 뒤 미래로 보냈어.
+SAM | And? | 그래서?
+DOC | And she came back five minutes later. | 그래서 5분 뒤에 돌아왔지.
+SAM | Doc, that's just... how time works. | 박사님, 그건 그냥… 원래 시간이 흐르는 방식이잖아요.
+DOC | Okay, it needs a little more work. | 좋아, 조금 더 손봐야겠네.
+SAM | Maybe a lot more work. | 많이 더 손봐야 할 것 같은데요.
+! you're not going to believe this | 믿지 못할 거야 (놀라운 소식을 전할 때)
+! Where else would I...? | 그럼 내가 어디서 ~하겠어?
+! need more work | 더 손봐야 하다, 보완이 필요하다

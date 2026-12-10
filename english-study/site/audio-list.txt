@@ -7818,3 +7818,597 @@ c5f28427	There is no substitute for hard work.
 82ec03dc	Failure will never overtake me if my determination to succeed is strong enough.
 2a150324	Hello! This is my voice.
 603f289d	Nice to meet you. Let's study English together.
+09579e90	Nick, whose turn is it to do the dishes?
+28be29d3	Technically, it's yours.	MALE
+45042164	I did them yesterday!
+dbc5c895	Yeah, but I took out the trash.	MALE
+640b2f44	That was one bag. There are twenty plates in here.
+8db45efc	Okay, how about this? I wash, you dry.	MALE
+ada98094	Deal. And you're cleaning the bathroom this weekend.
+e3d98f34	Wait, how did that happen?	MALE
+66428092	You'll figure it out.
+f90ee256	Okay, be honest. The red dress or the black one?
+1ce796cd	Where are you going?	MALE
+1b09bb9b	A fancy Italian restaurant. It's our first date.
+8a5b48af	Black. Red is too much for a first date.	MALE
+5c57f6df	Too much? I thought red was confident.
+153a007b	It is. But you'll spill pasta sauce on it. You always do.	MALE
+00efdf89	That happened one time!
+43acff99	Three times. I was there for all of them.	MALE
+75aac9ed	Fine. Black it is.
+b2eeeb62	Good choice. Text me if he's weird.	MALE
+ecdfceb2	Good morning, team! Who wants to start with updates?	MALE
+c4db102c	I can go first. The client loved our proposal.
+cd0597d7	That's fantastic! When do they want to sign?	MALE
+a75f8562	Well, they loved it, but they want a lower price.
+9074e93f	How much lower?	MALE
+acd6480b	About half.
+f36d6ca7	So they didn't love it.	MALE
+a59d7229	They loved the idea of it.
+6ff0d98d	Let's touch base after lunch and come up with a plan.	MALE
+d4455f39	Is the printer broken again?	MALE
+5a882908	It says "paper jam," but there's no paper in it.
+219240ed	Did you try turning it off and on again?	MALE
+bcb0e675	Three times.
+0262d0f0	Let me take a look. I'm good with machines.	MALE
+ac5980cc	Since when?
+197c80dc	Since right now. Hand me that screwdriver.	MALE
+0008ed3e	Kevin, maybe we should call IT.
+ec79df66	Oops. Yeah, call IT. And maybe don't tell them about me.	MALE
+6be61268	Doctor, how is he? Is my husband okay?
+19c24e37	The surgery went well. He's in recovery now.	MALE
+d38ed22f	Oh, thank God. Can I see him?
+01e73e40	In about an hour, when he wakes up.	MALE
+bebe8d56	Will he be able to walk again?
+a1ebed4b	It's too early to say. But I'm hopeful.	MALE
+9d9c6f89	Please be honest with me.
+3bbf612e	I am. It'll be a long road, but he's strong.	MALE
+14b2a719	Thank you, Doctor. For everything.
+69fdb9be	You're late, Dr. Patel.
+262bba5a	I got lost. This hospital is huge.	MALE
+33902592	Patients don't care about excuses. Follow me.
+a1b97a14	Yes, ma'am. Where are we going?	MALE
+b7dcac1e	Rounds. You have twelve patients. Learn their names.
+f8634e57	All twelve? By when?	MALE
+cec50212	By lunch. And Patel? Never say "I don't know" in front of a patient.
+75a010f2	What do I say instead?	MALE
+feb3dc3e	"Let me find out." Then you find out.
+3c9c9cde	They're offering a settlement. Fifty thousand dollars.
+dad56f7b	That's it? They ruined my business!	MALE
+8d3a2b0d	I know. But a trial could take two years.
+2202213f	And if we win?	MALE
+6a5a89e4	Maybe more. If we lose, you get nothing.
+e3684c57	What would you do in my shoes?	MALE
+67264b65	Honestly? I'd counter at a hundred and see what they say.
+253cde43	Okay. Let's do that.	MALE
+29dbedd7	I'll call them today. Don't get your hopes up too high.
+ef402ae9	You're still here? It's almost midnight.	MALE
+1b6c5c91	I can't stop reading this file. Something doesn't add up.
+764db4be	What do you mean?	MALE
+58aff385	The witness says she saw him at eight. But the store closed at seven.
+4b71e071	Maybe she got the time wrong.	MALE
+81728591	Or maybe she's lying.
+d99c3cea	That's a big accusation.	MALE
+6c398b6d	That's why I need proof before tomorrow.
+632b7dcd	Okay. I'll order pizza. We're pulling an all-nighter.	MALE
+5404edef	Do you know what time it is?
+3361e7f8	Mom, I can explain.
+7ace00f6	It's one in the morning. Your curfew is eleven.
+f1ca9527	My phone died, and Kelly's car wouldn't start.
+5f3f248d	You could have borrowed someone's phone.
+9c3d7b1e	I didn't think of that.
+4cecac4b	I was worried sick, Ashley.
+45feaab6	I'm sorry. Really.
+35ff77cd	You're grounded for a week. No phone, no friends.
+eea5605e	A week? That's so unfair!
+4c565eba	Do you want to make it two?
+53f622b1	Ethan, this phone hates me.	MALE
+59b44575	It doesn't hate you, Grandpa. What's wrong?	MALE
+88551359	I'm trying to call your aunt, but it keeps taking pictures.	MALE
+eb254e2e	You're pressing the camera button. The green one is for calls.	MALE
+01019368	Why don't they just put "phone" on it?	MALE
+ea7885ea	Good question. Here, let me show you.	MALE
+ef33543d	And how do I see the pictures I took?	MALE
+27a9f4ac	Tap here. Wow, you took two hundred pictures of your ceiling.	MALE
+91bf75e0	It's a nice ceiling.	MALE
+87c35f24	What did you get on the math test?
+70a334cf	Don't ask.	MALE
+6c4a02f8	That bad?
+b64a2dba	Let's just say my parents aren't going to be happy.	MALE
+9488d48f	I can tutor you if you want.
+314b77df	Really? You'd do that?	MALE
+1ab46520	Sure. But you have to help me with history.
+1f0133f8	History is the only thing I'm good at.	MALE
+77cf07a5	Perfect. It's a win-win.
+0dfd5032	Did you ask anyone to prom yet?
+3a4884e8	I asked three people. All of them said no.	MALE
+e67d003c	Ouch. I'm sorry.
+82ea4331	Maybe I'll just stay home and watch movies.	MALE
+77d79f9c	No way. You're coming with our group.
+a93243a9	Won't that be weird?	MALE
+c010f042	Half of us don't have dates. It'll be fun.
+36804e27	Okay. Thanks, Chloe. You're a good friend.	MALE
+11244c15	I know. Now, let's go find you a tie.
+44552784	I just need to know what you saw.
+511d1138	I didn't see anything.	MALE
+0b8f5afa	You were standing right across the street.
+9fe7ec5f	Look, I don't want any trouble.	MALE
+8e30cb43	I understand. Nobody will know you talked to me.
+9a7aab7f	You promise?	MALE
+d0d1f41a	You have my word.
+14ff9dd0	It was a tall man. Gray jacket. He drove off in a blue truck.	MALE
+228d2457	Did you see the license plate?
+8a409972	Just the first two letters. K and R.	MALE
+3ed64d7f	That's a big help. Thank you.
+e0fa757b	Nice work today, Lee.	MALE
+7ac6e84d	Was that a compliment? From you?
+c1a442c5	Don't get used to it.	MALE
+2ee29750	I thought you didn't like working with me.
+096ca7a1	I didn't. You talk too much and you drive too fast.	MALE
+3451a687	And now?
+1f9798f8	You still do. But you're a good cop.	MALE
+cf2faa95	Thanks, Brooks. That means a lot.
+3b2d7045	Coffee's on me tomorrow. Don't be late.	MALE
+604f594f	Morning, Hank. The usual?
+38e86139	You know me too well, Rose.	MALE
+48432a50	Two eggs, bacon, and black coffee. Coming right up.
+5411d7bb	Did you hear the factory is closing?	MALE
+0f33dc8e	I heard. Half the town works there.
+38d941b7	My son included. I don't know what he'll do.	MALE
+2ce6093a	This town has been through hard times before.
+ba1a5c3b	That's true. We always find a way.	MALE
+7fcbe0c9	Breakfast is on the house today.
+fc08dc79	Rose, you don't have to do that.	MALE
+eae23b23	I know. I want to.
+8473731e	Hi there! You must be the new neighbor. I'm Betty.
+9e6939bd	Nice to meet you, Betty. I'm Paul. We moved in on Saturday.	MALE
+fd46d6fa	I baked you an apple pie. Welcome to the neighborhood!
+c463548f	Wow, that's so nice of you. Nobody did that in the city.	MALE
+251202bc	Well, things are different around here.
+4e18ea38	I'm starting to see that.	MALE
+7d60cb4f	If you need anything, I'm right next door.
+4b65ec46	Thanks. Actually, do you know a good mechanic?	MALE
+0900ddc8	My husband, Frank. He'll fix anything for a slice of pie.
+12c618ae	Danny, you said you had an idea. The floor is yours.
+f70323d9	Thanks. So, what if our app reminded people to drink water?	MALE
+50099422	There are already a hundred apps like that.
+be6ea6e8	Right, but ours would use your calendar. Busy day, more reminders.	MALE
+3283466f	Hmm. That's actually not bad.
+864cdce0	Really?	MALE
+ef3dbc10	Put together a short plan by Friday. Keep it simple.
+f7c7c8e8	I won't let you down.	MALE
+9f7b8390	I know you won't. That's why I hired you.
+0acac354	Danny, you look exhausted. When did you last sleep?
+e7961470	I slept for three hours. I'm fine.	MALE
+00c81026	Three hours isn't fine. You're going to burn out.
+bb66163d	The launch is next week. I can rest after that.	MALE
+7f6ec768	That's what you said last month.
+4cf60647	Did I?	MALE
+512eaf68	Take tonight off. I'll finish the slides.
+4dea22ae	You'd do that for me?	MALE
+d375fc40	Of course. We're a team. Now go home.
+57b02697	Your Majesty, the enemy army is three days away.	MALE
+fc865391	How many soldiers do they have?
+049d4352	Ten thousand. We have barely four.	MALE
+68014d63	Then we won't fight them in the open field.
+8f8459ec	What do you have in mind?	MALE
+00f0bcca	The mountain pass. Only a few can go through at once.
+e4680cd7	Clever. Your father would have been proud.	MALE
+3093639d	My father lost the last war. I don't plan to.
+1d2160c4	Then I'll prepare the troops.	MALE
+8f5e88ae	Roland, I have to tell you something, and you won't like it.
+6b27aa88	Just say it.	MALE
+c3a1bd03	Someone has been sending our plans to the enemy.
+37cde2e9	Who?	MALE
+df5751d7	I found these letters in Marcus's room.
+0266a05b	No. Marcus is my oldest friend.	MALE
+201984a9	I'm sorry. I didn't want to believe it either.
+c93a3d06	There has to be an explanation.	MALE
+95292b26	Then ask him yourself. But be careful.
+a5fe96aa	Ella? Is that you?	MALE
+77d51ddf	Lucas! Oh my gosh. It's been, what, ten years?
+7ddf3c41	Ten years this spring. You look great.	MALE
+2f304499	So do you. What are you doing in Chicago?
+58a137d2	I live here now. I moved for work two years ago.	MALE
+63700a68	Small world. I just moved here last month.
+b5911cec	Do you have time for a coffee?	MALE
+3620d736	I have a meeting, but... I can be a little late.
+a2430512	I know a great place around the corner.	MALE
+71e2965b	Can I ask you something serious?
+63d7626d	Sure. What's up?	MALE
+7eb200b9	Where do you see us in five years?
+999856dc	Wow, okay. That is serious.	MALE
+4dfeea77	You don't have to answer right now.
+e9e6b1c9	No, I want to. Honestly, I see us together. Maybe a house, a dog.	MALE
+b337bb61	A dog? You're allergic to dogs.
+7eb230e8	Then a fish. I'm flexible.	MALE
+e561c5a7	I love you, you know that?
+fe65914e	I know. I love you too.	MALE
+98cb19d9	Listen up! Apartment fire on Fifth Street. Let's move!	MALE
+ecc17a1c	How many people are inside?
+da0de0d6	Unknown. Could be a family on the third floor.	MALE
+ae480b69	I'll take the ladder.
+37bd95ac	Stay with your partner. No heroes today.	MALE
+f128fb53	Copy that, Captain.
+94646c40	Everybody comes home tonight. That's the only rule.	MALE
+c601468a	Everybody comes home.
+2cf42fdd	You did great in there, Jessie.	MALE
+250e7332	I froze for a second on the stairs.
+e9066b75	Everyone does sometimes. What matters is you kept going.	MALE
+f5973281	That little girl was so scared.
+f8385da2	And now she's safe because of you.	MALE
+163c6f3a	I keep thinking, what if we had been one minute late?
+0f676508	Don't go there. We weren't late.	MALE
+5a073feb	You're right. Thanks, Mike.
+4ce6aae7	Come on. The chief is making chili.	MALE
+7ae2fa5b	Hi. I live downstairs. Could you keep it down a little?
+c15c1535	Oh, sorry! Was the music too loud?	MALE
+789691d6	It's not the music. It sounds like someone is bowling up here.
+f3ac0697	Ah. That's my workout. I jump rope every night.	MALE
+52062533	At eleven p.m.?
+24e62104	It's the only time I have.	MALE
+4772447e	Could you maybe do it in the morning? Or on a mat?
+107ac26d	A mat is a great idea. I'll get one tomorrow.	MALE
+326f5deb	Thank you so much.
+f01f42f6	Sorry again. Want some cookies? I bake when I can't sleep.	MALE
+e137f118	Karen, I think this package is yours. It came to my door.	MALE
+024b5616	Oh, thank you! I've been waiting for this all week.
+88d8e07a	What's in it? It's really heavy.	MALE
+525f2e25	Bowling balls.
+7d49e321	You're kidding.	MALE
+286a46f3	Just one. I joined a bowling league.
+cab3e88c	So now you know how it feels.	MALE
+9adac57b	Don't worry. I won't practice at home.
+65704eb2	That's what I said about jumping rope.	MALE
+f0f67127	What's that alarm? Talk to me.
+61ed7361	We've got a small leak in section four.	MALE
+165971aa	How small is small?
+b0ad2d50	Small enough to fix. Big enough to worry about.	MALE
+caa5bae4	Seal off section four. Is anyone in there?
+ca75d453	No, it's empty. Sealing it now.	MALE
+8cfd57cd	How long to repair it?
+0548c41a	Two hours, if nothing else breaks.	MALE
+b49f68bd	Make it one. And keep me posted.
+003b9972	Maya, you have a video message from Earth.	MALE
+ce1b03d0	It must be my daughter. It's her birthday today.
+cc8ab59d	Do you want some privacy?	MALE
+b1949e88	No, stay. I could use the company.
+14abc248	How old is she now?	MALE
+3dc60b59	Seven. I missed her last two birthdays.
+7c657e90	She'll understand one day. You're doing something amazing.	MALE
+c94cc705	I hope so. Okay, play it.
+fc58be1e	Chef, the food critic from the Times just sat down at table six.
+1275a31b	Are you sure it's her?	MALE
+91ae7268	She's wearing sunglasses indoors and taking notes.
+11c2fe84	That's her. Okay, nobody panic.	MALE
+c48b088b	You're the one panicking, Chef.
+668384ee	What did she order?	MALE
+faf9440d	The special. And a glass of water.
+b82f914e	Make sure the water is perfect.	MALE
+96b52fa1	Chef, it's water.
+f569fa60	Then make it the best water she's ever had!	MALE
+f0b06e1a	Chef! The review is out!
+3f11bd3f	I can't look. Just tell me. Is it bad?	MALE
+68bec47d	"The best meal I've had all year."
+96baf2a4	Are you serious?	MALE
+390ba6d5	Five stars, Chef. Five!
+8fbdba48	Did she say anything about the water?	MALE
+f62a2eda	"Even the water was excellent."
+f8e86b38	I told you! Details matter!	MALE
+5339122f	Our phones are ringing off the hook. We're booked for a month.
+6a095a52	Then let's get cooking.	MALE
+16dc1d49	Excuse me, I think you grabbed my latte.
+ed155330	Oh, really? It says "Emily" on the cup.	MALE
+301ad266	Yeah, they always get my name wrong. It's Emma.
+afeed4cf	Then this one must be mine. "Jack." Close enough.	MALE
+599057b7	Close enough? Your name's not Jack?
+7e861b6a	It's Jake. But I've stopped fighting it.	MALE
+5f7d7741	Ha! I know the feeling. Same time every morning?
+11753fce	Pretty much. I can't function without caffeine.	MALE
+6558c0b6	Me neither. Well, see you tomorrow, "Jack."
+12f63456	Looking forward to it, "Emily."	MALE
+4be24f2f	How much time do we have?
+5e316907	Two minutes, tops.	MALE
+e3ab7f18	Okay, stay calm. Which wire do I cut?
+801fa40c	The manual says the blue one.	MALE
+b5bfcaa0	There are two blue wires!
+cdf084a2	Of course there are. Hang on, let me think.	MALE
+50393a88	Think faster, Cole!
+851c176c	The thin one. Cut the thin one.	MALE
+de24624b	No. But we're out of options.	MALE
+0032a574	Here goes nothing.
+ebd6049c	It stopped. You did it!	MALE
+898f951f	We did it. Now let's get out of here.
+56ca7f9a	Hey, are you having a good time?	MALE
+3c3d6a33	It's okay. I'm not really a party person.
+0f856641	I know. That's why I came to check on you.	MALE
+c4532501	That's sweet. Where's your date?
+1e68cc4a	She's dancing with her friends. We came as friends anyway.	MALE
+fdc16c67	Oh. I didn't know that.
+7be27742	So, this is the last song of the night.	MALE
+11039b92	Are you asking me to dance?
+bd279531	I'm trying to. I'm just really bad at this.	MALE
+8dc6ec10	You're not that bad. Come on, before I change my mind.
+52c8baca	Welcome to Ares Base. How was the trip?
+39cd18da	Long. Seven months is a long time to be stuck in a can.	MALE
+75cb151f	You'll get used to small spaces here, too.
+828465d6	Is that the greenhouse over there?	MALE
+2c7482e2	Yes. We grow most of our own food. Potatoes, mostly.
+829ff545	I hope you like potatoes, then.	MALE
+e58e9397	I used to. Now I dream about pizza.
+8b5bfbf9	What's the most important rule here?	MALE
+c50d089b	Never go outside alone. Always check your oxygen.
+acf7ae2d	Got it. Anything else?	MALE
+6a21931d	Yes. Don't touch my coffee.
+744ac0bb	Sit down, everybody. Look at me.	MALE
+a12f8001	Coach, we're down by fourteen.	MALE
+da5f3b42	I can read a scoreboard, Tyler.	MALE
+18ecbe45	Sorry, Coach.	MALE
+b0cf81bc	Listen. They're bigger than us. They're faster than us.	MALE
+97793411	But nobody in this building works harder than you.	MALE
+c891c17d	So what do we do?	MALE
+08b22244	We stop playing scared. We play our game.	MALE
+a55f630c	And if we still lose?	MALE
+873d3813	Then we lose with our heads up. Now get out there!	MALE
+a2f5d379	Okay, let's go over the plan one more time.	MALE
+b62b2809	Again? We've done this ten times.
+cdb62f00	And we'll do it eleven. One mistake and we're done.	MALE
+fae6d840	Fine. At nine, I turn off the cameras.
+f34d10be	For how long?	MALE
+608ca86e	Ninety seconds. Not a second more.
+b6030992	That's cutting it close.	MALE
+2468e218	That's the best I can do. Take it or leave it.
+16d96fd2	I'll take it. And if something goes wrong?	MALE
+3f6bc251	Then we walk away. No money is worth prison.
+0d926a6d	Did you hear that?
+504680b3	Hear what?	MALE
+f677b8ad	It came from the basement. Like someone knocking.
+25562560	It's an old house. Old houses make noises.	MALE
+8da29b49	Three knocks, then nothing? That's not the pipes.
+4a0db815	Okay, okay. I'll go check it out.	MALE
+3fe33bfd	Take the flashlight. And be careful.
+9ad4e6c4	It's probably just a raccoon.	MALE
+52a4e00c	Dan? Dan, say something!
+61ccd1eb	It's fine! It's just the washing machine. Who leaves a washing machine on?	MALE
+6157fc4e	We don't have a washing machine.
+0240556a	We should have been there an hour ago.
+ba5234f2	Relax. We're taking the scenic route.
+6d1148bb	The scenic route? We're lost, Jenny.
+e0a97da3	Lost is a strong word. We're exploring.
+d83bbac6	My phone has no signal. Do you have a map?
+9319f533	Who carries a map anymore?
+5e4b44ae	People who don't want to get lost!
+0dcc0524	Look, there's a diner. Let's ask for directions.
+e329907f	And get some pie while we're at it.
+dc8da73d	See? This trip is going great.
+9bdcfc6c	Mr. Grant, where were you on the night of June 3rd?
+a79e5d27	I was at home, watching TV.	MALE
+f6592fe1	Alone?
+ad8983f8	Yes, alone.	MALE
+70476cf5	What were you watching?
+55c2cced	I don't remember. Some game show.	MALE
+beca448c	Interesting. Your phone records show you were downtown at ten p.m.
+c631a99c	My phone must have been wrong.	MALE
+ba296c1f	Your phone was wrong? And your credit card too?
+f3eb4e05	I want to talk to my lawyer.	MALE
+4787f760	No further questions, Your Honor.
+e25fc493	Dad, can we keep him? Please?
+a69ecd71	Whoa, where did this little guy come from?	MALE
+7284e6a2	I found him behind the store. He was all alone.
+6ce14f2a	He might belong to somebody, sweetheart.	MALE
+457eda54	He doesn't have a collar.
+5ef1e7df	Let's put up some signs first. If no one calls, we'll talk.	MALE
+eb1b7643	Does that mean maybe?
+0b2aa455	It means we'll see.	MALE
+bcf672b6	"We'll see" always means yes!
+d96afed3	Don't push your luck, kiddo.	MALE
+8a3ef5b0	So, Zoe, tell me a little about yourself.	MALE
+b613841c	Sure! I'm a hard worker, and I'm a fast learner.
+7c95020a	Good. Why do you want to work here?	MALE
+f166ed22	Honestly, I've been a fan of your company since college.
+045485a2	What's your biggest weakness?	MALE
+65534e21	I talk too much when I'm nervous. Like right now.
+1f17850b	I hadn't noticed.	MALE
+dfb07572	That's very kind of you to say.
+ad4f451f	Do you have any questions for me?	MALE
+515f08e1	Just one. When can I start?
+d40ce895	I like your confidence. We'll be in touch.	MALE
+0ece1ad1	The roads are closed until tomorrow morning.	MALE
+38b09b04	Great. Just great. I had a meeting tonight.
+076e53bc	Look on the bright side. There's a fireplace.	MALE
+be56f9cf	And no Wi-Fi.
+fa278e2c	Maybe that's a good thing. When was the last time you just talked to someone?	MALE
+644734bf	I talk to people all day.
+21785034	About work. I mean really talked.	MALE
+92299b72	Fair point. Okay, what do you want to talk about?
+8c15fee1	Let's start easy. What did you want to be when you were a kid?	MALE
+26d820e6	A pilot. I wanted to see the whole world.
+b83c25c6	So what happened?	MALE
+b85f27aa	Life happened.
+476d17e6	How long do we have to sit here?
+b3b06ff7	As long as it takes.	MALE
+e4c7f4bf	We've been here for five hours.
+d6ae64f9	Welcome to police work, rookie. It's ninety percent waiting.	MALE
+c8c4ef06	And the other ten percent?
+a11d5777	Paperwork.	MALE
+d56a5469	That's not what they show in the movies.
+921f7614	Heads up. Black van, two o'clock.	MALE
+40c63ee3	That's our guy. Should we move in?
+e6b65c98	Not yet. Let's see where he goes. Patience.	MALE
+b7503f8c	You're the new cook? You're late.	MALE
+f2b79980	I'm five minutes early.
+4fc0e467	In my kitchen, early is on time and on time is late.	MALE
+c5e6b768	Got it, Chef. Where do you want me?
+99152a4a	Onions. Fifty pounds of them.	MALE
+e2915f81	Fifty pounds?
+9bd6901f	Is there a problem?	MALE
+3d13de9a	No problem at all. I love onions.
+8a50da8d	Everyone cries on their first day. Don't take it personally.	MALE
+0e7b9803	Are we talking about the onions or about you?
+f4d8c72d	Both. Now get to work.	MALE
+91af2116	Sam, you're not going to believe this. I built a time machine.	MALE
+128245cd	You built a time machine in your garage?
+6bf4b190	Well, where else would I build it?	MALE
+899d7b00	Does it actually work?
+cb6cbbd2	I sent my cat five minutes into the future.	MALE
+7a64d57b	And?
+1cd0f26d	And she came back five minutes later.	MALE
+06edf423	Doc, that's just... how time works.
+6961e1df	Okay, it needs a little more work.	MALE
+279f7761	Maybe a lot more work.
+cf8ba6b5	You look pale. Are you okay?
+3cb73777	I have to give a speech in five minutes, and I lost my notes.	MALE
+7b817eba	Just speak from the heart.
+9a06ca8a	My heart doesn't have any jokes.	MALE
+2dc92feb	You don't need jokes. Tell them how they met.
+ff70a955	They met at a bus stop in the rain. He gave her his umbrella.	MALE
+d70d34e7	See? That's a great story.
+7be67d7f	And then he got sick for a week.	MALE
+01302dfc	Maybe leave that part out.
+1d10f35d	Good call. Okay, wish me luck.	MALE
+e2421fbc	You've got this.
+1b0e0a7f	Is everyone okay? Is anyone hurt?
+9abd7661	Just a few scratches. Where are we?	MALE
+afb4feea	Somewhere in the middle of nowhere.
+e34d9661	The radio is broken. We need a plan.	MALE
+56c562ea	First, water. We can last weeks without food, but only days without water.
+684c7e41	I think I heard a river that way.	MALE
+7529fdf0	Good. We'll go together. Nobody wanders off alone.
+6593a1e9	How do you know all this?	MALE
+74dbf775	I watched a lot of survival shows.
+2439b75d	That's not as comforting as you think.	MALE
+24dbb63e	Is anyone sitting here?
+2564ab5c	No. Go ahead.	MALE
+a0cddb38	You're new, right? I'm Grace.
+6a5145e7	Owen. We just moved here from Texas.	MALE
+f9e6a01a	Texas! Do you ride horses?
+bcb6c2f7	That's the first thing everyone asks. No, I don't.	MALE
+ce16d573	Sorry. That was a dumb question.
+b9bf4648	It's fine. At least you talked to me.	MALE
+a7b00168	First days are the worst. It gets better, I promise.
+fa5b3f3e	Thanks. Do you want my cookie?	MALE
+4686581c	Now we're friends.
+56dfeea7	This is Laura. Who am I talking to?
+3ca57537	It doesn't matter who I am.	MALE
+7500d1b8	It matters to me. I want to help you get out of this.
+f96be58c	Nobody can help me now.	MALE
+3a5cf632	Let's take it one step at a time. Is everyone inside safe?
+6e09136f	For now.	MALE
+45f7fd61	Good. What do you need right now?
+ac560085	I need you to listen. Nobody ever listens.	MALE
+a8e3c308	I'm listening. I'm not going anywhere.
+f96d191f	My name is Tom.	MALE
+ed7d9595	Thank you, Tom. Let's talk.
+1950408a	Hey, little robot. What's your name?
+eebe3d87	My model number is KX-two-seven-four.	MALE
+17bd9690	That's not a name. That's a password.
+c0bf3cee	Then I do not have a name.	MALE
+a3a049ad	Everyone deserves a name. Can I give you one?
+be5cff8c	Yes, please. I would like that very much.	MALE
+2cbccd39	Hmm. You're small, you're shiny, and you like cleaning.
+472f6039	Cleaning is my favorite thing in the world.	MALE
+ba2d2445	How about "Sparky"?
+045ae432	Sparky. I am Sparky. Thank you, friend.	MALE
+ae3f9ba6	They want you to headline the festival, Ray.
+c7fbf817	I haven't sung in public in ten years.	MALE
+b1a5cca0	Your fans haven't forgotten you.
+258106e1	My voice isn't what it used to be.	MALE
+1f3e84d1	Nobody's is. That's what makes it real.
+c8ff0c16	What if I freeze up on stage?	MALE
+31ed21d8	Then you take a breath and start again.
+fba8b997	You make it sound so easy.	MALE
+74729672	It's not easy. But it's worth it.
+bf6354bf	Okay. One song. Just one.	MALE
+6f776bd1	That's all I'm asking.
+ccf80f24	Mrs. Lopez? Welcome! The car is right this way.	MALE
+2b91bef0	A car? For me? I was going to take the bus.
+b6e05843	The bus? You're joking. You're the keynote speaker.	MALE
+95fc2478	I'm a what?
+97fa68c1	Your speech is at noon. Everyone's very excited.	MALE
+9e5653ea	I think there's been a mix-up. I'm a dentist.
+284fd0c0	Oh no. You're not Dr. Maria Lopez, the scientist?	MALE
+d991b324	I'm Maria Lopez, the dentist.
+f47a34cb	Well, this is awkward.	MALE
+7b571c0b	Can I still have a ride to my hotel?
+f4983025	How many patients are waiting?	MALE
+4a4cc860	Twenty-three, and the ambulance is bringing two more.
+bf51dd9a	It's going to be a long night.	MALE
+58e5745e	When was the last time you ate something?
+66fa6311	Does coffee count?	MALE
+f66bc0bd	No. Go grab a sandwich. I'll cover for you.
+68bab338	Are you sure? You've been here longer than me.	MALE
+3125a85f	I had a granola bar an hour ago. I'm good.
+2b08c2f2	Thanks. I owe you one.	MALE
+e773e7bd	You owe me about fifty. Now go!
+794b7d9d	Look who finally decided to come home.
+578b2028	Hi, Mom. Sorry it's been so long.	MALE
+0e92db2e	Three years, Michael. Three Christmases.
+2992dbc6	I know. Work has been crazy.	MALE
+c758d791	Work is always crazy. Family is what's left when work is gone.
+72fedeaa	You're right. I came to make up for it.	MALE
+31a91b54	Well, you can start by fixing the fence.
+3c1572e1	Some things never change.	MALE
+83aea477	And some things do. Come here and give me a hug.
+b45ee1cc	Everyone says I don't stand a chance tomorrow.	MALE
+8a011570	Everyone said that about you last year too.	MALE
+cb55c541	And I lost last year.	MALE
+732cfca3	You lost on points. You went all twelve rounds.	MALE
+9a0701ca	He's undefeated, Mickey.	MALE
+1b417d81	Nobody's undefeated forever.	MALE
+ec0f09fa	What if I get knocked down?	MALE
+82b0e0cc	Then you get back up. That's the whole job.	MALE
+c74c307b	You make it sound simple.	MALE
+6de6b282	It is simple. It's just not easy. Now get some sleep.	MALE
+202fd5ba	I'd like to check in, please. I have a reservation.
+4d9359c6	Of course. Name, please?	MALE
+bf2a4de0	Olivia Stone.
+ac48f662	Ah, Ms. Stone. You're in room 313.	MALE
+43899391	Is something wrong? You look worried.
+88157c5b	It's nothing. Just... don't open the closet after midnight.	MALE
+155f5b45	Excuse me? Why not?
+1c85a4a6	Hotel policy.	MALE
+fecc5e34	Can I get a different room?
+624c480b	I'm afraid we're fully booked tonight.	MALE
+6b1d3dbe	Of course you are.
+3269d15c	We need to cut the presentation down to ten minutes.
+be503ae0	Ten minutes? We have so much to show them.	MALE
+d6af675f	Investors have short attention spans. Less is more.
+9506db46	Fine. What should we cut?	MALE
+3eb59d56	The part about your childhood dream.
+e576b0e2	That's the heart of the story!	MALE
+443c5e29	It's sweet, but they care about numbers.
+dd4f5c57	Can we keep thirty seconds of it?	MALE
+78634a5a	Twenty. Final offer.
+e341a21b	Deal. You drive a hard bargain.	MALE
+e0ad5515	Sam, look! There's a letter inside this bottle.
+db6f8442	No way. Open it!	MALE
+5a7462f0	It's dated nineteen eighty-five. "To whoever finds this."
+825dc784	What does it say?	MALE
+35f674ba	"I'm leaving for the war tomorrow. If I don't come back, tell Ruth I loved her."
+776c98b3	That gave me chills.	MALE
+750de3e5	There's an address at the bottom. It's in this town.
+f345f838	You're not thinking what I think you're thinking.	MALE
+a7814220	We have to find Ruth.
+2b2c94b9	I knew you'd say that. Let's go.	MALE
+e3d01157	Josh, it's two a.m. Why are you still up?
+96a7ac99	My final is at nine, and I haven't opened the book.	MALE
+802d5db0	The whole semester?
+5a70f4ea	I was going to start last week. Then I got distracted.	MALE
+1c9b9cc3	By what?
+87f7be6a	Video games, mostly.	MALE
+57d3a3d0	You're unbelievable. What's the subject?
+8e9ecb94	Psychology. Can you help me?	MALE
+c0b6b867	I took that class last year. I'll quiz you.
+42677651	You're a lifesaver.	MALE
+58b9b6d3	You're buying me breakfast.
+81cfbf2d	So this is it, huh?	MALE
+73eb3fc6	Yeah. The moving truck leaves in an hour.
+6ac81a6a	I can't believe you're really going.	MALE
+b8ccbeef	It's only six hours away.
+db749e3f	Six hours is far when you're used to living next door.	MALE
+64087628	We'll video chat every week.
+41c9511e	Promise?	MALE
+a1f5be71	Promise. And you have to visit me this summer.
+51103f38	Try and stop me.	MALE
+7a0f7eb6	Don't make me cry. I just did my makeup.
+648f35ac	Come here. You'll always be my best friend.	MALE

@@ -7816,6 +7816,149 @@ c5f28427	There is no substitute for hard work.
 5e54644a	It's fine to celebrate success, but it is more important to heed the lessons of failure.
 60fb1856	Only those who dare to fail greatly can ever achieve greatly.
 82ec03dc	Failure will never overtake me if my determination to succeed is strong enough.
+b56ab0e5	I have two older brothers.
+ded893ac	She has a really nice smile.
+3c9267ed	We usually have breakfast at seven.
+c1b2bd63	Let's have lunch together tomorrow.
+f99dcd67	Did you have a good time at the party?
+60622363	We had a long talk last night.
+ca334322	I have to finish this report by Friday.
+3f170d3e	You don't have to come if you're busy.
+fef25063	I'll have my assistant call you back.
+d70ae8b7	The teacher had us read the story out loud.
+7907cbbb	I had my hair cut yesterday.
+f9ff8e75	We need to have the car fixed.
+1a9ae762	I have never been to Paris.
+d7dfc2b5	She has lived here for ten years.
+bf9ef468	He has a cold, so he's staying home.
+0011b8ba	I got a message from my sister.
+f8543545	She got a new job last month.
+205f3d52	Can you get some milk on your way home?
+d3eb755b	I'll get you a coffee.
+35eee0ca	What time did you get home last night?
+b4a285b4	How do I get to the station from here?
+b4a80f41	It's getting dark outside.
+c84e29c0	Don't get angry. I was only joking.
+24e5096a	I don't get it. Can you explain again?
+277fc16a	Everyone laughed, but I didn't get the joke.
+3d539bcb	I need to get my phone repaired.
+267f9d1f	She got her nails done for the wedding.
+039f13aa	I finally got my son to eat vegetables.
+28eb12f4	Can you get him to call me?
+6505daf9	I get up at six every morning.
+b1080361	Do you get along with your coworkers?
+e66829c0	My mom makes the best pancakes.
+73d5147e	Let me make some tea for you.
+49ef23cb	My parents made me clean my room.
+bc2e9fb4	Don't make me wait too long.
+5f3c4879	Your letter made me so happy.
+c5cc9e10	This song always makes me sad.
+46f79384	Everyone makes mistakes sometimes.
+43e0470e	We need to make a decision today.
+93bb57d7	He makes a lot of money as a lawyer.
+3de6bd1c	How much do you make a month?
+f127b856	We made it! We're just in time.
+6c7b12ed	Sorry, I can't make it to dinner tonight.
+c298f4c8	I'll make sure he gets the message.
+c3b6c836	They had a fight but made up the next day.
+1f86db76	He made up an excuse for being late.
+45ff0d93	Don't forget to take an umbrella.
+f9c2bae6	I take my kids to school every morning.
+6021ed82	It takes twenty minutes to walk there.
+d9ee5174	How long did it take you to finish?
+d7dd1787	Let's take a taxi. It's raining.
+1bee4c08	I usually take the subway to work.
+3a6124b7	Take this medicine twice a day.
+f6478bdc	Did you take your vitamins today?
+92a4b5ed	Let's take a short break.
+def93c7f	I took a shower and went to bed.
+0ea0ec97	Could you take a picture of us?
+eabf79ec	She took hundreds of photos on her trip.
+36c9f687	I'm taking a cooking class this month.
+dbdbb19d	He took the driving test three times.
+d7492a54	Who will take care of your dog?
+1e10fbd5	Take care of yourself.
+7a8ba2de	What do you do on weekends?
+a33df3a7	I have a lot of work to do today.
+45f3ff2b	I'll do the dishes after dinner.
+0de8b679	Do you like spicy food?
+9842c0e4	Where does she live?
+20d531bd	I do love this song!
+88071b86	He did call you. He left a message.
+129c08c0	How are you doing these days?
+80114306	She did really well on the exam.
+e7f5863e	"I love coffee." "So do I."
+3938efad	"Who broke the window?" "Tom did."
+d07b3453	Thanks for doing this for me.
+2c75090e	My parents let me stay up late on Fridays.
+1423b131	Please let me go to the concert!
+feb02f7e	Let's go to the beach this weekend.
+034e7719	Let's not talk about it now.
+57d1e081	Let me help you with that.
+f50d7898	Let me think about it.
+b26d34e1	Please let me know when you arrive.
+fdf90318	I'll let you know by tomorrow.
+f190ac22	Don't let go of my hand.
+44dc6823	It's time to let go of the past.
+1d239095	I promise I won't let you down.
+a29d100c	He felt like he had let his team down.
+106decb0	Can you let the dog in? It's cold outside.
+cc56a257	The guard wouldn't let us in.
+28aebd32	My grandma gave me this ring.
+05ffa37c	Can you give me your phone number?
+dd3a7900	She gave her old bike to her cousin.
+1a70217c	Please give this letter to your teacher.
+3216bffb	I'll give you a call tonight.
+e29c0929	He gave a great speech at the wedding.
+01519bab	Don't give up. You're almost there!
+d88b18e3	He gave up smoking last year.
+e1769896	I'll give your book back tomorrow.
+600f84df	Please give it back when you're done.
+5ed8b515	I'll give you a ride to the airport.
+75e09810	They're giving away free samples.
+ed77966d	She gave away all her old clothes.
+d6dd46c5	I work at a hospital.
+3932d8d6	She works for a big tech company.
+f9337fdd	My phone isn't working.
+089e984e	Does this printer work?
+3aef18d7	Your idea really worked!
+15ad6ae7	I tried everything, but nothing worked.
+680e7115	I work out at the gym three times a week.
+dda45248	He's been working out every morning.
+0720e650	Don't worry. Everything will work out.
+26ba11c3	Things didn't work out between them.
+e31a0ece	I'm working on a new project.
+b41484a3	You need to work on your pronunciation.
+e43650ce	She worked hard to pass the exam.
+ebfe6e6b	If you work hard, you'll get better.
+607f5e8e	You can keep the change.
+17e1edb6	I keep all my old letters in this box.
+62a90299	Keep going. Don't stop now!
+b626c004	He kept talking during the movie.
+1ca6d9ac	Keep quiet. The baby is sleeping.
+b9ac49d7	Try to keep calm.
+77597213	Please keep the door closed.
+b2c88602	This jacket keeps me warm.
+1e2138bd	He always keeps his promises.
+a525c446	Let's keep in touch!
+1aaa32a3	We've kept in touch for twenty years.
+b648138c	Slow down! I can't keep up with you.
+a47777c6	It's hard to keep up with the news.
+36c88780	She went home early because she was tired.
+52c9091c	Let's go shopping this afternoon.
+94c439ea	We went hiking last weekend.
+7e02f666	I'm going to visit my parents this weekend.
+23dcb762	It's going to rain tomorrow.
+7aefd05d	The milk has gone bad.
+0b06b609	Something went wrong with my computer.
+4cccf717	How did your interview go?
+e96a658b	The party went really well.
+c9744c9b	Does this tie go with my shirt?
+74ee29f7	Red wine goes well with steak.
+b696e078	The meeting went on for three hours.
+6f459243	What's going on here?
+f55ef00c	Do you want to go out for dinner?
+1ebd8b40	Suddenly, all the lights went out.
 2a150324	Hello! This is my voice.
 603f289d	Nice to meet you. Let's study English together.
 09579e90	Nick, whose turn is it to do the dishes?

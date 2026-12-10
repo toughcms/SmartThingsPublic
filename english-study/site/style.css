@@ -201,3 +201,25 @@ h2{font-size:19px;margin:28px 0 10px}
 .chead{display:flex;flex-direction:column;gap:2px;margin:0 0 14px;padding:12px 16px;border-radius:14px;background:var(--soft)}
 .chead b{font:700 18px var(--en)}
 .chead .mut{font-size:14px}
+
+/* 주요 동사 */
+.cvs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.cvs>button{min-height:40px;padding:0 14px;font:600 16px var(--en)}
+.cvs>button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cvs.sm .seg{flex-wrap:wrap}
+.cvs.sm .seg button{font-family:var(--en)}
+.cvhead{border-radius:16px;padding:16px 18px;background:var(--ink);color:var(--bg);margin:0 0 12px}
+.cvhead div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.cvhead b{font:700 30px var(--en)}
+.cvhead span{font:500 15px var(--en);opacity:.75}
+.cvhead p{margin:6px 0 0;font-size:15px}
+.uses{display:flex;flex-direction:column;gap:10px}
+.use{border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.uh{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
+.uh .un{flex:0 0 26px;height:26px;border-radius:99px;background:var(--mint);color:var(--onmint);font:700 14px/26px var(--en);text-align:center}
+.uh b{display:block;font-size:17px}
+.uh .pat{display:block;font:500 14px var(--en);color:var(--mintdeep)}
+.uex{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px dashed var(--line)}
+.uex .en{margin:0;font:500 17px/1.45 var(--en)}
+.uex .en b{color:var(--mintdeep)}
+.uex .ko{margin:2px 0 0;font-size:14px;color:var(--mut)}

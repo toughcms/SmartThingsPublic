@@ -224,6 +224,10 @@ h2{font-size:19px;margin:28px 0 10px}
 .uex .en b{color:var(--mintdeep)}
 .uex .ko{margin:2px 0 0;font-size:14px;color:var(--mut)}
 .uex.more{display:none}
+.uses.noko .uex .ko{display:none}
+.cvbar{align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.cvbar button{padding:8px 14px;font-size:14px}
+.cvbar .mut{font-size:13px;margin:0}
 .use.open .uex.more{display:grid}
 .umore{margin-top:6px;min-height:36px;font-size:14px;width:100%;border-style:dashed}
 .cvhead .cvn{font-size:13px;opacity:.7;margin-top:4px}

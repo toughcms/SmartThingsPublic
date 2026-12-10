@@ -82,7 +82,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all'},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all',ko:true},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -280,8 +280,8 @@ function coreVerbs(){
   const v=CV.find(x=>x.v===s.cv)||CV[0];
   body.innerHTML='<div class="cvs">'+CV.map(x=>'<button data-cv="'+x.v+'" aria-pressed="'+(x===v)+'">'+x.v+'</button>').join('')+'</div>'+
   '<div class="cvhead"><div><b>'+esc(v.v)+'</b><span>'+v.forms.map(esc).join(' · ')+'</span></div><p>'+esc(v.ko)+'</p><p class="cvn">쓰임 '+v.uses.length+'가지 · 예문 '+v.uses.reduce((a,u)=>a+u.ex.length,0)+'개</p></div>'+
-  '<p class="mut" style="font-size:13px;margin:0 0 10px">예문의 단어를 길게 누르면 뜻과 발음이 나와요.</p>'+
-  '<div class="uses">'+v.uses.map((u,k)=>'<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><b>'+esc(u.m)+'</b><span class="pat">'+esc(u.p)+'</span></div></div>'+
+  '<div class="row cvbar"><button data-act="cvko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">예문의 단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
+  '<div class="uses'+(s.ko?'':' noko')+'">'+v.uses.map((u,k)=>'<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><b>'+esc(u.m)+'</b><span class="pat">'+esc(u.p)+'</span></div></div>'+
    u.ex.map((e,j)=>{const x=cexBy.get(e[0].replace(/[\[\]]/g,''));return '<div class="uex'+(j>=3?' more':'')+'"><div><p class="en">'+x.raw.split(' ').map(w=>'<span class="wd">'+esc(w).replace(/\[([^\]]+)\]/,'<b>$1</b>')+'</span>').join(' ')+'</p><p class="ko">'+esc(x.ko)+'</p></div>'+sayBtn(x.en)+'</div>'}).join('')+(u.ex.length>3?'<button class="umore" data-act="usemore">예문 '+(u.ex.length-3)+'개 더 보기 ▾</button>':'')+'</div>').join('')+'</div>'+
   '<div class="row" style="margin-top:16px"><button class="primary" data-act="cvquiz">'+esc(v.v)+' 퀴즈 10문제</button><button data-act="cvorder">'+esc(v.v)+' 문장 배열</button>'+
   (CV.indexOf(v)+1<CV.length?'<button data-cv="'+CV[CV.indexOf(v)+1].v+'">다음 동사 '+CV[CV.indexOf(v)+1].v+' →</button>':'')+'</div>';
@@ -640,6 +640,7 @@ document.addEventListener('click',e=>{
   case 'cvquiz':st.verbs.cq=st.verbs.cv;st.verbs.tab='quiz';redraw();window.scrollTo(0,0);break;
   case 'cvorder':st.verbs.cq=st.verbs.cv;st.verbs.tab='order';redraw();window.scrollTo(0,0);break;
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
+  case 'cvko':{const v=document.querySelector('.uses');st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
   case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(scPart(sc).lines[i],()=>el&&el.classList.remove('on'))}break}

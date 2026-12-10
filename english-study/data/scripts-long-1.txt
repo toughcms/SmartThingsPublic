@@ -1,0 +1,368 @@
+# 장편 대본 (직접 쓴 창작 이야기) — 형식:
+# @ id | 제목 | 장르 | 이야기 소개 | 인물:성별, ...
+# == 챕터 제목 | 장면 설명
+# 인물 | 영어 대사 | 한국어 번역
+# ! 핵심 표현 | 뜻
+@ L01 | The Second Shift (시니어 인턴) | 장편 · 직장 코미디 드라마 | 은퇴한 68세 도서관 사서 도트가 밀키트 스타트업 '크럼'의 시니어 인턴이 되어, 정신없는 젊은 창업자 마커스와 동료들 곁에서 자기 자리를 찾아가는 이야기예요. | DOT:f, RUTH:f, MARCUS:m, NINA:f, JAMIE:m, OWEN:m, CALLER:f, VERA:f
+
+== 1. The Video | 은퇴 후 지루한 나날을 보내던 도트가 이웃 루스와 함께 '시니어 인턴 모집' 공고를 발견해요.
+RUTH | Dot, you've rearranged your bookshelf three times this week. | 도트, 너 이번 주에만 책장을 세 번이나 다시 정리했어.
+DOT | Four times. I did it again this morning. By color this time. | 네 번이야. 오늘 아침에 또 했거든. 이번엔 색깔별로.
+RUTH | By color? You were a librarian for forty years. You'd never do that. | 색깔별로? 너 40년 동안 사서였잖아. 절대 그런 짓은 안 할 사람인데.
+DOT | I know. That's how bored I am. | 알아. 내가 그만큼 지루하다는 거지.
+RUTH | Retirement is supposed to be fun. Golf, cruises, naps. | 은퇴 생활은 원래 재미있어야 하는 거야. 골프, 크루즈 여행, 낮잠.
+DOT | I tried golf. I lost six balls and my patience. | 골프는 해 봤어. 공 여섯 개랑 인내심을 잃었지.
+RUTH | Well, look at this. My grandson sent it to me. | 음, 이것 좀 봐. 내 손자가 보내 준 거야.
+DOT | What is it? | 그게 뭔데?
+RUTH | A job post. "Crumb is looking for senior interns. Sixty-five and older. Bring your experience." | 구인 공고야. "크럼에서 시니어 인턴을 찾습니다. 65세 이상. 여러분의 경험을 가져오세요."
+DOT | Crumb? What kind of name is that? | 크럼? 그게 무슨 이름이야?
+RUTH | It's a meal kit company. They deliver boxes of ingredients, and you cook dinner yourself. | 밀키트 회사래. 재료 상자를 배달해 주면 저녁은 직접 요리하는 거야.
+DOT | So they deliver groceries and make you do all the work? | 그러니까 장 본 걸 배달해 주고 일은 전부 나한테 시킨다는 거네?
+RUTH | Apparently young people love it. | 듣자 하니 젊은 사람들이 아주 좋아한대.
+DOT | An intern. At my age. That's ridiculous. | 인턴이라니. 내 나이에. 말도 안 돼.
+RUTH | Is it? You said you wanted to feel useful again. | 그래? 다시 쓸모 있는 사람이 되고 싶다고 했잖아.
+DOT | I did say that. Out loud, apparently. | 그런 말을 하긴 했지. 소리 내서 말했나 보네.
+RUTH | It says you have to send a one-minute video. | 1분짜리 영상을 보내야 한대.
+DOT | A video? I don't even know how to turn on the camera on my phone. | 영상? 난 폰 카메라 켜는 법도 모르는데.
+RUTH | Give it here. I'll set it up. Okay, you're recording. Go! | 이리 줘 봐. 내가 맞춰 줄게. 좋아, 녹화 중이야. 시작해!
+DOT | Right now? I haven't even done my hair. | 지금 당장? 머리도 안 했는데.
+RUTH | Fifty seconds left, Dot. | 50초 남았어, 도트.
+DOT | Oh, goodness. Hello, Crumb. My name is Dorothy Hayes, but everyone calls me Dot. | 어머나. 안녕하세요, 크럼. 제 이름은 도로시 헤이스지만, 다들 도트라고 불러요.
+DOT | I was a school librarian for forty years. I know how to find anything, fix anything, and calm down anyone. | 저는 40년 동안 학교 사서였어요. 뭐든 찾고, 뭐든 고치고, 누구든 진정시킬 줄 알아요.
+DOT | I don't know much about apps. But I learn fast, I'm never late, and I make excellent soup. | 앱에 대해선 잘 몰라요. 하지만 빨리 배우고, 절대 지각하지 않고, 수프를 아주 잘 끓여요.
+DOT | Thank you for your time. How do I stop this thing? | 시간 내 주셔서 고맙습니다. 이거 어떻게 끄는 거죠?
+RUTH | That was perfect. Especially the last part. | 완벽했어. 특히 마지막 부분이.
+DOT | You're not sending the last part. | 마지막 부분은 보내지 마.
+RUTH | Too late. It's sent. | 늦었어. 벌써 보냈어.
+DOT | Ruth! | 루스!
+! be supposed to | (원래) ~하기로 되어 있다, ~해야 한다
+! feel useful | 쓸모 있다고 느끼다
+! Give it here. | 이리 줘 봐.
+! set it up | (기기·일정 등을) 설정하다, 준비하다
+! Too late. | 이미 늦었어.
+
+== 2. The Interview | 도트가 크럼 사무실에서 운영 책임자 니나와 개발자 제이미에게 면접을 봐요.
+NINA | Mrs. Hayes? Hi, I'm Nina. I run operations here. Thanks for coming in. | 헤이스 씨? 안녕하세요, 저는 니나예요. 여기서 운영을 맡고 있어요. 와 주셔서 감사해요.
+DOT | Please, call me Dot. What a bright office. Is everyone always standing? | 도트라고 불러 주세요. 사무실이 정말 환하네요. 다들 늘 서 있나요?
+NINA | Those are standing desks. They're supposed to be healthier. | 그건 스탠딩 책상이에요. 건강에 더 좋대요.
+DOT | In my day, we called that "being on your feet all day." | 우리 땐 그걸 "하루 종일 서서 일한다"고 했죠.
+JAMIE | Ha! I'm Jamie. I'm one of the developers. Nice to meet you. | 하! 저는 제이미예요. 개발자 중 한 명이에요. 반가워요.
+DOT | Nice to meet you, Jamie. You look about the age of my old students. | 반가워요, 제이미. 내 옛날 학생들 나이쯤으로 보이네요.
+JAMIE | I'm twenty-three. | 스물셋이에요.
+DOT | Then you're younger than my favorite cardigan. | 그럼 내가 제일 아끼는 카디건보다 어리네요.
+NINA | So, Dot, we loved your video. Especially the ending. | 그래서요, 도트, 영상 정말 좋았어요. 특히 마지막 부분이요.
+DOT | I was afraid you'd say that. | 그 말씀 하실까 봐 걱정했어요.
+NINA | Let's start with an easy one. Why do you want to work at a startup? | 쉬운 질문부터 할게요. 왜 스타트업에서 일하고 싶으세요?
+DOT | Honestly? I miss having a reason to get up in the morning. | 솔직히요? 아침에 일어날 이유가 있던 때가 그리워요.
+DOT | And a library and a startup aren't so different. Both are full of young people who think they know everything. | 그리고 도서관이랑 스타트업은 그렇게 다르지 않아요. 둘 다 자기가 다 안다고 생각하는 젊은이들로 가득하죠.
+JAMIE | Fair enough. Are you comfortable with technology? | 맞는 말이네요. 기술 쪽은 익숙하세요?
+DOT | I can send an email. I can make a spreadsheet. I once fixed the library printer with a paper clip. | 이메일 보낼 줄 알고요. 스프레드시트도 만들 줄 알아요. 도서관 프린터를 클립 하나로 고친 적도 있어요.
+JAMIE | Honestly, that's more than most of our team can do. | 솔직히 그건 우리 팀 대부분보다 나은데요.
+NINA | Tell us about a time you solved a difficult problem. | 어려운 문제를 해결했던 경험을 말씀해 주세요.
+DOT | Our school library flooded one spring. Two thousand books were soaked. | 어느 봄에 우리 학교 도서관이 물에 잠겼어요. 책 2천 권이 흠뻑 젖었죠.
+DOT | I organized the students, borrowed every fan in town, and we saved most of them in a week. | 학생들을 조직하고, 동네의 선풍기란 선풍기는 다 빌려서, 일주일 만에 대부분을 살려 냈어요.
+NINA | That's impressive. How did you keep everyone motivated? | 대단하네요. 어떻게 다들 의욕을 잃지 않게 하셨어요?
+DOT | Cookies. Never underestimate the power of cookies. | 쿠키요. 쿠키의 힘을 절대 얕보지 마세요.
+JAMIE | She's hired. I'm kidding. Sort of. | 합격이에요. 농담이에요. 반쯤은요.
+NINA | One last question. Where do you see yourself in five years? | 마지막 질문이에요. 5년 뒤 자신의 모습은 어떨 것 같아요?
+DOT | At seventy-three? Hopefully still here, and still remembering where I put my glasses. | 일흔셋에요? 바라건대 여전히 여기서, 안경 둔 곳을 여전히 기억하고 있으면 좋겠네요.
+NINA | Well, I think we've heard enough. We'll be in touch by Friday. | 음, 들을 만큼 들은 것 같네요. 금요일까지 연락드릴게요.
+DOT | Thank you both. And Jamie? Stand up straight. Your back will thank you later. | 두 분 다 고마워요. 그리고 제이미? 허리 펴고 서요. 나중에 허리가 고마워할 거예요.
+JAMIE | Yes, ma'am. | 네, 선생님.
+! in my day | 내가 젊었을 때는
+! Fair enough. | 그럴 만하네, 일리 있어.
+! be comfortable with | ~에 익숙하다, ~이 편하다
+! never underestimate | 절대 얕보지 마라
+! Where do you see yourself in five years? | 5년 뒤 자신의 모습은? (면접 단골 질문)
+
+== 3. First Day | 첫 출근날, 도트는 정해진 자리도 없고 너무 바쁜 창업자 마커스에게 투명 인간 취급을 받아요.
+NINA | Dot! You made it. Welcome to your first day. | 도트! 오셨네요. 첫 출근 환영해요.
+DOT | I've been here since eight. The door was locked, so I waited in the coffee shop downstairs. | 8시부터 와 있었어요. 문이 잠겨 있어서 아래층 커피숍에서 기다렸죠.
+NINA | Oh no, nobody gets here before nine thirty. I should have told you. | 이런, 9시 반 전에 오는 사람은 아무도 없어요. 말씀드렸어야 했는데.
+DOT | That's all right. I made friends with the barista. Her name is Carmen, and her cat has diabetes. | 괜찮아요. 바리스타랑 친구가 됐어요. 이름은 카르멘이고, 그 집 고양이가 당뇨래요.
+NINA | You learned all that in ninety minutes? | 90분 만에 그걸 다 알아내셨어요?
+DOT | People like to talk. Most people just don't listen. Where's my desk? | 사람들은 말하는 걸 좋아해요. 대부분 듣지를 않을 뿐이죠. 제 책상은 어디예요?
+NINA | We don't have assigned desks. It's called hot desking. You just sit anywhere that's free. | 지정 좌석은 없어요. 자율 좌석제라고 해요. 비어 있는 데 아무 데나 앉으시면 돼요.
+DOT | Anywhere? Like a cafeteria? | 아무 데나요? 구내식당처럼요?
+NINA | Pretty much. And you'll need this. It's your laptop. Everything happens on the team chat. | 거의 그래요. 그리고 이게 필요하실 거예요. 노트북이에요. 모든 일은 팀 채팅에서 해요.
+DOT | Everything? People don't talk to each other? | 모든 일을요? 사람들이 서로 말을 안 해요?
+NINA | They do. Just... mostly by typing. | 하긴 해요. 그냥… 주로 타자로요.
+DOT | Even when they're sitting next to each other? | 바로 옆에 앉아 있을 때도요?
+NINA | Especially then. Oh, there's Marcus. He's our founder. Marcus, this is Dot, our new senior intern. | 특히 그럴 때요. 아, 마커스가 왔네요. 우리 창업자예요. 마커스, 이분이 새로 온 시니어 인턴 도트예요.
+MARCUS | Hi. Great. Welcome. Nina, did the supplier call back? | 안녕하세요. 좋아요. 환영해요. 니나, 공급업체에서 다시 전화 왔어?
+NINA | Not yet. Marcus, Dot will be working with you directly. | 아직이요. 마커스, 도트는 당신이랑 직접 일하게 될 거예요.
+MARCUS | With me? I didn't ask for an intern. | 나랑? 난 인턴 요청한 적 없는데.
+NINA | The board asked for it. It's part of our community program. | 이사회가 요청했어요. 우리 지역 사회 프로그램의 일부예요.
+MARCUS | Right. Sorry, Dot. It's nothing personal. I just don't have time to train anyone right now. | 그렇지. 미안해요, 도트. 개인적인 감정은 아니에요. 지금은 누굴 가르칠 시간이 없어서요.
+DOT | I understand. I won't get in your way. If you need anything, I'll be over there by the window. | 이해해요. 방해하지 않을게요. 필요한 게 있으면 저기 창가에 있을게요.
+MARCUS | Sure. I'll send you something to do. Later. | 그래요. 할 일을 보내 드릴게요. 나중에.
+NINA | Don't take it personally. He's like that with everyone. | 개인적으로 받아들이지 마세요. 누구한테나 저래요.
+DOT | I spent forty years with teenagers. It takes a lot more than that to hurt my feelings. | 40년을 십대들이랑 보냈어요. 그 정도로는 내 기분 상하게 못 해요.
+JAMIE | Hey, Dot! You got the job! Do you need help setting up your laptop? | 도트! 합격하셨네요! 노트북 설정하는 거 도와드릴까요?
+DOT | Jamie, you're a lifesaver. What's my password supposed to be? | 제이미, 정말 고마워요. 비밀번호는 뭘로 해야 해요?
+JAMIE | Something only you would know. But not your birthday. | 본인만 알 수 있는 걸로요. 생일은 말고요.
+DOT | Then I'll use the call number for my favorite book. Nobody will ever guess that. | 그럼 제일 좋아하는 책의 청구 기호로 할게요. 아무도 못 맞힐 거예요.
+JAMIE | That's actually brilliant. | 그거 진짜 기발한데요.
+DOT | Three hours later, and still no message from Marcus. Jamie, is it normal to have nothing to do? | 세 시간이 지났는데도 마커스한테 아무 메시지가 없네요. 제이미, 할 일이 없는 게 정상인가요?
+JAMIE | Honestly? Find a problem nobody else wants. Then fix it. That's how you get noticed here. | 솔직히요? 아무도 안 맡으려는 문제를 찾으세요. 그리고 해결하세요. 여기선 그렇게 눈에 띄는 거예요.
+DOT | Now that, I can do. | 그거라면 내가 할 수 있죠.
+! You made it. | 왔구나, 해냈구나.
+! make friends with | ~와 친구가 되다
+! It's nothing personal. | 개인적인 감정은 아니에요.
+! get in someone's way | ~에게 방해가 되다
+! get noticed | 눈에 띄다, 주목받다
+
+== 4. The Packing Room | 도트는 아무도 신경 쓰지 않던 포장실에서 잘못 배송되는 재료 문제를 발견해요.
+DOT | Excuse me, what is this room? | 실례지만, 여기는 무슨 방이죠?
+OWEN | The packing room. This is where we put the meal kits together. I'm Owen. Are you lost? | 포장실이에요. 밀키트를 조립하는 곳이죠. 저는 오언이에요. 길 잃으셨어요?
+DOT | Not lost. Just curious. I'm Dot, the new intern. | 길 잃은 건 아니고, 그냥 궁금해서요. 저는 도트, 새 인턴이에요.
+OWEN | The intern? Huh. Well, watch your step. Things get crazy in here around noon. | 인턴이요? 흠. 발밑 조심하세요. 여긴 정오쯤 되면 정신없어져요.
+DOT | Why is there a pile of boxes over there? | 저기 상자 더미는 왜 있는 거예요?
+OWEN | Those are returns. Customers send them back when something's wrong. | 반품이에요. 뭔가 잘못되면 고객들이 돌려보내요.
+DOT | That's a lot of returns. What usually goes wrong? | 반품이 엄청 많네요. 주로 뭐가 잘못되는데요?
+OWEN | Wrong spices, mostly. Cumin instead of cinnamon. Chili powder instead of paprika. | 주로 향신료가 잘못 들어가요. 계피 대신 커민, 파프리카 대신 고춧가루.
+DOT | Oh dear. Cinnamon chicken with cumin doesn't sound too bad. But chili powder in a dessert? | 어머나. 커민 넣은 계피 치킨은 그렇게 나쁘진 않겠네요. 근데 디저트에 고춧가루라니요?
+OWEN | We got a very angry email about a spicy apple pie last week. | 지난주에 매운 사과 파이 때문에 아주 화난 이메일을 받았어요.
+DOT | May I look at the shelves? | 선반 좀 봐도 될까요?
+OWEN | Knock yourself out. | 마음대로 보세요.
+DOT | Owen, these little bags all look the same. Brown powder, brown powder, red powder, red powder. | 오언, 이 작은 봉지들이 다 똑같아 보여요. 갈색 가루, 갈색 가루, 빨간 가루, 빨간 가루.
+OWEN | Yeah. The labels are tiny. And when we're rushing, nobody reads them. | 네. 라벨이 너무 작아요. 그리고 서두를 땐 아무도 안 읽어요.
+DOT | And the shelves aren't in any order. Paprika is next to chili powder. Cumin is next to cinnamon. | 그리고 선반에 아무 순서가 없네요. 파프리카 옆에 고춧가루, 커민 옆에 계피.
+OWEN | We just put things wherever there's space. | 그냥 자리 나는 데 아무 데나 둬요.
+DOT | That's the problem. Look-alikes should never sit side by side. | 그게 문제예요. 비슷하게 생긴 건 절대 나란히 두면 안 돼요.
+OWEN | So what would you do? | 그럼 어떻게 하실 건데요?
+DOT | What I did in the library for forty years. Give everything a home, a color, and a number. | 40년 동안 도서관에서 했던 거요. 모든 것에 자리와 색깔과 번호를 정해 주는 거죠.
+OWEN | Like a library for spices? | 향신료 도서관 같은 거요?
+DOT | Exactly. Sweet spices get a green label. Hot spices get a red label. And they live on opposite sides of the room. | 바로 그거예요. 달콤한 향신료는 초록 라벨, 매운 향신료는 빨간 라벨. 그리고 방의 반대편에 두는 거죠.
+OWEN | That sounds like a lot of work. | 일이 엄청 많을 것 같은데요.
+DOT | It's Friday. Give me the weekend. | 오늘이 금요일이잖아요. 주말만 줘요.
+JAMIE | Dot? What happened in here? The whole room looks different. | 도트? 여기 무슨 일이에요? 방 전체가 달라 보이는데요.
+DOT | Monday morning, Jamie. Every spice has a color, a number, and a home. I made a little map for the wall, too. | 월요일 아침이에요, 제이미. 모든 향신료에 색깔과 번호와 자리가 생겼어요. 벽에 붙일 작은 지도도 만들었고요.
+JAMIE | You came in on the weekend? Unpaid? | 주말에 나오셨어요? 돈도 안 받고요?
+DOT | Owen let me in. He brought donuts. We had a lovely time. | 오언이 들여보내 줬어요. 도넛도 사 왔더라고요. 즐거운 시간이었어요.
+OWEN | She's a machine, Jamie. I've never seen anyone label things that fast. | 이분 기계예요, 제이미. 이렇게 빨리 라벨 붙이는 사람은 처음 봤어요.
+JAMIE | Marcus needs to see this. | 마커스가 이걸 봐야 해요.
+DOT | Let's wait a week. If the returns go down, the numbers will speak for themselves. | 일주일만 기다려 봐요. 반품이 줄면, 숫자가 알아서 말해 줄 거예요.
+! watch your step | 발밑 조심해
+! go wrong | 잘못되다
+! Knock yourself out. | 마음대로 해, 실컷 해 봐.
+! side by side | 나란히
+! speak for themselves | (설명 없이도) 스스로 증명하다
+
+== 5. Soup at Midnight | 밤늦게 혼자 남은 마커스에게 도트가 수프를 가져다주며 처음으로 진솔한 대화를 나눠요.
+DOT | You're still here. It's almost eleven. | 아직 있네요. 11시가 다 됐어요.
+MARCUS | Dot? What are you doing here this late? | 도트? 이렇게 늦게 여기서 뭐 해요?
+DOT | I forgot my reading glasses. And I saw the light on. Have you eaten anything today? | 돋보기를 두고 갔어요. 그리고 불이 켜져 있는 걸 봤죠. 오늘 뭐라도 먹었어요?
+MARCUS | I had a protein bar. Around lunch, I think. | 단백질 바 하나 먹었어요. 점심쯤인 것 같은데.
+DOT | That's not food. That's a candy bar with a gym membership. | 그건 음식이 아니에요. 헬스장 회원권 끊은 초코바죠.
+MARCUS | Ha. Okay, fair. | 하. 좋아요, 인정.
+DOT | Here. Chicken noodle soup. I made too much, as usual. | 자요. 치킨 누들 수프예요. 늘 그렇듯 너무 많이 만들었어요.
+MARCUS | You carry soup around with you? | 수프를 들고 다니세요?
+DOT | I carry soup to people who need it. There's a difference. | 필요한 사람에게 수프를 가져다주는 거죠. 그건 다른 거예요.
+MARCUS | This is really good. Thank you. | 이거 정말 맛있네요. 고마워요.
+DOT | You looked stressed all week. Is it the investors? | 일주일 내내 스트레스 받아 보이던데요. 투자자들 때문이에요?
+MARCUS | How did you know? | 어떻게 아셨어요?
+DOT | You check your phone every two minutes and sigh every three. | 2분마다 휴대폰을 확인하고 3분마다 한숨을 쉬니까요.
+MARCUS | We need more money by the end of the month. Or we'll have to let people go. | 이번 달 말까지 돈이 더 필요해요. 아니면 직원들을 내보내야 해요.
+DOT | That's a heavy thing to carry alone. | 혼자 지기엔 무거운 짐이네요.
+MARCUS | Who else is going to carry it? I'm the founder. Everyone's counting on me. | 그럼 누가 지겠어요? 제가 창업자인데요. 다들 저만 믿고 있어요.
+DOT | Can I tell you something my husband used to say? | 우리 남편이 늘 하던 말을 해 줘도 될까요?
+MARCUS | Sure. | 그럼요.
+DOT | "Asking for help isn't weakness. It's just good management." | "도움을 청하는 건 약한 게 아니야. 그냥 관리를 잘하는 거지."
+MARCUS | Was he a manager? | 관리자셨어요?
+DOT | He ran a hardware store for thirty years. Never missed a payroll. | 30년 동안 철물점을 했어요. 월급을 한 번도 밀린 적이 없죠.
+MARCUS | I'm sorry. You said "used to." | 죄송해요. "하던"이라고 하셨죠.
+DOT | He passed away three years ago. That's partly why I'm here. The house got very quiet. | 3년 전에 세상을 떠났어요. 내가 여기 온 이유도 어느 정도는 그거예요. 집이 너무 조용해졌거든요.
+MARCUS | I didn't know. I'm sorry I've been so... distant. | 몰랐어요. 그동안 너무… 쌀쌀맞게 굴어서 죄송해요.
+DOT | You've been busy. I noticed. By the way, have you looked at the returns this week? | 바빴잖아요. 알고 있었어요. 그런데, 이번 주 반품 현황 봤어요?
+MARCUS | The returns? No. Why? | 반품이요? 아뇨. 왜요?
+DOT | Take a look tomorrow. I think you'll like what you see. | 내일 한번 봐요. 보면 마음에 들 거예요.
+MARCUS | Now I'm curious. Can't you just tell me? | 이제 궁금해지네요. 그냥 말해 주면 안 돼요?
+DOT | Where's the fun in that? Finish your soup and go home, Marcus. | 그럼 무슨 재미가 있겠어요? 수프 다 먹고 집에 가요, 마커스.
+MARCUS | Yes, ma'am. | 네, 알겠습니다.
+! as usual | 늘 그렇듯이
+! let people go | (직원을) 내보내다, 해고하다
+! count on | ~을 믿다, 의지하다
+! pass away | 돌아가시다 (die의 완곡한 표현)
+! Where's the fun in that? | 그럼 무슨 재미가 있어?
+
+== 6. The Numbers | 반품이 크게 줄어든 걸 본 마커스가 그 이유를 찾아 포장실로 내려와요.
+MARCUS | Nina, look at this. Returns are down sixty percent this week. Sixty! | 니나, 이것 좀 봐. 이번 주 반품이 60퍼센트나 줄었어. 60퍼센트!
+NINA | I saw. I thought the system was broken, so I checked it twice. | 봤어요. 시스템이 고장 난 줄 알고 두 번이나 확인했어요.
+MARCUS | Did we change suppliers? Hire someone new? | 공급업체를 바꿨어? 새로 누굴 뽑았나?
+NINA | We did hire someone new. About two weeks ago. | 새로 뽑긴 했죠. 2주쯤 전에요.
+MARCUS | Who? | 누구?
+NINA | Go down to the packing room and see for yourself. | 포장실에 내려가서 직접 보세요.
+MARCUS | Owen, what happened in here? Why is there a map on the wall? | 오언, 여기 무슨 일이야? 벽에 웬 지도가 있어?
+OWEN | Ask the librarian. | 사서 선생님한테 물어보세요.
+DOT | Good morning, Marcus. Welcome to the spice library. | 좋은 아침이에요, 마커스. 향신료 도서관에 온 걸 환영해요.
+MARCUS | You did all this? | 이걸 다 도트가 했어요?
+DOT | Owen helped. And Jamie made the labels print bigger. It was a team effort. | 오언이 도와줬어요. 그리고 제이미가 라벨이 크게 인쇄되게 해 줬고요. 다 같이 한 거예요.
+MARCUS | Walk me through it. | 차근차근 설명해 줘요.
+DOT | Every ingredient has a number and a color. Green is sweet. Red is hot. Blue is salty. | 모든 재료에 번호와 색깔이 있어요. 초록은 단맛, 빨강은 매운맛, 파랑은 짠맛.
+DOT | Things that look alike are never next to each other. And every box gets checked by a second person before it's sealed. | 비슷해 보이는 건 절대 서로 옆에 두지 않아요. 그리고 모든 상자는 봉하기 전에 다른 사람이 한 번 더 확인해요.
+MARCUS | A second check? Doesn't that slow everything down? | 이중 확인이요? 그럼 전부 느려지지 않아요?
+OWEN | That's what I thought. But we're actually faster now. Nobody wastes time looking for things. | 저도 그렇게 생각했어요. 그런데 오히려 더 빨라졌어요. 물건 찾느라 시간 버리는 사람이 없거든요.
+MARCUS | Dot, do you know how much money this saves us? | 도트, 이게 우리 돈을 얼마나 아껴 주는지 알아요?
+DOT | Roughly four thousand dollars a week, if my math is right. | 내 계산이 맞다면, 대략 일주일에 4천 달러요.
+MARCUS | How do you know that? | 그걸 어떻게 알아요?
+DOT | I asked Nina for the return costs. Then I used a calculator. A real one, with buttons. | 니나에게 반품 비용을 물어봤어요. 그리고 계산기를 썼죠. 버튼 달린 진짜 계산기요.
+MARCUS | I owe you an apology. I treated you like a box I had to check. | 사과드려야겠어요. 체크하고 넘어가야 할 항목처럼 대했어요.
+DOT | Apology accepted. Now, I have a few more ideas, if you have five minutes. | 사과 받아들일게요. 자, 몇 가지 아이디어가 더 있는데, 5분 있어요?
+MARCUS | For you? I have ten. | 도트를 위해서라면? 10분도 있어요.
+DOT | Don't push it. Five is plenty. | 오버하지 마요. 5분이면 충분해요.
+! see for yourself | 직접 보다, 확인하다
+! a team effort | 모두가 함께한 일
+! walk someone through | ~에게 차근차근 설명해 주다
+! if my math is right | 내 계산이 맞다면
+! Don't push it. | 너무 나가지 마, 오버하지 마.
+
+== 7. Jamie's Big Day | 중요한 발표를 앞두고 겁먹은 제이미를 도트가 코치해 줘요.
+DOT | Jamie, you've been staring at the same slide for twenty minutes. | 제이미, 같은 슬라이드를 20분째 쳐다보고 있네요.
+JAMIE | I'm presenting to the whole company tomorrow. My new app feature. | 내일 회사 전체 앞에서 발표해요. 제가 만든 앱 새 기능이요.
+DOT | That's wonderful! Why do you look like someone just ran over your dog? | 멋진 일이잖아요! 왜 누가 강아지를 친 것 같은 표정이에요?
+JAMIE | Because I'm terrible at public speaking. Last time, I forgot everything and just said "um" for a minute. | 남들 앞에서 말하는 걸 정말 못해서요. 지난번엔 다 까먹어서 1분 동안 "음…"만 했어요.
+DOT | Everyone has a bad day. Show me what you have. Pretend I'm the audience. | 누구나 안 풀리는 날이 있어요. 준비한 거 보여 줘요. 내가 청중이라고 생각하고요.
+JAMIE | Okay. Um. So. This feature is... it's a thing that... um. | 좋아요. 음. 그러니까. 이 기능은… 그게 뭐냐면… 음.
+DOT | Stop. Take a breath. Now tell me, in one sentence, why should I care? | 멈춰요. 숨 한번 쉬고요. 자, 한 문장으로 말해 봐요. 내가 왜 관심을 가져야 하죠?
+JAMIE | Because it tells you what to cook with the food that's already in your fridge. | 냉장고에 이미 있는 재료로 뭘 요리할지 알려 주니까요.
+DOT | There it is. Why didn't you start with that? | 바로 그거예요. 왜 그걸로 시작하지 않았어요?
+JAMIE | I thought I had to explain how it works first. The code, the data... | 작동 원리부터 설명해야 하는 줄 알았어요. 코드, 데이터…
+DOT | Nobody cares how the oven works. They care that the cake comes out right. | 오븐이 어떻게 작동하는지는 아무도 관심 없어요. 케이크가 제대로 나오는지가 중요하죠.
+JAMIE | That's a good way to put it. | 좋은 표현이네요.
+DOT | Start with the problem. Everyone has opened a fridge and thought, "There's nothing to eat." | 문제로 시작해요. 다들 냉장고를 열고 "먹을 게 하나도 없네"라고 생각해 본 적이 있잖아요.
+JAMIE | Even though it's full. | 꽉 차 있는데도요.
+DOT | Exactly. Then show them your answer. Then sit down. Short and sweet. | 맞아요. 그다음 해결책을 보여 주고, 그리고 앉아요. 짧고 간결하게.
+JAMIE | What if my mind goes blank again? | 또 머리가 하얘지면요?
+DOT | Then look at me. I'll be in the second row. I'll nod like you're saying the smartest thing I've ever heard. | 그럼 나를 봐요. 두 번째 줄에 있을게요. 평생 들어 본 말 중에 제일 똑똑한 말을 하는 것처럼 고개를 끄덕여 줄게요.
+JAMIE | Even if I say something dumb? | 바보 같은 말을 해도요?
+DOT | Especially then. That's what librarians are for. | 그럴 때일수록요. 사서가 원래 그런 일 하는 사람이에요.
+JAMIE | Dot... the presentation went great! People clapped! Marcus wants to launch it next month! | 도트… 발표 정말 잘됐어요! 사람들이 박수 쳤어요! 마커스가 다음 달에 출시하고 싶대요!
+DOT | I saw. You didn't even need me. You only looked at me twice. | 봤어요. 나 필요 없었잖아요. 나를 두 번밖에 안 봤어요.
+JAMIE | Three times. And you nodded every time. | 세 번이요. 그리고 매번 끄덕여 주셨죠.
+DOT | I'm very proud of you, Jamie. | 정말 자랑스러워요, 제이미.
+JAMIE | Thanks, Dot. Lunch is on me. Anywhere you want. | 고마워요, 도트. 점심은 제가 살게요. 원하는 데 어디든요.
+DOT | Careful. I know a very expensive soup place. | 조심해요. 내가 아주 비싼 수프 가게를 알거든요.
+! run over | (차로) 치다
+! public speaking | 대중 연설, 사람들 앞에서 말하기
+! That's a good way to put it. | 좋은 표현이네요.
+! Short and sweet. | 짧고 간결하게.
+! one's mind goes blank | 머리가 하얘지다
+
+== 8. The Bad Review | 유명 음식 블로거의 혹평이 퍼지고, 고객 전화가 빗발치는 위기가 찾아와요.
+NINA | Marcus, we have a problem. A big one. | 마커스, 문제가 생겼어요. 큰 문제요.
+MARCUS | How big? | 얼마나?
+NINA | Vera Wells got a box with no chicken in it. She posted a video. It has two million views. | 베라 웰스가 닭고기 없는 상자를 받았어요. 영상을 올렸는데 조회 수가 200만이에요.
+MARCUS | Vera Wells? The food blogger? Oh no. | 베라 웰스? 그 음식 블로거? 이런.
+NINA | She called it "chicken soup without the chicken." Now everyone is calling to cancel. | "닭고기 없는 치킨 수프"라고 했어요. 지금 다들 해지하겠다고 전화하고 있어요.
+MARCUS | How many calls? | 전화가 몇 통이나?
+NINA | Over three hundred this morning. We only have two people on the phones. | 오늘 아침에만 3백 통이 넘어요. 전화 받는 사람은 둘뿐이고요.
+DOT | Make it three. Give me a headset. | 세 명으로 해요. 헤드셋 줘요.
+MARCUS | Dot, these people are angry. Some of them are yelling. | 도트, 이 사람들 화나 있어요. 소리 지르는 사람도 있다고요.
+DOT | Marcus, I once told a room of eighth graders that the school dance was canceled. I'll be fine. | 마커스, 나는 중2 학생들이 가득한 방에서 학교 댄스파티가 취소됐다고 말해 본 사람이에요. 괜찮을 거예요.
+CALLER | Hello? I want to cancel my subscription right now. This company is a joke. | 여보세요? 지금 당장 구독 해지하고 싶어요. 이 회사 웃기네요.
+DOT | I completely understand, and I'm so sorry. May I ask your name? | 충분히 이해해요, 정말 죄송합니다. 성함을 여쭤봐도 될까요?
+CALLER | It's Linda. | 린다예요.
+DOT | Linda, I'm Dot. Did you have a problem with your own box, or did you see the video? | 린다, 저는 도트예요. 받으신 상자에 문제가 있었나요, 아니면 영상을 보셨나요?
+CALLER | Well... I saw the video. My boxes have been fine, actually. | 음… 영상을 봤어요. 사실 제 상자는 괜찮았어요.
+DOT | I'm glad to hear that. We made a mistake with one box, and we feel terrible about it. | 다행이네요. 저희가 상자 하나에서 실수를 했고, 정말 죄송하게 생각해요.
+DOT | But we've started checking every box twice. If anything is ever missing, call me directly, and I'll fix it the same day. | 하지만 이제 모든 상자를 두 번씩 확인하고 있어요. 혹시 빠진 게 있으면 저한테 직접 전화 주세요. 당일에 해결해 드릴게요.
+CALLER | You'd do that? | 그렇게 해 주신다고요?
+DOT | I would. And I'll send you a free dessert kit for your trouble. The apple pie. No chili powder, I promise. | 그럼요. 번거롭게 해 드린 대신 디저트 키트를 무료로 보내 드릴게요. 사과 파이요. 고춧가루는 안 들어 있어요, 약속해요.
+CALLER | Ha! Okay. I'll stay. Thank you, Dot. | 하! 좋아요. 계속 쓸게요. 고마워요, 도트.
+NINA | Dot, that's your fortieth call. How many people canceled? | 도트, 그게 40번째 전화예요. 몇 명이나 해지했어요?
+DOT | Three. And one of them only canceled because she's moving to France. | 세 명이요. 그중 한 명은 프랑스로 이사 가서 해지한 거고요.
+MARCUS | Dot, I just had an idea. What if we didn't hide from this? What if we answered the video? | 도트, 방금 아이디어가 떠올랐어요. 이걸 피하지 말고, 영상에 답하면 어떨까요?
+DOT | With what? | 뭘로요?
+MARCUS | With the truth. We made a mistake, here's how we fixed it, and here's the person who fixed it. | 사실 그대로요. 우리가 실수했고, 이렇게 고쳤고, 이 사람이 고쳤다고요.
+DOT | You want to put me in a video? I can barely turn on the camera. | 나를 영상에 넣고 싶다고요? 카메라도 겨우 켜는 사람을요?
+MARCUS | You did fine in your interview video. Especially the ending. | 면접 영상에서 잘하셨잖아요. 특히 마지막 부분이요.
+DOT | Does everyone in this building know about the ending? | 이 건물 사람들은 다 그 마지막 부분을 아는 거예요?
+! go viral / have two million views | 퍼지다 / 조회 수 200만
+! cancel a subscription | 구독을 해지하다
+! I'm glad to hear that. | 그 말을 들으니 다행이에요.
+! for your trouble | 번거롭게 해 드린 대가로
+! hide from | ~을 피해 숨다
+
+== 9. The Offer | 큰 식품 회사가 크럼을 인수하겠다고 제안하고, 마커스는 공원 벤치에서 도트에게 고민을 털어놓아요.
+MARCUS | Dot, do you have a minute? Can we take a walk? | 도트, 잠깐 시간 돼요? 좀 걸을까요?
+DOT | Of course. Is everything all right? You look like you haven't slept. | 물론이죠. 괜찮아요? 잠을 하나도 못 잔 얼굴이에요.
+MARCUS | I haven't. Our video worked. Vera Wells even posted a follow-up. She said we handled it "with class." | 못 잤어요. 우리 영상이 통했어요. 베라 웰스가 후속 영상까지 올렸어요. 우리가 "품위 있게" 대처했대요.
+DOT | That's wonderful news. So why the long face? | 정말 좋은 소식이네요. 그런데 왜 그렇게 우울한 얼굴이에요?
+MARCUS | Because now everyone has heard of us. Including Golden Fork. | 이제 다들 우리를 알게 됐거든요. 골든 포크까지요.
+DOT | The giant food company? The one that makes the frozen dinners? | 그 거대 식품 회사요? 냉동 도시락 만드는 데?
+MARCUS | That's the one. They want to buy Crumb. For a lot of money. | 거기요. 크럼을 사고 싶대요. 큰돈을 주고요.
+DOT | How much is "a lot"? | "큰돈"이 얼마나 되는데요?
+MARCUS | Enough that I'd never have to work again. | 다시는 일 안 해도 될 만큼이요.
+DOT | I see. And what happens to everyone else? | 그렇군요. 그럼 다른 사람들은 어떻게 돼요?
+MARCUS | That's the problem. They'd move everything to their own warehouse. Most of the team would lose their jobs. | 그게 문제예요. 모든 걸 자기네 창고로 옮길 거래요. 팀 대부분이 일자리를 잃게 되겠죠.
+DOT | Owen. Nina. Jamie. | 오언. 니나. 제이미.
+MARCUS | And you. | 그리고 도트도요.
+DOT | Don't worry about me. I have a library card and a lot of soup. | 난 걱정 마요. 도서관 카드랑 수프가 잔뜩 있으니까.
+MARCUS | The board thinks I should take it. My father thinks I should take it. He never believed in this company anyway. | 이사회는 받아들이래요. 아버지도 받아들이래요. 어차피 아버지는 이 회사를 믿은 적이 없어요.
+DOT | And what do you think? | 그럼 당신 생각은요?
+MARCUS | I don't know. That's why I'm sitting on a bench with an intern. | 모르겠어요. 그래서 인턴이랑 벤치에 앉아 있는 거죠.
+DOT | Let me ask you a question. When you started Crumb, why did you do it? | 하나 물어볼게요. 크럼을 시작했을 때, 왜 시작했어요?
+MARCUS | Because my mom worked two jobs and never had time to cook. We ate frozen dinners every night. | 엄마가 일을 두 개나 하느라 요리할 시간이 없었거든요. 매일 밤 냉동 도시락을 먹었어요.
+MARCUS | I wanted to make it easy for busy families to sit down and eat a real meal together. | 바쁜 가족들이 쉽게 함께 앉아서 제대로 된 밥을 먹을 수 있게 해 주고 싶었어요.
+DOT | And you'd sell that dream to a frozen dinner company. | 그리고 그 꿈을 냉동 도시락 회사에 팔겠다는 거네요.
+MARCUS | When you put it like that, it sounds terrible. | 그렇게 말하니까 끔찍하게 들리네요.
+DOT | I'm not telling you what to do. Money matters. Security matters. Nobody should feel guilty about that. | 어떻게 하라고 말하는 게 아니에요. 돈도 중요하고, 안정도 중요해요. 그걸로 죄책감 느낄 필요는 없어요.
+DOT | But years from now, you'll be sitting on a bench somewhere. Ask yourself which story you want to remember. | 하지만 몇 년 뒤에 당신은 어딘가의 벤치에 앉아 있겠죠. 어떤 이야기를 기억하고 싶은지 스스로에게 물어봐요.
+MARCUS | That's not fair. That's a very good question. | 그건 반칙이에요. 너무 좋은 질문이잖아요.
+DOT | Forty years in a school. I've had a lot of practice. | 학교에서 40년이에요. 연습을 많이 했죠.
+MARCUS | If I say no, I need new investors by next Friday. I'd have to pitch again. And I'm exhausted. | 거절하면 다음 주 금요일까지 새 투자자가 필요해요. 다시 투자 설명을 해야 하고요. 그리고 전 완전히 지쳤어요.
+DOT | Then don't do it alone this time. | 그럼 이번엔 혼자 하지 말아요.
+MARCUS | Asking for help is good management. | 도움을 청하는 건 관리를 잘하는 거다.
+DOT | My husband would have liked you. | 우리 남편이 당신을 좋아했을 거예요.
+! take a walk | 산책하다
+! Why the long face? | 왜 그렇게 우울한 표정이야?
+! believe in | ~의 가치를 믿다
+! When you put it like that | 그렇게 말하니까
+! feel guilty | 죄책감을 느끼다
+
+== 10. The Second Shift | 투자 설명회 날, 팀 전체가 함께 발표하고, 도트는 새로운 제안을 받아요.
+NINA | Ten minutes until the investors arrive. Is everyone ready? | 투자자들 도착까지 10분 남았어요. 다들 준비됐어요?
+JAMIE | Slides are loaded. The app demo is working. I tested it six times. | 슬라이드 올렸고요. 앱 시연도 잘 돼요. 여섯 번 테스트했어요.
+OWEN | I brought sample boxes. Every single one checked twice. | 샘플 상자 가져왔어요. 하나하나 다 두 번씩 확인했어요.
+MARCUS | Dot, you're on after me. Just tell them what you told me on the bench. | 도트, 제 다음 순서예요. 벤치에서 저한테 했던 얘기만 해 주면 돼요.
+DOT | I'll do my best. Is my hair all right? | 최선을 다할게요. 머리 괜찮아요?
+NINA | It's perfect. You look like a CEO. | 완벽해요. CEO 같아 보여요.
+DOT | Heaven help us. | 하늘이시여.
+MARCUS | Good morning, everyone. Thank you for coming. Three months ago, Crumb had a problem. | 안녕하세요, 여러분. 와 주셔서 감사합니다. 3개월 전, 크럼에는 문제가 있었습니다.
+MARCUS | Customers were getting the wrong ingredients, and we were losing four thousand dollars a week. | 고객들이 엉뚱한 재료를 받고 있었고, 우리는 일주일에 4천 달러씩 손해를 보고 있었죠.
+MARCUS | The person who fixed it wasn't an engineer or a consultant. She was our intern. Dot? | 그걸 해결한 사람은 엔지니어도 컨설턴트도 아니었습니다. 우리 인턴이었죠. 도트?
+DOT | Good morning. I'll keep this short, because I know you're busy. | 안녕하세요. 바쁘신 거 아니까 짧게 할게요.
+DOT | For forty years, my job was to help young people find what they needed. Here, it turns out, my job is the same. | 40년 동안 제 일은 젊은이들이 필요한 걸 찾도록 돕는 거였어요. 알고 보니 여기서도 제 일은 똑같더라고요.
+DOT | This team doesn't just pack boxes. They care whether a tired mother can put a real dinner on the table. | 이 팀은 상자만 싸는 게 아니에요. 지친 엄마가 식탁에 제대로 된 저녁을 차릴 수 있는지를 신경 쓰는 사람들이에요.
+DOT | When things went wrong, they didn't hide. They picked up the phone. That's not something you can buy. | 일이 잘못됐을 때, 이 사람들은 숨지 않았어요. 전화를 받았죠. 그건 돈으로 살 수 있는 게 아니에요.
+DOT | So please, invest in them. They're worth it. Thank you. | 그러니 부디 이 사람들에게 투자해 주세요. 그럴 가치가 있어요. 감사합니다.
+NINA | Marcus! They called back! All three investors are in! | 마커스! 다시 전화 왔어요! 투자자 세 명 모두 참여한대요!
+MARCUS | Are you serious? All three? | 진짜야? 세 명 다?
+NINA | One of them said, and I quote, "Anyone who listens to that woman is a good bet." | 한 명은 이렇게 말했어요, 그대로 옮기면, "그분 말을 듣는 사람이라면 믿고 걸 만하다."
+JAMIE | Dot! You did it! | 도트! 해내셨어요!
+DOT | We did it. I just talked. You all did the work. | 우리가 해낸 거예요. 난 말만 했죠. 일은 다들 했고요.
+MARCUS | Dot, can I steal you for a second? | 도트, 잠깐 시간 좀 내줄래요?
+DOT | Uh-oh. Am I in trouble? | 어머. 나 뭐 잘못했어요?
+MARCUS | Your internship ends next week. I'd like to offer you a real job. Head of Quality. Full-time. | 인턴십이 다음 주에 끝나요. 정식으로 일자리를 제안하고 싶어요. 품질 관리 책임자. 정규직으로요.
+DOT | Head of Quality? At sixty-eight? | 품질 관리 책임자요? 예순여덟에?
+MARCUS | You're the most qualified person I know. Will you take it? | 제가 아는 사람 중 가장 적임자예요. 맡아 주실래요?
+DOT | On one condition. | 조건이 하나 있어요.
+MARCUS | Name it. | 말씀하세요.
+DOT | I get Thursday afternoons off. Ruth and I have a book club, and I'm not missing it for anyone. | 목요일 오후는 쉬는 걸로요. 루스랑 독서 모임이 있는데, 누구 때문에도 그건 못 빠져요.
+MARCUS | Deal. And Dot? Thank you. For everything. | 좋아요. 그리고 도트? 고마워요. 모든 것에 대해서요.
+RUTH | So? How did it go? Don't keep me waiting! | 그래서? 어떻게 됐어? 애태우지 말고!
+DOT | They gave me a job, Ruth. A real one. With a title. | 일자리를 줬어, 루스. 진짜 일자리. 직함도 있어.
+RUTH | I told you! Didn't I tell you? This is all thanks to my video. | 내가 뭐랬어! 내가 말했지? 다 내 영상 덕분이야.
+DOT | It's thanks to the ending of your video. Apparently everyone loved it. | 네 영상 마지막 부분 덕분이지. 다들 그걸 좋아했나 봐.
+RUTH | So what are you going to do now? | 그래서 이제 뭐 할 거야?
+DOT | Tonight? Make soup. Tomorrow? Go to work. | 오늘 밤엔? 수프 끓여야지. 내일은? 출근하고.
+RUTH | You sound happy, Dot. | 행복해 보인다, 도트.
+DOT | I am. It turns out life has a second shift. And I'm just getting started. | 행복해. 알고 보니 인생에도 두 번째 근무 시간이 있더라고. 그리고 난 이제 막 시작이야.
+! be on (after someone) | (~ 다음) 차례이다
+! it turns out | 알고 보니 ~이다
+! a good bet | 믿고 걸 만한 것/사람
+! steal someone for a second | 잠깐 ~를 데려가다 (시간을 빌리다)
+! on one condition | 한 가지 조건으로
+! Name it. | 말해 봐. (원하는 걸 말해)
+! be just getting started | 이제 막 시작이다

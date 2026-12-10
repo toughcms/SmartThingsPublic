@@ -82,7 +82,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn'},quotes:{tab:'read'},scripts:{kind:'movie',open:null,ko:false}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:''},idioms:{tab:'learn',q:''},order:{tab:'learn'},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -92,7 +92,7 @@ function home(){
  const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
  const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 (불규칙 '+V.filter(v=>v.irr).length+')','v'],
   ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
-  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q'],['scripts','영화 · 드라마 대본','미국식 일상 대화 장면 '+SC.length+'개 · 듣기 · 번역','s']];
+  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q'],['scripts','영화 · 드라마 대본','장편 '+SC.filter(x=>x.ch).length+'편 · 영화·드라마 장면 '+SC.filter(x=>!x.ch).length+'개','s']];
  main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>필수 단어 3,000개, 일상 표현 500개, 명언 '+Q.length+'개. 하루 Day 1개씩 배우고 퀴즈로 복습하세요.</p></div>'+
  '<div class="today"><div class="lab">오늘의 명언</div><div class="en">'+esc(t.en)+'</div><div class="mut" style="font-size:14px">— '+esc(t.author)+'</div><div style="font-size:14px;margin-top:6px">'+esc(t.ko)+'</div>'+
  '<div class="lab" style="margin-top:12px">오늘의 '+LV[hl]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
@@ -404,6 +404,9 @@ const SC=window.SCRIPTS||[];
 // 여자 인물은 문장 그대로의 키(Samantha), 남자 인물은 'm|'를 붙인 키(남성 음성)로 녹음해 두었어요.
 const scKey=l=>akey(l[1]==='m'?'m|'+l[2]:l[2]);
 let scPlay=null;
+// 장편은 챕터로 나뉘어 있어요. 읽던 챕터는 P.scc 에 저장합니다.
+const scCh=sc=>sc.ch?Math.min((P.scc||{})[sc.id]||0,sc.ch.length-1):0;
+const scPart=sc=>sc.ch?sc.ch[scCh(sc)]:sc;
 function scStop(){
  if(scPlay){scPlay=null;player.onended=null;try{player.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
  document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on'));
@@ -421,10 +424,10 @@ function scPlayFrom(i){
  const sc=SC.find(x=>x.id===st.scripts.open);
  document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on'));
  if(!sc||!scPlay)return;
- if(i>=sc.lines.length)return scStop();
+ if(i>=scPart(sc).lines.length)return scStop();
  scPlay.i=i;const el=document.querySelector('.ln[data-i="'+i+'"]');
  if(el){el.classList.add('on');const r=el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-90)el.scrollIntoView({block:'center',behavior:'smooth'})}
- sayLine(sc.lines[i],()=>setTimeout(()=>{if(scPlay&&scPlay.i===i)scPlayFrom(i+1)},350));
+ sayLine(scPart(sc).lines[i],()=>setTimeout(()=>{if(scPlay&&scPlay.i===i)scPlayFrom(i+1)},350));
 }
 const wds=t=>t.split(' ').map(w=>'<span class="wd">'+esc(w)+'</span>').join(' ');
 function scripts(){
@@ -433,21 +436,25 @@ function scripts(){
  const list=SC.filter(x=>x.kind===s.kind),read=P.sc||{},nr=list.filter(x=>read[x.id]).length;
  const cnt=k=>SC.filter(x=>x.kind===k).length;
  main.innerHTML='<div class="view"><h1>영화 · 드라마 대본</h1><p class="lead">미국 영화·드라마 스타일로 새로 쓴 장면 '+SC.length+'개예요. 원어민 음성으로 듣고, 번역을 보였다 가리며 일상 대화를 익혀요. 단어를 길게 누르면 뜻과 발음이 나와요.</p>'+
- seg('kind',[['movie','🎬 영화 '+cnt('movie')],['drama','📺 드라마 '+cnt('drama')]],s.kind,true)+
+ seg('kind',[['long','📖 장편 '+cnt('long')],['movie','🎬 영화 '+cnt('movie')],['drama','📺 드라마 '+cnt('drama')]],s.kind,true)+
  '<p class="mut" style="font-size:13px;margin:-4px 0 12px">읽은 대본 '+nr+' / '+list.length+'</p><div class="scs">'+
- list.map((x,k)=>'<button class="sct'+(read[x.id]?' done':'')+'" data-sc="'+x.id+'"><span class="no">'+(k+1)+'</span><span class="g">'+esc(x.genre)+(read[x.id]?' · ✓ 읽음':'')+'</span><b>'+esc(x.title)+'</b><span class="mut">'+esc(x.desc)+'</span></button>').join('')+'</div></div>';
+ list.map((x,k)=>{const prog=x.ch?(read[x.id]?'챕터 '+(scCh(x)+1)+' / '+x.ch.length+' 읽는 중':'챕터 '+x.ch.length+'개 · 대사 '+x.ch.reduce((a,c)=>a+c.lines.length,0)+'줄'):'';
+  return '<button class="sct'+(read[x.id]?' done':'')+(x.ch?' long':'')+'" data-sc="'+x.id+'"><span class="no">'+(k+1)+'</span><span class="g">'+esc(x.genre)+(read[x.id]&&!x.ch?' · ✓ 읽음':'')+'</span><b>'+esc(x.title)+'</b><span class="mut">'+esc(x.desc)+'</span>'+(prog?'<span class="g">'+prog+'</span>':'')+'</button>'}).join('')+'</div></div>';
 }
 function scriptView(){
  const s=st.scripts,sc=SC.find(x=>x.id===s.open);if(!sc){s.open=null;return scripts()}
  P.sc=P.sc||{};if(!P.sc[sc.id]){P.sc[sc.id]=1;save()}
- const list=SC.filter(x=>x.kind===sc.kind),k=list.indexOf(sc),prev=list[k-1],next=list[k+1],kn=sc.kind==='movie'?'영화':'드라마';
+ const list=SC.filter(x=>x.kind===sc.kind),k=list.indexOf(sc),prev=list[k-1],next=list[k+1],kn={movie:'영화',drama:'드라마',long:'장편'}[sc.kind];
+ const ci=scCh(sc),part=scPart(sc),nch=sc.ch?sc.ch.length:0;
  main.innerHTML='<div class="view sc'+(s.ko?' showko':'')+'"><button class="back" data-act="scback">← '+kn+' 목록</button>'+
- '<div class="schead"><span class="g">'+(sc.kind==='movie'?'🎬 ':'📺 ')+esc(sc.genre)+' · '+kn+' '+(k+1)+' / '+list.length+'</span><h1>'+esc(sc.title)+'</h1><p class="lead">'+esc(sc.desc)+'</p></div>'+
+ '<div class="schead"><span class="g">'+({movie:'🎬 ',drama:'📺 ',long:'📖 '}[sc.kind])+esc(sc.genre)+' · '+kn+' '+(k+1)+' / '+list.length+'</span><h1>'+esc(sc.title)+'</h1><p class="lead">'+esc(sc.desc)+'</p></div>'+
+ (sc.ch?'<div class="days chs">'+sc.ch.map((c,j)=>'<button data-scc="'+j+'" aria-pressed="'+(j===ci)+'">'+(j+1)+'</button>').join('')+'</div><div class="chead"><b>'+esc(part.t)+'</b><span class="mut">'+esc(part.desc)+'</span></div>':'')+
  '<div class="row scbar"><button class="primary" data-act="scall" id="scall">▶ 전체 듣기</button><button data-act="scko" id="scko" aria-pressed="'+!!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button></div>'+
  '<p class="mut" style="font-size:13px;margin:0 0 12px">단어를 길게 누르면 뜻과 발음이 나와요. 🔊를 누르면 그 대사만 들어요.</p>'+
- '<div class="lines">'+sc.lines.map((l,i)=>'<div class="ln '+l[1]+'" data-i="'+i+'"><div class="sp">'+esc(l[0])+'</div><div class="tx"><p class="en">'+wds(l[2])+'</p><p class="ko">'+esc(l[3])+'</p></div><button class="say" data-act="scline" data-i="'+i+'" aria-label="이 대사 듣기">🔊</button></div>').join('')+'</div>'+
- (sc.ex.length?'<h2>핵심 표현</h2><div class="scex">'+sc.ex.map(e=>'<div><b>'+wds(e[0])+'</b><span>'+esc(e[1])+'</span></div>').join('')+'</div>':'')+
- '<div class="row" style="justify-content:space-between;margin-top:20px">'+(prev?'<button data-sc="'+prev.id+'">← 이전 대본</button>':'<span></span>')+(next?'<button class="primary" data-sc="'+next.id+'">다음 대본 →</button>':'<button class="primary" data-act="scback">목록으로</button>')+'</div></div>';
+ '<div class="lines">'+part.lines.map((l,i)=>'<div class="ln '+l[1]+'" data-i="'+i+'"><div class="sp">'+esc(l[0])+'</div><div class="tx"><p class="en">'+wds(l[2])+'</p><p class="ko">'+esc(l[3])+'</p></div><button class="say" data-act="scline" data-i="'+i+'" aria-label="이 대사 듣기">🔊</button></div>').join('')+'</div>'+
+ (part.ex.length?'<h2>핵심 표현</h2><div class="scex">'+part.ex.map(e=>'<div><b>'+wds(e[0])+'</b><span>'+esc(e[1])+'</span></div>').join('')+'</div>':'')+
+ (sc.ch?'<div class="row" style="justify-content:space-between;margin-top:20px">'+(ci>0?'<button data-scc="'+(ci-1)+'">← 이전 챕터</button>':'<span></span>')+(ci+1<nch?'<button class="primary" data-scc="'+(ci+1)+'">다음 챕터 →</button>':'<button class="primary" data-act="scback">🎉 완독! 목록으로</button>')+'</div>':
+ '<div class="row" style="justify-content:space-between;margin-top:20px">'+(prev?'<button data-sc="'+prev.id+'">← 이전 대본</button>':'<span></span>')+(next?'<button class="primary" data-sc="'+next.id+'">다음 대본 →</button>':'<button class="primary" data-act="scback">목록으로</button>')+'</div>')+'</div>';
 }
 
 /* ---------- 오답 집중 퀴즈 ---------- */
@@ -547,6 +554,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
  if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
  if(b.dataset.sc){st.scripts.open=b.dataset.sc;redraw();window.scrollTo(0,0);return}
+ if(b.dataset.scc!==undefined){P.scc=P.scc||{};P.scc[st.scripts.open]=+b.dataset.scc;save();redraw();window.scrollTo(0,0);return}
  if(b.dataset.qset){s.qset=+b.dataset.qset;s.qq='';return redraw()}
  if(b.dataset.day){s.day[P.lv]=+b.dataset.day;s.q='';return redraw()}
  if(b.dataset.tab){s.tab=b.dataset.tab;redraw();if(r==='words'&&s.tab==='quiz')window.scrollTo(0,0);return}
@@ -562,7 +570,7 @@ document.addEventListener('click',e=>{
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
-  case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(sc.lines[i],()=>el&&el.classList.remove('on'))}break}
+  case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(scPart(sc).lines[i],()=>el&&el.classList.remove('on'))}break}
   case 'rmic':micQuote();break;
   case 'rko':case 'rkotoggle':st.quotes.hideKo=!st.quotes.hideKo;readQuote();break;
   case 'rprev':P.qr=Math.max(0,qIdx()-1);save();readQuote();break;

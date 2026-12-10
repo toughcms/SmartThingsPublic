@@ -8097,6 +8097,294 @@ f62a2eda	"Even the water was excellent."
 f8e86b38	I told you! Details matter!	MALE
 5339122f	Our phones are ringing off the hook. We're booked for a month.
 6a095a52	Then let's get cooking.	MALE
+145a522e	Dot, you've rearranged your bookshelf three times this week.
+bd16f247	Four times. I did it again this morning. By color this time.
+965d03c2	By color? You were a librarian for forty years. You'd never do that.
+c1010401	I know. That's how bored I am.
+bb2242a6	Retirement is supposed to be fun. Golf, cruises, naps.
+5ed77cfb	I tried golf. I lost six balls and my patience.
+3e2800f3	Well, look at this. My grandson sent it to me.
+ce8533df	What is it?
+06cd434f	A job post. "Crumb is looking for senior interns. Sixty-five and older. Bring your experience."
+99ea0d19	Crumb? What kind of name is that?
+a527de17	It's a meal kit company. They deliver boxes of ingredients, and you cook dinner yourself.
+157642a0	So they deliver groceries and make you do all the work?
+b8555d5f	Apparently young people love it.
+b58a2444	An intern. At my age. That's ridiculous.
+adcfdd56	Is it? You said you wanted to feel useful again.
+1879bf0f	I did say that. Out loud, apparently.
+7a50ca3f	It says you have to send a one-minute video.
+6edda3ca	A video? I don't even know how to turn on the camera on my phone.
+dc1ea5fc	Give it here. I'll set it up. Okay, you're recording. Go!
+0f4267be	Right now? I haven't even done my hair.
+86a956a2	Fifty seconds left, Dot.
+bd907f63	Oh, goodness. Hello, Crumb. My name is Dorothy Hayes, but everyone calls me Dot.
+3960cf56	I was a school librarian for forty years. I know how to find anything, fix anything, and calm down anyone.
+54b6e699	I don't know much about apps. But I learn fast, I'm never late, and I make excellent soup.
+4c91e77e	Thank you for your time. How do I stop this thing?
+9574d89d	That was perfect. Especially the last part.
+fd186fcd	You're not sending the last part.
+33bc5efa	Too late. It's sent.
+0fb54cc7	Ruth!
+150dd264	Mrs. Hayes? Hi, I'm Nina. I run operations here. Thanks for coming in.
+33b51d52	Please, call me Dot. What a bright office. Is everyone always standing?
+e1b16211	Those are standing desks. They're supposed to be healthier.
+0756908a	In my day, we called that "being on your feet all day."
+cc3913d1	Ha! I'm Jamie. I'm one of the developers. Nice to meet you.	MALE
+db2ae93c	Nice to meet you, Jamie. You look about the age of my old students.
+94904631	I'm twenty-three.	MALE
+4038f7dc	Then you're younger than my favorite cardigan.
+b2b35c71	So, Dot, we loved your video. Especially the ending.
+068d2862	I was afraid you'd say that.
+238890f3	Let's start with an easy one. Why do you want to work at a startup?
+bac1031d	Honestly? I miss having a reason to get up in the morning.
+ea2a2931	And a library and a startup aren't so different. Both are full of young people who think they know everything.
+d1de0e24	Fair enough. Are you comfortable with technology?	MALE
+393c0f1e	I can send an email. I can make a spreadsheet. I once fixed the library printer with a paper clip.
+1bfc3675	Honestly, that's more than most of our team can do.	MALE
+aeea8a45	Tell us about a time you solved a difficult problem.
+3653009c	Our school library flooded one spring. Two thousand books were soaked.
+de22a50b	I organized the students, borrowed every fan in town, and we saved most of them in a week.
+fa8c5aef	That's impressive. How did you keep everyone motivated?
+f00fc392	Cookies. Never underestimate the power of cookies.
+b625543c	She's hired. I'm kidding. Sort of.	MALE
+b3fdd8ce	One last question. Where do you see yourself in five years?
+8a1fe0f1	At seventy-three? Hopefully still here, and still remembering where I put my glasses.
+3b07135e	Well, I think we've heard enough. We'll be in touch by Friday.
+16825fd5	Thank you both. And Jamie? Stand up straight. Your back will thank you later.
+8a6ed786	Yes, ma'am.	MALE
+566251da	Dot! You made it. Welcome to your first day.
+9b8469ce	I've been here since eight. The door was locked, so I waited in the coffee shop downstairs.
+e3be0934	Oh no, nobody gets here before nine thirty. I should have told you.
+0941c152	That's all right. I made friends with the barista. Her name is Carmen, and her cat has diabetes.
+13a53bab	You learned all that in ninety minutes?
+c7ad9b8a	People like to talk. Most people just don't listen. Where's my desk?
+39d25242	We don't have assigned desks. It's called hot desking. You just sit anywhere that's free.
+88896c26	Anywhere? Like a cafeteria?
+11e9a952	Pretty much. And you'll need this. It's your laptop. Everything happens on the team chat.
+7711e481	Everything? People don't talk to each other?
+a2e58310	They do. Just... mostly by typing.
+be5b6c37	Even when they're sitting next to each other?
+0cca1ecf	Especially then. Oh, there's Marcus. He's our founder. Marcus, this is Dot, our new senior intern.
+1f2d6464	Hi. Great. Welcome. Nina, did the supplier call back?	MALE
+f231ecbb	Not yet. Marcus, Dot will be working with you directly.
+113424cd	With me? I didn't ask for an intern.	MALE
+b9ccdb46	The board asked for it. It's part of our community program.
+9b379331	Right. Sorry, Dot. It's nothing personal. I just don't have time to train anyone right now.	MALE
+95f3f05a	I understand. I won't get in your way. If you need anything, I'll be over there by the window.
+39b0ee6c	Sure. I'll send you something to do. Later.	MALE
+18387bb8	Don't take it personally. He's like that with everyone.
+748a9fd7	I spent forty years with teenagers. It takes a lot more than that to hurt my feelings.
+4b422d2c	Hey, Dot! You got the job! Do you need help setting up your laptop?	MALE
+bbe8f773	Jamie, you're a lifesaver. What's my password supposed to be?
+ca2ec02d	Something only you would know. But not your birthday.	MALE
+1b18445e	Then I'll use the call number for my favorite book. Nobody will ever guess that.
+e865bca7	That's actually brilliant.	MALE
+33e19b7d	Three hours later, and still no message from Marcus. Jamie, is it normal to have nothing to do?
+8bd9d532	Honestly? Find a problem nobody else wants. Then fix it. That's how you get noticed here.	MALE
+2f014dd0	Now that, I can do.
+5b76cf88	Excuse me, what is this room?
+e7064aa2	The packing room. This is where we put the meal kits together. I'm Owen. Are you lost?	MALE
+690a660b	Not lost. Just curious. I'm Dot, the new intern.
+551969e3	The intern? Huh. Well, watch your step. Things get crazy in here around noon.	MALE
+5be07fef	Why is there a pile of boxes over there?
+70b7121d	Those are returns. Customers send them back when something's wrong.	MALE
+b521c4e5	That's a lot of returns. What usually goes wrong?
+bddd7f57	Wrong spices, mostly. Cumin instead of cinnamon. Chili powder instead of paprika.	MALE
+7eaea22a	Oh dear. Cinnamon chicken with cumin doesn't sound too bad. But chili powder in a dessert?
+828f1e36	We got a very angry email about a spicy apple pie last week.	MALE
+dd39223b	May I look at the shelves?
+15cfef6d	Knock yourself out.	MALE
+99a7ece7	Owen, these little bags all look the same. Brown powder, brown powder, red powder, red powder.
+b553dd38	Yeah. The labels are tiny. And when we're rushing, nobody reads them.	MALE
+50cf54ae	And the shelves aren't in any order. Paprika is next to chili powder. Cumin is next to cinnamon.
+0169b178	We just put things wherever there's space.	MALE
+bc1a09fb	That's the problem. Look-alikes should never sit side by side.
+dbdf59dc	So what would you do?	MALE
+eb2571bc	What I did in the library for forty years. Give everything a home, a color, and a number.
+20a12638	Like a library for spices?	MALE
+0e87b510	Exactly. Sweet spices get a green label. Hot spices get a red label. And they live on opposite sides of the room.
+064cec4e	That sounds like a lot of work.	MALE
+6325aaac	It's Friday. Give me the weekend.
+c7644df5	Dot? What happened in here? The whole room looks different.	MALE
+e3c92dfa	Monday morning, Jamie. Every spice has a color, a number, and a home. I made a little map for the wall, too.
+a3b05e0c	You came in on the weekend? Unpaid?	MALE
+505341fd	Owen let me in. He brought donuts. We had a lovely time.
+64f74ed6	She's a machine, Jamie. I've never seen anyone label things that fast.	MALE
+e565f538	Marcus needs to see this.	MALE
+6c1ca171	Let's wait a week. If the returns go down, the numbers will speak for themselves.
+2c5090ac	You're still here. It's almost eleven.
+ca3b2b0b	Dot? What are you doing here this late?	MALE
+c0fd97aa	I forgot my reading glasses. And I saw the light on. Have you eaten anything today?
+2054e723	I had a protein bar. Around lunch, I think.	MALE
+c357b8fb	That's not food. That's a candy bar with a gym membership.
+db7af7a3	Ha. Okay, fair.	MALE
+3d881cc1	Here. Chicken noodle soup. I made too much, as usual.
+e571d958	You carry soup around with you?	MALE
+3011e343	I carry soup to people who need it. There's a difference.
+df3013c1	This is really good. Thank you.	MALE
+b3a1bf26	You looked stressed all week. Is it the investors?
+8ff01f7c	How did you know?	MALE
+8581d904	You check your phone every two minutes and sigh every three.
+212a6767	We need more money by the end of the month. Or we'll have to let people go.	MALE
+5db3a8ef	That's a heavy thing to carry alone.
+808d2e07	Who else is going to carry it? I'm the founder. Everyone's counting on me.	MALE
+e018fb7b	Can I tell you something my husband used to say?
+c7d8f82d	Sure.	MALE
+45004999	"Asking for help isn't weakness. It's just good management."
+9fffe5a9	Was he a manager?	MALE
+41601ad3	He ran a hardware store for thirty years. Never missed a payroll.
+60ea73a8	I'm sorry. You said "used to."	MALE
+cf3d4702	He passed away three years ago. That's partly why I'm here. The house got very quiet.
+cc61caa0	I didn't know. I'm sorry I've been so... distant.	MALE
+791d979e	You've been busy. I noticed. By the way, have you looked at the returns this week?
+8b52277d	The returns? No. Why?	MALE
+daed584b	Take a look tomorrow. I think you'll like what you see.
+e28d7f81	Now I'm curious. Can't you just tell me?	MALE
+60ea5a0f	Where's the fun in that? Finish your soup and go home, Marcus.
+ddf35a23	Nina, look at this. Returns are down sixty percent this week. Sixty!	MALE
+8c6409bc	I saw. I thought the system was broken, so I checked it twice.
+d2a2ac34	Did we change suppliers? Hire someone new?	MALE
+642dfcf1	We did hire someone new. About two weeks ago.
+a6de52d5	Go down to the packing room and see for yourself.
+c11279c8	Owen, what happened in here? Why is there a map on the wall?	MALE
+60b1e05c	Ask the librarian.	MALE
+20a3af76	Good morning, Marcus. Welcome to the spice library.
+62aac224	You did all this?	MALE
+44a15b7f	Owen helped. And Jamie made the labels print bigger. It was a team effort.
+4f41e539	Walk me through it.	MALE
+65d65852	Every ingredient has a number and a color. Green is sweet. Red is hot. Blue is salty.
+33635979	Things that look alike are never next to each other. And every box gets checked by a second person before it's sealed.
+9b70132a	A second check? Doesn't that slow everything down?	MALE
+2d2863a2	That's what I thought. But we're actually faster now. Nobody wastes time looking for things.	MALE
+7ab3f986	Dot, do you know how much money this saves us?	MALE
+c377084a	Roughly four thousand dollars a week, if my math is right.
+e909ed45	How do you know that?	MALE
+d1c7e43c	I asked Nina for the return costs. Then I used a calculator. A real one, with buttons.
+31b393dc	I owe you an apology. I treated you like a box I had to check.	MALE
+18fc61fb	Apology accepted. Now, I have a few more ideas, if you have five minutes.
+6d11d633	For you? I have ten.	MALE
+e853cabc	Don't push it. Five is plenty.
+58cf3c32	Jamie, you've been staring at the same slide for twenty minutes.
+165e24ac	I'm presenting to the whole company tomorrow. My new app feature.	MALE
+7bd49dae	That's wonderful! Why do you look like someone just ran over your dog?
+cdbe1ae2	Because I'm terrible at public speaking. Last time, I forgot everything and just said "um" for a minute.	MALE
+535fadfa	Everyone has a bad day. Show me what you have. Pretend I'm the audience.
+d2f23273	Okay. Um. So. This feature is... it's a thing that... um.	MALE
+7bbcca94	Stop. Take a breath. Now tell me, in one sentence, why should I care?
+4acd4e0e	Because it tells you what to cook with the food that's already in your fridge.	MALE
+add74b03	There it is. Why didn't you start with that?
+36f9c540	I thought I had to explain how it works first. The code, the data...	MALE
+7ff2a441	Nobody cares how the oven works. They care that the cake comes out right.
+8ba617c7	That's a good way to put it.	MALE
+ec09037d	Start with the problem. Everyone has opened a fridge and thought, "There's nothing to eat."
+72065c97	Even though it's full.	MALE
+a938f892	Exactly. Then show them your answer. Then sit down. Short and sweet.
+773f3346	What if my mind goes blank again?	MALE
+218f3e28	Then look at me. I'll be in the second row. I'll nod like you're saying the smartest thing I've ever heard.
+c62840d2	Even if I say something dumb?	MALE
+1ce8dd5e	Especially then. That's what librarians are for.
+43ef38d4	Dot... the presentation went great! People clapped! Marcus wants to launch it next month!	MALE
+87795388	I saw. You didn't even need me. You only looked at me twice.
+1faa96b2	Three times. And you nodded every time.	MALE
+9f833d8c	I'm very proud of you, Jamie.
+f0938d43	Thanks, Dot. Lunch is on me. Anywhere you want.	MALE
+57f90f5f	Careful. I know a very expensive soup place.
+c4c4d4cd	Marcus, we have a problem. A big one.
+66d92dcd	How big?	MALE
+38a67d32	Vera Wells got a box with no chicken in it. She posted a video. It has two million views.
+595c84a6	Vera Wells? The food blogger? Oh no.	MALE
+a55e2c9d	She called it "chicken soup without the chicken." Now everyone is calling to cancel.
+e70402dd	How many calls?	MALE
+681bb67f	Over three hundred this morning. We only have two people on the phones.
+91085458	Make it three. Give me a headset.
+30861025	Dot, these people are angry. Some of them are yelling.	MALE
+2c0e1e57	Marcus, I once told a room of eighth graders that the school dance was canceled. I'll be fine.
+a559373e	Hello? I want to cancel my subscription right now. This company is a joke.
+c151a0cf	I completely understand, and I'm so sorry. May I ask your name?
+5d0442cc	It's Linda.
+81c68712	Linda, I'm Dot. Did you have a problem with your own box, or did you see the video?
+e5455bdb	Well... I saw the video. My boxes have been fine, actually.
+da53573f	I'm glad to hear that. We made a mistake with one box, and we feel terrible about it.
+ed188d22	But we've started checking every box twice. If anything is ever missing, call me directly, and I'll fix it the same day.
+ddb3c456	You'd do that?
+ecfea3f3	I would. And I'll send you a free dessert kit for your trouble. The apple pie. No chili powder, I promise.
+13123f8c	Ha! Okay. I'll stay. Thank you, Dot.
+b294b14f	Dot, that's your fortieth call. How many people canceled?
+da267a22	Three. And one of them only canceled because she's moving to France.
+aa3101d4	Dot, I just had an idea. What if we didn't hide from this? What if we answered the video?	MALE
+118baf9a	With what?
+d6b42a9b	With the truth. We made a mistake, here's how we fixed it, and here's the person who fixed it.	MALE
+8ed5693c	You want to put me in a video? I can barely turn on the camera.
+942d7677	You did fine in your interview video. Especially the ending.	MALE
+d1e89305	Does everyone in this building know about the ending?
+b0c8169b	Dot, do you have a minute? Can we take a walk?	MALE
+5df76ea1	Of course. Is everything all right? You look like you haven't slept.
+5802309b	I haven't. Our video worked. Vera Wells even posted a follow-up. She said we handled it "with class."	MALE
+f0a97012	That's wonderful news. So why the long face?
+3533ec0e	Because now everyone has heard of us. Including Golden Fork.	MALE
+341adf77	The giant food company? The one that makes the frozen dinners?
+7b0f5e34	That's the one. They want to buy Crumb. For a lot of money.	MALE
+c9f31a93	How much is "a lot"?
+7b71a98d	Enough that I'd never have to work again.	MALE
+d7286a91	I see. And what happens to everyone else?
+79ec1a8a	That's the problem. They'd move everything to their own warehouse. Most of the team would lose their jobs.	MALE
+b4cd071c	Owen. Nina. Jamie.
+700e9f30	And you.	MALE
+b34dc963	Don't worry about me. I have a library card and a lot of soup.
+d1bd8a71	The board thinks I should take it. My father thinks I should take it. He never believed in this company anyway.	MALE
+b596c9ff	And what do you think?
+572163c1	I don't know. That's why I'm sitting on a bench with an intern.	MALE
+12c08c47	Let me ask you a question. When you started Crumb, why did you do it?
+e2b6ad73	Because my mom worked two jobs and never had time to cook. We ate frozen dinners every night.	MALE
+331c28ea	I wanted to make it easy for busy families to sit down and eat a real meal together.	MALE
+a70da533	And you'd sell that dream to a frozen dinner company.
+ee9c077d	When you put it like that, it sounds terrible.	MALE
+29d00245	I'm not telling you what to do. Money matters. Security matters. Nobody should feel guilty about that.
+5f31410d	But years from now, you'll be sitting on a bench somewhere. Ask yourself which story you want to remember.
+f0d76ab1	That's not fair. That's a very good question.	MALE
+1a0cb809	Forty years in a school. I've had a lot of practice.
+7dd46a47	If I say no, I need new investors by next Friday. I'd have to pitch again. And I'm exhausted.	MALE
+f9d9015e	Then don't do it alone this time.
+43642f55	Asking for help is good management.	MALE
+e49e8adb	My husband would have liked you.
+7aaeb423	Ten minutes until the investors arrive. Is everyone ready?
+e21d780a	Slides are loaded. The app demo is working. I tested it six times.	MALE
+c375d653	I brought sample boxes. Every single one checked twice.	MALE
+c657d380	Dot, you're on after me. Just tell them what you told me on the bench.	MALE
+042c532c	I'll do my best. Is my hair all right?
+aa73d38a	It's perfect. You look like a CEO.
+a64158d3	Heaven help us.
+5c6b452d	Good morning, everyone. Thank you for coming. Three months ago, Crumb had a problem.	MALE
+2360a24e	Customers were getting the wrong ingredients, and we were losing four thousand dollars a week.	MALE
+1554820f	The person who fixed it wasn't an engineer or a consultant. She was our intern. Dot?	MALE
+8a9945cb	Good morning. I'll keep this short, because I know you're busy.
+ca732b14	For forty years, my job was to help young people find what they needed. Here, it turns out, my job is the same.
+ed1f835a	This team doesn't just pack boxes. They care whether a tired mother can put a real dinner on the table.
+b47fc1b8	When things went wrong, they didn't hide. They picked up the phone. That's not something you can buy.
+c52e59e1	So please, invest in them. They're worth it. Thank you.
+7d741d04	Marcus! They called back! All three investors are in!
+47e4e0a4	Are you serious? All three?	MALE
+4918a5ce	One of them said, and I quote, "Anyone who listens to that woman is a good bet."
+02dafba8	Dot! You did it!	MALE
+9c9eb474	We did it. I just talked. You all did the work.
+5c513bad	Dot, can I steal you for a second?	MALE
+bf488a6e	Uh-oh. Am I in trouble?
+fbfec8b2	Your internship ends next week. I'd like to offer you a real job. Head of Quality. Full-time.	MALE
+c63eaf1b	Head of Quality? At sixty-eight?
+a2d59dd0	You're the most qualified person I know. Will you take it?	MALE
+8be378a5	On one condition.
+b1f1b1da	Name it.	MALE
+46e25e08	I get Thursday afternoons off. Ruth and I have a book club, and I'm not missing it for anyone.
+264a9b84	Deal. And Dot? Thank you. For everything.	MALE
+bcbb4d5e	So? How did it go? Don't keep me waiting!
+a37254e7	They gave me a job, Ruth. A real one. With a title.
+1342ee9f	I told you! Didn't I tell you? This is all thanks to my video.
+390b4f67	It's thanks to the ending of your video. Apparently everyone loved it.
+4527364f	So what are you going to do now?
+52c0f456	Tonight? Make soup. Tomorrow? Go to work.
+4ca7e476	You sound happy, Dot.
+64454c11	I am. It turns out life has a second shift. And I'm just getting started.
 16dc1d49	Excuse me, I think you grabbed my latte.
 ed155330	Oh, really? It says "Emily" on the cup.	MALE
 301ad266	Yeah, they always get my name wrong. It's Emma.

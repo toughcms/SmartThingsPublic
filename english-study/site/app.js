@@ -82,7 +82,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all',ko:true},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all',ko:true},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false,ko:true,cat:'all'},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -547,11 +547,18 @@ function todaySet(lv){
 }
 function order(){
  const s=st.order,lv=ordLv(),t=todaySet(lv);
- if(s.tab==='review')s.tab='learn';
+ if(s.tab==='review'||(s.tab==='list'&&lv!==5))s.tab='learn';
 
  main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">레벨마다 300문장(생활영어 '+DLY.length+'문장) 중 매일 무작위로 30문장이 나와요. 단어를 모두 놓으면 바로 채점돼요.</p>'+
- seg('olv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[5,'💬 생활영어']],lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']],s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
+ seg('olv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[5,'💬 생활영어']],lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']].concat(lv===5?[['list','📖 전체 문장']]:[]),s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
  '<div class="row" style="margin:0 0 12px;align-items:center"><span class="mut" style="font-size:14px">'+LV[lv]+' 세트 '+t.set+' / '+t.sets+'</span><button data-act="oset" style="min-height:36px;font-size:14px">다른 30문장 →</button></div><div id="body"></div></div>';
+ if(s.tab==='list'){
+  const cats=[...new Set(DLY.map(x=>x.cat))],c=cats.includes(s.cat)?s.cat:'all',L=DLY.filter(x=>c==='all'||x.cat===c);
+  $('#body').innerHTML='<div class="cvs">'+[['all','전체']].concat(cats.map(x=>[x,x])).map(([k,n])=>'<button data-dcat="'+esc(k)+'" aria-pressed="'+(k===c)+'">'+esc(n)+'</button>').join('')+'</div>'+
+  '<div class="row cvbar"><button data-act="dlko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">'+L.length+'문장 · 단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
+  '<div class="uses'+(s.ko?'':' noko')+'">'+cats.filter(k=>c==='all'||k===c).map(k=>'<div class="use"><div class="uh"><div><b>💬 '+esc(k)+'</b></div></div>'+
+   L.filter(x=>x.cat===k).map(x=>'<div class="uex"><div><p class="en">'+wds(x.en)+'</p><p class="ko">'+esc(x.ko)+'</p></div>'+sayBtn(x.en)+'</div>').join('')+'</div>').join('')+'</div>';
+  $('#body').previousElementSibling.style.display='none';return}
  const quizMode=s.tab==='quiz';
  ord={list:quizMode?pickN(t.list,10):t.list,i:quizMode?0:Math.min(P.ord.i[lv]||0,t.list.length),mode:quizMode?'quiz':'learn',score:0,wrong:[],lv};
  drawOrder();
@@ -620,6 +627,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
  if(b.dataset.olv){const v=+b.dataset.olv;st.order.daily=v===5;if(v!==5){P.lv=v;save()}return redraw()}
  if(b.dataset.vlv){const v=b.dataset.vlv;st.verbs.core=v==='core';if(v!=='core'){P.lv=+v;save()}return redraw()}
+ if(b.dataset.dcat){st.order.cat=b.dataset.dcat;redraw();return}
  if(b.dataset.cv){st.verbs.cv=b.dataset.cv;redraw();window.scrollTo(0,0);return}
  if(b.dataset.cq){st.verbs.cq=b.dataset.cq;return redraw()}
  if(b.dataset.sc){st.scripts.open=b.dataset.sc;redraw();window.scrollTo(0,0);return}
@@ -641,6 +649,7 @@ document.addEventListener('click',e=>{
   case 'cvorder':st.verbs.cq=st.verbs.cv;st.verbs.tab='order';redraw();window.scrollTo(0,0);break;
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
   case 'cvko':{const v=document.querySelector('.uses');st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'dlko':{const v=document.querySelector('.uses');st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
   case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(scPart(sc).lines[i],()=>el&&el.classList.remove('on'))}break}

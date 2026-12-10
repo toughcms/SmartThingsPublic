@@ -10,7 +10,7 @@ const dayNo=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6
 const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\-]/g,'\\$&');
 
 /* ---------- 데이터 ---------- */
-const LV={1:'초급',2:'중급',3:'고급',4:'명언',core:'주요 동사'};
+const LV={1:'초급',2:'중급',3:'고급',4:'명언',5:'생활영어',core:'주요 동사'};
 const UNIT=50;
 const W=window.WORDS.map(r=>({en:r[0],pos:r[1],ko:r[2],ex:r[3],exko:r[4],lv:r[5]}));
 const V=window.VERBS.map(r=>({base:r[0],past:r[1],pp:r[2],ko:r[3],ex:r[4],exko:r[5],irr:!!r[6],lv:r[7]}));
@@ -82,7 +82,7 @@ const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['rev
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all'},idioms:{tab:'learn',q:''},order:{tab:'learn'},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all'},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -92,7 +92,7 @@ function home(){
  const lvBox=[1,2,3].map(l=>{const d=doneDays(l),n=days(l);return '<a class="tile lvt'+(l==P.lv?' cur':'')+'" href="#words" data-golv="'+l+'"><b>'+LV[l]+' 단어 '+WL[l].length.toLocaleString()+'개</b><span class="mut">Day '+d+' / '+n+' 완료</span><div class="bar"><i style="width:'+(d/n*100)+'%"></i></div></a>'}).join('');
  const tiles=[['verbs','동사','현재 · 과거 · 미래 '+V.length+'개 · 주요 동사 10개 활용','v'],
   ['idioms','숙어 · 구동사','일상 대화 표현 '+I.length+'개','i'],
-  ['order','문장 배열','문장 '+S.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q'],['scripts','영화 · 드라마 대본','장편 '+SC.filter(x=>x.ch).length+'편 · 영화·드라마 장면 '+SC.filter(x=>!x.ch).length+'개','s']];
+  ['order','문장 배열','문장 '+S.length+'개 · 생활영어 '+DLY.length+'개 · 매일 30문장','o'],['quotes','명언','유명한 명언 '+Q.length+'개 · 읽기 · 배열','q'],['scripts','영화 · 드라마 대본','장편 '+SC.filter(x=>x.ch).length+'편 · 영화·드라마 장면 '+SC.filter(x=>!x.ch).length+'개','s']];
  main.innerHTML='<div class="view"><section class="hero"><div><h1>오늘도 10분, 영어 한 걸음</h1><p>필수 단어 3,000개, 일상 표현 500개, 명언 '+Q.length+'개. 하루 Day 1개씩 배우고 퀴즈로 복습하세요.</p></div>'+
  '<div class="today"><div class="lab">오늘의 명언</div><div class="en">'+esc(t.en)+'</div><div class="mut" style="font-size:14px">— '+esc(t.author)+'</div><div style="font-size:14px;margin-top:6px">'+esc(t.ko)+'</div>'+
  '<div class="lab" style="margin-top:12px">오늘의 '+LV[hl]+' 단어</div><div class="en sm">'+esc(w.en)+' <span style="font-weight:400;font-size:15px">'+esc(w.ko)+'</span></div><div class="row" style="margin-top:8px">'+sayBtn(t.ex)+'</div></div></section>'+
@@ -535,19 +535,22 @@ let ord=null;
 const PER_DAY=30;
 const seeded=(a,seed)=>{a=a.slice();let t=seed>>>0;const r=()=>{t=t+0x6D2B79F5>>>0;let x=Math.imul(t^t>>>15,1|t);x^=x+Math.imul(x^x>>>7,61|x);return((x^x>>>14)>>>0)/4294967296};for(let i=a.length-1;i>0;i--){const j=r()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const ORDER_POOL={};
+// 생활영어(5)는 레벨과 따로 고르는 탭이라 P.lv 를 바꾸지 않아요.
+const DLY=(window.DAILY||[]).map(r=>({en:r[0],ko:r[1],cat:r[2],lv:5}));
+const ordLv=()=>st.order.daily?5:(P.lv===4||P.lv===5?1:P.lv);
 function todaySet(lv){
- if(!ORDER_POOL[lv])ORDER_POOL[lv]=seeded(lv===4?Q:S.filter(x=>x.lv===lv),20261209+lv);
+ if(!ORDER_POOL[lv])ORDER_POOL[lv]=seeded(lv===4?Q:lv===5?DLY:S.filter(x=>x.lv===lv),20261209+lv);
  const pool=ORDER_POOL[lv],n=Math.ceil(pool.length/PER_DAY);
  if(!P.ord||P.ord.date!==today())P.ord={date:today(),i:{},extra:{}};
  const k=((dayNo()+(P.ord.extra[lv]||0))%n+n)%n;
  return{list:pool.slice(k*PER_DAY,k*PER_DAY+PER_DAY),set:k+1,sets:n};
 }
 function order(){
- const s=st.order,lv=P.lv===4?1:P.lv,t=todaySet(lv);
+ const s=st.order,lv=ordLv(),t=todaySet(lv);
  if(s.tab==='review')s.tab='learn';
 
- main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">레벨마다 300문장 중 매일 무작위로 30문장이 나와요. 단어를 모두 놓으면 바로 채점돼요.</p>'+
- seg('lv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등']],lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']],s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
+ main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">레벨마다 300문장(생활영어 '+DLY.length+'문장) 중 매일 무작위로 30문장이 나와요. 단어를 모두 놓으면 바로 채점돼요.</p>'+
+ seg('olv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[5,'💬 생활영어']],lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']],s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
  '<div class="row" style="margin:0 0 12px;align-items:center"><span class="mut" style="font-size:14px">'+LV[lv]+' 세트 '+t.set+' / '+t.sets+'</span><button data-act="oset" style="min-height:36px;font-size:14px">다른 30문장 →</button></div><div id="body"></div></div>';
  const quizMode=s.tab==='quiz';
  ord={list:quizMode?pickN(t.list,10):t.list,i:quizMode?0:Math.min(P.ord.i[lv]||0,t.list.length),mode:quizMode?'quiz':'learn',score:0,wrong:[],lv};
@@ -567,7 +570,7 @@ function drawOrder(){
  o.tk=tk;o.mix=shuffle(tk.map((t,i)=>i));let tries=0;while(o.mix.every((v,i)=>tk[v]===tk[i])&&tries++<5)o.mix=shuffle(o.mix);
  o.picked=[];o.checked=false;o.missed=false;o.busy=false;o.hints=0;
  body.innerHTML=(o.mode==='quiz'?'<div class="qhead"><span>문장 배열 퀴즈</span><span>'+(o.i+1)+' / '+o.list.length+' · 맞힌 문제 '+o.score+'</span></div><div class="prog"><i style="width:'+(o.i/o.list.length*100)+'%"></i></div>':'<div class="qhead"><span>'+LV[o.lv]+' '+(o.i+1)+' / '+o.list.length+'</span></div>')+
- '<div class="qcard"><span class="lab">이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
+ '<div class="qcard"><span class="lab">'+(x.cat?'💬 '+esc(x.cat)+' · ':'')+'이 뜻이 되도록 단어를 배열하세요</span><p class="q sent">'+esc(x.ko)+'</p></div>'+
  '<div class="slot" id="slot" aria-label="내가 만든 문장"></div><div class="pool" id="pool"></div>'+
  '<div class="row"><button data-act="reset">다시 놓기</button>'+(o.mode==='learn'?'<button data-act="hint">힌트</button><button data-act="show">정답 보기</button>':o.lv===4||o.lv==='core'?'<button data-act="hint">💡 힌트</button>':'')+'</div><div id="ores"></div>';
  drawChips();
@@ -615,6 +618,7 @@ document.addEventListener('click',e=>{
  const r=cur(),s=st[r]||{};
  if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
  if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
+ if(b.dataset.olv){const v=+b.dataset.olv;st.order.daily=v===5;if(v!==5){P.lv=v;save()}return redraw()}
  if(b.dataset.vlv){const v=b.dataset.vlv;st.verbs.core=v==='core';if(v!=='core'){P.lv=+v;save()}return redraw()}
  if(b.dataset.cv){st.verbs.cv=b.dataset.cv;redraw();window.scrollTo(0,0);return}
  if(b.dataset.cq){st.verbs.cq=b.dataset.cq;return redraw()}
@@ -658,8 +662,8 @@ document.addEventListener('click',e=>{
   case 'show':checkOrder(true);break;
   case 'onext':nextOrder();break;
   case 'oagain':ord&&ord.lv===4?quotes():ord&&ord.lv==='core'?verbs():order();break;
-  case 'oset':{const L=P.lv===4?1:P.lv;clearTimeout(ord&&ord.t);todaySet(L);P.ord.extra[L]=(P.ord.extra[L]||0)+1;P.ord.i[L]=0;save();st.order.tab='learn';order();break}
-  case 'orestart':P.ord.i[P.lv===4?1:P.lv]=0;save();order();break;
+  case 'oset':{const L=ordLv();clearTimeout(ord&&ord.t);todaySet(L);P.ord.extra[L]=(P.ord.extra[L]||0)+1;P.ord.i[L]=0;save();st.order.tab='learn';order();break}
+  case 'orestart':P.ord.i[ordLv()]=0;save();order();break;
   case 'oretry':ord={list:shuffle(ord.wrong),i:0,mode:'quiz',score:0,wrong:[],lv:ord.lv,box:ord.box};drawOrder();break;
  }
 });

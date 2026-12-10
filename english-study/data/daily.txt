@@ -1,0 +1,305 @@
+# 생활영어 문장 300개 (직접 쓴 짧은 일상 표현) — 형식: 상황|영어|한국어
+인사|Long time no see!|오랜만이야!
+인사|How have you been?|그동안 어떻게 지냈어?
+인사|Nice to meet you.|만나서 반가워요.
+인사|Hey, what's up?|야, 잘 지내? / 무슨 일이야?
+인사|Not much. How about you?|별일 없어. 너는?
+인사|I'm doing well, thanks.|잘 지내요, 고마워요.
+인사|Have a good day!|좋은 하루 보내!
+인사|See you later.|나중에 봐.
+인사|Take care of yourself.|몸 잘 챙겨.
+인사|Say hi to your parents for me.|부모님께 안부 전해 줘.
+인사|It was nice talking to you.|얘기 나눠서 즐거웠어요.
+인사|I have to get going.|이제 가 봐야겠어.
+인사|Good to see you again.|다시 보니 반갑다.
+인사|How was your weekend?|주말 어땠어?
+인사|Have a safe trip.|조심히 다녀와.
+인사|Good night. Sleep well.|잘 자. 푹 자.
+인사|Welcome back home!|집에 돌아온 걸 환영해!
+인사|Let's keep in touch.|연락하고 지내자.
+인사|Sorry I'm late.|늦어서 미안해.
+인사|Thanks for coming.|와 줘서 고마워.
+감사·사과|Thank you so much.|정말 고마워요.
+감사·사과|I really appreciate it.|정말 감사해요.
+감사·사과|You're welcome. Anytime.|천만에요. 언제든지요.
+감사·사과|No problem at all.|전혀 문제없어.
+감사·사과|Don't mention it.|별말씀을요.
+감사·사과|I'm so sorry.|정말 미안해.
+감사·사과|It's my fault.|내 잘못이야.
+감사·사과|That's okay. Don't worry.|괜찮아. 걱정하지 마.
+감사·사과|No worries. It happens.|걱정 마. 그럴 수 있지.
+감사·사과|I didn't mean it.|그런 뜻이 아니었어.
+감사·사과|Excuse me, can I get through?|실례합니다, 좀 지나가도 될까요?
+감사·사과|Sorry to bother you.|귀찮게 해서 죄송해요.
+감사·사과|Thanks for your help.|도와줘서 고마워.
+감사·사과|I owe you one.|신세 졌어.
+감사·사과|Never mind. It's not important.|신경 쓰지 마. 중요한 거 아니야.
+카페|Can I get a large latte?|라테 큰 사이즈로 주시겠어요?
+카페|For here or to go?|드시고 가세요, 가져가세요?
+카페|To go, please.|포장해 주세요.
+카페|Can I have it with less ice?|얼음 조금만 넣어 주실래요?
+카페|Can I pay by card?|카드로 계산해도 돼요?
+카페|Is there free Wi-Fi here?|여기 무료 와이파이 있어요?
+카페|What's the password?|비밀번호가 뭐예요?
+카페|Can I get a refill?|리필해 주실 수 있어요?
+카페|I'll have the same.|저도 같은 걸로 할게요.
+카페|Could I get some water?|물 좀 주실래요?
+카페|Is this seat taken?|이 자리 주인 있어요?
+카페|Can I get a decaf, please?|디카페인으로 주시겠어요?
+카페|No sugar, please.|설탕은 빼 주세요.
+카페|Can I see the menu?|메뉴 좀 볼 수 있을까요?
+카페|Let's grab a coffee.|커피 한잔하자.
+식당|A table for two, please.|두 명 자리 부탁해요.
+식당|Do you have a reservation?|예약하셨어요?
+식당|Are you ready to order?|주문하시겠어요?
+식당|I need a few more minutes.|조금만 더 시간 주세요.
+식당|What do you recommend?|추천해 주실 메뉴 있어요?
+식당|I'll have the steak.|저는 스테이크로 할게요.
+식당|I'd like it medium, please.|미디엄으로 해 주세요.
+식당|Not too spicy, please.|너무 맵지 않게 해 주세요.
+식당|I'm allergic to nuts.|저는 견과류 알레르기가 있어요.
+식당|This is delicious!|이거 정말 맛있다!
+식당|Can we get the check, please?|계산서 좀 주시겠어요?
+식당|Let's split the bill.|나눠서 내자.
+식당|It's on me.|내가 살게.
+식당|Can I get this to go?|이거 포장해 갈 수 있을까요?
+식당|I'm full. I can't eat anymore.|배불러. 더는 못 먹겠어.
+식당|I'm starving. Let's eat.|배고파 죽겠어. 밥 먹자.
+식당|Enjoy your meal.|맛있게 드세요.
+식당|Could we have some more napkins?|냅킨 좀 더 주실래요?
+식당|Everything was great, thanks.|다 맛있었어요, 감사합니다.
+식당|Is the tip included?|팁이 포함돼 있나요?
+쇼핑|How much is this?|이거 얼마예요?
+쇼핑|I'm just looking.|그냥 구경하는 중이에요.
+쇼핑|Can I try this on?|이거 입어 봐도 돼요?
+쇼핑|Where is the fitting room?|탈의실이 어디예요?
+쇼핑|Do you have this in a smaller size?|이거 더 작은 사이즈 있어요?
+쇼핑|Do you have it in black?|이거 검은색도 있어요?
+쇼핑|It's too expensive.|너무 비싸요.
+쇼핑|Is this on sale?|이거 세일 중이에요?
+쇼핑|Can I get a discount?|할인해 주실 수 있어요?
+쇼핑|I'll take it.|이걸로 할게요.
+쇼핑|Can I get a receipt?|영수증 주시겠어요?
+쇼핑|I'd like to return this.|이거 반품하고 싶어요.
+쇼핑|Can I exchange this?|이거 교환할 수 있어요?
+쇼핑|Do you need a bag?|봉투 필요하세요?
+쇼핑|It doesn't fit me.|저한테 안 맞아요.
+쇼핑|It looks good on you.|너한테 잘 어울려.
+쇼핑|What time do you close?|몇 시에 문 닫아요?
+쇼핑|Where can I find the milk?|우유는 어디에 있어요?
+쇼핑|Can you gift wrap it?|선물 포장해 주실 수 있어요?
+쇼핑|I'll think about it.|생각해 볼게요.
+길 찾기|Excuse me, where is the subway station?|실례합니다, 지하철역이 어디예요?
+길 찾기|How do I get to City Hall?|시청에 어떻게 가요?
+길 찾기|Is it far from here?|여기서 멀어요?
+길 찾기|It's just around the corner.|바로 모퉁이 돌면 있어요.
+길 찾기|Go straight for two blocks.|두 블록 직진하세요.
+길 찾기|Turn right at the traffic light.|신호등에서 오른쪽으로 도세요.
+길 찾기|It's on your left.|왼쪽에 있어요.
+길 찾기|Can I walk there?|걸어갈 수 있어요?
+길 찾기|I think I'm lost.|길을 잃은 것 같아요.
+길 찾기|Can you show me on the map?|지도에서 좀 보여 주실래요?
+길 찾기|Which bus goes downtown?|어느 버스가 시내로 가요?
+길 찾기|Where should I get off?|어디서 내려야 해요?
+길 찾기|How long does it take?|얼마나 걸려요?
+길 찾기|It's next to the bank.|은행 옆에 있어요.
+길 찾기|Sorry, I'm not from here.|죄송해요, 저도 여기 사람이 아니에요.
+교통|Where can I get a taxi?|택시는 어디서 타요?
+교통|Please take me to this address.|이 주소로 가 주세요.
+교통|Can you stop here, please?|여기서 세워 주실래요?
+교통|Keep the change.|거스름돈은 가지세요.
+교통|Is this the right bus for the airport?|공항 가는 버스 이거 맞아요?
+교통|When is the next train?|다음 기차는 언제예요?
+교통|One ticket to Busan, please.|부산행 표 한 장 주세요.
+교통|The traffic is terrible today.|오늘 교통이 정말 막히네.
+교통|I missed the bus.|버스를 놓쳤어.
+교통|The train is delayed.|기차가 지연됐어.
+교통|Fasten your seat belt.|안전벨트 매.
+교통|Where can I park?|어디에 주차할 수 있어요?
+교통|I'll pick you up at seven.|7시에 데리러 갈게.
+교통|Can you give me a ride?|나 좀 태워 줄래?
+교통|I'm on my way.|가는 중이야.
+전화|Hello, who's calling?|여보세요, 누구세요?
+전화|Can I speak to Mr. Kim?|김 선생님과 통화할 수 있을까요?
+전화|Hold on a second.|잠깐만 기다리세요.
+전화|He's not here right now.|그는 지금 자리에 없어요.
+전화|Can I take a message?|메시지 남겨 드릴까요?
+전화|I'll call you back.|다시 전화할게.
+전화|Sorry, wrong number.|죄송합니다, 잘못 걸었어요.
+전화|I can't hear you very well.|잘 안 들려요.
+전화|You're breaking up.|소리가 끊겨.
+전화|My battery is about to die.|배터리가 거의 다 됐어.
+전화|Text me when you get there.|도착하면 문자해.
+전화|Can you speak a little louder?|조금 더 크게 말해 줄래요?
+전화|I missed your call.|전화 못 받았어.
+전화|Let's talk later.|나중에 얘기하자.
+전화|Thanks for calling.|전화 주셔서 감사해요.
+집|Mom, I'm home!|엄마, 나 왔어!
+집|What's for dinner?|저녁 메뉴가 뭐야?
+집|Dinner is ready.|저녁 다 됐어.
+집|Can you turn off the light?|불 좀 꺼 줄래?
+집|Turn down the TV, please.|TV 소리 좀 줄여 줘.
+집|Where's the remote?|리모컨 어디 있어?
+집|It's your turn to do the dishes.|네가 설거지할 차례야.
+집|Did you lock the door?|문 잠갔어?
+집|I'm going to take a shower.|샤워할게.
+집|Time to wake up!|일어날 시간이야!
+집|Hurry up, or we'll be late.|서둘러, 안 그러면 늦어.
+집|Have you seen my keys?|내 열쇠 봤어?
+집|Can you take out the trash?|쓰레기 좀 버려 줄래?
+집|Clean up your room.|방 좀 치워.
+집|I'm going to bed.|나 잘게.
+집|Don't forget your umbrella.|우산 잊지 마.
+집|Can you pass me the salt?|소금 좀 건네줄래?
+집|The Wi-Fi isn't working.|와이파이가 안 돼.
+집|I'll be back soon.|금방 올게.
+집|Make yourself at home.|편하게 있어.
+직장·학교|I have a meeting at ten.|10시에 회의가 있어.
+직장·학교|I'm running late.|좀 늦을 것 같아.
+직장·학교|Can we reschedule?|일정을 다시 잡을 수 있을까요?
+직장·학교|I'll send you an email.|이메일 보낼게요.
+직장·학교|Let me check my schedule.|일정 좀 확인해 볼게요.
+직장·학교|I'm off today.|오늘 쉬는 날이야.
+직장·학교|I have a lot of work to do.|할 일이 많아.
+직장·학교|Can you help me with this?|이것 좀 도와줄래?
+직장·학교|I'm almost done.|거의 다 했어.
+직장·학교|Let's take a break.|잠깐 쉬자.
+직장·학교|What's the deadline?|마감이 언제예요?
+직장·학교|I'll finish it by tomorrow.|내일까지 끝낼게요.
+직장·학교|Good job on the presentation!|발표 잘했어!
+직장·학교|I have an exam tomorrow.|내일 시험이 있어.
+직장·학교|Can I borrow your notes?|네 필기 좀 빌려도 돼?
+직장·학교|Could you say that again?|다시 한번 말씀해 주시겠어요?
+직장·학교|I don't understand.|이해가 안 돼요.
+직장·학교|What does this word mean?|이 단어 무슨 뜻이에요?
+직장·학교|Class is over.|수업 끝났어.
+직장·학교|See you at work tomorrow.|내일 회사에서 봐.
+감정|I'm so happy for you!|정말 잘됐다!
+감정|I'm so tired.|너무 피곤해.
+감정|I'm bored. Let's go out.|심심해. 나가자.
+감정|I'm nervous about the interview.|면접 때문에 긴장돼.
+감정|I'm excited about the trip.|여행이 너무 기대돼.
+감정|That's too bad.|그거 참 안됐다.
+감정|I'm so proud of you.|네가 정말 자랑스러워.
+감정|I'm a little upset.|나 좀 속상해.
+감정|Don't worry about it.|그건 걱정하지 마.
+감정|Calm down and take a deep breath.|진정하고 심호흡해.
+감정|Cheer up! It's not the end of the world.|힘내! 세상이 끝난 것도 아니잖아.
+감정|You made my day.|네 덕분에 오늘 기분 최고야.
+감정|I can't believe it!|믿을 수가 없어!
+감정|What a relief!|정말 다행이다!
+감정|I'm in a good mood today.|오늘 기분이 좋아.
+감정|I'm not in the mood.|그럴 기분 아니야.
+감정|That's amazing news!|정말 대단한 소식이다!
+감정|I miss you.|보고 싶어.
+감정|I'm sorry to hear that.|그 말을 들으니 안타깝다.
+감정|Good for you!|잘됐네!
+대화 맞장구|Really? Are you serious?|정말? 진심이야?
+대화 맞장구|You're kidding me!|농담이지!
+대화 맞장구|That makes sense.|그거 말 되네.
+대화 맞장구|I know, right?|그러니까 말이야!
+대화 맞장구|Me too. I feel the same way.|나도. 나도 같은 마음이야.
+대화 맞장구|Me neither. I don't like it.|나도 아니야. 나도 별로야.
+대화 맞장구|Exactly. That's what I mean.|바로 그거야. 내 말이 그거야.
+대화 맞장구|I agree with you.|네 말에 동의해.
+대화 맞장구|I'm not sure.|잘 모르겠어.
+대화 맞장구|It depends on the weather.|날씨에 따라 달라.
+대화 맞장구|That's a good idea!|좋은 생각이야!
+대화 맞장구|Sounds good to me.|난 좋아.
+대화 맞장구|Sure, why not?|그래, 좋지.
+대화 맞장구|Okay, fair enough.|그래, 그럴 만하네.
+대화 맞장구|Tell me about it.|내 말이.
+대화 맞장구|What do you mean?|무슨 뜻이야?
+대화 맞장구|Are you sure?|확실해?
+대화 맞장구|I see what you mean.|무슨 말인지 알겠어.
+대화 맞장구|No way! That's crazy.|말도 안 돼! 진짜 대박이다.
+대화 맞장구|That's true. You're right.|맞아. 네 말이 맞아.
+약속·계획|Are you free tonight?|오늘 밤에 시간 있어?
+약속·계획|What are you doing this weekend?|이번 주말에 뭐 해?
+약속·계획|Let's meet at six.|6시에 만나자.
+약속·계획|Where should we meet?|어디서 만날까?
+약속·계획|How about Saturday?|토요일 어때?
+약속·계획|That works for me.|난 좋아.
+약속·계획|I can't make it today.|오늘은 못 갈 것 같아.
+약속·계획|Maybe next time.|다음에 하자.
+약속·계획|Do you want to come with me?|나랑 같이 갈래?
+약속·계획|Count me in!|나도 끼워 줘!
+약속·계획|Let me know.|알려 줘.
+약속·계획|I'll be there.|갈게.
+약속·계획|Don't be late.|늦지 마.
+약속·계획|Something came up.|일이 좀 생겼어.
+약속·계획|Let's do it again sometime.|언젠가 또 하자.
+날씨|It's so hot today.|오늘 정말 덥다.
+날씨|It's freezing outside.|밖이 꽁꽁 얼 것 같아.
+날씨|It looks like rain.|비가 올 것 같아.
+날씨|It's raining cats and dogs.|비가 억수같이 와.
+날씨|What's the weather like?|날씨 어때?
+날씨|It's a beautiful day.|날씨 정말 좋다.
+날씨|It's getting cold.|추워지고 있어.
+날씨|Bring a jacket.|재킷 챙겨.
+날씨|The snow is really pretty.|눈이 정말 예쁘다.
+날씨|It's very humid today.|오늘 정말 습하다.
+건강|I don't feel well.|몸이 좀 안 좋아.
+건강|I have a cold.|감기 걸렸어.
+건강|I have a headache.|머리가 아파.
+건강|My stomach hurts.|배가 아파.
+건강|I think I have a fever.|열이 있는 것 같아.
+건강|You should see a doctor.|병원에 가 보는 게 좋겠어.
+건강|Get some rest.|좀 쉬어.
+건강|I hope you feel better soon.|빨리 낫길 바라.
+건강|Where is the nearest pharmacy?|가장 가까운 약국이 어디예요?
+건강|I need to make an appointment.|진료 예약을 하고 싶어요.
+건강|I hurt my back.|허리를 다쳤어.
+건강|Are you okay?|괜찮아?
+건강|Bless you! Do you need a tissue?|(재채기에) 몸조심해! 휴지 줄까?
+건강|I'm on a diet.|나 다이어트 중이야.
+건강|I didn't sleep well last night.|어젯밤에 잠을 잘 못 잤어.
+여행|I'd like to check in.|체크인하고 싶어요.
+여행|I have a reservation under Kim.|김으로 예약했어요.
+여행|What time is checkout?|체크아웃은 몇 시예요?
+여행|Can I leave my bags here?|가방을 여기 맡겨도 될까요?
+여행|Is breakfast included?|조식 포함인가요?
+여행|Could you take a picture of us?|저희 사진 좀 찍어 주실래요?
+여행|Where is the restroom?|화장실이 어디예요?
+여행|How much is the entrance fee?|입장료가 얼마예요?
+여행|Can I have a window seat?|창가 자리로 주실 수 있어요?
+여행|My flight was canceled.|비행기가 취소됐어요.
+여행|I lost my passport.|여권을 잃어버렸어요.
+여행|Do you speak English?|영어 하세요?
+여행|What do you recommend around here?|이 근처에 추천할 만한 곳 있어요?
+여행|I'm here on vacation.|휴가로 왔어요.
+여행|I'm staying for a week.|일주일 머물 거예요.
+부탁·도움|Can you do me a favor?|부탁 하나 해도 돼?
+부탁·도움|Could you help me, please?|좀 도와주시겠어요?
+부탁·도움|Do you mind if I sit here?|여기 앉아도 될까요?
+부탁·도움|Can I use your phone?|전화 좀 써도 될까요?
+부탁·도움|Can you hold this for a second?|이것 좀 잠깐 들고 있어 줄래?
+부탁·도움|Would you like some help?|도와드릴까요?
+부탁·도움|Let me help you.|내가 도와줄게.
+부탁·도움|Can you open the window?|창문 좀 열어 줄래?
+부탁·도움|Please wait a moment.|잠시만 기다려 주세요.
+부탁·도움|Could you write it down?|적어 주실 수 있어요?
+부탁·도움|Can you speak more slowly?|좀 더 천천히 말해 주실래요?
+부탁·도움|How do you spell that?|철자가 어떻게 돼요?
+부탁·도움|Can I ask you something?|뭐 하나 물어봐도 돼?
+부탁·도움|I need your advice.|네 조언이 필요해.
+부탁·도움|Leave it to me.|나한테 맡겨.
+일상 표현|What time is it?|지금 몇 시야?
+일상 표현|It's almost noon.|거의 정오야.
+일상 표현|Hurry up! The movie is starting.|서둘러! 영화 시작한다.
+일상 표현|Take your time.|천천히 해.
+일상 표현|Watch out! There's a car coming.|조심해! 차 온다.
+일상 표현|Be careful. The floor is wet.|조심해. 바닥이 젖었어.
+일상 표현|Wait for me!|기다려!
+일상 표현|Here you are.|여기 있어.
+일상 표현|Please, after you.|먼저 가세요.
+일상 표현|Help yourself to some cookies.|쿠키 마음껏 드세요.
+일상 표현|It's up to you.|너한테 달렸어.
+일상 표현|Just a minute.|잠깐만.
+일상 표현|That's it for today.|오늘은 여기까지.
+일상 표현|Good luck on your test!|시험 잘 봐!
+일상 표현|You can do it!|넌 할 수 있어!
+일상 표현|Let's get started.|시작하자.
+일상 표현|What happened to your arm?|팔이 왜 그래?
+일상 표현|It's not a big deal.|별일 아니야.
+일상 표현|I'm on it.|내가 처리할게.

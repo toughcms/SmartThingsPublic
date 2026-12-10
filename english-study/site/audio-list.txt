@@ -7816,6 +7816,253 @@ c5f28427	There is no substitute for hard work.
 5e54644a	It's fine to celebrate success, but it is more important to heed the lessons of failure.
 60fb1856	Only those who dare to fail greatly can ever achieve greatly.
 82ec03dc	Failure will never overtake me if my determination to succeed is strong enough.
+e83f423b	Long time no see!
+6744c9d1	How have you been?
+20c21b6c	Not much. How about you?
+b2b8101e	I'm doing well, thanks.
+4032b5ce	Have a good day!
+1e10fbd5	Take care of yourself.
+0482d021	Say hi to your parents for me.
+b32d5c18	It was nice talking to you.
+fdcfc895	I have to get going.
+98d53f49	Good to see you again.
+1870ca19	Good night. Sleep well.
+bd2dcde4	Welcome back home!
+b025d597	Let's keep in touch.
+16ee4213	Sorry I'm late.
+dfba5b9c	Thanks for coming.
+326f5deb	Thank you so much.
+ab09505e	I really appreciate it.
+91404f7d	You're welcome. Anytime.
+4404bd69	No problem at all.
+4a35d147	I'm so sorry.
+21e6b1a6	It's my fault.
+6aec2b7f	That's okay. Don't worry.
+3401a601	No worries. It happens.
+4731f48e	I didn't mean it.
+3513ceb3	Excuse me, can I get through?
+41508dd5	Thanks for your help.
+723c889d	Can I get a large latte?
+96a8e24f	For here or to go?
+fdd9864a	To go, please.
+96c122b8	Can I have it with less ice?
+ec4a028a	Is there free Wi-Fi here?
+2d80b080	What's the password?
+2a4c636c	Can I get a refill?
+320f028a	I'll have the same.
+6a371a51	Could I get some water?
+a023fe09	Can I get a decaf, please?
+0bd22ebf	A table for two, please.
+e8c318c3	Do you have a reservation?
+0ea06fd7	I need a few more minutes.
+74b6650e	What do you recommend?
+6521362e	I'll have the steak.
+2c53909e	I'd like it medium, please.
+f959ddc6	Not too spicy, please.
+9f9971d3	Can we get the check, please?
+79da59f3	It's on me.
+85568c04	Can I get this to go?
+4f2d76e4	I'm full. I can't eat anymore.
+753fcc6d	I'm starving. Let's eat.
+5b598a0a	Could we have some more napkins?
+64f7c21d	Everything was great, thanks.
+e3a0c2ca	Is the tip included?
+6dde8d93	How much is this?
+216638cf	I'm just looking.
+8e88da8b	Can I try this on?
+f07c84e0	Where is the fitting room?
+11eab175	Do you have this in a smaller size?
+8b565bdd	Do you have it in black?
+098dafb5	It's too expensive.
+d0821ed4	Is this on sale?
+72aa19b1	I'll take it.
+0eef8f4a	Can I get a receipt?
+cbfc5d95	I'd like to return this.
+b2607bea	Can I exchange this?
+7bbc98d5	Do you need a bag?
+e782887d	It doesn't fit me.
+3b17ba3d	It looks good on you.
+c728665b	What time do you close?
+2f54020f	Where can I find the milk?
+33129912	Can you gift wrap it?
+44439646	Excuse me, where is the subway station?
+142a75f9	How do I get to City Hall?
+db097bc3	It's just around the corner.
+ef6c0e16	Go straight for two blocks.
+df2528b3	Turn right at the traffic light.
+55ab2237	It's on your left.
+bde2f71e	Can I walk there?
+9c6c8bbf	I think I'm lost.
+24a2cde6	Can you show me on the map?
+24cdc92f	Which bus goes downtown?
+766d2a62	Where should I get off?
+de38baa3	How long does it take?
+e02e3c3f	It's next to the bank.
+e0955764	Sorry, I'm not from here.
+ed1f408b	Where can I get a taxi?
+d5282a5f	Please take me to this address.
+fb6095b7	Can you stop here, please?
+d8db91e5	Keep the change.
+226cbef8	Is this the right bus for the airport?
+64ab0c08	When is the next train?
+58218f21	One ticket to Busan, please.
+00601c6f	The traffic is terrible today.
+dff21f7e	The train is delayed.
+944b368c	Where can I park?
+745b0184	I'll pick you up at seven.
+f971bc47	Can you give me a ride?
+d1a382b8	I'm on my way.
+250bcfc8	Hello, who's calling?
+279dff46	Can I speak to Mr. Kim?
+6fe1a5df	He's not here right now.
+e7fd9bae	Can I take a message?
+b29f7c8f	I'll call you back.
+b86fe016	Sorry, wrong number.
+4a52d2fe	I can't hear you very well.
+f0f208e4	You're breaking up.
+45fce4f4	My battery is about to die.
+a9e8d7b5	Text me when you get there.
+d399b961	Can you speak a little louder?
+d592eec6	I missed your call.
+4e03e952	Let's talk later.
+43b6d293	Thanks for calling.
+16b44b7d	Mom, I'm home!
+eb653212	Dinner is ready.
+0692849c	Can you turn off the light?
+3a52c08f	Turn down the TV, please.
+c8fbee86	Where's the remote?
+1711536b	It's your turn to do the dishes.
+db98210d	I'm going to take a shower.
+b12cc1fb	Time to wake up!
+efdfc491	Hurry up, or we'll be late.
+389a9cd2	Have you seen my keys?
+34a3f4a9	Can you take out the trash?
+37ef59d1	Clean up your room.
+0457a78e	I'm going to bed.
+3da23855	Can you pass me the salt?
+94adc50e	The Wi-Fi isn't working.
+18125cde	I'll be back soon.
+9b787492	Make yourself at home.
+b0696849	I'm running late.
+752b20c6	Can we reschedule?
+acee3473	Let me check my schedule.
+3bd6e09e	I'm off today.
+460a1dc8	I have a lot of work to do.
+7c8a8d06	Can you help me with this?
+bf7e7d07	What's the deadline?
+9bc91c4d	I'll finish it by tomorrow.
+b9b0dbc8	Good job on the presentation!
+387ae993	I have an exam tomorrow.
+89acc8b4	Can I borrow your notes?
+42858fb8	Could you say that again?
+434f6219	Class is over.
+cd0d266e	See you at work tomorrow.
+196e5c83	I'm so happy for you!
+6da98727	I'm bored. Let's go out.
+168a4e0f	I'm nervous about the interview.
+acd4107b	I'm excited about the trip.
+f74524ff	That's too bad.
+9e2532fc	I'm so proud of you.
+d94e07d8	I'm a little upset.
+1c11ce05	Calm down and take a deep breath.
+1ed9b45a	Cheer up! It's not the end of the world.
+613f09eb	You made my day.
+10919a75	I'm in a good mood today.
+21239fa8	I'm not in the mood.
+6b6021c3	That's amazing news!
+5f6d50eb	I miss you.
+1540d3b7	I'm sorry to hear that.
+df325717	Good for you!
+7af75a69	Really? Are you serious?
+64684ab1	You're kidding me!
+56fd7118	I know, right?
+5c8f4138	Me too. I feel the same way.
+b91bb323	Me neither. I don't like it.
+56232a9a	Exactly. That's what I mean.
+b8516454	I'm not sure.
+748f6168	That's a good idea!
+0f83a993	Sounds good to me.
+9c9adee0	Sure, why not?
+4d20c659	Okay, fair enough.
+ea3af708	Tell me about it.
+7b5c9de1	I see what you mean.
+71d08e48	No way! That's crazy.
+5778f1cf	That's true. You're right.
+8757529b	What are you doing this weekend?
+07c5b7ae	Let's meet at six.
+2b6544b5	Where should we meet?
+8fcf8a04	How about Saturday?
+4fdf4739	That works for me.
+1b9aee6b	I can't make it today.
+3d9dfddf	Do you want to come with me?
+65b94488	Count me in!
+abdb0a2b	Let me know.
+637931aa	I'll be there.
+f2c700a8	Don't be late.
+b8f2f60f	Let's do it again sometime.
+ca8c8ef4	It's so hot today.
+107f6b01	It's freezing outside.
+b5c95c33	It looks like rain.
+6f169df3	It's raining cats and dogs.
+0a0734c6	What's the weather like?
+cc707cce	It's a beautiful day.
+9425b8e6	It's getting cold.
+fe0d1eb4	Bring a jacket.
+4563600e	The snow is really pretty.
+a83fb6e2	It's very humid today.
+44cf5580	I don't feel well.
+d65d1a25	I have a cold.
+256ddcd4	I think I have a fever.
+b842debc	I hope you feel better soon.
+365f6d83	Where is the nearest pharmacy?
+7a8d9cb9	I need to make an appointment.
+439d98d2	I hurt my back.
+6d709def	Are you okay?
+ab921883	Bless you! Do you need a tissue?
+6da973b3	I didn't sleep well last night.
+c5056980	I'd like to check in.
+85080020	I have a reservation under Kim.
+38be6e8d	What time is checkout?
+5c54c137	Can I leave my bags here?
+432a2145	Is breakfast included?
+0ea0ec97	Could you take a picture of us?
+f277b581	Where is the restroom?
+b40cda16	How much is the entrance fee?
+de487577	Can I have a window seat?
+b9edb589	My flight was canceled.
+b5bdf9ec	I lost my passport.
+cf7c09bd	What do you recommend around here?
+1604efb4	I'm here on vacation.
+16a19381	I'm staying for a week.
+e6fb31ad	Could you help me, please?
+4cb1cfc0	Do you mind if I sit here?
+86d524d0	Can you hold this for a second?
+83132d14	Would you like some help?
+9fff1920	Can you open the window?
+18888d69	Please wait a moment.
+fc1aba0a	Could you write it down?
+053c9cf6	Can you speak more slowly?
+f35d9009	How do you spell that?
+6cae8e11	Can I ask you something?
+17e8e791	I need your advice.
+8e53ea36	Leave it to me.
+89c32254	It's almost noon.
+db4dd838	Hurry up! The movie is starting.
+22a86a18	Take your time.
+b6980d95	Watch out! There's a car coming.
+f1ca37f5	Be careful. The floor is wet.
+083842aa	Wait for me!
+41201124	Here you are.
+e13d297e	Please, after you.
+b2ce2a33	Help yourself to some cookies.
+fb54ce6f	It's up to you.
+53dcc806	Just a minute.
+5c193706	Good luck on your test!
+714dcaa3	You can do it!
+d951b2e9	Let's get started.
+69784847	What happened to your arm?
+5afe9b4a	It's not a big deal.
+7e7ba43c	I'm on it.
 b56ab0e5	I have two older brothers.
 ded893ac	She has a really nice smile.
 b5d6d4d8	Do you have a pen I can borrow?
@@ -8157,7 +8404,6 @@ a63fd02e	She took a deep breath and opened the door.
 3326421c	I'm going to take a bath.
 c152179f	He took a short trip to the mountains.
 a993607c	We took turns driving the car.
-0ea0ec97	Could you take a picture of us?
 eabf79ec	She took hundreds of photos on her trip.
 d52ef0f9	Can I take a photo here?
 aee6b572	He takes beautiful pictures of nature.
@@ -8174,7 +8420,6 @@ dbdbb19d	He took the driving test three times.
 1fe5a068	He took piano lessons as a child.
 b1d773ba	How many classes are you taking this term?
 d7492a54	Who will take care of your dog?
-1e10fbd5	Take care of yourself.
 343c27f7	I'll take care of everything.
 da82de16	Who takes care of your parents?
 c9752e57	She took good care of my plants.
@@ -8324,7 +8569,6 @@ feb02f7e	Let's go to the beach this weekend.
 e64fe802	Let's meet at the coffee shop at three.
 c5f3bfbc	Let's try something new today.
 697ff607	Let's not waste any more time.
-d951b2e9	Let's get started.
 8c1ce83f	Let's order pizza tonight.
 ce86a573	Let's go for a walk.
 2653d4bb	Let's talk about it tomorrow.
@@ -8333,7 +8577,6 @@ bbc22228	Let's celebrate!
 aaf2e7c8	Let's see what happens.
 57d1e081	Let me help you with that.
 f50d7898	Let me think about it.
-acee3473	Let me check my schedule.
 6c9b8aac	Let me ask you something.
 aeafd9c6	Let me carry that for you.
 7a13a29c	Let me see. I think it's this way.
@@ -8640,7 +8883,6 @@ ce6cbf3d	Keep your eyes open.
 0c509532	Sorry to keep you waiting.
 f58cf280	We kept the windows open all night.
 c7ca7282	The music kept us awake.
-d8db91e5	Keep the change.
 42021681	Exercise keeps your heart healthy.
 832a77a6	Keep the door locked at night.
 f9321e86	I'm sorry I kept you up so late.
@@ -9026,7 +9268,6 @@ f3ac0697	Ah. That's my workout. I jump rope every night.	MALE
 24e62104	It's the only time I have.	MALE
 4772447e	Could you maybe do it in the morning? Or on a mat?
 107ac26d	A mat is a great idea. I'll get one tomorrow.	MALE
-326f5deb	Thank you so much.
 f01f42f6	Sorry again. Want some cookies? I bake when I can't sleep.	MALE
 e137f118	Karen, I think this package is yours. It came to my door.	MALE
 024b5616	Oh, thank you! I've been waiting for this all week.

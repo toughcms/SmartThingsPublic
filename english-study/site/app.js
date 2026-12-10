@@ -273,16 +273,16 @@ function corePool(){const s=st.verbs;return s.cq==='all'?CEX:CEX.filter(x=>x.v.v
 function coreVerbs(){
  const s=st.verbs,wrong=Object.keys(P.wrong).sort((a,b)=>P.wrong[b]-P.wrong[a]).filter(cvMap.has);
  if(!['learn','quiz','order','review'].includes(s.tab))s.tab='learn';
- main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">가장 많이 쓰는 동사 10개의 여러 가지 쓰임을 예문으로 배우고, 빈칸·쓰임 퀴즈와 문장 배열로 직접 적용해 봐요.</p>'+
+ main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">가장 많이 쓰는 동사 10개의 여러 가지 쓰임을 동사마다 예문 100개로 배우고, 빈칸·쓰임 퀴즈와 문장 배열로 직접 적용해 봐요.</p>'+
   vlvSeg()+seg('tab',[['learn','활용 학습'],['quiz','빈칸 · 쓰임 퀴즈'],['order','문장 배열'],['review','오답 복습'+(wrong.length?' '+wrong.length:'')]],s.tab,true)+'<div id="body"></div></div>';
  const body=$('#body');
  if(s.tab==='learn'){
   const v=CV.find(x=>x.v===s.cv)||CV[0];
   body.innerHTML='<div class="cvs">'+CV.map(x=>'<button data-cv="'+x.v+'" aria-pressed="'+(x===v)+'">'+x.v+'</button>').join('')+'</div>'+
-  '<div class="cvhead"><div><b>'+esc(v.v)+'</b><span>'+v.forms.map(esc).join(' · ')+'</span></div><p>'+esc(v.ko)+'</p></div>'+
+  '<div class="cvhead"><div><b>'+esc(v.v)+'</b><span>'+v.forms.map(esc).join(' · ')+'</span></div><p>'+esc(v.ko)+'</p><p class="cvn">쓰임 '+v.uses.length+'가지 · 예문 '+v.uses.reduce((a,u)=>a+u.ex.length,0)+'개</p></div>'+
   '<p class="mut" style="font-size:13px;margin:0 0 10px">예문의 단어를 길게 누르면 뜻과 발음이 나와요.</p>'+
   '<div class="uses">'+v.uses.map((u,k)=>'<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><b>'+esc(u.m)+'</b><span class="pat">'+esc(u.p)+'</span></div></div>'+
-   u.ex.map(e=>{const x=cexBy.get(e[0].replace(/[\[\]]/g,''));return '<div class="uex"><div><p class="en">'+x.raw.split(' ').map(w=>'<span class="wd">'+esc(w).replace(/\[([^\]]+)\]/,'<b>$1</b>')+'</span>').join(' ')+'</p><p class="ko">'+esc(x.ko)+'</p></div>'+sayBtn(x.en)+'</div>'}).join('')+'</div>').join('')+'</div>'+
+   u.ex.map((e,j)=>{const x=cexBy.get(e[0].replace(/[\[\]]/g,''));return '<div class="uex'+(j>=3?' more':'')+'"><div><p class="en">'+x.raw.split(' ').map(w=>'<span class="wd">'+esc(w).replace(/\[([^\]]+)\]/,'<b>$1</b>')+'</span>').join(' ')+'</p><p class="ko">'+esc(x.ko)+'</p></div>'+sayBtn(x.en)+'</div>'}).join('')+(u.ex.length>3?'<button class="umore" data-act="usemore">예문 '+(u.ex.length-3)+'개 더 보기 ▾</button>':'')+'</div>').join('')+'</div>'+
   '<div class="row" style="margin-top:16px"><button class="primary" data-act="cvquiz">'+esc(v.v)+' 퀴즈 10문제</button><button data-act="cvorder">'+esc(v.v)+' 문장 배열</button>'+
   (CV.indexOf(v)+1<CV.length?'<button data-cv="'+CV[CV.indexOf(v)+1].v+'">다음 동사 '+CV[CV.indexOf(v)+1].v+' →</button>':'')+'</div>';
   return;
@@ -632,6 +632,7 @@ document.addEventListener('click',e=>{
  switch(b.dataset.act){
   case 'next':clearTimeout(quiz.t);quiz.i++;drawQuiz();break;
   case 'rslow':say(Q[qIdx()].en,.7);break;
+  case 'usemore':{const u=b.closest('.use'),n=u.querySelectorAll('.uex.more').length;u.classList.toggle('open');b.textContent=u.classList.contains('open')?'접기 ▴':'예문 '+n+'개 더 보기 ▾';break}
   case 'cvquiz':st.verbs.cq=st.verbs.cv;st.verbs.tab='quiz';redraw();window.scrollTo(0,0);break;
   case 'cvorder':st.verbs.cq=st.verbs.cv;st.verbs.tab='order';redraw();window.scrollTo(0,0);break;
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;

@@ -7818,147 +7818,981 @@ c5f28427	There is no substitute for hard work.
 82ec03dc	Failure will never overtake me if my determination to succeed is strong enough.
 b56ab0e5	I have two older brothers.
 ded893ac	She has a really nice smile.
+b5d6d4d8	Do you have a pen I can borrow?
+0ed6f4ea	We have a big garden behind the house.
+bbb496e7	He has three cats and a dog.
+4c85444a	I don't have any cash on me.
+3a4e9451	She had long hair when she was young.
+91e686c8	This hotel has a great view of the ocean.
+6439b789	I have an idea. Let's ask the teacher.
+aebaee3d	They had no choice but to wait.
+720e7329	Does your phone have a good camera?
+920b8da9	I have a meeting at three o'clock.
+862f0bcb	We don't have enough chairs for everyone.
+df8f7191	She has a good sense of humor.
+e2d3e466	Do you have time for a quick coffee?
 3c9267ed	We usually have breakfast at seven.
 c1b2bd63	Let's have lunch together tomorrow.
+2d51f0bf	What did you have for dinner?
+756b631c	I'll have the chicken salad, please.
+e1f67336	Would you like to have some coffee?
+fa0574d2	We had pizza for lunch today.
+f5444a41	She usually has a glass of milk before bed.
+85f630a9	Let's have dinner at that new restaurant.
+686d02d8	I had a big breakfast, so I'm not hungry.
+47a6281b	Can I have another piece of cake?
 f99dcd67	Did you have a good time at the party?
 60622363	We had a long talk last night.
+bc3f62f5	Have fun at the concert!
+36ece3bf	We had a great time in Hawaii.
+73415143	Have a nice weekend!
+e36790cc	I had a really bad day at work.
+0697c2a3	Did you have a good trip?
+1b2c7419	They had an argument about money.
+1679a669	We had a lot of fun at the beach.
+87b278f9	I hope you have a wonderful birthday.
 ca334322	I have to finish this report by Friday.
 3f170d3e	You don't have to come if you're busy.
+6c4f5b64	I have to get up early tomorrow.
+451b7e3a	She has to work this weekend.
+7e421a90	We had to cancel our trip because of the rain.
+2b83fd22	Do I have to wear a suit?
+7d738247	You have to try this soup. It's amazing.
+264fc41f	He doesn't have to pay for the ticket.
+d5b1b7eb	I'm sorry, I have to go now.
+2fec7c8c	Did you have to wait long?
 fef25063	I'll have my assistant call you back.
 d70ae8b7	The teacher had us read the story out loud.
+4dab701b	I'll have someone check your room.
+bfbe5b85	The boss had me work late again.
+a8233ede	She had the waiter bring another glass.
+d8a409fb	We'll have the technician look at it tomorrow.
+69222ea7	The coach had us run ten laps.
+9c50fafd	I'll have my secretary send you the details.
 7907cbbb	I had my hair cut yesterday.
 f9ff8e75	We need to have the car fixed.
+094cc4ec	I'm going to have my eyes checked.
+40ad4749	She had her dress made for the wedding.
+e2e0a603	We had the house painted last summer.
+73dd1552	You should have that tooth pulled.
+93ef88d9	He had his car washed yesterday.
+25d7cdcc	Where do you have your hair done?
 1a9ae762	I have never been to Paris.
 d7dfc2b5	She has lived here for ten years.
+371804cc	I have just finished my homework.
+fca393e0	She has already left for work.
+8aa3dc0f	We have known each other since high school.
+bc740758	Have you ever eaten sushi?
+8eea3dcc	He has never seen snow.
+37d1bc5c	I have lost my keys again.
+e1655a6b	They have lived in Seoul for five years.
+8956b9e1	Has anyone seen my glasses?
 bf9ef468	He has a cold, so he's staying home.
+14b038a9	I think I have the flu.
+d2336856	She has a sore throat today.
+038fc0ef	Do you have a fever?
+63232d02	He had a stomachache after lunch.
+984a33a0	I have a toothache, so I can't eat.
+bc75c0e7	My son has a runny nose.
+19781020	Can I have a look at your notes?
+4a0e39ba	Let me have a try.
+9dd5976c	We had a quick chat after the meeting.
+5107dc16	Why don't you have a rest?
+74276a59	I'll have a think and call you back.
+43737b9b	She had a long bath after work.
+952c7ef8	Come and have a seat.
+89943e36	I have trouble sleeping these days.
+7915c066	She had difficulty finding a job.
+fb0a1fd7	Did you have any trouble getting here?
+4de4bc42	He has trouble remembering names.
+def9bf89	We had a hard time finding a parking spot.
+1d3e6f09	Many students have difficulty speaking English.
+5c618c27	I had no problem understanding him.
+bfd247cb	We're having a party on Saturday.
+b3996645	My sister just had a baby girl.
+4f31a853	The school has a festival every spring.
+c5fd2603	They had a small wedding in the garden.
+6a74ac44	We have a family meeting every Sunday night.
+4408ea35	Let's have a barbecue this weekend.
 0011b8ba	I got a message from my sister.
 f8543545	She got a new job last month.
+e729c35a	Did you get my email?
+26156e55	He got a good grade on the test.
+e5d44c3c	I got a birthday card from my aunt.
+5bf4ea0b	You'll get a discount if you pay in cash.
+c03d7772	She gets a lot of phone calls at work.
+23f8e16f	Where did you get that idea?
+b64c32f9	I got a ticket for speeding.
+fb9fa00a	We finally got permission to leave early.
+f8beb0f9	How much sleep do you get a night?
+46e2e665	I got the job!
+3a2eeef7	I get paid on the 25th of every month.
+df8e3c27	She got first prize in the contest.
 205f3d52	Can you get some milk on your way home?
 d3eb755b	I'll get you a coffee.
+9fbf3639	I need to get a new pair of shoes.
+b4a86eb5	Could you get me a glass of water?
+86357dbc	Where did you get that jacket?
+9c6e351a	Let me get my bag. I'll be right back.
+6d746332	He got his wife flowers for their anniversary.
+7ca64510	I'll get the tickets online.
+7d1d18f9	Can I get you anything to drink?
+003c1a25	She went to get some bread from the bakery.
 35eee0ca	What time did you get home last night?
 b4a285b4	How do I get to the station from here?
+ac086188	We got to the airport just in time.
+61feb278	Call me when you get there.
+7beb86d9	It took us two hours to get here.
+8bafd0ea	What time do you usually get to work?
+8d35bee8	I got home around midnight.
+11e7926b	How can I get to the museum?
+060522a1	We'll get there in ten minutes.
+2c3ab7be	She got back from her trip yesterday.
 b4a80f41	It's getting dark outside.
 c84e29c0	Don't get angry. I was only joking.
+9bd55862	I'm getting hungry. Let's eat.
+547ab069	It gets cold here in winter.
+89a29f0d	He got really upset about the news.
+8f337bdf	Hurry up! We're getting late.
+db596b87	My grandfather is getting older.
+5dd0ceec	Don't get nervous. You'll do fine.
+1c0d46f0	She got married last year.
+af04e061	The traffic got worse after six.
+617a0f53	Get well soon!
+fa0d67bd	Don't get too close to the fire.
+3ef845fa	The kids got bored after an hour.
 24e5096a	I don't get it. Can you explain again?
 277fc16a	Everyone laughed, but I didn't get the joke.
+79426b2e	Do you get what I mean?
+75541939	Now I get it! Thanks.
+abeb6b82	I don't get why he's so angry.
+7cec1bbf	Sorry, I didn't get your name.
+eef12289	She finally got the point.
+b2513512	I get it. You need more time.
+a7579586	I didn't get what she said. Did you?
 3d539bcb	I need to get my phone repaired.
 267f9d1f	She got her nails done for the wedding.
+63ed44f2	I got my car fixed last week.
+5d5b3015	You should get your eyes tested.
+4336021e	Where can I get this printed?
+90058da8	She gets her hair cut every month.
+c4eb46fd	We need to get the roof repaired.
+d0f2855c	I'll get it done by tomorrow.
 039f13aa	I finally got my son to eat vegetables.
 28eb12f4	Can you get him to call me?
+3a6aa6aa	I can't get the baby to sleep.
+39f3c5da	She got her friend to help her move.
+887da227	How did you get him to agree?
+70664f91	Try to get your kids to read more.
+6f9255c5	We couldn't get the car to start.
 6505daf9	I get up at six every morning.
 b1080361	Do you get along with your coworkers?
+acb20eeb	What time did you get up today?
+06dffd8c	My brother and I get along well.
+675f1753	Please get in the car.
+912c66c3	We got off the bus at the last stop.
+b0305c3d	How do you get over a breakup?
+1a8f354e	I need to get rid of these old boxes.
+400ecbdf	She got on the train at Busan Station.
+3ff9dde7	Let's get together this weekend.
+6cf2c061	It's hard to get out of bed on Monday.
+0364e709	I'll get back to you tomorrow.
+73becb59	Let's get a taxi to the station.
+7ebca6cd	I have to get the last train home.
+234c67ec	We got the bus right outside the hotel.
+12f2c4b8	You can get a bus from here to downtown.
+881db763	I got a cold from my son.
+494a6c02	Wash your hands so you don't get sick.
+28660fe8	He gets headaches when he's tired.
+110bbcca	She got the flu last winter.
+9eac4802	I didn't get a chance to say goodbye.
+10eae7fa	If you get the chance, visit Jeju Island.
+032065fa	We got to meet the author after the talk.
+02316fb5	When do I get to see the results?
+53b9f58a	You get to choose the movie tonight.
+ed2dbdc2	Can you get the phone? My hands are wet.
+bfb20860	Someone's at the door. I'll get it.
+6bc87fc6	Could you get the lights, please?
 e66829c0	My mom makes the best pancakes.
 73d5147e	Let me make some tea for you.
+430d9ec4	I'll make dinner tonight.
+c27a5682	She made a cake for her daughter's birthday.
+839cc028	This table is made of wood.
+d61cf6af	Can you make a copy of this page?
+75bd37c6	My grandmother made this blanket by hand.
+6da70179	They make cars in this factory.
+0d66ffdb	He made a list of things to buy.
+97bf0427	Let's make a snowman!
+2a95dcb5	I'm making a photo album for my parents.
+490c448d	Who made this mess?
+71f32592	The kids made a card for their teacher.
 49ef23cb	My parents made me clean my room.
 bc2e9fb4	Don't make me wait too long.
+9e0810f1	The movie made me cry.
+d3512e2e	Don't make me laugh.
+13b1da62	My mom always makes me eat my vegetables.
+e5726875	What makes you think that?
+736d54fe	The teacher made us stay after school.
+214fb1ef	You can't make him change his mind.
+d227dbbc	The smell of bread makes me hungry.
+e6c7f6d8	What made you decide to study English?
+d5bb9c54	Nobody can make you do anything you don't want to.
 5f3c4879	Your letter made me so happy.
 c5cc9e10	This song always makes me sad.
+6674d725	Exercise makes you stronger.
+af7e1514	Don't make him angry.
+07737c3b	The news made everyone nervous.
+97f04f7d	Let's make this room a little brighter.
+8610f5e2	His jokes always make the class fun.
+4bdfe8ae	You make me so proud.
+117e6b65	Too much salt makes the soup bitter.
+ad352c29	Your help made my job much easier.
+863ff026	Please make yourself at home.
 46f79384	Everyone makes mistakes sometimes.
 43e0470e	We need to make a decision today.
+a78518ad	Let's make a plan for the weekend.
+4884f5c6	I made a big mistake.
+403548cd	Did you make a reservation?
+dc14b9b6	She made a promise to call every week.
+e420adf8	We need to make a few changes.
+2cdd716b	He made a phone call to his lawyer.
+82bcbe0f	I made an appointment with the dentist.
+09f01a4e	Can I make a suggestion?
+2f9d6070	Try not to make any noise.
+37515b16	She made a good impression at the interview.
+d19e9e4b	They made an effort to be on time.
+d91d7939	I'd like to make a complaint.
+011f9796	He made an excuse and left early.
 93bb57d7	He makes a lot of money as a lawyer.
 3de6bd1c	How much do you make a month?
+573ec320	She makes more money than her husband.
+e2d2e0fe	It's hard to make a living as an artist.
+1a3c422a	They made a profit in the first year.
+051141e8	He made a fortune selling software.
+5a79aabf	You can make extra money on weekends.
 f127b856	We made it! We're just in time.
 6c7b12ed	Sorry, I can't make it to dinner tonight.
+890dd778	I don't think I can make it on time.
+03d74f15	Congratulations! You made it!
+40d47541	Can you make it to my party on Friday?
+c9ccbae5	The doctors said he might not make it.
+a937f901	We made it to the top of the mountain.
+7fbf9abc	I'll try to make it, but I can't promise.
 c298f4c8	I'll make sure he gets the message.
+ac0502b5	Make sure you take your passport.
+a961daea	Please make sure the windows are closed.
+23d77974	I made sure everyone had a seat.
+b414d775	Make sure to drink plenty of water.
+a85f3db2	Can you make sure the kids brush their teeth?
 c3b6c836	They had a fight but made up the next day.
 1f86db76	He made up an excuse for being late.
+1edc9979	Are you two going to make up?
+57c80666	That story isn't true. He made it up.
+b9c3bc29	Kids sometimes make up imaginary friends.
+71f4c1f2	Let's kiss and make up.
+143ba93a	I need to make up my mind by tonight.
+08fc6a1a	Make your bed before you go to school.
+53988b74	I'll make some coffee. Do you want some?
+35c2fa37	Who made this tea? It's delicious.
+bea0176d	She makes her bed every morning.
+01113047	Can you make me a sandwich?
+5c860869	It's easy to make friends at this school.
+57f2c825	Small changes can make a big difference.
+d04b902e	She made a lot of friends at camp.
+b148400c	Does it make sense to you?
+63f51db6	That doesn't make any sense.
+da0eeab3	He made fun of my accent.
+b83f752d	Don't make a fuss about it.
+27eec8c8	We should make the most of this sunny day.
+7781ad62	The baby is making funny noises.
+8799d523	We made good progress today.
+1a22154e	She'll make a great teacher.
+4e17de06	Two and two make four.
+803f805b	They make a nice couple.
+59c362e5	This old box will make a good table.
+108e63bd	He would make a good father.
 45ff0d93	Don't forget to take an umbrella.
 f9c2bae6	I take my kids to school every morning.
+c7fa1602	Can you take this package to the post office?
+c620d483	I'll take you to the station.
+6f009c70	She took her mother to the hospital.
+f1aabcc4	Take your coat. It's cold outside.
+66d5b710	Who took my pen?
+274ca0f5	He takes his lunch to work every day.
+7bf1bb3a	Let me take your bag.
+abfaacf9	We took the kids to the zoo on Sunday.
+9e8f6577	Can I take you out for dinner tonight?
+a1b920b0	The waiter took our plates away.
 6021ed82	It takes twenty minutes to walk there.
 d9ee5174	How long did it take you to finish?
+35c892d2	It took me three years to learn Spanish.
+a208824e	How long does it take to get to Busan?
+a415d9d9	The repairs will take about a week.
+0fe4afd2	It won't take long.
+ef59ff6b	It takes time to make new friends.
+fac08add	The flight took twelve hours.
+06c60f99	It takes about an hour to cook.
+8f167edb	Take your time. There's no rush.
 d7dd1787	Let's take a taxi. It's raining.
 1bee4c08	I usually take the subway to work.
+e41e9b6a	We took the train to Gangneung.
+16c4a355	You can take bus number 12 from here.
+200b4870	I took an early flight to Jeju.
+75468719	Should we take a taxi or walk?
+75830e34	She takes the bus to school every day.
 3a6124b7	Take this medicine twice a day.
 f6478bdc	Did you take your vitamins today?
+4e771991	Don't forget to take your pills.
+3fc39437	I took some medicine for my headache.
+c17daa0b	How often should I take this?
+65c61fa0	He takes vitamins every morning.
 92a4b5ed	Let's take a short break.
 def93c7f	I took a shower and went to bed.
+23f53b76	I need to take a nap.
+a63fd02e	She took a deep breath and opened the door.
+82969812	Take a look at this!
+72931414	You should take a day off.
+114c6168	He took a long vacation last summer.
+74567085	Can I take a quick look?
+3326421c	I'm going to take a bath.
+c152179f	He took a short trip to the mountains.
+a993607c	We took turns driving the car.
 0ea0ec97	Could you take a picture of us?
 eabf79ec	She took hundreds of photos on her trip.
+d52ef0f9	Can I take a photo here?
+aee6b572	He takes beautiful pictures of nature.
+e8f9430c	Let's take a selfie together.
+ce963335	I took this picture in Paris.
+e9ff091c	Please don't take pictures inside the museum.
+18150ac0	Let me take a quick photo of the menu.
 36c9f687	I'm taking a cooking class this month.
 dbdbb19d	He took the driving test three times.
+81054102	I'm taking English lessons online.
+4640d8e2	She took a yoga class last year.
+6020b854	When do you take your final exams?
+0d5cc6fe	You have to take a test to get a license.
+1fe5a068	He took piano lessons as a child.
+b1d773ba	How many classes are you taking this term?
 d7492a54	Who will take care of your dog?
 1e10fbd5	Take care of yourself.
+343c27f7	I'll take care of everything.
+da82de16	Who takes care of your parents?
+c9752e57	She took good care of my plants.
+f788de91	Don't worry. We'll take care of it.
+045510a5	Nurses take care of sick people.
+0f8578c8	I'll take care of the bill.
+8144ae33	I took the job in New York.
+ba5f2d41	Do you take credit cards?
+1e65fcf0	Please take a seat.
+a148bc52	I'll take it. How much is it?
+6dad8e84	She took my advice and called him.
+4467a846	Don't take it personally.
+ef586737	Should I take the job offer?
+677fcbc6	He can't take a joke.
+43cab37b	It takes courage to say sorry.
+c0f4fcfc	This sofa takes up too much space.
+47227efc	It took a lot of work to fix the house.
+9fa1bb04	It takes two to tango.
+e62cfb3c	It took all my strength to open the jar.
+58dfeaac	Please take off your shoes.
+f580c7b5	The plane will take off in ten minutes.
+125d9ec1	He took off his jacket and sat down.
+7d156796	Her career really took off last year.
+86af8839	Can you take off your hat, please?
+5fac5d20	She takes after her father.
+770cfe51	Who will take over when you retire?
+05172d9a	He took over the family business.
+29e223f8	Sometimes you have to take a risk.
+c6c37b1d	The city took action to clean the river.
+d71f280f	Don't take any chances.
+9c451929	Let's take it one step at a time.
+f4f90735	Take it easy. Don't work too hard.
+8a5bc4f8	We need to take steps to save energy.
 7a8ba2de	What do you do on weekends?
 a33df3a7	I have a lot of work to do today.
+6b5ff3e8	What are you doing right now?
+49b1993a	I have nothing to do today.
+86e3e2f5	She does yoga every morning.
+0dabf249	Let's do something fun this weekend.
+c17337a4	I'll do my best.
+0b7db63f	He did nothing all day.
+8ade14eb	What should I do now?
+206b56e1	We did a lot of sightseeing in Rome.
+03ed5c85	Are you doing anything tonight?
+95f7cd81	I can't do this alone.
+56db5e36	I did some research before buying the car.
+193a45ea	Can you do that again? I missed it.
 45f3ff2b	I'll do the dishes after dinner.
+4b7c1234	Who's going to do the laundry?
+20b8b15c	I did the shopping this morning.
+0b91bba4	He does the cooking, and she does the cleaning.
+7bba8c3e	Have you done your homework yet?
+0b10d5c7	I need to do some housework.
+8d9cdc4b	She did her hair before the party.
+8dfe4278	Do your homework before you play games.
+5ce2da3a	Let's do the dishes together.
+9399f63d	I usually do the ironing on Sundays.
+4318a66c	She does the grocery shopping on Mondays.
 0de8b679	Do you like spicy food?
 9842c0e4	Where does she live?
+5c405366	Do you know her?
+2869bdb7	Did you sleep well?
+d720d9f9	I don't know what to say.
+3e2e7e89	Does this bus go downtown?
+bc64f7c2	We didn't see anything.
+b509cfba	Why did you call me?
+931b897c	He doesn't like horror movies.
+28b8464d	Do you have any brothers or sisters?
+787f12b4	Where did you buy that?
+32752a28	How did you know that?
 20d531bd	I do love this song!
 88071b86	He did call you. He left a message.
+c8e387ee	I do remember you!
+4042ea43	You do look tired today.
+3468406d	She does work hard, doesn't she?
+873264b7	I did lock the door. I'm sure.
+0d79ff68	Do come in and sit down.
+d81de46d	We do need a bigger car.
+ba132862	I do hope you can come.
 129c08c0	How are you doing these days?
 80114306	She did really well on the exam.
+e1d8d073	How is your mother doing?
+ea23b7ee	You're doing great! Keep going.
+3111a509	Our business is doing well this year.
+c932849b	How did you do on the test?
+2abe9a36	He's doing much better after the surgery.
+622853e7	The team did badly in the first half.
+6b3efd82	Well done!
+2d787e26	How's your new puppy doing?
 e7f5863e	"I love coffee." "So do I."
 3938efad	"Who broke the window?" "Tom did."
+5ef468b3	"Do you like jazz?" "Yes, I do."
+997365c7	She runs faster than I do.
+1193f5bb	"I didn't go." "Neither did I."
+8baa7f96	He said he would call, and he did.
+767f0191	"Who wants ice cream?" "I do!"
+efeb673f	You know more about it than I do.
+fbbeadc2	"I need a break." "So do I."
 d07b3453	Thanks for doing this for me.
+96d45baa	Could you do me a big favor?
+14c1ce15	A little exercise will do you good.
+813b38a5	A vacation would do you good.
+49b07f2c	I'd do anything for my kids.
+e1facda4	Fresh air will do you good.
+f6969341	We need to do something about the noise.
+f7aa2578	What can I do for you?
+13d6bd95	There's nothing we can do about it.
+fd249e14	What are you going to do with the old sofa?
+9774c244	I don't know what to do with my free time.
+d1cdd1b9	What did you do with my keys?
+5d51094b	Are you done with the computer?
+6372f92c	I'm almost done. Give me five minutes.
+d5f3f417	That will do for today.
+56ecf6f7	Any size will do.
+82c1e758	The steak is done just right.
+e69317e6	Is the chicken done yet?
+9096f1f2	I can't do without my morning coffee.
+3f3a34fc	Can I do it over? I made a mistake.
+763954ec	We'll have to do without a car for a while.
+51f2ae3f	She did law at university.
+37f0947e	Do you do any sports?
+ea1bbde8	I do taekwondo twice a week.
+4ead263e	He's doing a course in web design.
+cce03df2	She does ballet after school.
+cdf73d15	This has nothing to do with you.
+8445fb0a	What does that have to do with me?
+69af23ba	His job has something to do with computers.
+e904d4a0	It has a lot to do with money.
 2c75090e	My parents let me stay up late on Fridays.
 1423b131	Please let me go to the concert!
+77143146	Let him finish his sentence.
+0de91266	My boss let me leave early today.
+9cd7a676	Will you let me use your car?
+540882fa	They don't let people smoke here.
+5085db49	Her parents won't let her go out at night.
+44371a78	Let the kids play outside for a while.
+34ac1bcb	The teacher let us leave ten minutes early.
+9d5070ed	I can't believe you let him drive.
+69955afa	Let the soup cool down before you eat it.
+7d0e56d7	Don't let the dog sleep on the bed.
+17e1ea09	Just let it happen.
+57ef16cf	We let the children choose the restaurant.
+6cde27eb	Will your mom let you come to the sleepover?
+428c2390	The store lets customers try on clothes.
 feb02f7e	Let's go to the beach this weekend.
 034e7719	Let's not talk about it now.
+e64fe802	Let's meet at the coffee shop at three.
+c5f3bfbc	Let's try something new today.
+697ff607	Let's not waste any more time.
+d951b2e9	Let's get started.
+8c1ce83f	Let's order pizza tonight.
+ce86a573	Let's go for a walk.
+2653d4bb	Let's talk about it tomorrow.
+bbc22228	Let's celebrate!
+6b443fb5	Let's keep this between us.
+aaf2e7c8	Let's see what happens.
 57d1e081	Let me help you with that.
 f50d7898	Let me think about it.
+acee3473	Let me check my schedule.
+6c9b8aac	Let me ask you something.
+aeafd9c6	Let me carry that for you.
+7a13a29c	Let me see. I think it's this way.
+9b987bd0	Let me pay for dinner this time.
+9f813037	Let me know if you need anything.
+af2bf201	Let me get back to you on that.
+5218a909	Let me try again.
+fd73349d	Let me get the door for you.
+97c378cb	Let me show you around.
 b26d34e1	Please let me know when you arrive.
 fdf90318	I'll let you know by tomorrow.
+c669306d	Please let us know your answer by Monday.
+a5a110d6	Let me know what you think.
+a6de4067	Why didn't you let me know?
+57ce6d2d	I'll let the others know.
+ad3065bb	She let everyone know she was leaving.
+25bb6dc8	Could you let him know I called?
+231b7581	I'll let you know when dinner is ready.
 f190ac22	Don't let go of my hand.
 44dc6823	It's time to let go of the past.
+127b034f	Let go! You're hurting me.
+b3304d98	The fisherman let the small fish go.
+740cbe07	He couldn't let go of his old girlfriend.
+15f470bd	Sometimes you have to let things go.
+d665b0a8	The company had to let twenty workers go.
+ec52a8b5	She let go of the balloon, and it flew away.
 1d239095	I promise I won't let you down.
 a29d100c	He felt like he had let his team down.
+caf4cb3e	I'm sorry I let you down.
+2b5dfd4f	Don't let me down this time.
+36985017	The weather let us down on our trip.
+98536e2b	She never lets her friends down.
+cab3f9d8	My car let me down again this morning.
 106decb0	Can you let the dog in? It's cold outside.
 cc56a257	The guard wouldn't let us in.
+15a2d32b	Let me in! It's raining.
+dc17b0e5	Open the window and let some fresh air in.
+444f4c96	Who let the cat out?
+ba44bc7a	They let us out of class early.
+38d2f87b	Don't let anyone in while I'm out.
+1a1654fa	Please let me out at the next corner.
+08ec505b	Could you let the dog out for a walk?
+29f75160	He let it slip that he was quitting.
+b805cac8	Who let the secret out?
+a53aaab3	Don't let anyone find out about the party.
+03d91ac0	She let out a long sigh.
+9918727f	It's okay to cry. Just let it out.
+3846f4ad	He let out a scream when he saw the spider.
+94c0a604	Just let her be. She needs some time.
+2dc8105e	Let the baby sleep.
+80d2d690	Let it go. It's not worth fighting about.
+c7a753f5	Let me be. I want to be alone.
+eaaff552	They let the upstairs room to a student.
+144ff121	Rooms to let.
+2d6d5b93	Excuse me, could you let me pass?
+19dd2dc5	I'll let it slide this time.
+bf952941	The guard let us through the gate.
+7b072889	Let the ambulance go first.
+e6bd1f8a	Please let the old man sit down.
+d0cd1aec	Don't let the milk boil over.
+7958b43f	Don't let the plants die while I'm away.
+2b657e3f	Never let your phone battery run out.
+3f794df1	Don't let fear stop you.
+43c7a842	Don't let it bother you.
 28aebd32	My grandma gave me this ring.
 05ffa37c	Can you give me your phone number?
+1557e2c9	Give me a minute, please.
+693fe08f	He gave his son some advice.
+6ef23884	The doctor gave me some medicine.
+860c6dff	Could you give me directions to the bank?
+1f4acfba	My parents gave me a watch for graduation.
+8a5cbe67	I'll give you ten dollars for it.
+6e35c64f	She gives her dog a bath every week.
+1f1316f7	Give me a chance to explain.
+cb7225f2	The teacher gave us a lot of homework.
+229029f2	The hotel gave us a free upgrade.
+520654b1	Who gave you permission to come in?
+b161811a	She gave the baby some milk.
+96b0ff2a	I'll give you my answer tomorrow.
+2da243d3	Give me five minutes to get ready.
+035591d9	He gives his kids too much candy.
 dd3a7900	She gave her old bike to her cousin.
 1a70217c	Please give this letter to your teacher.
+a4f8dc97	I gave my old phone to my brother.
+e31068b4	Please give my regards to your family.
+ef889355	He gave all his money to charity.
+4c5ac4e0	Give the keys to the manager when you leave.
+0ff5c502	She gives free lessons to poor children.
+015d9d1d	I'll give this message to her.
+c32a034a	Who did you give the tickets to?
 3216bffb	I'll give you a call tonight.
 e29c0929	He gave a great speech at the wedding.
+94642e4a	Give me a call when you're free.
+ef30193d	She gave me a big hug.
+5e8122fc	He gave a presentation on climate change.
+4d853e20	The baby gave a little smile.
+f7bc3466	Let me give you a tip.
+38c53242	She gave the door a push.
+11619ac3	He gave me a strange look.
+bbdde5b0	Let's give them a big hand!
+d47ff60b	Give it a try. You might like it.
+ce3e557a	I'll give it some thought.
+eab69f12	The boss gave a short talk at lunch.
+5b4f00c4	She gave a loud laugh.
+c3acc676	Give me a ring tomorrow.
 01519bab	Don't give up. You're almost there!
 d88b18e3	He gave up smoking last year.
+c446cbae	I'm not going to give up on my dream.
+e3316b0f	She gave up her job to travel the world.
+1a7ddacf	Never give up.
+983de72c	I give up. What's the answer?
+0b8ce1f2	He gave up sugar for a month.
+53805bf6	Don't give up so easily.
+d22658c4	They gave up looking for the lost cat.
+4420132f	I'm giving up coffee for a week.
 e1769896	I'll give your book back tomorrow.
 600f84df	Please give it back when you're done.
+ac925a84	Give me back my phone!
+1a6d9c10	She never gave back the money she borrowed.
+cf7b5ec4	He wants to give back to his community.
+ba4f0533	I gave the dress back to the store.
+fcd74a5d	Did he give back your umbrella?
 5ed8b515	I'll give you a ride to the airport.
+d653b630	Could you give me a lift home?
+14aff384	He gave us a ride to the station.
+9957c61f	Let me give you a hand with the dishes.
+b49e8241	She gave me some help with my homework.
+54fcba74	Can you give me some advice?
+d8e89553	Can you give me a hand moving this sofa?
 75e09810	They're giving away free samples.
 ed77966d	She gave away all her old clothes.
+f18c2252	The store is giving away free coffee today.
+84fbd8af	He gave away the ending of the movie.
+4e01a174	Don't give away the secret!
+a5a1e6e8	They gave away hundreds of books.
+4b5111e9	She gives away vegetables from her garden.
+4c668882	The child cried until his mom gave in.
+917d27f5	Don't give in to pressure.
+272b4591	Please give in your reports by Friday.
+64e02043	She finally gave in and bought the dog.
+3856a717	Give him some time. He'll understand.
+b1e088c5	They gave me a second chance.
+1d1b299b	Can you give me a few more days?
+804fd81a	We'll give you an answer next week.
+b64fced8	He didn't give any reason for leaving.
+a483ed2a	Please give your name at the front desk.
+bc5525ee	She gave a very honest answer.
+051bf0a7	Can you give me more details?
+c34c8fb0	The teacher gave a clear explanation.
+f12c0047	They're giving a party for her birthday.
+f212d4e1	The band gave a free concert in the park.
+f536a65e	The museum gives tours every hour.
+a9127719	The singer will give two concerts in Seoul.
+0949ab7a	These flowers give off a sweet smell.
+b406fb26	The old lamp gave off a soft light.
+5ea76bc7	Stay away! I don't want to give you my cold.
+f2c3a578	The loud music gave me a headache.
+f8823a08	This cheese gives off a strong smell.
+6acf8ba1	The old bridge finally gave way.
+bebd0120	My legs gave out after the marathon.
+e514a261	The printer gave out in the middle of the job.
 d6dd46c5	I work at a hospital.
 3932d8d6	She works for a big tech company.
+b027c10c	Where do you work?
+08f7e36c	My dad works in a bank.
+2955581b	I worked as a waiter in college.
+4c1eee01	She works from home on Fridays.
+98a2a5f2	We worked late every night last week.
+656954e8	He has worked here for twenty years.
+4efe4944	I work part-time at a coffee shop.
+e5a59c82	Do you work on weekends?
+c13d775d	They work long hours at the hospital.
+9c68f377	She used to work for a newspaper.
+ed5e0dfb	I'd like to work with children.
+64fb84ed	He works the night shift.
+6d01b919	My mom worked as a nurse for thirty years.
+8a1155b1	I'm working from home today.
 f9337fdd	My phone isn't working.
 089e984e	Does this printer work?
+44efde81	The elevator isn't working today.
+197769c1	How does this machine work?
+ab385e46	My headphones stopped working.
+28f22f4c	The Wi-Fi works fine in my room.
+ecf03c86	Is the heater working? It's so cold.
+5e293a0b	This old radio still works.
+061ae679	The light worked again after I changed the bulb.
+52c46847	Does your microphone work?
+c38cbded	My laptop suddenly stopped working.
 3aef18d7	Your idea really worked!
 15ad6ae7	I tried everything, but nothing worked.
+6c69339c	This medicine works really fast.
+a1f75f01	Let's try another way. This isn't working.
+2058cf14	I hope the plan works.
+f5826fc7	Did the diet work?
+842a5ac6	Your advice worked perfectly.
+5fe3f224	Monday doesn't work for me. How about Tuesday?
+bdbc7fda	Does three o'clock work for you?
+9e436a19	That color works well in this room.
+161b2ba2	Sometimes a simple smile works best.
+c99147f9	Will this key work for the back door?
 680e7115	I work out at the gym three times a week.
 dda45248	He's been working out every morning.
+5819711f	How often do you work out?
+88b0bdb7	She works out before breakfast.
+7147b097	I worked out too hard yesterday.
+121d5d54	Let's work out together sometime.
+492ff03e	He works out at home with videos.
+1c7410f0	I work out to stay healthy.
 0720e650	Don't worry. Everything will work out.
 26ba11c3	Things didn't work out between them.
+131085eb	I'm sure it will all work out in the end.
+b4a150f4	How did the new job work out?
+30e6d909	Their plan didn't work out.
+e8331310	Things have worked out well for her.
+f54896a7	Let's sit down and work it out.
+70489639	I can't work out the answer to this problem.
+0251b513	We'll work something out.
 e31a0ece	I'm working on a new project.
 b41484a3	You need to work on your pronunciation.
+0098259c	She's working on her first novel.
+b0088172	We need to work on our teamwork.
+907d1e95	I'm working on it. Give me a minute.
+76964283	He worked on the report all night.
+1f36dab9	You should work on your listening skills.
+5e01f073	They're working on a cure for the disease.
+2b4bad04	The mechanic is working on my car.
 e43650ce	She worked hard to pass the exam.
 ebfe6e6b	If you work hard, you'll get better.
+948c7317	He works hard to support his family.
+b44d73aa	If we work together, we'll finish faster.
+8d549c1c	You've worked so hard this year.
+ac1df3b4	She worked her way up from the bottom.
+84a8c5d9	I worked my way through college.
+8525a5ec	They worked day and night to finish on time.
+a67d4a20	I go running to work off stress.
+3c23487f	Let's walk to work off that big dinner.
+d28d60e8	Don't get so worked up about it.
+74ea570b	He works off his anger at the gym.
+8c51ef26	Do you know how to work this camera?
+163f5e2a	I can't work the new coffee machine.
+af4d7f3d	Can you show me how to work the TV remote?
+38272b98	Only my dad knows how to work the old TV.
+d4e18c5a	That plan works for me.
+4a3583be	Coffee doesn't work for me anymore.
+954de30c	Will Friday work for everyone?
+40ecd6d8	Online classes work well for busy people.
+cd43aae3	Does this time work for you?
+063b3552	He works on cars in his free time.
+c0b25164	She worked on her garden all weekend.
+2ddf9694	The artist works mostly with clay.
+ac9b2dfe	I'm slowly working up the courage to ask her out.
+3e693634	Start with five minutes and work up to thirty.
+774a7128	I work with a great team.
+e5c7534d	It was a pleasure working with you.
+c209c661	She works closely with the designers.
+3670dc12	We've worked together for years.
+9dca819a	Can you work with him on this project?
+cc46e1b0	I'd love to work with you again.
+0137f7cb	He's working at improving his English.
+8c58ff54	Good relationships take time to work at.
+3252b753	If you keep working at it, you'll get better.
 607f5e8e	You can keep the change.
 17e1edb6	I keep all my old letters in this box.
+2170515b	Can I keep this book for another week?
+4a4deeb0	She keeps her money in a safe place.
+89279543	Keep the receipt in case you need to return it.
+4e5396f7	Where do you keep the spoons?
+24b0131d	He kept all the photos from his childhood.
+b406caae	You can keep it. It's a gift.
+f9620961	I keep a spare key under the mat.
+641dfcf8	Keep your passport with you at all times.
+d7c05fe5	We keep chickens in the backyard.
+b83e207d	Do you keep a diary?
+2265bc8f	I keep my old letters in a shoebox.
+b15cf8d8	Keep the leftovers in the fridge.
 62a90299	Keep going. Don't stop now!
 b626c004	He kept talking during the movie.
+77af9720	Keep trying. You'll get it.
+9549735e	It kept raining all weekend.
+cf5820f3	Why do you keep asking me that?
+ba8e802e	I keep forgetting her name.
+8c85d4a2	Keep walking straight for two blocks.
+399af50d	The phone kept ringing during the meeting.
+759d9dae	He keeps making the same mistake.
+f8cb58af	Keep practicing every day.
+9221b129	She kept smiling even when she was tired.
+ecb9571a	She keeps calling me late at night.
+154fb91a	Don't stop. Keep reading.
 1ca6d9ac	Keep quiet. The baby is sleeping.
 b9ac49d7	Try to keep calm.
+4c4bea32	Keep still while I take your picture.
+4c228ab0	Try to keep warm in this cold weather.
+8ce56c04	She keeps fit by swimming.
+a50c47e9	Keep left on the escalator.
+a821347a	The food will keep fresh in the fridge.
+e07b024f	Please keep quiet in the library.
+9c5c8494	We need to keep busy.
+1a2dec31	We tried to keep calm during the storm.
 77597213	Please keep the door closed.
 b2c88602	This jacket keeps me warm.
+fd473613	Keep your room clean.
+8bbd03ec	This coffee will keep you awake.
+ce6cbf3d	Keep your eyes open.
+0c509532	Sorry to keep you waiting.
+f58cf280	We kept the windows open all night.
+c7ca7282	The music kept us awake.
+d8db91e5	Keep the change.
+42021681	Exercise keeps your heart healthy.
+832a77a6	Keep the door locked at night.
+f9321e86	I'm sorry I kept you up so late.
 1e2138bd	He always keeps his promises.
+1d17a92e	I'll keep your secret. Don't worry.
+69ccc7e7	She didn't keep her word.
+a8474fb6	You should keep your promises to your kids.
+dda6d2dd	He kept the news to himself.
+6a179977	Can you keep this quiet for now?
+2f6d2e35	Can I trust you to keep quiet about this?
 a525c446	Let's keep in touch!
 1aaa32a3	We've kept in touch for twenty years.
+a2aaaf5c	Do you keep in touch with your old friends?
+f6e6ea33	We should keep in touch after graduation.
+24cef546	I'll keep you posted.
+a7a43d96	Keep me updated on the project.
+623301d7	Keep in touch while you're abroad.
 b648138c	Slow down! I can't keep up with you.
 a47777c6	It's hard to keep up with the news.
+24246b7d	Good job! Keep up the good work.
+f42ae826	I read the news to keep up with world events.
+7f8fb861	It's hard to keep up with my kids these days.
+a4a42aed	She walked fast, and I couldn't keep up.
+b3d9376c	The other runners couldn't keep up with her.
+9c3302b1	The noise kept me from sleeping.
+972e66d6	Nothing will keep me from coming to your wedding.
+e7f0f342	Rain kept us from going outside.
+1a70d83c	A cold kept her from going to school.
+2c5fdb79	Keep away from the edge!
+ac22ee41	Keep out! Private property.
+f72846e2	Please keep off the grass.
+e55d348e	Keep the medicine out of children's reach.
+3b22d431	She keeps her personal life private.
+108abef5	Keep your hands off my cake!
+2e636b0a	Keep on going. You're almost there.
+a8e1da3b	He kept on talking about his trip.
+8548bb19	We have to keep going no matter what.
+4a12f774	The rain kept on all night.
+4c58be72	I keep a record of all my expenses.
+27b208b8	This watch keeps perfect time.
+7a6f15fb	Can you keep score for us?
+7749d540	She keeps track of everyone's birthdays.
+6671bd88	He kept a journal during his trip.
+7ca67a9a	His family kept a small shop in town.
+ae739f18	It costs a lot to keep a car in the city.
+d2033cd0	She keeps a small bakery near the station.
+267928cc	I'm sorry I couldn't keep our appointment.
+55498f28	Keep in mind that the store closes at nine.
+3287f7aa	Please keep it in mind.
+4d5d02ae	That's a good idea. I'll keep it in mind.
+a2d80c46	Keep it down! People are sleeping.
+09dd39ab	She kept her feelings to herself.
+e58306ee	He tried to keep a straight face.
+a9b0ec95	I couldn't keep my eyes open.
 36c88780	She went home early because she was tired.
+134db098	Where are you going?
+f6897450	We go to church every Sunday.
+cb64a66b	I went to bed early last night.
+91deab15	Have you ever gone abroad?
+fc6de2aa	Let's go home. It's getting late.
+71f513a2	She goes to the library after school.
+90f9a357	I have to go to the dentist tomorrow.
+3a2b0b63	My kids went to bed at nine.
+f35d35fa	He went to Japan on business.
+fa2c3fc5	Go straight and turn left at the corner.
+8fda24e0	Can I go with you?
+aefca657	Which way should we go?
 52c9091c	Let's go shopping this afternoon.
 94c439ea	We went hiking last weekend.
+2e03be94	Do you want to go swimming?
+b7ebf0c8	We go camping every summer.
+1076f5d7	She went skiing in Canada.
+3ef0e8de	Let's go fishing on Saturday.
+bd339db3	I'm going jogging. Want to come?
+f108c85e	They went sightseeing in London.
+6b708ab5	We went bowling after dinner.
 7e02f666	I'm going to visit my parents this weekend.
 23dcb762	It's going to rain tomorrow.
+d03884a9	What are you going to do after graduation?
+bec33c24	We're going to have a baby!
+cf6a2e37	I'm not going to tell anyone.
+22e696dd	She's going to be late again.
+b04d0a31	Are you going to eat that?
+25c3310e	I was going to call you, but I forgot.
+1cced5bf	Look at those clouds. It's going to snow.
+637124fb	I think it's going to be a great day.
 7aefd05d	The milk has gone bad.
 0b06b609	Something went wrong with my computer.
+6cbd9872	I think I'm going crazy.
+a5d085f2	The bread has gone stale.
+813bab7b	His hair went gray in his forties.
+34e283de	The room went quiet when she walked in.
+7b2fb4c4	Everything went dark.
+57a6fa4c	The milk will go bad if you leave it out.
+42f327a8	Our plan went wrong from the start.
 4cccf717	How did your interview go?
 e96a658b	The party went really well.
+f6960d57	How's it going?
+6ddb72f9	How did the meeting go?
+844b3694	Everything is going according to plan.
+ef00bcfd	The surgery went well.
+534974cf	I hope the trip goes smoothly.
+8094f624	How are things going at your new job?
+68479ce2	How is your English study going?
 c9744c9b	Does this tie go with my shirt?
 74ee29f7	Red wine goes well with steak.
+3bc66593	These shoes don't go with this dress.
+14d2ecb3	White wine goes well with fish.
+935f9ac1	What goes well with chicken?
+222f6fbe	Does this color go with my eyes?
 b696e078	The meeting went on for three hours.
 6f459243	What's going on here?
+f9a5e0c5	The show must go on.
+ed926aae	Please go on. I'm listening.
+48accd03	What's going on with you lately?
+f21404ed	The party went on until midnight.
+ac1843ee	Life goes on.
 f55ef00c	Do you want to go out for dinner?
 1ebd8b40	Suddenly, all the lights went out.
+ef82e7aa	Are you going out tonight?
+2c9fea36	They've been going out for two years.
+f21dfdac	The fire went out during the night.
+89162857	Let's go out for a drink after work.
+c36e20f2	Let's go out for ice cream.
+57ef8781	Where does this box go?
+54cb535e	The plates go in the top cupboard.
+2a3807fd	This key won't go into the lock.
+abcdf4cc	My alarm went off at six.
+4c719d03	Time goes by so fast.
+c6799e70	The fire alarm went off in the middle of class.
+a62ea96e	The lights go off automatically at night.
+9e309e5d	I'd love to go back to Paris someday.
+06ce758a	Let's go over the plan one more time.
+e02c29c4	He went back to sleep after the phone call.
+dcd1120e	Can we go over your answers together?
+f92f6ff4	I went back home to get my wallet.
+a96e0cf3	Prices have gone up again.
+9b45d301	The temperature will go down tonight.
+7949a472	Gas prices went down last month.
+dced1285	The price of coffee went up again.
+10da4702	She went through a hard time last year.
+a895a35e	I can't go a day without coffee.
+183a6ce0	We went through all the old photos.
+50cb29d8	Let's go through the list together.
+dd7be57e	The cow goes "moo."
+86cb8fb6	Then he goes, "I don't believe you!"
+b51eaa13	Her video went viral overnight.
+befc4fed	The company went public last year.
+6473c3d1	Don't go too far with your jokes.
+4be49e6a	Go ahead. I'm right behind you.
+90e10ed5	Go get some rest.
+c0e849ff	Go ahead and start without me.
 2a150324	Hello! This is my voice.
 603f289d	Nice to meet you. Let's study English together.
 09579e90	Nick, whose turn is it to do the dishes?

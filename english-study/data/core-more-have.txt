@@ -1,0 +1,95 @@
+# 주요 동사 추가 예문 — have (core-verbs.txt 와 같은 형식, 같은 뜻의 쓰임에 합쳐집니다)
+@ have
+= 가지다, 있다 | have + 명사
+Do you [have] a pen I can borrow? | 빌릴 수 있는 펜 있어요?
+We [have] a big garden behind the house. | 우리 집 뒤에는 큰 정원이 있다.
+He [has] three cats and a dog. | 그는 고양이 세 마리와 개 한 마리가 있다.
+I don't [have] any cash on me. | 지금 현금이 하나도 없어.
+She [had] long hair when she was young. | 그녀는 어렸을 때 머리가 길었다.
+This hotel [has] a great view of the ocean. | 이 호텔은 바다 전망이 멋지다.
+Do you [have] any questions? | 질문 있으세요?
+I [have] an idea. Let's ask the teacher. | 좋은 생각이 있어. 선생님께 여쭤보자.
+They [had] no choice but to wait. | 그들은 기다리는 것 말고는 선택의 여지가 없었다.
+Does your phone [have] a good camera? | 네 휴대폰 카메라 좋아?
+I [have] a meeting at three o'clock. | 3시에 회의가 있어.
+We don't [have] enough chairs for everyone. | 모두가 앉을 의자가 충분하지 않다. | get
+= 먹다, 마시다 | have + 식사/음식
+What did you [have] for dinner? | 저녁으로 뭐 먹었어? | eat, get, make
+I'll [have] the chicken salad, please. | 저는 치킨 샐러드로 할게요. | take, get
+Would you like to [have] some coffee? | 커피 좀 드실래요? | get
+We [had] pizza for lunch today. | 우리는 오늘 점심으로 피자를 먹었다. | get, make
+She usually [has] a glass of milk before bed. | 그녀는 보통 자기 전에 우유 한 잔을 마신다. | get
+Let's [have] dinner at that new restaurant. | 그 새 식당에서 저녁 먹자. | get
+I [had] a big breakfast, so I'm not hungry. | 아침을 많이 먹어서 배가 안 고파. | ate, made
+Can I [have] another piece of cake? | 케이크 한 조각 더 먹어도 돼? | get, take
+= (시간·경험을) 보내다, 하다 | have a good time / have fun
+[Have] fun at the concert! | 콘서트에서 재미있게 놀아!
+We [had] a great time in Hawaii. | 우리는 하와이에서 정말 즐거운 시간을 보냈다.
+[Have] a nice weekend! | 즐거운 주말 보내세요!
+I [had] a really bad day at work. | 오늘 회사에서 정말 힘든 하루를 보냈다.
+Did you [have] a good trip? | 여행 잘 다녀왔어?
+They [had] an argument about money. | 그들은 돈 문제로 말다툼을 했다. | got
+We [had] a lot of fun at the beach. | 우리는 해변에서 정말 재미있게 놀았다.
+I hope you [have] a wonderful birthday. | 멋진 생일 보내길 바라.
+= ~해야 한다 | have to + 동사원형
+I [have] to get up early tomorrow. | 내일 일찍 일어나야 해.
+She [has] to work this weekend. | 그녀는 이번 주말에 일해야 한다.
+We [had] to cancel our trip because of the rain. | 비 때문에 여행을 취소해야 했다.
+Do I [have] to wear a suit? | 정장을 입어야 하나요?
+You [have] to try this soup. It's amazing. | 이 수프 꼭 먹어 봐. 정말 맛있어.
+He doesn't [have] to pay for the ticket. | 그는 표 값을 낼 필요가 없다.
+I'm sorry, I [have] to go now. | 미안, 이제 가야 해. | got
+Did you [have] to wait long? | 오래 기다려야 했어?
+= (사람에게) ~하게 시키다 | have + 사람 + 동사원형
+I'll [have] someone check your room. | 사람을 보내서 방을 확인하게 할게요. | get, let, make
+The boss [had] me work late again. | 상사가 나를 또 늦게까지 일하게 했다. | made
+She [had] the waiter bring another glass. | 그녀는 웨이터에게 잔을 하나 더 가져오게 했다. | got, made
+We'll [have] the technician look at it tomorrow. | 내일 기술자에게 살펴보게 할게요. | get, let
+The coach [had] us run ten laps. | 코치는 우리에게 운동장을 열 바퀴 뛰게 했다. | made
+I'll [have] my secretary send you the details. | 비서에게 자세한 내용을 보내 드리게 할게요. | get
+= (맡겨서) ~되게 하다 | have + 사물 + 과거분사
+I'm going to [have] my eyes checked. | 눈 검사를 받으려고 해. | get
+She [had] her dress made for the wedding. | 그녀는 결혼식용 드레스를 맞췄다. | got
+We [had] the house painted last summer. | 우리는 지난여름에 집을 페인트칠했다(업체에 맡겨서). | got
+You should [have] that tooth pulled. | 그 이는 뽑는 게 좋겠어. | get
+He [had] his car washed yesterday. | 그는 어제 세차를 맡겼다. | got
+Where do you [have] your hair done? | 머리는 어디서 해요? | get
+= (지금까지) ~했다 (현재완료) | have + 과거분사
+I [have] just finished my homework. | 방금 숙제를 끝냈어.
+She [has] already left for work. | 그녀는 이미 출근했다.
+We [have] known each other since high school. | 우리는 고등학교 때부터 알고 지냈다.
+[Have] you ever eaten sushi? | 초밥 먹어 본 적 있어?
+He [has] never seen snow. | 그는 눈을 본 적이 없다.
+I [have] lost my keys again. | 또 열쇠를 잃어버렸어.
+They [have] lived in Seoul for five years. | 그들은 서울에서 5년째 살고 있다.
+[Has] anyone seen my glasses? | 누구 내 안경 본 사람?
+= (병을) 앓다 | have a cold / a headache
+I think I [have] the flu. | 독감에 걸린 것 같아. | got
+She [has] a sore throat today. | 그녀는 오늘 목이 아프다. | got
+Do you [have] a fever? | 열 있어? | get
+He [had] a stomachache after lunch. | 그는 점심 먹고 배가 아팠다. | got
+I [have] a toothache, so I can't eat. | 이가 아파서 못 먹겠어. | got
+My son [has] a runny nose. | 우리 아들이 콧물이 난다. | got
+= (행동을) 한번 하다 | have a look / a try / a chat
+Can I [have] a look at your notes? | 네 노트 좀 봐도 돼? | take
+Let me [have] a try. | 나도 한번 해 볼게. | give
+We [had] a quick chat after the meeting. | 회의 후에 잠깐 이야기를 나눴다.
+Why don't you [have] a rest? | 좀 쉬지 그래? | take, get
+I'll [have] a think and call you back. | 생각해 보고 다시 전화할게.
+She [had] a long bath after work. | 그녀는 퇴근 후 오래 목욕을 했다. | took
+Come and [have] a seat. | 이리 와서 앉으세요. | take
+= ~하는 데 어려움을 겪다 | have trouble / difficulty + -ing
+I [have] trouble sleeping these days. | 요즘 잠을 잘 못 자.
+She [had] difficulty finding a job. | 그녀는 일자리를 찾는 데 어려움을 겪었다.
+Did you [have] any trouble getting here? | 여기 오는 데 어려움은 없었어?
+He [has] trouble remembering names. | 그는 이름을 잘 기억하지 못한다.
+We [had] a hard time finding a parking spot. | 우리는 주차 자리를 찾느라 고생했다.
+Many students [have] difficulty speaking English. | 많은 학생들이 영어로 말하는 데 어려움을 겪는다.
+I [had] no problem understanding him. | 그의 말을 이해하는 데 아무 문제 없었다.
+= (행사를) 열다, (아기를) 낳다 | have a party / a baby
+We're [having] a party on Saturday. | 우리 토요일에 파티 열어. | giving, throwing
+My sister just [had] a baby girl. | 언니가 얼마 전에 딸을 낳았다.
+The school [has] a festival every spring. | 그 학교는 매년 봄에 축제를 연다. | holds
+They [had] a small wedding in the garden. | 그들은 정원에서 작은 결혼식을 올렸다.
+We [have] a family meeting every Sunday night. | 우리는 매주 일요일 밤에 가족회의를 한다.
+Let's [have] a barbecue this weekend. | 이번 주말에 바비큐 하자. | do

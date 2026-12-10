@@ -1,0 +1,214 @@
+# 주요 동사 추가 예문 — 동사별 100개를 채우는 보충 예문
+@ have
+= 가지다, 있다 | have + 명사
+She [has] a good sense of humor. | 그녀는 유머 감각이 좋다.
+Do you [have] time for a quick coffee? | 잠깐 커피 마실 시간 있어?
+
+@ get
+= ~해지다, ~되다 | get + 형용사
+Don't [get] too close to the fire. | 불에 너무 가까이 가지 마. | go
+The kids [got] bored after an hour. | 아이들은 한 시간 뒤에 지루해했다.
+= 얻다, 받다 | get + 명사
+I [get] paid on the 25th of every month. | 나는 매달 25일에 월급을 받는다.
+She [got] first prize in the contest. | 그녀는 대회에서 1등 상을 받았다. | won, take
+= 이해하다 | get it / get the joke
+I didn't [get] what she said. Did you? | 그녀가 한 말 못 알아들었어. 너는?
+
+@ make
+= 만들다 | make + 명사
+The kids [made] a card for their teacher. | 아이들은 선생님께 드릴 카드를 만들었다.
+= (결정·실수·계획을) 하다 | make a decision / a mistake / a plan
+I'd like to [make] a complaint. | 불만 사항을 말씀드리고 싶어요.
+He [made] an excuse and left early. | 그는 핑계를 대고 일찍 떠났다.
+= (친구를) 사귀다, (소리·결과를) 내다 | make friends / make a difference
+The baby is [making] funny noises. | 아기가 재미있는 소리를 내고 있다.
+We [made] good progress today. | 오늘 진도를 많이 나갔다.
+= ~를 …하게 만들다 | make + 목적어 + 형용사
+Please [make] yourself at home. | 편하게 계세요.
+= (억지로) ~하게 하다 | make + 사람 + 동사원형
+Nobody can [make] you do anything you don't want to. | 아무도 네가 원하지 않는 걸 억지로 시킬 수 없어.
+
+@ take
+= 가져가다, 데려가다 | take + 사물/사람 + to 장소
+Can I [take] you out for dinner tonight? | 오늘 밤 저녁 대접해도 될까요?
+The waiter [took] our plates away. | 웨이터가 우리 접시를 치웠다.
+= (시간이) 걸리다 | It takes + 시간 + to 동사원형
+It [takes] about an hour to cook. | 요리하는 데 한 시간쯤 걸린다.
+[Take] your time. There's no rush. | 천천히 해. 서두를 거 없어.
+= (행동을) 하다 | take a shower / a break / a walk
+He [took] a short trip to the mountains. | 그는 산으로 짧은 여행을 다녀왔다.
+We [took] turns driving the car. | 우리는 번갈아 가며 운전했다.
+= (사진을) 찍다 | take a picture
+Let me [take] a quick photo of the menu. | 메뉴 사진 좀 빨리 찍을게.
+= (수업·시험을) 듣다, 보다 | take a class / a test
+How many classes are you [taking] this term? | 이번 학기에 수업 몇 개 들어?
+= 돌보다 | take care of
+I'll [take] care of the bill. | 계산은 내가 할게.
+= (자리·물건을) 차지하다, 받아들이다 | take a seat / take the job
+Should I [take] the job offer? | 그 일자리 제안을 받아들여야 할까?
+He can't [take] a joke. | 그는 농담을 받아들일 줄 모른다.
+= (공간·노력을) 필요로 하다 | take + 노력/용기/공간
+It [took] all my strength to open the jar. | 병을 여는 데 온 힘을 다 썼다.
+= 벗다, 이륙하다 (구동사) | take off
+Can you [take] off your hat, please? | 모자 좀 벗어 주시겠어요?
+= (조치·위험을) 취하다, 감수하다 | take action / take a risk
+We need to [take] steps to save energy. | 에너지를 절약하기 위한 조치를 취해야 한다.
+
+@ do
+= (일·활동을) 하다 | do + 일/활동
+I [did] some research before buying the car. | 차를 사기 전에 조사를 좀 했다.
+Can you [do] that again? I missed it. | 그거 다시 해 줄래? 놓쳤어.
+= (집안일·숙제를) 하다 | do the dishes / the laundry / homework
+I usually [do] the ironing on Sundays. | 나는 보통 일요일에 다림질을 한다.
+She [does] the grocery shopping on Mondays. | 그녀는 월요일마다 장을 본다.
+= 의문문·부정문 만들기 | Do/Does/Did + 주어 + 동사원형
+What time [does] the store open? | 가게 몇 시에 열어요?
+How [did] you know that? | 그걸 어떻게 알았어?
+= 강조 (정말 ~하다) | do + 동사원형
+I [do] hope you can come. | 네가 꼭 올 수 있으면 좋겠어.
+= 지내다, 해내다 | How are you doing? / do well
+How's your new puppy [doing]? | 새 강아지는 잘 지내?
+= 앞의 동사를 대신하기 | So do I. / I did.
+"I need a break." "So [do] I." | "나 좀 쉬어야겠어." "나도."
+= (부탁을) 들어주다, 도움이 되다 | do + 사람 + a favor / do good
+Fresh air will [do] you good. | 신선한 공기를 쐬면 좋아질 거야.
+= ~에 대해 조치하다, 처리하다 | do something about
+What [did] you do with my keys? | 내 열쇠 어떻게 했어?
+= 끝내다, 충분하다 | be done / That will do.
+Is the chicken [done] yet? | 닭고기 다 익었어?
+= (분야를) 공부하다, (운동을) 하다 | do + 과목/운동
+She [does] ballet after school. | 그녀는 방과 후에 발레를 한다.
+= ~와 관계가 있다 | have to do with
+It has a lot to [do] with money. | 그건 돈과 많은 관련이 있다.
+
+@ let
+= ~하게 해 주다 (허락) | let + 사람 + 동사원형
+Will your mom [let] you come to the sleepover? | 엄마가 밤샘 파티에 가게 해 주실까?
+The store [lets] customers try on clothes. | 그 가게는 손님들이 옷을 입어 볼 수 있게 해 준다.
+= ~하자 | Let's + 동사원형
+[Let]'s see what happens. | 어떻게 되나 보자.
+[Let]'s eat out tonight. | 오늘 밤엔 외식하자.
+= 내가 ~할게, ~해 볼게 | Let me + 동사원형
+[Let] me get the door for you. | 문 열어 드릴게요.
+[Let] me show you around. | 구경시켜 드릴게요.
+= 알려 주다 | let + 사람 + know
+I'll [let] you know when dinner is ready. | 저녁 준비되면 알려 줄게.
+= 놓다, 놓아주다 | let go (of)
+She [let] go of the balloon, and it flew away. | 그녀가 풍선을 놓치자 날아가 버렸다.
+= 실망시키다 | let + 사람 + down
+My car [let] me down again this morning. | 오늘 아침 차가 또 말썽을 부렸다.
+= 들여보내다, 내보내다 | let + 사람 + in / out
+Could you [let] the dog out for a walk? | 개를 산책시키러 밖에 내보내 줄래?
+= 그냥 두다, 내버려 두다 | let it be / let + 사람 + be
+[Let] me be. I want to be alone. | 날 내버려 둬. 혼자 있고 싶어.
+= 지나가게 하다, 봐주다 | let + 사람 + pass / let it slide
+Please [let] the old man sit down. | 할아버지가 앉으시게 해 드려.
+
+@ give
+= ~에게 …을 주다 | give + 사람 + 물건
+She [gave] the baby some milk. | 그녀는 아기에게 우유를 주었다.
+I'll [give] you my answer tomorrow. | 내일 답을 줄게.
+[Give] me five minutes to get ready. | 준비하게 5분만 줘.
+He [gives] his kids too much candy. | 그는 아이들에게 사탕을 너무 많이 준다.
+= …을 ~에게 주다 | give + 물건 + to + 사람
+Who did you [give] the tickets to? | 그 표 누구한테 줬어?
+= (행동을) 하다 | give a speech / a hug / a call
+The boss [gave] a short talk at lunch. | 상사가 점심시간에 짧은 이야기를 했다.
+She [gave] a loud laugh. | 그녀는 크게 웃었다.
+[Give] me a ring tomorrow. | 내일 전화 줘.
+= 포기하다 | give up
+They [gave] up looking for the lost cat. | 그들은 잃어버린 고양이 찾기를 포기했다.
+I'm [giving] up coffee for a week. | 일주일 동안 커피를 끊을 거야.
+= 돌려주다 | give back
+Did he [give] back your umbrella? | 그가 네 우산 돌려줬어?
+= 도와주다, 태워 주다 | give + 사람 + a hand / a ride
+Can you [give] me a hand moving this sofa? | 이 소파 옮기는 거 좀 거들어 줄래?
+= 나눠 주다, 무료로 주다 | give away
+She [gives] away vegetables from her garden. | 그녀는 텃밭 채소를 나눠 준다.
+= (시간·기회를) 주다 | give + 사람 + time / a chance
+[Give] me one more chance. | 한 번만 더 기회를 줘.
+= (정보·이유를) 주다, 말하다 | give a reason / an answer
+The teacher [gave] a clear explanation. | 선생님은 명확하게 설명해 주셨다.
+= (냄새·빛을) 내다, (병을) 옮기다 | give off / give + 사람 + a cold
+This cheese [gives] off a strong smell. | 이 치즈는 냄새가 강하다.
+= (파티를) 열다, (공연을) 하다 | give a party / a concert
+The singer will [give] two concerts in Seoul. | 그 가수는 서울에서 공연을 두 번 한다.
+
+@ work
+= 일하다 | work (at/for + 회사)
+My mom [worked] as a nurse for thirty years. | 우리 엄마는 30년 동안 간호사로 일하셨다.
+I'm [working] from home today. | 오늘은 재택근무 중이야.
+= (기계가) 작동하다 | 주어(기계) + work
+My laptop suddenly stopped [working]. | 노트북이 갑자기 작동을 멈췄다.
+= (방법이) 효과가 있다 | 주어(방법·계획) + work
+Sometimes a simple smile [works] best. | 때로는 간단한 미소가 가장 효과가 좋다.
+Will this key [work] for the back door? | 이 열쇠로 뒷문도 열려요?
+= 운동하다 | work out
+I [work] out to stay healthy. | 나는 건강을 유지하려고 운동한다.
+= (일이) 잘 풀리다, 해결되다 | work out
+We'll [work] something out. | 무슨 방법을 찾아볼게.
+= ~에 공들이다, 작업하다 | work on
+The mechanic is [working] on my car. | 정비사가 내 차를 고치고 있다.
+= 열심히 하다 | work hard
+They [worked] day and night to finish on time. | 그들은 제시간에 끝내려고 밤낮으로 일했다.
+= 함께 일하다, 협력하다 | work with + 사람
+I'd love to [work] with you again. | 당신과 다시 일하고 싶어요.
+= ~에게 효과가 있다, 잘 맞다 | work for + 사람
+Does this time [work] for you? | 이 시간 괜찮으세요?
+= (스트레스·감정을) 풀다, 화나다 | work off / get worked up
+He [works] off his anger at the gym. | 그는 헬스장에서 화를 푼다.
+= (부품이) 움직이다, (손으로) 다루다 | work + 물건
+Only my dad knows how to [work] the old TV. | 그 옛날 TV는 우리 아빠만 다룰 줄 아신다.
+
+@ keep
+= 가지고 있다, 보관하다 | keep + 물건
+I [keep] my old letters in a shoebox. | 나는 옛날 편지를 신발 상자에 보관한다.
+[Keep] the leftovers in the fridge. | 남은 음식은 냉장고에 보관해.
+= 계속 ~하다 | keep + -ing
+She [keeps] calling me late at night. | 그녀는 밤늦게 자꾸 전화한다.
+Don't stop. [Keep] reading. | 멈추지 마. 계속 읽어.
+= (상태를) 유지하다 | keep + 형용사
+We tried to [keep] calm during the storm. | 우리는 폭풍 속에서 침착하려고 애썼다. | stay
+= ~를 …한 상태로 두다 | keep + 목적어 + 형용사
+[Keep] the door locked at night. | 밤에는 문을 잠가 둬.
+I'm sorry I [kept] you up so late. | 너무 늦게까지 안 재워서 미안해.
+= (약속·비밀을) 지키다 | keep a promise / a secret
+Can I trust you to [keep] quiet about this? | 이거 비밀로 해 줄 거라고 믿어도 돼?
+= 연락하며 지내다 | keep in touch
+[Keep] in touch while you're abroad. | 외국에 있는 동안 연락하고 지내.
+= 뒤처지지 않다 | keep up (with)
+The other runners couldn't [keep] up with her. | 다른 주자들은 그녀를 따라잡지 못했다.
+= 막다, 못 하게 하다 | keep + 사람 + from -ing
+A cold [kept] her from going to school. | 감기 때문에 그녀는 학교에 못 갔다.
+= 멀리하다, 들어가지 않다 | keep away / keep out / keep off
+[Keep] your hands off my cake! | 내 케이크에 손대지 마!
+= (기록·시간을) 지키다, 적어 두다 | keep a record / keep time
+He [kept] a journal during his trip. | 그는 여행하는 동안 일지를 썼다.
+= 계속하다, 지속하다 | keep on / keep going
+The rain [kept] on all night. | 비가 밤새 계속 내렸다.
+= (감정을) 참다, 억누르다 | keep calm / keep it down
+I couldn't [keep] my eyes open. | 눈을 뜨고 있을 수가 없었다.
+= (일정에) 맞추다, (마음에) 두다 | keep an appointment / keep in mind
+That's a good idea. I'll [keep] it in mind. | 좋은 생각이야. 기억해 둘게.
+= (가게를) 운영하다, (가족을) 부양하다 | keep a shop / keep a family
+She [keeps] a small bakery near the station. | 그녀는 역 근처에서 작은 빵집을 운영한다. | has, runs
+
+@ go
+= 가다 | go + to 장소 / go home
+Which way should we [go]? | 어느 쪽으로 가야 해?
+= ~하러 가다 | go + -ing
+We [went] bowling after dinner. | 저녁 먹고 볼링 치러 갔다.
+= ~할 것이다, ~할 예정이다 | be going to + 동사원형
+I think it's [going] to be a great day. | 좋은 하루가 될 것 같아.
+= (일이) 진행되다 | How did it go?
+How is your English study [going]? | 영어 공부는 어떻게 돼 가?
+= 외출하다, (불이) 꺼지다 | go out
+Let's [go] out for ice cream. | 아이스크림 먹으러 나가자.
+= (어려움을) 겪다, 지내다 | go through / go without
+Let's [go] through the list together. | 목록을 같이 살펴보자.
+= 되돌아가다, 다시 하다 | go back / go over
+I [went] back home to get my wallet. | 지갑을 가지러 집에 다시 갔다.
+= (가격이) 오르다, 내리다 | go up / go down
+The price of coffee [went] up again. | 커피값이 또 올랐다.
+= 가라, 해 봐 (명령·응원) | Go ahead. / Go for it.
+[Go] ahead and start without me. | 나 없이 먼저 시작해.

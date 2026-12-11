@@ -206,10 +206,15 @@ function essPage(){
  if(s.tab==='learn'){
   const np=Math.ceil(ESS.length/EPG),p0=Math.min(Math.max(P.ep||0,0),np-1),
    pg='<div class="days epg" role="group" aria-label="페이지 선택">'+Array.from({length:np},(_,k)=>'<button data-ep="'+k+'" aria-pressed="'+(k===p0)+'">'+(k*EPG+1)+'–'+Math.min(k*EPG+EPG,ESS.length)+'</button>').join('')+'</div>';
-  body.innerHTML='<div class="row cvbar"><button data-act="esko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
-  pg+'<div class="uses'+(s.ko?'':' noko')+'">'+ESS.slice(p0*EPG,p0*EPG+EPG).map((it,k0)=>{const k=p0*EPG+k0;return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
+  const wo=!!P.ewo,hm=!!P.ehm;
+  body.innerHTML='<div class="row cvbar"><button data-act="eswo" aria-pressed="'+wo+'">'+(wo?'📖 예문 같이 보기':'📋 단어만 보기')+'</button>'+
+  (wo?'<button data-act="eshm" aria-pressed="'+hm+'">'+(hm?'👀 뜻 모두 보기':'🙈 뜻 가리기')+'</button>':'<button data-act="esko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button>')+
+  '<p class="mut">'+(wo&&hm?'단어를 누르면 뜻이 보여요. 떠올려 본 뒤 눌러 확인하세요.':'단어를 길게 누르면 뜻과 발음이 나와요.')+'</p></div>'+
+  pg+(wo?'<div class="wolist'+(hm?' hidem':'')+'">'+ESS.slice(p0*EPG,p0*EPG+EPG).map((it,k0)=>'<div class="woi" data-act="wor"><span class="un">'+(p0*EPG+k0+1)+'</span><div class="wot"><b class="eh">'+esc(it.h)+'</b><span class="pat">'+esc(it.m)+'</span>'+
+   it.rel.map(r=>'<span class="worl">＋ <b>'+esc(r.h)+'</b> <span class="pat">'+esc(r.m)+'</span></span>').join('')+'</div>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div>').join('')+'</div>':
+  '<div class="uses'+(s.ko?'':' noko')+'">'+ESS.slice(p0*EPG,p0*EPG+EPG).map((it,k0)=>{const k=p0*EPG+k0;return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
    it.ex.map(exRow).join('')+
-   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>'}).join('')+'</div>'+
+   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>'}).join('')+'</div>')+
   '<div class="row epnav"><button data-ep="'+(p0-1)+'"'+(p0>0?'':' disabled')+'>◀ 이전 10개</button><span class="mut">'+(p0+1)+' / '+np+'</span><button data-ep="'+(p0+1)+'"'+(p0<np-1?'':' disabled')+'>다음 10개 ▶</button></div>'+
   '<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">필수 표현 퀴즈 풀기</button></div>';
  }else if(s.tab==='quiz'){
@@ -690,6 +695,9 @@ document.addEventListener('click',e=>{
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
   case 'cvko':{const v=document.querySelector('.uses');st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'dlko':{const v=document.querySelector('.uses');st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'eswo':{P.ewo=!P.ewo;save();redraw();break}
+  case 'eshm':{P.ehm=!P.ehm;save();redraw();break}
+  case 'wor':{if(!e.target.closest('.say'))b.classList.toggle('show');break}
   case 'esko':{const v=document.querySelector('.uses');st.words.ko=!st.words.ko;v&&v.classList.toggle('noko',!st.words.ko);b.setAttribute('aria-pressed',!st.words.ko);b.textContent=st.words.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;

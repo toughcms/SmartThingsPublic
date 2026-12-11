@@ -244,3 +244,9 @@ h2{font-size:19px;margin:28px 0 10px}
 .epnav{justify-content:space-between;align-items:center;margin-top:16px}
 .epnav button:disabled{opacity:.4}
 .days.epg{flex-wrap:wrap;overflow:visible}
+.wolist{display:flex;flex-direction:column;gap:8px}
+.woi{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer}
+.woi .wot{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.woi .say{flex:0 0 auto;min-height:36px;width:40px;padding:0}
+.worl{font-size:14px;margin-top:4px}
+.wolist.hidem .woi:not(.show) .pat{color:transparent;background:var(--line);border-radius:6px;user-select:none}

@@ -1,6 +1,6 @@
 """english-study/data/*.txt -> site/data.js
 Run: python3 data/build.py  (needs: pip install wordfreq)"""
-import json, re, os
+import json, re, os, glob
 from wordfreq import zipf_frequency
 D = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(D, '..', 'site', 'data.js')
@@ -57,6 +57,22 @@ for w in words:
 for b, r in irr.items():
     if b not in vs:
         vs.add(b); verbs.append([b, r[1], r[2], r[3], '', '', 1, lv.get(b, 3)])
+# 동사별 시제 예문 (verb-ex-*.txt: 원형|시제|영어|한국어) → 각 동사 행의 9번째 칸 [[시제, 영어, 한국어], ...]
+vex = {}
+for fn in sorted(glob.glob(os.path.join(D, 'verb-ex-*.txt'))):
+    for ln in open(fn, encoding='utf-8'):
+        ln = ln.strip()
+        if not ln or ln.startswith('#'): continue
+        b, t, e, k = [x.strip() for x in ln.split('|')]
+        assert t in ('현재', '과거', '미래'), ln
+        vex.setdefault(b, []).append([t, e, k])
+for v in verbs:
+    l = ([['현재', v[4], v[5]]] if v[4] else []) + vex.pop(v[0], [])
+    assert len(l) >= 3, (v[0], len(l))
+    v.append(l)
+assert not vex, list(vex)
+_ve = [x[1] for v in verbs for x in v[8]]
+assert len(set(_ve)) == len(_ve), [x for x in _ve if _ve.count(x) > 1][:5]
 
 # ---- idioms / phrasal verbs
 ART = {'a','an','the','one\'s','someone','something','sb','sth','it','your','my','is','be','and','or','of'}
@@ -259,7 +275,7 @@ def fnv(t):  # app.js 의 akey() 와 같은 계산 (UTF-16 코드 단위 기준 
     return format(h, '08x')
 texts = []
 for w in words: texts += [w[0], w[3]]
-for v in verbs: texts += [v[0], v[4]]
+for v in verbs: texts += [v[0], v[4]] + [x[1] for x in v[8]]
 for i in idioms: texts += [i[0], i[3]]
 for t in sents: texts.append(t[0])
 for q in quotes: texts.append(q[0])

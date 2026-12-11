@@ -95,7 +95,7 @@ h2{font-size:19px;margin:28px 0 10px}
 .vt .exs{font-size:14px;line-height:1.7}
 .vt .exs b{font-family:var(--en)}
 .vt tr.main-row{cursor:pointer}
-@media(max-width:600px){.vt{font-size:14px}.vt th:nth-child(5),.vt td:nth-child(5){display:none}.vt td,.vt th{padding:10px 6px}}
+@media(max-width:600px){.vt{font-size:14px;table-layout:fixed}.vt th:nth-child(1),.vt th:nth-child(2),.vt th:nth-child(3),.vt th:nth-child(4){width:19%}.vt td,.vt th{padding:10px 6px}.vt td{overflow-wrap:anywhere}}
 
 /* 퀴즈 */
 .qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:14px;color:var(--mut)}
@@ -251,3 +251,15 @@ h2{font-size:19px;margin:28px 0 10px}
 .worl{font-size:14px;margin-top:4px}
 .wolist.hidem .woi:not(.show) .pat{color:transparent;background:var(--line);border-radius:6px;user-select:none}
 .woi .eh,.worl b{color:light-dark(#d92d20,#ff6b5e)}
+.vexs{margin-top:8px;display:flex;flex-direction:column}
+.vexs .uex{padding:8px 0;border-top:1px dashed var(--line)}
+.vexs .en{font-family:var(--en);font-size:15px;margin:2px 0}
+.vexs .ko{font-size:13px;color:var(--mut);margin:0}
+.vtag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;background:var(--line);color:var(--mut)}
+.vexs .en b{color:light-dark(#d92d20,#ff6b5e)}
+@media (max-width:600px){
+ .vt td,.vt th{padding:9px 4px}
+ .vt td.e{font-size:14px}
+ .vt td.ko{font-size:13px}
+ .vt td.fu .wl{display:block;font-size:11px;font-weight:500;color:var(--mut)}
+}

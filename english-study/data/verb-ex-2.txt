@@ -1,0 +1,321 @@
+## 동사 예문 2
+appear|과거|A rainbow appeared after the rain.|비가 그친 뒤 무지개가 나타났어.
+appear|미래|His name will appear in the paper.|그의 이름이 신문에 실릴 거야.
+receive|과거|I received a gift from my son.|아들에게서 선물을 받았어.
+receive|미래|You will receive a text with the code.|코드가 담긴 문자를 받게 될 거예요.
+ride|과거|We rode horses on the beach.|우리는 해변에서 말을 탔어.
+ride|미래|I will ride the bus to work.|버스 타고 출근할 거야.
+serve|과거|He served in the army for two years.|그는 2년 동안 군 복무를 했어.
+serve|미래|We will serve lunch at noon.|정오에 점심을 드릴게요.
+begin|과거|The rain began at midnight.|자정에 비가 내리기 시작했어.
+begin|미래|Classes will begin in March.|수업은 3월에 시작할 거야.
+lie|과거|I lay in bed all morning.|아침 내내 침대에 누워 있었어.
+lie|미래|I will lie down for a minute.|잠깐 누워 있을게.
+worry|과거|I worried about you all night.|밤새 네 걱정을 했어.
+worry|미래|Your mom will worry if you're late.|늦으면 엄마가 걱정하실 거야.
+count|과거|I counted the money twice.|돈을 두 번 셌어.
+count|미래|I will count on you.|너만 믿을게.
+realize|과거|I realized I left my wallet.|지갑을 두고 온 걸 깨달았어.
+realize|미래|One day you will realize I was right.|언젠가 내 말이 맞았다는 걸 알게 될 거야.
+remain|과거|Only a few cookies remained.|쿠키가 몇 개만 남았어.
+remain|미래|The store will remain open during the holiday.|가게는 연휴에도 문을 열 거예요.
+throw|과거|He threw the paper in the trash.|그는 종이를 쓰레기통에 던졌어.
+throw|미래|We will throw a party for her.|그녀를 위해 파티를 열 거야.
+click|과거|I clicked the wrong link.|링크를 잘못 눌렀어.
+click|미래|Just click here, and the video will start.|여기를 누르기만 하면 영상이 시작될 거야.
+pull|과거|The dentist pulled my tooth.|치과 의사가 내 이를 뽑았어.
+pull|미래|I will pull over at the next exit.|다음 출구에서 차를 세울게.
+push|과거|Someone pushed me on the subway.|지하철에서 누가 나를 밀었어.
+push|미래|I won't push you to decide.|결정하라고 재촉하지 않을게.
+apply|과거|She applied for a visa.|그녀는 비자를 신청했어.
+apply|미래|The new rule will apply to everyone.|새 규칙은 모두에게 적용될 거야.
+draw|과거|My son drew a picture of our family.|아들이 우리 가족 그림을 그렸어.
+draw|미래|The show will draw a big crowd.|그 공연은 많은 관객을 모을 거야.
+enter|과거|We entered the building through the back door.|우리는 뒷문으로 건물에 들어갔어.
+enter|미래|I will enter the contest.|그 대회에 참가할 거야.
+gain|과거|She gained a lot of experience abroad.|그녀는 해외에서 많은 경험을 쌓았어.
+gain|미래|You will gain confidence with time.|시간이 지나면 자신감이 생길 거야.
+rise|과거|The sun rose at six.|해가 6시에 떴어.
+rise|미래|Prices will rise again next year.|내년에 물가가 또 오를 거야.
+spread|과거|She spread butter on the toast.|그녀는 토스트에 버터를 발랐어.
+spread|미래|The cold will spread if you don't rest.|쉬지 않으면 감기가 퍼질 거야.
+bet|과거|He bet ten dollars on the game.|그는 그 경기에 10달러를 걸었어.
+bet|미래|I won't bet on that.|그건 장담 못 해.
+handle|과거|She handled the problem well.|그녀는 그 문제를 잘 처리했어.
+handle|미래|My assistant will handle it.|제 비서가 처리할 거예요.
+improve|과거|His English improved a lot.|그의 영어 실력이 많이 늘었어.
+improve|미래|Your score will improve with practice.|연습하면 점수가 오를 거야.
+prevent|과거|The guard prevented an accident.|경비원이 사고를 막았어.
+prevent|미래|This cream will prevent sunburn.|이 크림이 햇볕 화상을 막아 줄 거야.
+decide|과거|We decided to stay home.|우리는 집에 있기로 했어.
+decide|미래|I will decide by Friday.|금요일까지 결정할게.
+produce|과거|The farm produced a lot of rice.|그 농장에서 쌀이 많이 났어.
+produce|미래|The new machine will produce more parts.|새 기계는 부품을 더 많이 만들 거야.
+require|과거|The trip required a lot of planning.|그 여행은 계획이 많이 필요했어.
+require|미래|The job will require some travel.|그 일은 출장이 좀 있을 거야.
+shut|과거|She shut the door quietly.|그녀는 조용히 문을 닫았어.
+shut|미래|The factory will shut down next year.|그 공장은 내년에 문을 닫을 거야.
+prove|과거|The test proved he was right.|검사 결과 그가 옳았다는 게 증명됐어.
+prove|미래|I will prove it to you.|너에게 증명해 보일게.
+stick|과거|The gum stuck to my shoe.|껌이 신발에 붙었어.
+stick|미래|I will stick with my old phone.|그냥 예전 휴대폰 계속 쓸래.
+wake|과거|The thunder woke me up.|천둥소리에 잠이 깼어.
+wake|미래|I will wake you at seven.|7시에 깨워 줄게.
+develop|과거|She developed a love for music.|그녀는 음악을 사랑하게 됐어.
+develop|미래|The city will develop this area.|시에서 이 지역을 개발할 거야.
+fix|과거|My dad fixed the leaky roof.|아빠가 새는 지붕을 고치셨어.
+fix|미래|The plumber will fix it tomorrow.|배관공이 내일 고칠 거예요.
+fly|과거|We flew to Bangkok last winter.|우리는 지난겨울에 방콕에 비행기로 갔어.
+fly|미래|Time will fly when you're having fun.|즐거우면 시간이 금방 갈 거야.
+raise|과거|My grandmother raised me.|할머니가 나를 키우셨어.
+raise|미래|The company will raise salaries.|회사가 월급을 올릴 거야.
+roll|과거|The coin rolled under the sofa.|동전이 소파 밑으로 굴러갔어.
+roll|미래|I will roll up my sleeves.|소매를 걷어붙일게.
+suggest|과거|My friend suggested a good book.|친구가 좋은 책을 추천해 줬어.
+suggest|미래|The doctor will suggest a diet.|의사가 식단을 권해 줄 거야.
+treat|과거|The nurse treated my wound.|간호사가 내 상처를 치료해 줬어.
+treat|미래|I will treat you to dinner.|저녁 살게.
+appreciate|과거|I appreciated her honesty.|그녀의 솔직함이 고마웠어.
+appreciate|미래|Your parents will appreciate the call.|부모님이 전화를 반가워하실 거야.
+exist|과거|This town existed 500 years ago.|이 마을은 500년 전에도 있었어.
+exist|미래|Will paper books still exist in 50 years?|50년 뒤에도 종이책이 있을까?
+mention|과거|She mentioned your name.|그녀가 네 이름을 말했어.
+mention|미래|I won't mention it again.|다시는 그 얘기 안 꺼낼게.
+reduce|과거|The store reduced the price.|가게가 가격을 낮췄어.
+reduce|미래|Walking will reduce your stress.|걷기는 스트레스를 줄여 줄 거야.
+shoot|과거|They shot the movie in Busan.|그들은 그 영화를 부산에서 촬영했어.
+shoot|미래|We will shoot the video tomorrow.|내일 영상을 찍을 거야.
+taste|과거|The soup tasted too salty.|국이 너무 짰어.
+taste|미래|This will taste better with kimchi.|이건 김치랑 먹으면 더 맛있을 거야.
+kick|과거|The baby kicked in her belly.|아기가 그녀의 배 속에서 발로 찼어.
+kick|미래|Who will kick first?|누가 먼저 찰 거야?
+transfer|과거|I transferred at City Hall station.|시청역에서 갈아탔어.
+transfer|미래|They will transfer him to Seoul.|그를 서울로 발령 낼 거야.
+bear|과거|She bore the pain without a word.|그녀는 한마디 없이 고통을 견뎠어.
+bear|미래|I won't bear this any longer.|더는 이걸 못 참겠어.
+mix|과거|I mixed up their names.|그들의 이름을 헷갈렸어.
+mix|미래|I will mix the salad.|샐러드는 내가 섞을게.
+promise|과거|He promised to call me.|그는 나에게 전화하겠다고 약속했어.
+promise|미래|I will promise you one thing.|한 가지만 약속할게.
+purchase|과거|We purchased the tickets in advance.|우리는 표를 미리 샀어.
+purchase|미래|The company will purchase new computers.|회사가 새 컴퓨터를 구매할 거야.
+remove|과거|I removed the app from my phone.|휴대폰에서 그 앱을 지웠어.
+remove|미래|This soap will remove the stain.|이 비누로 얼룩이 지워질 거야.
+ensure|과거|The guide ensured our safety.|가이드가 우리의 안전을 책임졌어.
+ensure|미래|We will ensure fast delivery.|빠른 배송을 보장해 드릴게요.
+jump|과거|The cat jumped onto the table.|고양이가 탁자 위로 뛰어올랐어.
+jump|미래|I will jump into the sea!|바다에 뛰어들 거야!
+launch|과거|They launched the rocket at dawn.|새벽에 로켓을 발사했어.
+launch|미래|We will launch our website next month.|다음 달에 웹사이트를 열 거예요.
+update|과거|I updated my resume.|이력서를 업데이트했어.
+update|미래|I will update you tomorrow.|내일 진행 상황 알려 줄게.
+download|과거|I downloaded some music for the flight.|비행기에서 들을 음악을 다운받았어.
+download|미래|It will download in a few minutes.|몇 분이면 다운로드될 거야.
+express|과거|She expressed her thanks with a card.|그녀는 카드로 감사를 전했어.
+express|미래|I will express my opinion at the meeting.|회의에서 내 의견을 말할 거야.
+appeal|과거|The design appealed to young people.|그 디자인은 젊은 층의 마음을 끌었어.
+appeal|미래|This idea will appeal to parents.|이 아이디어는 부모들에게 인기가 있을 거야.
+feed|과거|I fed the fish this morning.|오늘 아침에 물고기 밥을 줬어.
+feed|미래|Who will feed the cat while we're away?|우리 없는 동안 누가 고양이 밥 줄 거야?
+grant|과거|The bank granted me a loan.|은행이 대출을 승인해 줬어.
+grant|미래|The school will grant you a scholarship.|학교에서 장학금을 줄 거야.
+smoke|과거|My father smoked for twenty years.|아버지는 20년 동안 담배를 피우셨어.
+smoke|미래|I will never smoke again.|다시는 담배 안 피울 거야.
+teach|과거|My mom taught me how to cook.|엄마가 요리하는 법을 가르쳐 주셨어.
+teach|미래|I will teach you to ride a bike.|자전거 타는 법 가르쳐 줄게.
+discuss|과거|We discussed the plan over lunch.|점심 먹으며 계획을 논의했어.
+discuss|미래|We will discuss the budget next week.|다음 주에 예산을 논의할 거야.
+laugh|과거|Everyone laughed at his joke.|모두가 그의 농담에 웃었어.
+laugh|미래|You will laugh when you see this.|이거 보면 웃을 거야.
+pack|과거|I packed my bag last night.|어젯밤에 가방을 쌌어.
+pack|미래|I will pack lunch for the kids.|애들 도시락 싸 줄게.
+perform|과거|The doctor performed the surgery.|의사가 수술을 했어.
+perform|미래|The singer will perform in Seoul.|그 가수가 서울에서 공연할 거야.
+cook|과거|My husband cooked dinner tonight.|오늘 저녁은 남편이 요리했어.
+cook|미래|I will cook pasta for you.|파스타 만들어 줄게.
+maintain|과거|He maintained his weight for years.|그는 몇 년 동안 체중을 유지했어.
+maintain|미래|We will maintain the same price.|가격은 그대로 유지할 거예요.
+measure|과거|The nurse measured my height.|간호사가 내 키를 쟀어.
+measure|미래|I will measure the room first.|먼저 방 크기를 잴게.
+split|과거|We split the pizza in half.|우리는 피자를 반으로 나눴어.
+split|미래|The team will split into two groups.|팀은 두 그룹으로 나뉠 거야.
+escape|과거|The dog escaped through the fence.|개가 울타리 틈으로 도망쳤어.
+escape|미래|We will escape the city this weekend.|이번 주말엔 도시를 벗어날 거야.
+fill|과거|I filled the car with gas.|차에 기름을 가득 넣었어.
+fill|미래|The seats will fill up quickly.|자리가 금방 찰 거야.
+lay|과거|She laid the towels on the beach.|그녀는 해변에 수건을 깔았어.
+lay|미래|The workers will lay new tiles.|작업자들이 새 타일을 깔 거야.
+smile|과거|The baby smiled at me.|아기가 나를 보고 웃었어.
+smile|미래|This will make you smile.|이거 보면 웃음이 날 거야.
+blame|과거|He blamed the weather.|그는 날씨 탓을 했어.
+blame|미래|Nobody will blame you.|아무도 너를 탓하지 않을 거야.
+determine|과거|The test determined the cause.|검사로 원인을 알아냈어.
+determine|미래|Your effort will determine the result.|결과는 너의 노력에 달려 있을 거야.
+struggle|과거|I struggled to find a parking spot.|주차할 곳을 찾느라 애먹었어.
+struggle|미래|You won't struggle with this app.|이 앱은 쓰기 어렵지 않을 거야.
+fail|과거|My car failed to start.|차 시동이 안 걸렸어.
+fail|미래|If you don't study, you will fail.|공부 안 하면 떨어질 거야.
+recommend|과거|The waiter recommended the fish.|웨이터가 생선 요리를 추천했어.
+recommend|미래|I will recommend you to my boss.|상사에게 너를 추천할게.
+seek|과거|She sought advice from her teacher.|그녀는 선생님께 조언을 구했어.
+seek|미래|We will seek a better solution.|더 나은 해결책을 찾을 거야.
+hang|과거|I hung the picture on the wall.|벽에 그림을 걸었어.
+hang|미래|I will hang the laundry outside.|빨래는 밖에 널게.
+reserve|과거|We reserved a room with a view.|전망 좋은 방을 예약했어.
+reserve|미래|I will reserve seats for us.|우리 자리 맡아 둘게.
+switch|과거|I switched seats with my friend.|친구와 자리를 바꿨어.
+switch|미래|I will switch to a new phone plan.|새 요금제로 바꿀 거야.
+affect|과거|The rain affected the game.|비가 경기에 영향을 줬어.
+affect|미래|This decision will affect everyone.|이 결정은 모두에게 영향을 줄 거야.
+blow|과거|She blew out the candles.|그녀가 촛불을 불어서 껐어.
+blow|미래|The wind will blow hard tonight.|오늘 밤엔 바람이 세게 불 거야.
+cry|과거|I cried at the end of the movie.|영화 마지막에 울었어.
+cry|미래|Don't tell her, or she will cry.|그녀한테 말하지 마. 울 거야.
+deserve|과거|He deserved the prize.|그는 상을 받을 만했어.
+deserve|미래|You will get what you deserve.|뿌린 대로 거둘 거야.
+register|과거|I registered for a cooking class.|요리 수업에 등록했어.
+register|미래|I will register my car tomorrow.|내일 차량 등록을 할 거야.
+admit|과거|He admitted his mistake.|그는 자기 실수를 인정했어.
+admit|미래|She will never admit it.|그녀는 절대 인정하지 않을 거야.
+kiss|과거|He kissed her on the cheek.|그가 그녀의 뺨에 입을 맞췄어.
+kiss|미래|I will kiss the kids goodnight.|애들한테 잘 자라고 뽀뽀해 줄게.
+replace|과거|They replaced the old windows.|낡은 창문을 교체했어.
+replace|미래|Robots will replace some jobs.|로봇이 일부 일자리를 대신할 거야.
+represent|과거|She represented Korea at the Olympics.|그녀는 올림픽에서 한국을 대표했어.
+represent|미래|A lawyer will represent you.|변호사가 당신을 대리할 거예요.
+achieve|과거|We achieved our goal this year.|우리는 올해 목표를 이뤘어.
+achieve|미래|You will achieve great things.|너는 큰일을 해낼 거야.
+afford|과거|We couldn't afford a big house.|우리는 큰 집을 살 여유가 없었어.
+afford|미래|You will afford it if you save.|저축하면 살 수 있을 거야.
+assume|과거|I assumed you were coming.|네가 오는 줄 알았어.
+assume|미래|People will assume you're rich.|사람들은 네가 부자인 줄 알 거야.
+chat|과거|I chatted with a neighbor.|이웃과 수다를 떨었어.
+chat|미래|We will chat over coffee.|커피 마시면서 얘기하자.
+prefer|과거|As a kid, I preferred summer.|어릴 땐 여름이 더 좋았어.
+prefer|미래|I think you will prefer the blue one.|너는 파란색이 더 마음에 들 거야.
+tend|과거|My grandpa tended his garden every day.|할아버지는 매일 정원을 돌보셨어.
+tend|미래|Prices will tend to rise in winter.|겨울엔 물가가 오르는 경향이 있을 거야.
+describe|과거|She described the trip in detail.|그녀는 여행 이야기를 자세히 해 줬어.
+describe|미래|I will describe what I saw.|내가 본 걸 설명할게.
+identify|과거|The police identified the driver.|경찰이 운전자의 신원을 확인했어.
+identify|미래|This test will identify the problem.|이 검사로 문제를 찾아낼 거야.
+promote|과거|They promoted the event on social media.|그들은 SNS로 행사를 홍보했어.
+promote|미래|The company will promote him soon.|회사가 곧 그를 승진시킬 거야.
+suppose|과거|I supposed it was a joke.|농담인 줄 알았어.
+suppose|미래|I suppose it will rain tomorrow.|내일 비가 올 것 같아.
+arrest|과거|They arrested the thief at the airport.|공항에서 도둑을 체포했어.
+arrest|미래|The police will arrest him soon.|경찰이 곧 그를 체포할 거야.
+attend|과거|I attended my cousin's wedding.|사촌의 결혼식에 참석했어.
+attend|미래|Will you attend the party?|파티에 올 거야?
+ban|과거|The school banned phones in class.|학교에서 수업 중 휴대폰을 금지했어.
+ban|미래|The city will ban plastic bags.|시에서 비닐봉지를 금지할 거야.
+deliver|과거|The mailman delivered a package.|집배원이 소포를 배달했어.
+deliver|미래|We will deliver your order tomorrow.|주문하신 상품은 내일 배송될 거예요.
+prepare|과거|My wife prepared a big dinner.|아내가 푸짐한 저녁을 준비했어.
+prepare|미래|I will prepare the documents.|서류는 내가 준비할게.
+hide|과거|The cat hid under the bed.|고양이가 침대 밑에 숨었어.
+hide|미래|I won't hide anything from you.|너에게 아무것도 숨기지 않을게.
+manage|과거|She managed the hotel for ten years.|그녀는 10년 동안 그 호텔을 운영했어.
+manage|미래|Don't worry. We will manage.|걱정 마. 어떻게든 해낼 거야.
+print|과거|I printed the tickets at home.|집에서 표를 인쇄했어.
+print|미래|I will print a copy for you.|한 부 뽑아 줄게.
+quit|과거|He quit his job last month.|그는 지난달에 일을 그만뒀어.
+quit|미래|I will never quit.|절대 포기하지 않을 거야.
+sing|과거|We sang karaoke all night.|우리는 밤새 노래방에서 노래했어.
+sing|미래|My daughter will sing at the concert.|딸이 콘서트에서 노래할 거야.
+burn|과거|I burned the toast again.|또 토스트를 태웠어.
+burn|미래|This candle will burn for ten hours.|이 초는 열 시간 동안 탈 거야.
+respond|과거|The company responded quickly.|회사가 빠르게 답변했어.
+respond|미래|I will respond to your email today.|오늘 이메일에 답장할게.
+conduct|과거|He conducted the orchestra.|그가 오케스트라를 지휘했어.
+conduct|미래|We will conduct an interview next week.|다음 주에 면접을 볼 거예요.
+destroy|과거|The storm destroyed many homes.|폭풍이 많은 집을 파괴했어.
+destroy|미래|Too much sugar will destroy your teeth.|설탕을 너무 많이 먹으면 이가 상할 거야.
+grab|과거|I grabbed a sandwich on the way.|가는 길에 샌드위치를 사 먹었어.
+grab|미래|I will grab your coat.|네 코트 가져다줄게.
+paint|과거|She painted a beautiful sunset.|그녀는 아름다운 노을을 그렸어.
+paint|미래|We will paint the kids' room blue.|아이들 방을 파란색으로 칠할 거야.
+recognize|과거|She recognized me right away.|그녀는 나를 바로 알아봤어.
+recognize|미래|You won't recognize the town now.|지금은 그 동네를 못 알아볼 거야.
+survive|과거|The old tree survived the fire.|그 오래된 나무는 화재에서 살아남았어.
+survive|미래|This plant will survive the winter.|이 식물은 겨울을 견딜 거야.
+defeat|과거|Our team defeated Japan.|우리 팀이 일본을 이겼어.
+defeat|미래|We will defeat them next time.|다음엔 그들을 이길 거야.
+lock|과거|I locked myself out of the car.|차 키를 안에 두고 문을 잠가 버렸어.
+lock|미래|I will lock up when I leave.|나갈 때 문 잠글게.
+suspect|과거|I suspected something was wrong.|뭔가 잘못됐다고 의심했어.
+suspect|미래|Nobody will suspect a thing.|아무도 눈치채지 못할 거야.
+swear|과거|He swore he would come back.|그는 돌아오겠다고 맹세했어.
+swear|미래|I won't swear in front of the kids.|애들 앞에서 욕 안 할게.
+contain|과거|The box contained old letters.|상자 안에 옛날 편지들이 있었어.
+contain|미래|The new version will contain fewer bugs.|새 버전은 오류가 더 적을 거야.
+graduate|과거|My daughter graduated last spring.|딸이 지난봄에 졸업했어.
+graduate|미래|He will graduate next year.|그는 내년에 졸업할 거야.
+lift|과거|He lifted the baby into the air.|그가 아기를 번쩍 들어 올렸어.
+lift|미래|This news will lift your spirits.|이 소식을 들으면 기운이 날 거야.
+operate|과거|The doctor operated on my knee.|의사가 내 무릎을 수술했어.
+operate|미래|The new line will operate from May.|새 노선은 5월부터 운행할 거야.
+reply|과거|She replied with a smile.|그녀는 웃으며 대답했어.
+reply|미래|I will reply as soon as possible.|최대한 빨리 답장할게.
+rid|과거|We finally got rid of the mice.|드디어 쥐를 없앴어.
+rid|미래|This spray will rid your home of bugs.|이 스프레이가 집 안의 벌레를 없애 줄 거야.
+celebrate|과거|We celebrated our anniversary in Paris.|우리는 파리에서 기념일을 축하했어.
+celebrate|미래|We will celebrate when you get back.|네가 돌아오면 축하하자.
+hunt|과거|They hunted for a cheap apartment.|그들은 싼 아파트를 찾아다녔어.
+hunt|미래|We will hunt for Easter eggs.|부활절 달걀을 찾으러 다닐 거야.
+repeat|과거|The teacher repeated the question.|선생님이 질문을 다시 하셨어.
+repeat|미래|I won't repeat my mistake.|같은 실수는 반복하지 않을게.
+smell|과거|The kitchen smelled like bread.|부엌에서 빵 냄새가 났어.
+smell|미래|The flowers will smell nice in spring.|봄이면 꽃향기가 좋을 거야.
+earn|과거|I earned some money as a tutor.|과외로 돈을 좀 벌었어.
+earn|미래|You will earn their trust.|그들의 신뢰를 얻게 될 거야.
+ignore|과거|He ignored the warning.|그는 경고를 무시했어.
+ignore|미래|I will ignore his rude comments.|그의 무례한 말은 무시할게.
+rescue|과거|Firefighters rescued the cat.|소방관들이 고양이를 구조했어.
+rescue|미래|A helicopter will rescue them.|헬기가 그들을 구조할 거야.
+rush|과거|We rushed to the hospital.|우리는 병원으로 급히 갔어.
+rush|미래|I won't rush you.|재촉하지 않을게.
+defend|과거|She defended her friend.|그녀는 친구를 감쌌어.
+defend|미래|The team will defend its title.|그 팀은 우승 타이틀을 지키려 할 거야.
+occur|과거|The idea occurred to me in the shower.|샤워하다가 그 생각이 떠올랐어.
+occur|미래|Delays will occur because of the snow.|눈 때문에 지연이 생길 거야.
+argue|과거|We argued about where to eat.|어디서 먹을지 두고 다퉜어.
+argue|미래|I won't argue with you.|너랑 다투지 않을게.
+establish|과거|They established a charity.|그들은 자선 단체를 세웠어.
+establish|미래|We will establish new rules.|새 규칙을 정할 거야.
+wash|과거|I washed the car yesterday.|어제 세차했어.
+wash|미래|I will wash the dishes.|설거지는 내가 할게.
+compare|과거|We compared prices online.|우리는 인터넷으로 가격을 비교했어.
+compare|미래|Don't compare yourself to others. You will only feel bad.|남과 비교하지 마. 기분만 나빠질 거야.
+encourage|과거|The coach encouraged us.|코치님이 우리를 격려해 주셨어.
+encourage|미래|This will encourage people to recycle.|이걸로 사람들이 재활용을 더 하게 될 거야.
+refer|과거|The doctor referred me to a specialist.|의사가 나를 전문의에게 보냈어.
+refer|미래|I will refer to my notes.|메모를 참고할게.
+select|과거|They selected her for the team.|그들은 그녀를 팀원으로 뽑았어.
+select|미래|We will select the winners tomorrow.|내일 당첨자를 뽑을 거예요.
+suffer|과거|The city suffered from floods.|그 도시는 홍수 피해를 입었어.
+suffer|미래|Your health will suffer if you don't sleep.|잠을 안 자면 건강이 나빠질 거야.
+chase|과거|The kids chased each other.|아이들이 서로 쫓아다녔어.
+chase|미래|I will chase my dreams.|내 꿈을 좇을 거야.
+guarantee|과거|The shop guaranteed the watch for a year.|가게에서 시계를 1년간 보증해 줬어.
+guarantee|미래|This plan will guarantee success.|이 계획이면 성공은 확실할 거야.
+reveal|과거|The test revealed a small problem.|검사에서 작은 문제가 드러났어.
+reveal|미래|They will reveal the winner tonight.|오늘 밤 우승자를 발표할 거야.
+assist|과거|She assisted the doctor.|그녀가 의사를 보조했어.
+assist|미래|Our staff will assist you.|저희 직원이 도와드릴 거예요.
+capture|과거|He captured the sunset on camera.|그는 노을을 카메라에 담았어.
+capture|미래|This story will capture your heart.|이 이야기는 네 마음을 사로잡을 거야.
+participate|과거|Many students participated in the event.|많은 학생이 행사에 참여했어.
+participate|미래|I will participate in the marathon.|마라톤에 참가할 거야.
+solve|과거|She solved the puzzle in ten minutes.|그녀는 10분 만에 퍼즐을 풀었어.
+solve|미래|Money won't solve everything.|돈이 모든 걸 해결해 주진 않을 거야.
+suck|과거|The baby sucked her thumb.|아기가 엄지손가락을 빨았어.
+suck|미래|Working on Sunday will suck.|일요일에 일하는 건 정말 별로일 거야.
+repair|과거|They repaired the road last week.|지난주에 도로를 보수했어.
+repair|미래|It will take two days to repair.|수리하는 데 이틀 걸릴 거예요.
+steal|과거|A thief stole her purse.|도둑이 그녀의 지갑을 훔쳤어.
+steal|미래|Lock it, or someone will steal it.|잠가 둬. 안 그러면 누가 훔쳐 갈 거야.
+boost|과거|The win boosted our confidence.|승리로 우리 자신감이 올라갔어.
+boost|미래|The new park will boost tourism.|새 공원이 관광을 활성화할 거야.
+confirm|과거|The hotel confirmed my reservation.|호텔에서 예약을 확인해 줬어.
+confirm|미래|I will confirm the time by text.|시간은 문자로 확인해 줄게.

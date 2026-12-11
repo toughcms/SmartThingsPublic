@@ -13,7 +13,7 @@ const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\-]/g,'\\$&');
 const LV={1:'초급',2:'중급',3:'고급',4:'명언',5:'생활영어',core:'주요 동사'};
 const UNIT=50;
 const W=window.WORDS.map(r=>({en:r[0],pos:r[1],ko:r[2],ex:r[3],exko:r[4],lv:r[5]}));
-const V=window.VERBS.map(r=>({base:r[0],past:r[1],pp:r[2],ko:r[3],ex:r[4],exko:r[5],irr:!!r[6],lv:r[7]}));
+const V=window.VERBS.map(r=>({base:r[0],past:r[1],pp:r[2],ko:r[3],ex:r[4],exko:r[5],irr:!!r[6],lv:r[7],exs:r[8]||[]}));
 const I=window.IDIOMS.map(r=>({en:r[0],lv:r[1],ko:r[2],ex:r[3],exko:r[4],blank:r[5]}));
 const S=window.SENTENCES.map((r,i)=>({en:r[0],ko:r[1],lv:r[2],i}));
 const WL={1:W.filter(w=>w.lv===1),2:W.filter(w=>w.lv===2),3:W.filter(w=>w.lv===3)};
@@ -228,10 +228,10 @@ function essPage(){
 }
 
 /* ---------- 동사 ---------- */
-function findForm(v){ // 예문 안의 동사 형태 찾기
- if(!v.ex)return null;
- const forms=uniq([v.base,sForm(v.base),...v.past.split('/'),...v.pp.split('/'),ing(v.base)]);
- const toks=v.ex.match(/[A-Za-z']+/g)||[];
+function findForm(v,text){ // 예문 안의 동사 형태 찾기
+ text=text||v.ex;if(!text)return null;
+ const forms=uniq([v.base,sForm(v.base),...v.past.split('/'),...v.pp.split('/'),ing(v.base),v.base.replace(/e$/,'')+'ing']);
+ const toks=text.match(/[A-Za-z']+/g)||[];
  for(const t of toks){const f=forms.find(x=>x.toLowerCase()===t.toLowerCase());if(f)return t}
  return null;
 }
@@ -257,15 +257,16 @@ function verbs(){
  if(!['learn','quiz','review'].includes(st.verbs.tab))st.verbs.tab='learn';
  const s=st.verbs,lv=P.lv===4?1:P.lv,lvl=V.filter(v=>v.lv===lv),wrong=wrongOf('v:',vById,lv);
  const list=lvl.filter(v=>s.f==='all'||(s.f==='irr')===v.irr);
- main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">핵심 동사 '+V.length+'개의 현재 · 과거 · 미래. 행을 누르면 시제별 형태와 예문이 나와요.</p>'+
+ main.innerHTML='<div class="view"><h1>동사</h1><p class="lead">핵심 동사 '+V.length+'개의 현재 · 과거 · 과거분사 · 미래 · 뜻. 동사를 누르면 시제별 예문이 나와요.</p>'+
  vlvSeg()+tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
  if(s.tab==='learn'){
   $('#body').innerHTML=seg('f',[['all','전체 '+lvl.length],['irr','불규칙 '+lvl.filter(v=>v.irr).length],['reg','규칙 '+lvl.filter(v=>!v.irr).length]],s.f,true)+
+  '<div class="row cvbar"><button data-act="vrnd" aria-pressed="'+!!P.vseed+'">'+(P.vseed?'🔀 다시 섞기':'🔀 랜덤 순서')+'</button>'+(P.vseed?'<button data-act="vord">🔢 순서대로</button>':'')+'<p class="mut">동사를 누르면 시제별 예문이 나와요.</p></div>'+
   '<input type="search" id="vq" placeholder="전체 동사에서 검색 (영어/한글)" aria-label="동사 검색" value="'+esc(s.q)+'" style="margin-bottom:10px"><div id="vlist"></div>'+
   '<p class="mut" style="font-size:13px">초록색 과거형은 불규칙 동사예요. 미래는 모든 동사가 will + 원형이에요.</p>';
-  const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?V.filter(v=>v.base.startsWith(q)||v.past.startsWith(q)||v.ko.includes(q)):list;
-   $('#vlist').innerHTML='<table class="vt"><thead><tr><th>현재(원형)</th><th>과거</th><th>미래</th><th>뜻</th><th>과거분사</th></tr></thead><tbody>'+
-   l.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+'</td><td class="e p">'+esc(v.past)+'</td><td class="e">will '+esc(v.base)+'</td><td>'+esc(v.ko)+'</td><td class="e">'+esc(v.pp)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 동사가 없어요.</p>')};
+  const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?V.filter(v=>v.base.startsWith(q)||v.past.startsWith(q)||v.ko.includes(q)):P.vseed?seeded(list,P.vseed):list;
+   $('#vlist').innerHTML='<table class="vt"><thead><tr><th>현재(원형)</th><th>과거</th><th>과거분사</th><th>미래</th><th>뜻</th></tr></thead><tbody>'+
+   l.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+'</td><td class="e p">'+esc(v.past).replace(/\//g,'/<wbr>')+'</td><td class="e">'+esc(v.pp).replace(/\//g,'/<wbr>')+'</td><td class="e fu"><span class="wl">will</span> '+esc(v.base)+'</td><td class="ko">'+esc(v.ko)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 동사가 없어요.</p>')};
   draw();$('#vq').addEventListener('input',e=>{s.q=e.target.value;draw()});
  }else if(s.tab==='quiz'){
   $('#body').innerHTML=seg('f',[['all','전체'],['irr','불규칙만'],['reg','규칙만']],s.f,true)+'<div id="qbox"></div>';
@@ -281,9 +282,8 @@ function verbRow(tr){
  const v=V.find(x=>x.base===tr.dataset.v);tr.classList.add('open');
  const pr=v.base==='be'?'am / is / are':v.base+' / '+sForm(v.base);
  tr.insertAdjacentHTML('afterend','<tr class="exrow open"><td colspan="5"><div class="exs">'+
-  '현재 <b>'+esc(pr)+'</b> · 과거 <b>'+esc(v.past)+'</b> · 미래 <b>will '+esc(v.base)+'</b><br>완료 <b>have '+esc(v.pp)+'</b> · 진행 <b>be '+esc(ing(v.base))+'</b>'+
-  (v.ex?'<br>예문 '+mark(v.ex,findForm(v))+'<br><span class="mut">'+esc(v.exko)+'</span>':'')+
-  '</div>'+(v.ex?'<div class="row" style="margin-top:6px">'+sayBtn(v.ex)+'</div>':'')+'</td></tr>');
+  '현재 <b>'+esc(pr)+'</b> · 과거 <b>'+esc(v.past)+'</b> · 과거분사 <b>'+esc(v.pp)+'</b> · 미래 <b>will '+esc(v.base)+'</b><br>완료 <b>have '+esc(v.pp)+'</b> · 진행 <b>be '+esc(ing(v.base))+'</b>'+
+  '</div>'+(v.exs.length?'<div class="vexs">'+v.exs.map(([t,e,k])=>'<div class="uex"><div><span class="vtag">'+esc(t)+'</span><p class="en">'+mark(e,findForm(v,e))+'</p><p class="ko">'+esc(k)+'</p></div>'+sayBtn(e)+'</div>').join('')+'</div>':'')+'</td></tr>');
 }
 
 /* ---------- 주요 동사 (have · get · make · take · do · let · give · work · keep · go) ---------- */
@@ -698,6 +698,8 @@ document.addEventListener('click',e=>{
   case 'dlko':{const v=document.querySelector('.uses');st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'esrnd':{const a=ESS.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}P.eord=a;P.ep=0;save();redraw();break}
   case 'esord':{P.eord=null;P.ep=0;save();redraw();break}
+  case 'vrnd':{P.vseed=1+Math.floor(Math.random()*1e9);save();redraw();break}
+  case 'vord':{P.vseed=0;save();redraw();break}
   case 'eswo':{P.ewo=!P.ewo;save();redraw();break}
   case 'eshm':{P.ehm=!P.ehm;save();redraw();break}
   case 'wor':{if(!e.target.closest('.say'))b.classList.toggle('show');break}

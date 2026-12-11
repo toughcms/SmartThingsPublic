@@ -58,6 +58,7 @@ def main():
                 texts += [e[0].replace('[', '').replace(']', '') for r in [row] + row['rel'] for e in r['ex']] + [r['h'] for r in [row] + row['rel']]
             else:
                 texts += [x for x in row if isinstance(x, str)]
+                texts += [x[1] for x in row if isinstance(x, list) for x in x if isinstance(x, list) and len(x) > 1 and isinstance(x[1], str)]
     sj = open(os.path.join(SITE, 'scripts.js'), encoding='utf-8').read()
     for sc in json.loads(re.search(r'window\.SCRIPTS=(.*?);\n', sj).group(1)):
         for c in sc.get('ch', [sc]): texts += [l[2] for l in c['lines']] + [e[0] for e in c['ex']]

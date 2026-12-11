@@ -1,0 +1,115 @@
+## 필수 표현 — 잉글리스트 「이 영어단어 100개부터 목숨걸고 외우세요 (최종편)」에 나온 표현 목록
+## 형식:  # 표현 | 뜻 | 쓰는 상황    (번호 순서대로)
+##        + 함께 알아 둘 표현 | 뜻 | 쓰는 상황
+##        예문 — 목표 표현을 [ ]로 감쌈 | 한국어 번역   (예문은 모두 새로 쓴 문장)
+
+# freak out | 기겁하다, 몹시 당황하다; 너무 좋아서 난리 나다 | 무섭거나 당황했을 때도, 너무 기쁠 때도 써요.
+I totally [freaked out] when the lights went off. | 불이 꺼졌을 때 완전히 기겁했어.
+Don't [freak out], but I lost your car keys. | 놀라지 마, 근데 네 차 키를 잃어버렸어.
+She [freaked out] when she got the concert tickets. | 그녀는 콘서트 표를 받고 너무 좋아서 난리가 났어.
+I'll [freak out] if I see a snake on the trail. | 산길에서 뱀을 보면 난 기겁할 거야.
+
+# go up / go down | (가격·엘리베이터·해 등이) 오르다 / 내려가다 | 위아래로 움직이는 건 무엇이든 go up, go down이에요.
+Gas prices [went up] again this week. | 이번 주에 기름값이 또 올랐어.
+Is this elevator [going down]? | 이 엘리베이터 내려가나요?
+The sun [goes down] around six in winter. | 겨울에는 해가 여섯 시쯤 져.
+My weight always [goes up] after the holidays. | 연휴가 지나면 늘 몸무게가 늘어.
++ go too far | (장난·농담·행동이) 도가 지나치다 | 선을 넘었을 때 써요.
+That joke [went too far]. | 그 농담은 너무 지나쳤어.
+Don't [go too far] with the teasing. | 너무 심하게 놀리지는 마.
+
+# interrupt | (말·일·연결을) 중간에 끊다, 방해하다 | 대화, 인터넷, 계획 등이 중간에 끊길 때 써요.
+Sorry to [interrupt], but your taxi is here. | 말씀 중에 죄송한데, 택시가 왔어요.
+The storm [interrupted] our video call. | 폭풍 때문에 영상 통화가 끊겼어.
+Please don't [interrupt] me while I'm talking. | 내가 말하는 동안 끊지 말아 줘.
+A loud phone call [interrupted] the meeting. | 시끄러운 전화 소리가 회의를 방해했어.
+
+# run | 달리다; (사업을) 운영하다; (기계·차량이) 돌아가다, 운행되다 | 발이 달리듯 기계나 사업이 굴러가는 느낌이에요.
+My uncle [runs] a small coffee shop. | 우리 삼촌은 작은 커피숍을 운영해.
+The trains don't [run] after midnight. | 자정 이후에는 기차가 운행하지 않아.
+Leave the engine [running] for a minute. | 잠깐 시동을 켜 둬.
+I [run] in the park every morning. | 나는 매일 아침 공원에서 달려.
++ run into | 우연히 마주치다 | 뛰어가다가 모르고 누군가와 부딪히는 느낌이에요.
+I [ran into] my old teacher at the mall. | 쇼핑몰에서 옛 선생님을 우연히 마주쳤어.
+You might [run into] him at the gym. | 헬스장에서 그를 마주칠지도 몰라.
+
+# break | (물건·약속·규칙·계약을) 깨다, 깨뜨리다 | 물건뿐 아니라 약속, 규칙, 계약을 어길 때도 써요.
+Be careful not to [break] the glasses. | 유리잔 깨지 않게 조심해.
+He never [breaks] a promise. | 그는 절대 약속을 어기지 않아.
+If you [break] the rules, you'll be out of the game. | 규칙을 어기면 게임에서 빠지게 돼.
+Can I [break] my phone contract early? | 휴대폰 약정을 일찍 깰 수 있나요?
+
+# sign up for | (수업·모임·서비스에) 등록하다, 신청하다 | 헬스장, 요가, 필라테스, 요리 수업 등에 등록할 때 써요.
+I [signed up for] a yoga class last week. | 지난주에 요가 수업에 등록했어.
+Did you [sign up for] the golf lessons? | 골프 레슨 신청했어?
+You can [sign up for] the newsletter online. | 소식지는 온라인으로 신청할 수 있어요.
+I'm going to [sign up for] a swimming class. | 수영 수업에 등록할 거야.
++ register for | 등록하다 (조금 더 공식적인 말) | 학교, 시험, 행사 등록에 많이 써요.
+You need to [register for] the exam by Friday. | 금요일까지 시험에 등록해야 해.
+I [registered for] the marathon yesterday. | 어제 마라톤 대회에 등록했어.
+
+# procrastinate | (귀찮아서 할 일을) 미루다 | 해야 할 일을 자꾸 미룰 때 써요.
+I always [procrastinate] when I have homework. | 나는 숙제가 있으면 항상 미뤄.
+Stop [procrastinating] and start your report. | 그만 미루고 보고서 시작해.
+I [procrastinated] all weekend and didn't clean my room. | 주말 내내 미루다가 방 청소를 못 했어.
+Try not to [procrastinate] on your taxes this year. | 올해는 세금 처리를 미루지 않도록 해 봐.
++ slack off | 게으름 피우다, 농땡이 치다 (구어) | 젊은 층이 많이 쓰는 편한 말이에요.
+Don't [slack off] just because the boss is away. | 사장님이 없다고 농땡이 치지 마.
+I [slacked off] a little this week. | 이번 주에 좀 게으름을 피웠어.
+
+# come out | (영화·게임·제품이) 나오다, 출시되다; (결과가) 나오다 | 새로운 것이 세상에 나올 때 써요.
+The new phone [comes out] next month. | 새 휴대폰이 다음 달에 나와.
+When does the test result [come out]? | 검사 결과는 언제 나와요?
+Her first album [came out] in 2020. | 그녀의 첫 앨범은 2020년에 나왔어.
+The sequel will [come out] this summer. | 속편이 이번 여름에 나올 거야.
++ come across | 우연히 발견하다, 마주치다 | 찾으려던 게 아닌데 우연히 보게 될 때 써요.
+I [came across] an old photo of us. | 우리 옛날 사진을 우연히 발견했어.
+If you [come across] my glasses, let me know. | 혹시 내 안경 보게 되면 알려 줘.
+
+# cut off | (말을) 끊다; (전화·연결이) 끊기다 | 누군가 말을 자르거나 통화가 뚝 끊길 때 써요.
+Sorry, I didn't mean to [cut] you [off]. | 미안, 네 말을 끊으려던 건 아니었어.
+The call [got cut off] in the tunnel. | 터널에서 전화가 끊겼어.
+He always [cuts] people [off] in meetings. | 그는 회의 때마다 남의 말을 끊어.
+We [were cut off] in the middle of the call. | 통화 중간에 끊겼어.
+
+# fill out | (서류·양식을) 작성하다 | 서류, 신청서, 설문지를 채울 때 써요.
+Please [fill out] this form at the front desk. | 안내 데스크에서 이 양식을 작성해 주세요.
+I [filled out] the application last night. | 어젯밤에 지원서를 작성했어.
+Do I have to [fill out] the survey? | 그 설문지 꼭 작성해야 해?
+It takes ten minutes to [fill out]. | 작성하는 데 10분 걸려요.
+
+# make sure | 확실히 하다, 꼭 ~하도록 하다 | 실수 없이 꼭 챙기라고 할 때 써요.
+[Make sure] you lock the door. | 문 꼭 잠가.
+I'll [make sure] he gets the message. | 그가 메시지를 꼭 받도록 할게.
+I [made sure] the stove was off. | 가스레인지가 꺼진 걸 확실히 확인했어.
+Please [make sure] to bring your passport. | 여권 꼭 챙겨 오세요.
+
+# save | (돈을) 모으다, 저축하다; (사람을) 구하다; (시간·저장) 아끼다, 저장하다 | 돈, 사람, 시간, 파일 모두 save로 말해요.
+I'm [saving] money for a new car. | 새 차를 사려고 돈을 모으고 있어.
+The firefighter [saved] the little boy. | 소방관이 그 어린 소년을 구했어.
+Taking the subway will [save] you time. | 지하철을 타면 시간이 절약될 거야.
+Don't forget to [save] the file. | 파일 저장하는 거 잊지 마.
+
+# drop off | (사람을) 내려 주다; (물건을) 갖다 놓다 | 차로 데려다 내려 주거나, 가는 길에 물건을 놓고 갈 때 써요.
+Can you [drop] me [off] at the station? | 역에서 나 좀 내려 줄 수 있어?
+I'll [drop off] the documents tomorrow. | 내일 서류를 갖다 놓을게.
+She [drops] her kids [off] at school every morning. | 그녀는 매일 아침 아이들을 학교에 내려 줘.
+Just [drop] the keys [off] at the front desk. | 열쇠는 안내 데스크에 맡겨 두면 돼.
++ drop by | (잠깐) 들르다 (= stop by, come by) | 약속 없이 잠깐 들를 때 써요.
+Feel free to [drop by] anytime. | 언제든 편하게 들러.
+I'll [stop by] your office after lunch. | 점심 먹고 네 사무실에 잠깐 들를게.
+
+# pick up | 집어 들다; (사람을) 태우러 가다; (말·기술을) 자연스럽게 익히다; (속도를) 내다 | 주워서 올리는 느낌이에요.
+I'll [pick] you [up] at seven. | 7시에 너 태우러 갈게.
+Kids [pick up] new languages quickly. | 아이들은 새 언어를 빨리 익혀.
+Can you [pick up] some milk on your way home? | 집에 오는 길에 우유 좀 사 올래?
+The wind started to [pick up] in the afternoon. | 오후가 되자 바람이 세지기 시작했어.
+
+# pull over | (차를) 길가에 세우다; (경찰이 차를) 세우다 | 도로에서 차를 옆으로 대거나, 경찰에게 잡힐 때 써요.
+Can you [pull over] here for a second? | 여기 잠깐만 차 세워 줄래?
+I [got pulled over] for speeding. | 과속해서 경찰한테 잡혔어.
+The officer [pulled] the truck [over]. | 경찰관이 트럭을 세웠어.
+Let's [pull over] and check the map. | 차 세우고 지도 좀 보자.
++ arrest | 체포하다 | 도로든 어디든 장소에 상관없이 체포할 때 써요.
+The police [arrested] the thief last night. | 경찰이 어젯밤 도둑을 체포했어.
+He [was arrested] for drunk driving. | 그는 음주 운전으로 체포됐어.

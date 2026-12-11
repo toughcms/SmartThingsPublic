@@ -49,11 +49,13 @@ def ipa(phones):
 def main():
     src = open(os.path.join(SITE, 'data.js'), encoding='utf-8').read()
     texts = []
-    for name in ('WORDS', 'VERBS', 'IDIOMS', 'SENTENCES', 'QUOTES', 'CORE', 'DAILY'):
+    for name in ('WORDS', 'VERBS', 'IDIOMS', 'SENTENCES', 'QUOTES', 'CORE', 'DAILY', 'ESS'):
         m = re.search(r'window\.' + name + r'=(.*?);\n', src)
         for row in json.loads(m.group(1)):
-            if isinstance(row, dict):  # CORE
+            if isinstance(row, dict) and 'uses' in row:  # CORE
                 texts += [e[0].replace('[', '').replace(']', '') for u in row['uses'] for e in u['ex']]
+            elif isinstance(row, dict):  # ESS
+                texts += [e[0].replace('[', '').replace(']', '') for r in [row] + row['rel'] for e in r['ex']] + [r['h'] for r in [row] + row['rel']]
             else:
                 texts += [x for x in row if isinstance(x, str)]
     sj = open(os.path.join(SITE, 'scripts.js'), encoding='utf-8').read()

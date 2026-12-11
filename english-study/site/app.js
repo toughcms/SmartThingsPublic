@@ -77,12 +77,12 @@ function voiceSel(){
 document.addEventListener('change',e=>{if(e.target.id==='voicesel'){P.voice=e.target.value;save();say('Hello! This is my voice.')}});
 const sayBtn=t=>'<button class="say" data-say="'+esc(t)+'" aria-label="발음 듣기">🔊</button>';
 const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(String(k)===String(cur))+'">'+l+'</button>').join('')+'</div>';
-const lvSeg=()=>seg('lv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[4,'명언']],P.lv);
+const lvSeg=()=>{const w=cur()==='words';return seg('lv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[4,'명언']].concat(w?[['ess','🔥 필수 표현']]:[]),w&&st.words.ess?'ess':P.lv)};
 const tabSeg=(cur,nWrong)=>seg('tab',[['learn','학습'],['quiz','퀴즈'],['review','오답 복습'+(nWrong?' '+nWrong:'')]],cur,true);
 const mark=(text,word)=>{if(!word)return esc(text);const re=new RegExp('\\b('+reEsc(word)+')\\b','i');return esc(text).replace(re,'<b>$1</b>')};
 
 /* ---------- 상태 ---------- */
-const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:''},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all',ko:true},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false,ko:true,cat:'all'},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
+const st={words:{tab:'learn',day:{1:1,2:1,3:1},cover:false,q:'',ess:false,ko:true},verbs:{tab:'learn',f:'all',q:'',core:false,cv:'have',cq:'all',ko:true},idioms:{tab:'learn',q:''},order:{tab:'learn',daily:false,ko:true,cat:'all'},quotes:{tab:'read'},scripts:{kind:'long',open:null,ko:false}};
 let quiz=null;
 
 /* ---------- 홈 ---------- */
@@ -158,6 +158,7 @@ function wordQ(w,n,pool){
  return{id:'w:'+w.en,lab:'이 뜻에 맞는 영어 단어는?',prompt:esc(w.ko),...o,ex:[w.en+' ('+w.pos+'): '+w.ko,w.ex],review:[w.en,w.ko]};
 }
 function words(){
+ if(st.words.ess)return essPage();
  if(P.lv===4)return quotePage('words','단어 · 명언');
  const s=st.words,lv=P.lv,d=s.day[lv],list=dayWords(lv,d),wrong=wrongOf('w:',wById,lv);
  main.innerHTML='<div class="view"><h1>단어</h1><p class="lead">사용 빈도순 필수 단어 3,000개. 한 Day에 '+UNIT+'개씩, 자주 쓰는 단어부터 나와요.</p>'+
@@ -179,6 +180,40 @@ function words(){
  }else{
   $('#body').innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">'+LV[lv]+' 단어에 틀린 문제가 없어요. 퀴즈를 풀면 틀린 단어가 여기에 모여요.</p>';
   if(wrong.length)startQuiz('wr'+lv,LV[lv]+' 오답 복습',focus(wrong).map((w,n)=>wordQ(w,n,WL[lv])));
+ }
+}
+
+/* ---------- 단어 · 필수 표현 (잉글리스트 영상 목록, 예문은 새로 씀) ---------- */
+const ESS=(window.ESS||[]),EIT=ESS.flatMap(it=>{it.rel.forEach(r=>r.par=it);return[it,...it.rel]});
+const ESYN=[['interrupt','cut off']],eFam=(a,b)=>a===b||a.par===b||b.par===a||(a.par&&a.par===b.par)||ESYN.some(p=>p.includes(a.h)&&p.includes(b.h));
+const EEX=EIT.flatMap(it=>it.ex.map(e=>({raw:e[0],en:e[0].replace(/[\[\]]/g,''),ko:e[1],it})));
+const eById=new Map(EEX.map(x=>['e:'+x.en,x]));
+const eShort=it=>it.m.replace(/^\([^)]*\)\s*/,'').split(/[;,]| \(/)[0].trim();
+const exHTML=raw=>{let inb=false;return raw.split(' ').map(w=>{let o=inb?'<b>':'';for(const ch of w){if(ch==='['){inb=true;o+='<b>'}else if(ch===']'){inb=false;o+='</b>'}else o+=esc(ch)}if(inb)o+='</b>';return '<span class="wd">'+o+'</span>'}).join(' ')};
+function essQ(x,n){
+ const others=EIT.filter(it=>!eFam(it,x.it));
+ if(n%2===0){const o=optsWith(x.it.m,pickN(others.map(it=>it.m),3));
+  return{id:'e:'+x.en,lab:'굵은 표현의 뜻은?',sent:true,prompt:esc(x.raw).replace(/\[/g,'<b>').replace(/\]/g,'</b>'),sayText:x.en,...o,ex:[x.it.h+' — '+x.it.m,x.en+' · '+x.ko],review:[x.en,x.it.h+' · '+eShort(x.it)]}}
+ const o=optsWith(x.it.h,pickN(others.map(it=>it.h),3));
+ return{id:'e:'+x.en,lab:'빈칸에 알맞은 표현은? · '+x.ko,sent:true,prompt:esc(x.raw).replace(/\[[^\]]+\]/g,'<span class="gap"> </span>'),...o,ex:[x.en,x.it.h+' — '+x.it.m],review:[x.en,x.it.h+' · '+eShort(x.it)]};
+}
+function essPage(){
+ const s=st.words,wrong=wrongOf('e:',eById);
+ main.innerHTML='<div class="view"><h1>단어</h1><p class="lead">잉글리스트 「이 영어단어 100개부터 목숨걸고 외우세요」 영상에 나온 필수 표현 '+ESS.length+'개(함께 알아 둘 표현 '+(EIT.length-ESS.length)+'개)예요. 예문은 새로 만들었어요.</p>'+
+ lvSeg()+tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
+ const body=$('#body'),exRow=x=>'<div class="uex"><div><p class="en">'+exHTML(x[0])+'</p><p class="ko">'+esc(x[1])+'</p></div>'+sayBtn(x[0].replace(/[\[\]]/g,''))+'</div>';
+ if(s.tab==='learn'){
+  body.innerHTML='<div class="row cvbar"><button data-act="esko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
+  '<div class="uses'+(s.ko?'':' noko')+'">'+ESS.map((it,k)=>'<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
+   it.ex.map(exRow).join('')+
+   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>').join('')+'</div>'+
+  '<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">필수 표현 퀴즈 풀기</button></div>';
+ }else if(s.tab==='quiz'){
+  body.innerHTML='<div id="qbox"></div>';
+  startQuiz('ess','필수 표현 퀴즈',pickN(EEX,10).map((x,n)=>essQ(x,n)));
+ }else{
+  body.innerHTML=wrong.length?'<div id="qbox"></div>':'<p class="mut">필수 표현에 틀린 문제가 없어요. 퀴즈를 풀면 틀린 문제가 여기에 모여요.</p>';
+  if(wrong.length)startQuiz('esr','필수 표현 오답 복습',focus(wrong).map((x,n)=>essQ(x,n)));
  }
 }
 
@@ -623,7 +658,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button,[data-act],tr[data-v]');if(!b)return;
  if(b.dataset.say){say(b.dataset.say);return}
  const r=cur(),s=st[r]||{};
- if(b.dataset.lv){P.lv=+b.dataset.lv;save();return redraw()}
+ if(b.dataset.lv){const v=b.dataset.lv;if(v==='ess')st.words.ess=true;else{st.words.ess=false;P.lv=+v;save()}return redraw()}
  if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
  if(b.dataset.olv){const v=+b.dataset.olv;st.order.daily=v===5;if(v!==5){P.lv=v;save()}return redraw()}
  if(b.dataset.vlv){const v=b.dataset.vlv;st.verbs.core=v==='core';if(v!=='core'){P.lv=+v;save()}return redraw()}
@@ -650,6 +685,7 @@ document.addEventListener('click',e=>{
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
   case 'cvko':{const v=document.querySelector('.uses');st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'dlko':{const v=document.querySelector('.uses');st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'esko':{const v=document.querySelector('.uses');st.words.ko=!st.words.ko;v&&v.classList.toggle('noko',!st.words.ko);b.setAttribute('aria-pressed',!st.words.ko);b.textContent=st.words.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
   case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(scPart(sc).lines[i],()=>el&&el.classList.remove('on'))}break}

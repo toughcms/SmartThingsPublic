@@ -8063,6 +8063,85 @@ d951b2e9	Let's get started.
 69784847	What happened to your arm?
 5afe9b4a	It's not a big deal.
 7e7ba43c	I'm on it.
+1d21c718	I totally freaked out when the lights went off.
+29f79803	Don't freak out, but I lost your car keys.
+7bc6bdb1	She freaked out when she got the concert tickets.
+720fd97e	I'll freak out if I see a snake on the trail.
+2e4844cf	Gas prices went up again this week.
+e3a00ebc	Is this elevator going down?
+a5ab30f9	The sun goes down around six in winter.
+069a1dc1	My weight always goes up after the holidays.
+553f51fa	That joke went too far.
+fbe0c122	Don't go too far with the teasing.
+6c140822	Sorry to interrupt, but your taxi is here.
+b3aae63c	The storm interrupted our video call.
+f909c266	Please don't interrupt me while I'm talking.
+8cba1e4a	A loud phone call interrupted the meeting.
+a47a7eac	My uncle runs a small coffee shop.
+4a357054	The trains don't run after midnight.
+d645e72a	Leave the engine running for a minute.
+7f9d5158	I run in the park every morning.
+f4b143a0	I ran into my old teacher at the mall.
+bb23aee7	You might run into him at the gym.
+1bf4c194	Be careful not to break the glasses.
+1cdb71a0	He never breaks a promise.
+d4b831a7	If you break the rules, you'll be out of the game.
+a28bfdbf	Can I break my phone contract early?
+6ba51dbf	I signed up for a yoga class last week.
+971377b9	Did you sign up for the golf lessons?
+a334769c	You can sign up for the newsletter online.
+a9b528ec	I'm going to sign up for a swimming class.
+3e8ef621	You need to register for the exam by Friday.
+982fcd60	I registered for the marathon yesterday.
+d2bf8c89	I always procrastinate when I have homework.
+b873af17	Stop procrastinating and start your report.
+6c56f8ee	I procrastinated all weekend and didn't clean my room.
+06c03923	Try not to procrastinate on your taxes this year.
+f417b3d6	Don't slack off just because the boss is away.
+5e92425d	I slacked off a little this week.
+e4f132dc	The new phone comes out next month.
+d02b40bd	When does the test result come out?
+1193e0d6	Her first album came out in 2020.
+beb28fec	The sequel will come out this summer.
+f92f59c6	I came across an old photo of us.
+08251b5c	If you come across my glasses, let me know.
+8cc08115	Sorry, I didn't mean to cut you off.
+f4a31871	The call got cut off in the tunnel.
+56736255	He always cuts people off in meetings.
+abe75722	We were cut off in the middle of the call.
+9f065d82	Please fill out this form at the front desk.
+7fb9dcc1	I filled out the application last night.
+cb5bb72d	Do I have to fill out the survey?
+d6b36906	It takes ten minutes to fill out.
+c298f4c8	I'll make sure he gets the message.
+f98649ee	I made sure the stove was off.
+c5261fd4	Please make sure to bring your passport.
+f2ab363c	I'm saving money for a new car.
+6d4d42b9	The firefighter saved the little boy.
+b4107edc	Taking the subway will save you time.
+80905f4b	Don't forget to save the file.
+029eecf5	I'll drop off the documents tomorrow.
+b5b5dc86	She drops her kids off at school every morning.
+29808bb4	Just drop the keys off at the front desk.
+e42e8867	Feel free to drop by anytime.
+d2a28193	I'll stop by your office after lunch.
+813030a3	Kids pick up new languages quickly.
+f444b1e8	Can you pick up some milk on your way home?
+fc25edcc	The wind started to pick up in the afternoon.
+6ad78070	Can you pull over here for a second?
+f1a4eb7c	I got pulled over for speeding.
+1aefce14	The officer pulled the truck over.
+5cf30647	Let's pull over and check the map.
+f4f111f1	The police arrested the thief last night.
+e4dc8f4b	He was arrested for drunk driving.
+7c03add0	freak out
+6d73dfca	go up, go down
+52991adc	go too far
+4adb7406	sign up for
+b11e5b8f	register for
+b962ce5c	procrastinate
+53413f4a	slack off
+8317eaa5	come out
 b56ab0e5	I have two older brothers.
 ded893ac	She has a really nice smile.
 b5d6d4d8	Do you have a pen I can borrow?
@@ -8325,7 +8404,6 @@ f127b856	We made it! We're just in time.
 c9ccbae5	The doctors said he might not make it.
 a937f901	We made it to the top of the mountain.
 7fbf9abc	I'll try to make it, but I can't promise.
-c298f4c8	I'll make sure he gets the message.
 ac0502b5	Make sure you take your passport.
 a961daea	Please make sure the windows are closed.
 23d77974	I made sure everyone had a seat.

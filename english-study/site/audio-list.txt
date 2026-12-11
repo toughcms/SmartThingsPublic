@@ -8134,6 +8134,52 @@ f1a4eb7c	I got pulled over for speeding.
 5cf30647	Let's pull over and check the map.
 f4f111f1	The police arrested the thief last night.
 e4dc8f4b	He was arrested for drunk driving.
+5c5853de	We need to replace the batteries in the remote.
+42f1621d	Nobody can replace you on this team.
+101a5c53	They replaced the old sofa with a new one.
+953bff4a	Who's going to replace Jenny while she's on leave?
+b35ad37c	I need to reissue my passport before the trip.
+f72d4f3d	The bank will reissue your card in a week.
+9be3dfcf	Can I get my ID reissued today?
+7c03b465	My driver's license was reissued last month.
+ae4a3487	I'll make up the lost time this weekend.
+91bf6925	Stop making up excuses.
+0ff74c6f	I have to make up for missing your birthday.
+ff76ee8f	Did you make up that story?
+e8f5e8c4	Did you make up with your sister?
+d79aadbd	They argued, but they made up with each other quickly.
+52e22742	The teacher scheduled a make-up class for Saturday.
+6a5aa5fa	I missed the test, so I'll take a make-up class.
+fbae0129	I almost blacked out in the hot sauna.
+b64a257b	He blacked out after hitting his head.
+c714e37f	The whole city blacked out during the storm.
+98012461	Don't drink so much that you black out.
+7c920f94	There was a blackout last night.
+947f4e82	There's a blackout in our building right now.
+529314a9	Can you take this sticker off for me?
+1642711a	Please take off your shoes at the door.
+6902bd74	Our plane takes off at 9 a.m.
+98912e7b	I'm trying to take the label off.
+45b54942	Take out your notebook, please.
+d9a70142	Can you take out the trash tonight?
+997dfff8	Make a left at the next light.
+9ec793d7	You'll see the bank after you make a right.
+b7315cb3	I made a left instead of a right.
+a8860ecc	Make a right onto Main Street.
+0e351236	The noise outside distracts me.
+31cb61b2	Don't distract the driver.
+0b938e28	My phone distracted me while I was studying.
+fe93a5d2	Music might distract you from your work.
+c44cda8a	My phone is a big distraction.
+51a6673a	I need a quiet place with no distractions.
+60e3529c	Let's make the most of this sunny day.
+3b813952	We made the most of our time in Paris.
+2179e16f	I paid a lot for this ticket, so I'll make the most of it.
+1de1ed72	You should make the most of your free time.
+08ad26ad	Let's meet at the café at three.
+0030a614	We worked late to meet the deadline.
+50c206ac	Your application doesn't meet the requirements.
+55d929a8	The new phone met all my expectations.
 7c03add0	freak out
 6d73dfca	go up, go down
 52991adc	go too far
@@ -8142,6 +8188,15 @@ b11e5b8f	register for
 b962ce5c	procrastinate
 53413f4a	slack off
 8317eaa5	come out
+f5e8714b	reissue
+c68cd0a0	make up with
+ffe9c8cb	make-up class
+e9a522d0	black out
+cf295148	blackout
+a63a5e6a	make a left, make a right
+68107937	distract
+232a7e33	distraction
+5ca8707c	make the most of
 b56ab0e5	I have two older brothers.
 ded893ac	She has a really nice smile.
 b5d6d4d8	Do you have a pen I can borrow?

@@ -113,3 +113,72 @@ Let's [pull over] and check the map. | 차 세우고 지도 좀 보자.
 + arrest | 체포하다 | 도로든 어디든 장소에 상관없이 체포할 때 써요.
 The police [arrested] the thief last night. | 경찰이 어젯밤 도둑을 체포했어.
 He [was arrested] for drunk driving. | 그는 음주 운전으로 체포됐어.
+
+# replace | 대체하다, 교체하다; (빈자리를) 대신 메우다 | 사람이나 물건을 다른 것으로 바꿀 때 써요. '재발급'은 reissue가 더 정확해요.
+We need to [replace] the batteries in the remote. | 리모컨 건전지를 갈아야 해.
+Nobody can [replace] you on this team. | 이 팀에서 아무도 너를 대신할 수 없어.
+They [replaced] the old sofa with a new one. | 그들은 낡은 소파를 새것으로 바꿨어.
+Who's going to [replace] Jenny while she's on leave? | 제니가 휴가 간 동안 누가 대신 일해?
+
+# reissue | (여권·카드 등을) 재발급하다 | 잃어버리거나 기한이 지난 서류를 다시 받을 때 써요.
+I need to [reissue] my passport before the trip. | 여행 전에 여권을 재발급받아야 해.
+The bank will [reissue] your card in a week. | 은행에서 일주일 안에 카드를 재발급해 줄 거예요.
+Can I get my ID [reissued] today? | 오늘 신분증을 재발급받을 수 있나요?
+My driver's license was [reissued] last month. | 지난달에 운전면허증을 재발급받았어.
+
+# make up | 부족한 부분을 채우다; (이야기를) 지어내다 | 화장(makeup), 화해, 보충 수업 모두 '모자란 걸 채운다'는 느낌이에요.
+I'll [make up] the lost time this weekend. | 놓친 시간은 이번 주말에 채울게.
+Stop [making up] excuses. | 변명 그만 지어내.
+I have to [make up] for missing your birthday. | 네 생일 못 챙긴 거 꼭 만회할게.
+Did you [make up] that story? | 그 이야기 네가 지어낸 거야?
++ make up with | ~와 화해하다 | 싸운 뒤 다시 사이가 좋아질 때 써요.
+Did you [make up with] your sister? | 언니랑 화해했어?
+They argued, but they [made up with] each other quickly. | 그들은 다퉜지만 금방 서로 화해했어.
++ make-up class | 보충 수업 | 빠진 수업을 채우는 수업이에요.
+The teacher scheduled a [make-up class] for Saturday. | 선생님이 토요일에 보충 수업을 잡으셨어.
+I missed the test, so I'll take a [make-up class]. | 시험을 놓쳐서 보충 수업을 들을 거야.
+
+# black out | (잠깐) 정신을 잃다, 기절하다; 정전되다 | 눈앞이 깜깜해지는 느낌이에요. 명사 blackout은 '정전'이에요.
+I almost [blacked out] in the hot sauna. | 뜨거운 사우나에서 거의 기절할 뻔했어.
+He [blacked out] after hitting his head. | 그는 머리를 부딪친 뒤 정신을 잃었어.
+The whole city [blacked out] during the storm. | 폭풍 때문에 도시 전체가 정전됐어.
+Don't drink so much that you [black out]. | 필름이 끊길 정도로 마시지는 마.
++ blackout | 정전 (명사) | 명사로 쓸 때는 be동사로 시제를 바꿔요.
+There [was a blackout] last night. | 어젯밤에 정전이 있었어.
+There's [a blackout] in our building right now. | 지금 우리 건물이 정전이야.
+
+# take off | (붙어 있는 것을) 떼어 내다; (옷·신발을) 벗다; (비행기가) 이륙하다 | 사전의 remove보다 take off가 훨씬 많이 쓰여요.
+Can you [take] this sticker [off] for me? | 이 스티커 좀 떼어 줄래?
+Please [take off] your shoes at the door. | 현관에서 신발을 벗어 주세요.
+Our plane [takes off] at 9 a.m. | 우리 비행기는 오전 9시에 이륙해.
+I'm trying to [take] the label [off]. | 라벨을 떼어 내려고 하는 중이야.
++ take out | 꺼내다; (쓰레기를) 내다 버리다 | 안에 있는 것을 밖으로 꺼낼 때 써요.
+[Take out] your notebook, please. | 공책 꺼내세요.
+Can you [take out] the trash tonight? | 오늘 밤에 쓰레기 좀 내다 버려 줄래?
+
+# make a left / make a right | 좌회전하다 / 우회전하다 | 길 안내할 때 turn left보다 더 일상적으로 많이 써요.
+[Make a left] at the next light. | 다음 신호등에서 좌회전해.
+You'll see the bank after you [make a right]. | 우회전하면 은행이 보일 거예요.
+I [made a left] instead of a right. | 우회전 대신 좌회전을 해 버렸어.
+[Make a right] onto Main Street. | 메인 스트리트로 우회전하세요.
+
+# distract | 산만하게 하다, 정신을 딴 데 팔게 하다 | 집중을 방해할 때 써요. distracting(산만하게 하는), distraction(방해 요소)도 같이 외워요.
+The noise outside [distracts] me. | 밖의 소음 때문에 집중이 안 돼.
+Don't [distract] the driver. | 운전하는 사람 정신 팔리게 하지 마.
+My phone [distracted] me while I was studying. | 공부하는데 휴대폰 때문에 집중이 흐트러졌어.
+Music might [distract] you from your work. | 음악 때문에 일에 집중이 안 될 수도 있어.
++ distraction | 집중을 방해하는 것 (명사) | 산만하게 만드는 대상을 말해요.
+My phone is a big [distraction]. | 내 휴대폰이 집중을 크게 방해해.
+I need a quiet place with no [distractions]. | 방해받지 않는 조용한 곳이 필요해.
+
+# make the most of | 최대한 활용하다, 본전을 뽑다 | 뒤에 오는 말에 따라 '최대한 즐기다', '본전을 뽑다'로 해석이 달라져요.
+Let's [make the most of] this sunny day. | 이 화창한 날을 최대한 즐기자.
+We [made the most of] our time in Paris. | 우리는 파리에서의 시간을 알차게 보냈어.
+I paid a lot for this ticket, so I'll [make the most of] it. | 이 표 비싸게 샀으니까 본전 뽑을 거야.
+You should [make the most of] your free time. | 자유 시간을 최대한 활용해야 해.
+
+# meet | 만나다; (기한·조건·목표를) 맞추다, 충족하다 | 어느 지점에서 만나는 느낌이에요. 사람뿐 아니라 마감과 조건도 meet해요.
+Let's [meet] at the café at three. | 3시에 카페에서 만나자.
+We worked late to [meet] the deadline. | 마감을 맞추려고 늦게까지 일했어.
+Your application doesn't [meet] the requirements. | 지원서가 조건을 충족하지 못해요.
+The new phone [met] all my expectations. | 새 휴대폰은 내 기대를 모두 채워 줬어.

@@ -8181,7 +8181,6 @@ c44cda8a	My phone is a big distraction.
 50c206ac	Your application doesn't meet the requirements.
 55d929a8	The new phone met all my expectations.
 3c64e9fe	I'll go with the blue shirt.
-f5f52b80	Which phone should I buy? — Go with the cheaper one.
 70f2f991	We decided to go with the second design.
 66b1c3a7	I think I'll go with the pasta tonight.
 4b650d1e	Do you want to hang out this weekend?
@@ -8415,6 +8414,7 @@ fac4de58	I've visited many cities, including Paris and Rome.
 9b994868	Can I be exempted from this class?
 718cdf8c	The application fee was waived for me.
 bf5686ea	They waived the delivery charge.
+f5f52b80	Which phone should I buy? — Go with the cheaper one.
 7c03add0	freak out
 6d73dfca	go up, go down
 52991adc	go too far

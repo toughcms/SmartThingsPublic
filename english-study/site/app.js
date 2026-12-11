@@ -197,16 +197,20 @@ function essQ(x,n){
  const o=optsWith(x.it.h,pickN(others.map(it=>it.h),3));
  return{id:'e:'+x.en,lab:'빈칸에 알맞은 표현은? · '+x.ko,sent:true,prompt:esc(x.raw).replace(/\[[^\]]+\]/g,'<span class="gap"> </span>'),...o,ex:[x.en,x.it.h+' — '+x.it.m],review:[x.en,x.it.h+' · '+eShort(x.it)]};
 }
+const EPG=10;
 function essPage(){
  const s=st.words,wrong=wrongOf('e:',eById);
  main.innerHTML='<div class="view"><h1>단어</h1><p class="lead">잉글리스트 「이 영어단어 100개부터 목숨걸고 외우세요」 영상에 나온 필수 표현 '+ESS.length+'개(함께 알아 둘 표현 '+(EIT.length-ESS.length)+'개)예요. 예문은 새로 만들었어요.</p>'+
  lvSeg()+tabSeg(s.tab,wrong.length)+'<div id="body"></div></div>';
  const body=$('#body'),exRow=x=>'<div class="uex"><div><p class="en">'+exHTML(x[0])+'</p><p class="ko">'+esc(x[1])+'</p></div>'+sayBtn(x[0].replace(/[\[\]]/g,''))+'</div>';
  if(s.tab==='learn'){
+  const np=Math.ceil(ESS.length/EPG),p0=Math.min(Math.max(P.ep||0,0),np-1),
+   pg='<div class="days" role="group" aria-label="페이지 선택">'+Array.from({length:np},(_,k)=>'<button data-ep="'+k+'" aria-pressed="'+(k===p0)+'">'+(k*EPG+1)+'–'+Math.min(k*EPG+EPG,ESS.length)+'</button>').join('')+'</div>';
   body.innerHTML='<div class="row cvbar"><button data-act="esko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
-  '<div class="uses'+(s.ko?'':' noko')+'">'+ESS.map((it,k)=>'<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
+  pg+'<div class="uses'+(s.ko?'':' noko')+'">'+ESS.slice(p0*EPG,p0*EPG+EPG).map((it,k0)=>{const k=p0*EPG+k0;return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
    it.ex.map(exRow).join('')+
-   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>').join('')+'</div>'+
+   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>'}).join('')+'</div>'+
+  '<div class="row epnav"><button data-ep="'+(p0-1)+'"'+(p0>0?'':' disabled')+'>◀ 이전 10개</button><span class="mut">'+(p0+1)+' / '+np+'</span><button data-ep="'+(p0+1)+'"'+(p0<np-1?'':' disabled')+'>다음 10개 ▶</button></div>'+
   '<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">필수 표현 퀴즈 풀기</button></div>';
  }else if(s.tab==='quiz'){
   body.innerHTML='<div id="qbox"></div>';
@@ -667,6 +671,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.cq){st.verbs.cq=b.dataset.cq;return redraw()}
  if(b.dataset.sc){st.scripts.open=b.dataset.sc;redraw();window.scrollTo(0,0);return}
  if(b.dataset.scc!==undefined){P.scc=P.scc||{};P.scc[st.scripts.open]=+b.dataset.scc;save();redraw();window.scrollTo(0,0);return}
+ if(b.dataset.ep!==undefined){P.ep=+b.dataset.ep;save();redraw();window.scrollTo(0,0);return}
  if(b.dataset.qset){s.qset=+b.dataset.qset;s.qq='';return redraw()}
  if(b.dataset.day){s.day[P.lv]=+b.dataset.day;s.q='';return redraw()}
  if(b.dataset.tab){s.tab=b.dataset.tab;redraw();if(r==='words'&&s.tab==='quiz')window.scrollTo(0,0);return}

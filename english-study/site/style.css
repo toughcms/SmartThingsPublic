@@ -243,3 +243,4 @@ h2{font-size:19px;margin:28px 0 10px}
 .uex .en b{color:var(--mintdeep)}
 .epnav{justify-content:space-between;align-items:center;margin-top:16px}
 .epnav button:disabled{opacity:.4}
+.days.epg{flex-wrap:wrap;overflow:visible}

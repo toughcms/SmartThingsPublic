@@ -205,7 +205,7 @@ function essPage(){
  const body=$('#body'),exRow=x=>'<div class="uex"><div><p class="en">'+exHTML(x[0])+'</p><p class="ko">'+esc(x[1])+'</p></div>'+sayBtn(x[0].replace(/[\[\]]/g,''))+'</div>';
  if(s.tab==='learn'){
   const np=Math.ceil(ESS.length/EPG),p0=Math.min(Math.max(P.ep||0,0),np-1),
-   pg='<div class="days" role="group" aria-label="페이지 선택">'+Array.from({length:np},(_,k)=>'<button data-ep="'+k+'" aria-pressed="'+(k===p0)+'">'+(k*EPG+1)+'–'+Math.min(k*EPG+EPG,ESS.length)+'</button>').join('')+'</div>';
+   pg='<div class="days epg" role="group" aria-label="페이지 선택">'+Array.from({length:np},(_,k)=>'<button data-ep="'+k+'" aria-pressed="'+(k===p0)+'">'+(k*EPG+1)+'–'+Math.min(k*EPG+EPG,ESS.length)+'</button>').join('')+'</div>';
   body.innerHTML='<div class="row cvbar"><button data-act="esko" aria-pressed="'+!s.ko+'">'+(s.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기')+'</button><p class="mut">단어를 길게 누르면 뜻과 발음이 나와요.</p></div>'+
   pg+'<div class="uses'+(s.ko?'':' noko')+'">'+ESS.slice(p0*EPG,p0*EPG+EPG).map((it,k0)=>{const k=p0*EPG+k0;return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
    it.ex.map(exRow).join('')+

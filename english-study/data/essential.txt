@@ -182,3 +182,357 @@ Let's [meet] at the café at three. | 3시에 카페에서 만나자.
 We worked late to [meet] the deadline. | 마감을 맞추려고 늦게까지 일했어.
 Your application doesn't [meet] the requirements. | 지원서가 조건을 충족하지 못해요.
 The new phone [met] all my expectations. | 새 휴대폰은 내 기대를 모두 채워 줬어.
+
+# go with | ~으로 하다, ~을 고르다 (선택하다) | 여러 개 중에서 하나로 정할 때 "그걸로 가"라는 느낌이에요.
+I'll [go with] the blue shirt. | 파란 셔츠로 할게.
+Which phone should I buy? — [Go with] the cheaper one. | 어떤 폰 살까? — 싼 걸로 해.
+We decided to [go with] the second design. | 우리는 두 번째 디자인으로 하기로 했어.
+I think I'll [go with] the pasta tonight. | 오늘 저녁은 파스타로 할래.
+
+# hang out | 놀다, 어울리다 | 성인들이 친구와 시간을 보낼 때 play 대신 써요.
+Do you want to [hang out] this weekend? | 이번 주말에 같이 놀래?
+I usually [hang out] with my coworkers after work. | 퇴근 후에 보통 동료들이랑 어울려.
+We [hung out] at the beach all day. | 우리는 하루 종일 해변에서 놀았어.
+Let's [hang out] at my place tonight. | 오늘 밤에 우리 집에서 놀자.
++ hang around | 여기저기 돌아다니다, 시간을 때우다 | 할 일 없이 어슬렁거리며 시간을 보낼 때 써요.
+We [hung around] the mall for an hour. | 우리는 쇼핑몰에서 한 시간 동안 어슬렁거렸어.
+Don't [hang around] here too late. | 여기서 너무 늦게까지 서성이지 마.
+
+# try | 시도하다; (음식을) 먹어 보다; (옷을) 입어 보다 | "한번 해 보다"는 무엇이든 try예요. 입어 볼 때는 try on이에요.
+Have you ever [tried] Thai food? | 태국 음식 먹어 본 적 있어?
+Can I [try on] these shoes? | 이 신발 신어 봐도 돼요?
+You should [try] this cake. It's amazing. | 이 케이크 먹어 봐. 정말 맛있어.
+I'll [try] again tomorrow. | 내일 다시 해 볼게.
+
+# extend | (기간·길이를) 연장하다, 늘리다 | 좌우, 가로로 늘어나는 느낌이에요.
+Can I [extend] my stay for two more nights? | 이틀 더 숙박을 연장할 수 있나요?
+They [extended] the deadline to Friday. | 마감을 금요일로 연장했어.
+The subway line will be [extended] next year. | 내년에 지하철 노선이 연장될 거야.
+I need to [extend] my visa. | 비자를 연장해야 해.
++ expand | 확장하다, 넓히다 | 사업이나 규모를 키울 때 써요.
+We plan to [expand] our business overseas. | 우리는 해외로 사업을 확장할 계획이야.
+The company [expanded] its office last year. | 그 회사는 작년에 사무실을 넓혔어.
+
+# transfer | 옮기다; (학교) 편입하다; (비행기·지하철) 갈아타다; (돈을) 이체하다 | 한 지점에서 다른 지점으로 이동하는 느낌이에요.
+I'll [transfer] the money to you tonight. | 오늘 밤에 너한테 돈 이체할게.
+You need to [transfer] at the next station. | 다음 역에서 갈아타야 해요.
+She [transferred] to a university in Seoul. | 그녀는 서울에 있는 대학교로 편입했어.
+He was [transferred] to the Busan office. | 그는 부산 지사로 발령 났어.
+
+# fall down | 넘어지다 | 주로 과거형 fell down으로 많이 써요.
+I [fell down] on the ice this morning. | 오늘 아침에 빙판에서 넘어졌어.
+Be careful not to [fall down] the stairs. | 계단에서 넘어지지 않게 조심해.
+The little boy [fell down] and started crying. | 그 어린 남자아이가 넘어져서 울기 시작했어.
+My bike [fell down] in the strong wind. | 강한 바람에 내 자전거가 넘어졌어.
+
+# put ~ on | ~을 ~에 올리다 (물건 놓기, 인터넷에 업로드하기) | 물건을 올려놓을 때도, 사이트에 글이나 사진을 올릴 때도 써요.
+Just [put] the box [on] the shelf. | 상자는 선반 위에 올려 둬.
+I [put] my old bike [on] a secondhand website. | 내 옛날 자전거를 중고 사이트에 올렸어.
+She [puts] all her photos [on] Instagram. | 그녀는 사진을 전부 인스타그램에 올려.
+Can you [put] the schedule [on] the website? | 일정을 홈페이지에 올려 줄 수 있어?
+
+# fix | 고치다 (컴퓨터·의자·휴대폰·자동차 등) | repair보다 일상에서 훨씬 많이 써요.
+Can you [fix] my laptop? | 내 노트북 좀 고쳐 줄 수 있어?
+I [fixed] the leaky faucet myself. | 새는 수도꼭지를 내가 직접 고쳤어.
+It'll take a week to [fix] the car. | 차 고치는 데 일주일 걸릴 거예요.
+I don't think I can [fix] this chair. | 이 의자는 못 고칠 것 같아.
+
+# ignore | (일부러) 무시하다 | 알면서도 일부러 신경 쓰지 않을 때 써요.
+Just [ignore] him. He's in a bad mood. | 그냥 무시해. 그 사람 기분이 안 좋아.
+She [ignored] my text all day. | 그녀는 하루 종일 내 문자를 씹었어.
+You can't [ignore] the problem forever. | 그 문제를 영원히 모른 척할 수는 없어.
+I tried to [ignore] the noise and sleep. | 소음을 무시하고 자려고 했어.
++ neglect | 소홀히 하다, 방치하다 | 일부러라기보다 신경을 안 써서 내버려 둘 때 써요.
+Don't [neglect] your health. | 건강을 소홀히 하지 마.
+The old house was [neglected] for years. | 그 오래된 집은 몇 년 동안 방치돼 있었어.
+
+# renovate | 리모델링하다, 보수하다 | 낡은 것을 뜯어내고 고쳐서 새롭게 꾸밀 때 써요.
+We're [renovating] our kitchen this month. | 이번 달에 부엌을 리모델링하고 있어.
+The hotel was [renovated] last year. | 그 호텔은 작년에 리모델링됐어.
+They plan to [renovate] the old school building. | 그들은 오래된 학교 건물을 보수할 계획이야.
+It costs a lot to [renovate] a house. | 집을 리모델링하는 데 돈이 많이 들어.
+
+# write down | (그 자리에서) 받아 적다 | 들은 것을 그 순간에 바로 적을 때 써요.
+Let me [write down] your phone number. | 전화번호 좀 적을게.
+I always [write down] my ideas in a notebook. | 나는 아이디어를 항상 공책에 적어 둬.
+Did you [write down] the address? | 주소 적었어?
+[Write] it [down] before you forget. | 잊어버리기 전에 적어 둬.
++ take notes | 필기하다, 노트에 정리하다 | 강의나 회의 내용을 정리해서 적을 때 써요.
+I [took notes] during the meeting. | 회의 중에 필기를 했어.
+Can I [take notes] during the listening test? | 듣기 시험 중에 메모해도 돼요?
+
+# print out | 인쇄하다, 출력하다 | 프린터로 뽑을 때 print보다 print out을 많이 써요.
+Could you [print out] the report for me? | 보고서 좀 출력해 줄래요?
+I [printed out] my boarding pass at home. | 집에서 탑승권을 출력했어.
+The printer won't [print out] anything. | 프린터에서 아무것도 안 나와.
+Don't forget to [print] the tickets [out]. | 표 출력하는 거 잊지 마.
+
+# provide | 제공하다 | 필요한 것을 주거나 마련해 줄 때 써요. 여러 시제로 연습해 보세요.
+The hotel [provides] free breakfast. | 그 호텔은 무료 조식을 제공해.
+We will [provide] all the materials. | 저희가 모든 자료를 제공해 드릴게요.
+They didn't [provide] enough information. | 그들은 충분한 정보를 주지 않았어.
+Can you [provide] some examples? | 예시를 좀 들어 줄 수 있어요?
+
+# accept | 받아들이다, 허용하다; (학교에) 합격하다 | 제안, 사과, 카드 결제 등을 받아들일 때 써요.
+Do you [accept] credit cards? | 신용카드 받나요?
+I'm going to [accept] the job offer. | 그 일자리 제안을 받아들일 거야.
+She finally [accepted] my apology. | 그녀가 드디어 내 사과를 받아 줬어.
+He [got accepted] to his dream school. | 그는 꿈꾸던 학교에 합격했어.
++ permit | 허가하다; 허가증 | 공식적으로 허락할 때, 또는 허가증(명사)을 말할 때 써요.
+Smoking is not [permitted] here. | 여기서는 흡연이 허용되지 않아요.
+You need a [permit] to park here. | 여기 주차하려면 허가증이 필요해요.
+
+# handle | 다루다, 감당하다, 처리하다 (사람·업무·스트레스 등) | 어려운 사람이나 일을 감당할 때 써요.
+I can [handle] it by myself. | 나 혼자 처리할 수 있어.
+She [handles] stress really well. | 그녀는 스트레스를 정말 잘 다스려.
+Who's [handling] this project? | 이 프로젝트는 누가 맡고 있어?
+I can't [handle] spicy food. | 나는 매운 음식은 못 먹어.
+
+# awkward | 어색한, 곤란한 | 분위기가 어색하거나 상황이 곤란할 때 써요. I'm / I was / I will be 등 시제를 바꿔 연습해요.
+It was so [awkward] when nobody laughed at my joke. | 아무도 내 농담에 안 웃어서 너무 어색했어.
+I feel [awkward] around new people. | 나는 처음 보는 사람들 앞에서 어색해.
+There was an [awkward] silence after he left. | 그가 나간 뒤 어색한 침묵이 흘렀어.
+Sorry if that was [awkward]. | 그게 어색했다면 미안해.
+
+# weird | 이상한, 기묘한 | strange보다 일상 대화에서 훨씬 많이 써요.
+That's [weird]. The door was locked a minute ago. | 이상하네. 조금 전엔 문이 잠겨 있었는데.
+He's a little [weird], but he's nice. | 그는 좀 특이하지만 착해.
+I had a [weird] dream last night. | 어젯밤에 이상한 꿈을 꿨어.
+This milk tastes [weird]. | 이 우유 맛이 이상해.
+
+# embarrassed | 민망한, 창피한 | 남들 앞에서 실수해서 얼굴이 빨개질 때 써요.
+I was so [embarrassed] when I fell in front of everyone. | 모두 앞에서 넘어져서 너무 창피했어.
+Don't be [embarrassed]. Everyone makes mistakes. | 창피해하지 마. 누구나 실수해.
+She looked [embarrassed] when I mentioned her old photos. | 내가 옛날 사진 얘기를 꺼내자 그녀는 민망해 보였어.
+I'm [embarrassed] to ask, but can you lend me some money? | 부탁하기 민망하지만, 돈 좀 빌려줄 수 있어?
+
+# frustrated | 짜증 나는, 답답한; (뉴스·정치) 좌절한 | 일이 뜻대로 안 풀려서 답답하고 짜증 날 때 써요.
+I get so [frustrated] when my computer freezes. | 컴퓨터가 멈추면 너무 짜증 나.
+She was [frustrated] with the slow internet. | 그녀는 느린 인터넷 때문에 답답해했어.
+Don't get [frustrated]. You're getting better. | 답답해하지 마. 점점 나아지고 있어.
+Many voters feel [frustrated] with the government. | 많은 유권자가 정부에 좌절감을 느껴.
+
+# confused | 헷갈리는, 혼란스러운 | 무슨 말인지, 어떻게 해야 할지 모를 때 써요.
+I'm a little [confused]. Can you explain it again? | 좀 헷갈려요. 다시 설명해 줄 수 있어요?
+The map made me even more [confused]. | 지도를 보니 더 헷갈렸어.
+Sorry, I got [confused] about the meeting time. | 미안, 회의 시간을 헷갈렸어.
+You look [confused]. What's wrong? | 너 헷갈려하는 것 같은데. 무슨 일이야?
+
+# creepy | 섬뜩한, 소름 끼치는 | 너무 디테일하거나 뭔가 이상해서 기분이 오싹할 때 써요.
+That old house looks [creepy] at night. | 그 오래된 집은 밤에 섬뜩해 보여.
+It's [creepy] that he knows where I live. | 그가 내가 사는 곳을 안다는 게 소름 끼쳐.
+The movie had a really [creepy] ending. | 그 영화는 결말이 정말 오싹했어.
+Stop staring at me. It's [creepy]. | 그만 쳐다봐. 소름 끼쳐.
+
+# gross | 역겨운, 징그러운 | 음식, 행동, 냄새 등 역겹고 징그러운 모든 상황에 가장 많이 써요.
+Ew, that's [gross]! | 으, 역겨워!
+The bathroom was so [gross]. | 화장실이 너무 더러웠어.
+This milk smells [gross]. Throw it away. | 이 우유 냄새가 역해. 버려.
+Chewing with your mouth open is [gross]. | 입 벌리고 씹는 건 보기 역겨워.
+
+# messy | 지저분한, 엉망인; (관계가) 꼬인 | 방이나 공간이 지저분할 때도, 관계가 복잡하게 꼬였을 때도 써요.
+My room is really [messy] right now. | 지금 내 방이 정말 지저분해.
+Sorry about the [messy] desk. | 책상이 지저분해서 미안해.
+They went through a [messy] divorce. | 그들은 복잡하게 꼬인 이혼 과정을 겪었어.
+Look at this kitchen. What a [mess]! | 이 부엌 좀 봐. 난장판이네!
+
+# lazy | 게으른, 귀찮은 | I'm too lazy to + 동사 = "~하기엔 너무 귀찮아"로 정말 많이 써요.
+I'm too [lazy] to cook tonight. | 오늘 밤엔 요리하기 너무 귀찮아.
+I had a [lazy] Sunday at home. | 집에서 느긋한 일요일을 보냈어.
+Don't be so [lazy]. Get up! | 그렇게 게으름 피우지 마. 일어나!
+I was too [lazy] to go to the gym. | 헬스장 가기가 너무 귀찮았어.
+
+# busy | 바쁜; (가게가) 장사가 잘되는, 붐비는 | 사람이 바쁠 때도, 가게가 손님으로 붐빌 때도 써요.
+I'm [busy] right now. Can I call you back? | 지금 바빠. 다시 전화해도 될까?
+This restaurant is always [busy] at lunch. | 이 식당은 점심때 항상 붐벼.
+It's been a [busy] week. | 바쁜 한 주였어.
+The roads are [busy] on Friday evenings. | 금요일 저녁엔 도로가 붐벼.
+
+# terrible | 최악의, 끔찍한 | bad보다 훨씬 강한 느낌이에요.
+The service here is [terrible]. | 여기 서비스가 최악이야.
+I had a [terrible] headache all day. | 하루 종일 두통이 끔찍했어.
+I feel [terrible] about what I said. | 내가 한 말 때문에 너무 미안해.
+The weather was [terrible] on our trip. | 여행 갔을 때 날씨가 최악이었어.
+
+# upset | 속상한 (짜증과 슬픔 사이); (속이) 불편한 | 마음이 상했을 때, 그리고 an upset stomach(배탈)처럼 속이 안 좋을 때 써요.
+She was [upset] that nobody called her. | 아무도 전화를 안 해서 그녀는 속상해했어.
+Are you still [upset] with me? | 아직 나한테 기분 상해 있어?
+Don't get [upset] over small things. | 사소한 일로 속상해하지 마.
+I have an [upset] stomach today. | 오늘 속이 안 좋아.
+
+# relieved | 안도한, 다행인 | 걱정하던 일이 해결돼서 안심될 때 써요.
+I was so [relieved] to hear you're okay. | 네가 괜찮다니 정말 다행이었어.
+We all felt [relieved] when the plane landed. | 비행기가 착륙하자 우리 모두 안도했어.
+She looked [relieved] after the exam. | 그녀는 시험이 끝나자 안도하는 표정이었어.
+I'm [relieved] that it didn't rain. | 비가 안 와서 다행이야.
+
+# obsessed | ~에 푹 빠진, 집착하는 | 무언가에 완전히 빠져 있을 때 써요. obsessed with + 대상.
+I'm [obsessed] with this song lately. | 요즘 이 노래에 푹 빠졌어.
+He's [obsessed] with his weight. | 그는 몸무게에 집착해.
+My kids were [obsessed] with dinosaurs. | 우리 아이들은 공룡에 푹 빠져 있었어.
+You'll be [obsessed] with this show after one episode. | 한 편만 보면 이 드라마에 빠지게 될 거야.
+
+# comfortable | (몸과 마음이) 편안한 | 의자가 편할 때, 사람이 편할 때 모두 써요.
+This sofa is really [comfortable]. | 이 소파 정말 편하다.
+Wear [comfortable] shoes for the hike. | 등산할 땐 편한 신발을 신어.
+I feel [comfortable] talking to her. | 그녀와 얘기하면 마음이 편해.
+Make yourself [comfortable]. | 편하게 있어.
++ convenient | (이용이) 편리한 | 위치나 시간, 서비스가 이용하기 편할 때 써요.
+The subway is very [convenient] here. | 여기는 지하철이 정말 편리해.
+What time is [convenient] for you? | 몇 시가 편하세요?
+
+# correct | 맞는, 올바른; (동사) 바로잡다, 고쳐 주다 | 틀린 것을 고쳐 달라고 할 때 동사로도 많이 써요.
+Your answer is [correct]. | 네 답이 맞아.
+Is this the [correct] address? | 이게 맞는 주소예요?
+Please [correct] my English if I make a mistake. | 제가 틀리면 영어 좀 고쳐 주세요.
+The teacher [corrected] my essay. | 선생님이 내 에세이를 고쳐 주셨어.
+
+# hardworking | 부지런한, 열심히 일하는 | '부지런한'이라는 뜻에 가장 가까워요.
+She's the most [hardworking] person in our team. | 그녀는 우리 팀에서 가장 부지런한 사람이야.
+My parents were very [hardworking]. | 우리 부모님은 정말 열심히 일하셨어.
+We're looking for [hardworking] staff. | 저희는 성실한 직원을 찾고 있어요.
+He's smart and [hardworking]. | 그는 똑똑하고 부지런해.
++ work hard | (동사) 열심히 일하다, 노력하다 | 형용사 hardworking의 동사 버전이에요.
+You [work] too [hard]. Take a break. | 너 너무 열심히 일해. 좀 쉬어.
+If you [work hard], you'll pass. | 열심히 하면 합격할 거야.
+
+# serious | (부상·상태가) 심각한; (사람이) 진지한 | "진짜야?"라고 할 때 Are you serious?를 정말 많이 써요.
+Are you [serious]? You won the lottery? | 진짜야? 복권 당첨됐다고?
+Don't worry. It's not [serious]. | 걱정 마. 심각한 거 아니야.
+He's always so [serious] at work. | 그는 회사에서 항상 너무 진지해.
+Air pollution is a [serious] problem. | 대기 오염은 심각한 문제야.
+
+# free | 공짜인; 자유로운; 시간이 되는 | "시간 돼?"는 Do you have time?보다 Are you free?가 가장 일반적이에요.
+Are you [free] this Saturday? | 이번 토요일에 시간 돼?
+The coffee refills are [free]. | 커피 리필은 무료예요.
+I'll be [free] after six. | 6시 이후엔 시간 돼.
+Feel [free] to ask me anything. | 뭐든지 편하게 물어봐.
+
+# weak | (신체적·정신적으로) 약한 | 명사 weakness는 '약점, 약함, 단점'이에요.
+I feel [weak] after the flu. | 독감 걸린 뒤로 기운이 없어.
+The Wi-Fi signal is [weak] in my room. | 내 방에서는 와이파이 신호가 약해.
+My [weakness] is that I talk too fast. | 내 약점은 말이 너무 빠르다는 거야.
+This coffee is too [weak]. | 이 커피는 너무 연해.
+
+# expired | 만료된, 기한이 지난 | 유통기한, 쿠폰, 여권, 카드 등 기한이 끝났을 때 써요.
+My passport [expired] last month. | 내 여권이 지난달에 만료됐어.
+Check if the yogurt is [expired]. | 요거트 유통기한 지났는지 확인해 봐.
+Sorry, your card has [expired]. | 죄송하지만 카드 유효기간이 지났어요.
+I can't use this gift card. It's [expired]. | 이 기프트카드 못 써. 기한 지났어.
+
+# nervous | 긴장되는, 떨리는 | 발표, 면접, 시험 전처럼 긴장되고 떨릴 때 써요.
+I always get [nervous] before a presentation. | 나는 발표 전엔 항상 긴장돼.
+Don't be [nervous]. You'll do great. | 긴장하지 마. 잘할 거야.
+I was so [nervous] that my hands were shaking. | 너무 떨려서 손이 덜덜 떨렸어.
+Job interviews make me [nervous]. | 면접은 나를 긴장하게 만들어.
++ anxious | 불안한, 초조한 | 결과를 기다리며 걱정되고 초조할 때 써요.
+I'm [anxious] about my test results. | 시험 결과 때문에 초조해.
+She felt [anxious] waiting for the call. | 그녀는 전화를 기다리며 불안해했어.
+
+# full | 가득 찬; 배부른 | "배불러"는 I'm full. 더 배부를 땐 I'm stuffed.라고 해요.
+No more, thanks. I'm [full]. | 이제 그만요. 배불러요.
+The parking lot is [full]. | 주차장이 꽉 찼어.
+The bus was [full] of students. | 버스가 학생들로 가득했어.
+I ate too much. I'm [stuffed]. | 너무 많이 먹었어. 배 터질 것 같아.
+
+# on and off | 했다 안 했다, 됐다 안 됐다 | 어떤 일이 꾸준하지 않고 끊겼다 이어졌다 할 때 써요.
+It's been raining [on and off] all day. | 하루 종일 비가 왔다 그쳤다 했어.
+I've been learning guitar [on and off] for years. | 몇 년째 기타를 배웠다 말았다 하고 있어.
+They dated [on and off] for three years. | 그들은 3년 동안 만났다 헤어졌다 했어.
+The light keeps flickering [on and off]. | 불이 계속 깜빡깜빡해.
+
+# annoying | 짜증 나게 하는, 성가신, 거슬리는 | 사람이나 소리, 상황이 신경 쓰이게 할 때 써요.
+That noise is so [annoying]. | 저 소리 정말 거슬려.
+My little brother can be really [annoying]. | 내 남동생은 정말 귀찮게 굴 때가 있어.
+It's [annoying] when people are late. | 사람들이 늦으면 짜증 나.
+These pop-up ads are [annoying]. | 이 팝업 광고들 성가셔.
+
+# sick and tired of | ~이 지긋지긋한 | 아주 강한 표현이라 사람에게 직접 쓰면 굉장히 심한 말이 돼요.
+I'm [sick and tired of] this cold weather. | 이 추운 날씨 지긋지긋해.
+She's [sick and tired of] eating instant noodles. | 그녀는 라면 먹는 게 지긋지긋해.
+We're [sick and tired of] the traffic. | 우리는 교통 체증이 지긋지긋해.
+I'm [sick and tired of] waiting for him. | 그를 기다리는 것도 이제 지긋지긋해.
+
+# at least | 최소한, 적어도 | 숫자 앞에서도, "그래도 ~는 다행이야"라는 위로에도 써요.
+It takes [at least] an hour to get there. | 거기까지 가는 데 적어도 한 시간 걸려.
+You should drink [at least] two liters of water a day. | 하루에 최소 2리터의 물은 마셔야 해.
+I lost my wallet, but [at least] I have my phone. | 지갑은 잃어버렸지만 그래도 휴대폰은 있어.
+Can you [at least] say sorry? | 적어도 미안하다고는 할 수 있잖아?
+
+# be used to | ~에 익숙하다, 적응하다 | be used to + 명사/-ing. 'used to + 동사원형'(예전에 ~했었지)과 헷갈리지 마세요.
+I'm [used to] getting up early. | 나는 일찍 일어나는 데 익숙해.
+She's not [used to] spicy food yet. | 그녀는 아직 매운 음식에 익숙하지 않아.
+You'll get [used to] it soon. | 곧 익숙해질 거야.
+It took me a month to get [used to] my new job. | 새 일에 적응하는 데 한 달 걸렸어.
++ used to | (예전에) ~하곤 했다 | used to + 동사원형으로, 지금은 안 하는 과거의 습관을 말해요.
+I [used to] live in Busan. | 나 예전에 부산에 살았었어.
+We [used to] play soccer every weekend. | 우리는 예전에 주말마다 축구를 했었지.
+
+# done | 끝난, 다 한 | "다 먹었어", "다 끝났어" 모두 I'm done. finished도 많이 써요.
+Are you [done] with your homework? | 숙제 다 했어?
+I'm [done]. Thanks for the meal. | 다 먹었어요. 잘 먹었습니다.
+Let me know when you're [done]. | 다 끝나면 알려 줘.
+I'm [finished] with the report. | 보고서 다 끝냈어.
+
+# offended | 불쾌한, 기분이 상한 | No offense, but... = "기분 나쁘게 듣지 말고, 그런데 있잖아..."
+I hope you weren't [offended] by my joke. | 내 농담에 기분 상하지 않았길 바라.
+She got [offended] when I mentioned her age. | 내가 나이 얘기를 하자 그녀는 기분 나빠했어.
+Don't be [offended]. I was just kidding. | 기분 나빠하지 마. 그냥 농담이었어.
+[No offense], but your music is too loud. | 기분 나쁘게 듣지 마, 그런데 음악이 너무 시끄러워.
+
+# stained | 얼룩진 | 옷이나 물건에 커피, 와인 등 얼룩이 생겼을 때 써요.
+My white shirt got [stained] with coffee. | 흰 셔츠에 커피 얼룩이 묻었어.
+The carpet is [stained] with red wine. | 카펫에 레드 와인 얼룩이 졌어.
+His teeth are [stained] from smoking. | 그는 담배 때문에 이가 누렇게 변했어.
+Can you remove [stains] like this? | 이런 얼룩도 지울 수 있나요?
+
+# selfish | 이기적인 | 자기만 생각하는 사람이나 행동을 말할 때 써요.
+Don't be so [selfish]. Share with your sister. | 그렇게 이기적으로 굴지 마. 동생이랑 나눠 먹어.
+It was [selfish] of me to leave early. | 일찍 나간 건 내가 이기적이었어.
+He's too [selfish] to help anyone. | 그는 너무 이기적이라 아무도 안 도와줘.
+I think she made a [selfish] decision. | 그녀가 이기적인 결정을 한 것 같아.
+
+# empty | 텅 빈; (동사) 비우다 | 형용사로 '비어 있는', 동사로 '비우다'(empty out)예요.
+The fridge is completely [empty]. | 냉장고가 텅 비었어.
+The streets were [empty] early in the morning. | 이른 아침이라 거리가 텅 비어 있었어.
+Can you [empty] the trash can? | 쓰레기통 좀 비워 줄래?
+I [emptied out] my closet last weekend. | 지난 주말에 옷장을 싹 비웠어.
+
+# responsible | 책임이 있는; 책임감 있는 | 긍정적으로는 '책임감 있는', 부정적으로는 '(잘못에) 책임이 있는'이에요. 명사는 responsibility(책임감).
+She's a very [responsible] student. | 그녀는 아주 책임감 있는 학생이야.
+Who is [responsible] for this mess? | 이 난장판은 누구 책임이야?
+I'm [responsible] for the marketing team. | 저는 마케팅팀을 책임지고 있어요.
+Taking care of a pet is a big [responsibility]. | 반려동물을 키우는 건 큰 책임이야.
+
+# except | ~을 빼고, ~을 제외하고 | 전체 중 하나만 빼고 말할 때 써요.
+I like all vegetables [except] carrots. | 나는 당근 빼고 모든 채소를 좋아해.
+The store is open every day [except] Monday. | 그 가게는 월요일 빼고 매일 열어.
+Everyone came [except] Tom. | 톰 빼고 모두 왔어.
+I can eat anything [except] raw fish. | 나는 회 빼고는 다 먹을 수 있어.
+
+# including | ~을 포함해서 | except의 반대 느낌이에요. 가격, 인원 등을 말할 때 많이 써요.
+It's 50 dollars, [including] tax. | 세금 포함해서 50달러예요.
+There were ten of us, [including] the kids. | 아이들 포함해서 우리는 10명이었어.
+I've visited many cities, [including] Paris and Rome. | 파리와 로마를 포함해서 여러 도시를 가 봤어.
+Breakfast is [included] in the price. | 가격에 조식이 포함돼 있어요.
+
+# per | ~당, ~마다 | per hour(시간당), per week(일주일에), per month(한 달에), per person(1인당).
+The parking fee is three dollars [per] hour. | 주차비는 시간당 3달러예요.
+The buffet is 30,000 won [per] person. | 뷔페는 1인당 3만 원이에요.
+I go swimming twice [per] week. | 나는 일주일에 두 번 수영하러 가.
+How much do you pay [per] month for your phone? | 휴대폰 요금 한 달에 얼마 내?
+
+# based on | ~을 근거로, ~을 토대로 | 영화의 원작, 결정의 근거 등을 말할 때 써요.
+This movie is [based on] a true story. | 이 영화는 실화를 바탕으로 했어.
+Prices are [based on] the size of the room. | 가격은 방 크기에 따라 정해져요.
+I made the decision [based on] the data. | 데이터를 근거로 결정했어.
+[Based on] my experience, it's a good choice. | 내 경험으로 보면 좋은 선택이야.
+
+# exempted | 면제되는 | 수업, 시험, 세금 등 의무에서 빠지게 될 때 써요. 동사는 exempt(면제시키다).
+He was [exempted] from military service. | 그는 군 복무를 면제받았어.
+Students with high scores are [exempted] from the final exam. | 점수가 높은 학생은 기말시험이 면제돼.
+Children under five are [exempt] from the fee. | 5세 미만 아이는 요금이 면제돼요.
+Can I be [exempted] from this class? | 이 수업을 면제받을 수 있을까요?
++ waived | (수수료·요건 등이) 면제된 | 지원서 비용이나 수수료를 받지 않기로 할 때 써요.
+The application fee was [waived] for me. | 내 지원서 비용이 면제됐어.
+They [waived] the delivery charge. | 배송비를 면제해 줬어.

@@ -8180,6 +8180,241 @@ c44cda8a	My phone is a big distraction.
 0030a614	We worked late to meet the deadline.
 50c206ac	Your application doesn't meet the requirements.
 55d929a8	The new phone met all my expectations.
+3c64e9fe	I'll go with the blue shirt.
+f5f52b80	Which phone should I buy? — Go with the cheaper one.
+70f2f991	We decided to go with the second design.
+66b1c3a7	I think I'll go with the pasta tonight.
+4b650d1e	Do you want to hang out this weekend?
+c11499e3	I usually hang out with my coworkers after work.
+5d1744d5	We hung out at the beach all day.
+3b1e6d0b	Let's hang out at my place tonight.
+2640da83	We hung around the mall for an hour.
+01303dfe	Don't hang around here too late.
+d01282fb	Have you ever tried Thai food?
+0fa0063c	Can I try on these shoes?
+66957f82	You should try this cake. It's amazing.
+295c887b	I'll try again tomorrow.
+7c608d15	Can I extend my stay for two more nights?
+dd998c0d	They extended the deadline to Friday.
+4c714023	The subway line will be extended next year.
+49c56c4a	I need to extend my visa.
+92d74ff9	We plan to expand our business overseas.
+2218162f	The company expanded its office last year.
+b0670290	I'll transfer the money to you tonight.
+1193fc3b	You need to transfer at the next station.
+1729594a	She transferred to a university in Seoul.
+b7f0d02a	He was transferred to the Busan office.
+82e7cefa	I fell down on the ice this morning.
+193d3d5e	Be careful not to fall down the stairs.
+1b05835f	The little boy fell down and started crying.
+5ab1c43c	My bike fell down in the strong wind.
+48f4d0c0	Just put the box on the shelf.
+6a95da8b	I put my old bike on a secondhand website.
+c10c1a0f	She puts all her photos on Instagram.
+da9acc3d	Can you put the schedule on the website?
+d4ef6c8c	Can you fix my laptop?
+c96d149f	I fixed the leaky faucet myself.
+77528066	It'll take a week to fix the car.
+e35b4929	I don't think I can fix this chair.
+37a8b6d2	Just ignore him. He's in a bad mood.
+7caedda7	She ignored my text all day.
+a8db840c	You can't ignore the problem forever.
+15d83bc0	I tried to ignore the noise and sleep.
+68bdd820	The old house was neglected for years.
+5c2bfe84	We're renovating our kitchen this month.
+6db3730c	The hotel was renovated last year.
+600a33c7	They plan to renovate the old school building.
+e7772078	It costs a lot to renovate a house.
+0310b621	Let me write down your phone number.
+faa53579	I always write down my ideas in a notebook.
+c37173b2	Did you write down the address?
+c59b95a8	Write it down before you forget.
+dc9a7a11	I took notes during the meeting.
+01bf89aa	Can I take notes during the listening test?
+4b28d559	Could you print out the report for me?
+458cd4c1	I printed out my boarding pass at home.
+424a770c	The printer won't print out anything.
+267d4780	Don't forget to print the tickets out.
+04934af3	The hotel provides free breakfast.
+a1a2a18e	We will provide all the materials.
+47a2d62e	They didn't provide enough information.
+46606e6d	Can you provide some examples?
+ba5bc776	Do you accept credit cards?
+08a2417f	I'm going to accept the job offer.
+be9d5f42	She finally accepted my apology.
+acb44317	He got accepted to his dream school.
+d3ad9e2a	Smoking is not permitted here.
+0604ac8d	You need a permit to park here.
+05b674b8	I can handle it by myself.
+a5ac3deb	She handles stress really well.
+ed00a640	Who's handling this project?
+3fc38531	I can't handle spicy food.
+798ed86b	It was so awkward when nobody laughed at my joke.
+4fd00b95	I feel awkward around new people.
+9b5eda8d	There was an awkward silence after he left.
+96b6753a	Sorry if that was awkward.
+f797c59f	That's weird. The door was locked a minute ago.
+0314046d	He's a little weird, but he's nice.
+9435a510	I had a weird dream last night.
+6cb30a11	This milk tastes weird.
+821cd1ec	I was so embarrassed when I fell in front of everyone.
+e18a566e	Don't be embarrassed. Everyone makes mistakes.
+0a7f89df	She looked embarrassed when I mentioned her old photos.
+8ebd0237	I'm embarrassed to ask, but can you lend me some money?
+5af9141b	I get so frustrated when my computer freezes.
+4fab8ec3	She was frustrated with the slow internet.
+3cdcc5b2	Don't get frustrated. You're getting better.
+4f4e41e5	Many voters feel frustrated with the government.
+98b85ad2	I'm a little confused. Can you explain it again?
+377d626d	The map made me even more confused.
+fc40e188	Sorry, I got confused about the meeting time.
+542da1ea	You look confused. What's wrong?
+a7a663ec	That old house looks creepy at night.
+d29e9f5a	It's creepy that he knows where I live.
+b0f48efc	The movie had a really creepy ending.
+7b7e3ceb	Stop staring at me. It's creepy.
+b8dff041	Ew, that's gross!
+bbc5ea43	The bathroom was so gross.
+54ec30f7	This milk smells gross. Throw it away.
+a470e38c	Chewing with your mouth open is gross.
+fdad744a	My room is really messy right now.
+b8144256	Sorry about the messy desk.
+208f000a	They went through a messy divorce.
+d97c6975	Look at this kitchen. What a mess!
+fbf7f4dc	I'm too lazy to cook tonight.
+8b1fed6a	I had a lazy Sunday at home.
+2be0fe38	Don't be so lazy. Get up!
+d6920e3b	I was too lazy to go to the gym.
+7104c035	I'm busy right now. Can I call you back?
+edb17b5b	This restaurant is always busy at lunch.
+93f2c64e	It's been a busy week.
+92b0ed07	The roads are busy on Friday evenings.
+dab69e76	The service here is terrible.
+9ecb55a3	I had a terrible headache all day.
+cf8629e2	I feel terrible about what I said.
+1b9c7df8	The weather was terrible on our trip.
+1ef3505f	She was upset that nobody called her.
+e8eeaa0e	Are you still upset with me?
+0c90c486	Don't get upset over small things.
+e277b7b4	I have an upset stomach today.
+3a5e9037	I was so relieved to hear you're okay.
+1ed032d8	We all felt relieved when the plane landed.
+12b70041	She looked relieved after the exam.
+bf66be54	I'm relieved that it didn't rain.
+c0c2ffbc	I'm obsessed with this song lately.
+68a5215c	He's obsessed with his weight.
+404fdd53	My kids were obsessed with dinosaurs.
+9cf64c48	You'll be obsessed with this show after one episode.
+3bcfc2c7	This sofa is really comfortable.
+62680441	Wear comfortable shoes for the hike.
+a2e648ee	I feel comfortable talking to her.
+44f55052	Make yourself comfortable.
+4ec23bda	The subway is very convenient here.
+22ceb4f2	What time is convenient for you?
+1ca400f0	Your answer is correct.
+f87bb58b	Is this the correct address?
+e6f03046	Please correct my English if I make a mistake.
+849a90e4	The teacher corrected my essay.
+a91f35ec	She's the most hardworking person in our team.
+b903880d	My parents were very hardworking.
+01594b8b	We're looking for hardworking staff.
+2882cf96	He's smart and hardworking.
+215fbbd9	You work too hard. Take a break.
+7b4316ca	If you work hard, you'll pass.
+2c344cb9	Are you serious? You won the lottery?
+91d85098	Don't worry. It's not serious.
+a9e20599	He's always so serious at work.
+a6dc6dcd	Air pollution is a serious problem.
+27754764	Are you free this Saturday?
+6191b227	The coffee refills are free.
+7019ea8c	I'll be free after six.
+849bf427	Feel free to ask me anything.
+0c712852	I feel weak after the flu.
+2c2d3052	The Wi-Fi signal is weak in my room.
+548e860c	My weakness is that I talk too fast.
+10c76da5	This coffee is too weak.
+01124d02	My passport expired last month.
+52f44810	Check if the yogurt is expired.
+68791f36	Sorry, your card has expired.
+d07959b0	I can't use this gift card. It's expired.
+ca0fe48f	I always get nervous before a presentation.
+ea26bce8	Don't be nervous. You'll do great.
+569c65ce	I was so nervous that my hands were shaking.
+df4266e4	Job interviews make me nervous.
+ec96752a	I'm anxious about my test results.
+fa53333e	She felt anxious waiting for the call.
+5ffd825e	No more, thanks. I'm full.
+07f63a38	The parking lot is full.
+f75e29ab	The bus was full of students.
+e53f9d43	I ate too much. I'm stuffed.
+a9bed334	It's been raining on and off all day.
+12acc82c	I've been learning guitar on and off for years.
+d6bf8145	They dated on and off for three years.
+efd80b0f	The light keeps flickering on and off.
+90b389d9	That noise is so annoying.
+8a6ddec4	My little brother can be really annoying.
+c3208438	It's annoying when people are late.
+5f6d2dd6	These pop-up ads are annoying.
+c004ef92	I'm sick and tired of this cold weather.
+90542aba	She's sick and tired of eating instant noodles.
+f2cd13a3	We're sick and tired of the traffic.
+2909c126	I'm sick and tired of waiting for him.
+e1f5726c	It takes at least an hour to get there.
+52c3a3b7	You should drink at least two liters of water a day.
+fc217367	I lost my wallet, but at least I have my phone.
+61825b9d	Can you at least say sorry?
+5ff6eb12	I'm used to getting up early.
+58c16cd2	She's not used to spicy food yet.
+f18be227	You'll get used to it soon.
+1b9cb9fa	It took me a month to get used to my new job.
+ebecfbe4	I used to live in Busan.
+3911dc1a	We used to play soccer every weekend.
+2576acd6	Are you done with your homework?
+2fbd0520	I'm done. Thanks for the meal.
+289c0704	Let me know when you're done.
+62453ba5	I'm finished with the report.
+a086c890	I hope you weren't offended by my joke.
+8b445c6c	She got offended when I mentioned her age.
+05f7f007	Don't be offended. I was just kidding.
+7edc8723	No offense, but your music is too loud.
+9f457ea2	My white shirt got stained with coffee.
+3513c8e5	The carpet is stained with red wine.
+0897ffd3	His teeth are stained from smoking.
+7750f9c6	Can you remove stains like this?
+5a7defa2	Don't be so selfish. Share with your sister.
+83e3234f	It was selfish of me to leave early.
+0022b7cc	He's too selfish to help anyone.
+ce6b2cda	I think she made a selfish decision.
+fcfc0a26	The fridge is completely empty.
+5ad78b91	The streets were empty early in the morning.
+3595973d	Can you empty the trash can?
+3478bc6b	I emptied out my closet last weekend.
+2d3843db	She's a very responsible student.
+d8ba0a8f	Who is responsible for this mess?
+0e4de45d	I'm responsible for the marketing team.
+8e790fd2	Taking care of a pet is a big responsibility.
+e1bdb701	I like all vegetables except carrots.
+07136acf	The store is open every day except Monday.
+6d7081b7	Everyone came except Tom.
+c54a8aa1	I can eat anything except raw fish.
+bbb17110	It's 50 dollars, including tax.
+e25a66ab	There were ten of us, including the kids.
+fac4de58	I've visited many cities, including Paris and Rome.
+67d4478f	Breakfast is included in the price.
+112c5928	The parking fee is three dollars per hour.
+7ff45e91	The buffet is 30,000 won per person.
+7cbea34a	I go swimming twice per week.
+77af5edc	How much do you pay per month for your phone?
+62f6ee5f	This movie is based on a true story.
+9ba0058e	Prices are based on the size of the room.
+48e1d279	I made the decision based on the data.
+7512dd73	Based on my experience, it's a good choice.
+6737a78b	He was exempted from military service.
+54939ed4	Students with high scores are exempted from the final exam.
+7700913e	Children under five are exempt from the fee.
+9b994868	Can I be exempted from this class?
+718cdf8c	The application fee was waived for me.
+bf5686ea	They waived the delivery charge.
 7c03add0	freak out
 6d73dfca	go up, go down
 52991adc	go too far
@@ -8197,6 +8432,31 @@ a63a5e6a	make a left, make a right
 68107937	distract
 232a7e33	distraction
 5ca8707c	make the most of
+f6e0f645	go with
+bfbdacf6	hang around
+75bed17d	put ~ on
+5f3c75f1	renovate
+c0ed3d47	take notes
+3a60cd5c	print out
+7628f3d9	creepy
+72b4bf47	gross
+391f842c	messy
+0edb6c31	relieved
+28b2c66f	obsessed
+28752157	hardworking
+eb3a293d	work hard
+338eb632	expired
+f76cdaa8	on and off
+d11265d4	annoying
+e58bc3e1	sick and tired of
+70582ffa	be used to
+26f38071	done
+6ce75776	offended
+6ba7372b	stained
+364c0139	selfish
+5ff2e9c5	based on
+c2129ebb	exempted
+5d38f547	waived
 b56ab0e5	I have two older brothers.
 ded893ac	She has a really nice smile.
 b5d6d4d8	Do you have a pen I can borrow?

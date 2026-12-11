@@ -185,7 +185,7 @@ function words(){
 
 /* ---------- 단어 · 필수 표현 (잉글리스트 영상 목록, 예문은 새로 씀) ---------- */
 const ESS=(window.ESS||[]),EIT=ESS.flatMap(it=>{it.rel.forEach(r=>r.par=it);return[it,...it.rel]});
-const ESYN=[['interrupt','cut off','distract'],['replace','reissue']],eFam=(a,b)=>a===b||a.par===b||b.par===a||(a.par&&a.par===b.par)||ESYN.some(p=>p.includes(a.h)&&p.includes(b.h));
+const ESYN=[['interrupt','cut off','distract'],['replace','reissue'],['fix','renovate'],['awkward','weird','embarrassed','creepy','confused'],['frustrated','upset','annoying','offended','terrible','gross'],['messy','gross','stained'],['relieved','comfortable'],['except','including'],['done','full','empty'],['nervous','upset']],eFam=(a,b)=>a===b||a.par===b||b.par===a||(a.par&&a.par===b.par)||ESYN.some(p=>p.includes(a.h)&&p.includes(b.h));
 const EEX=EIT.flatMap(it=>it.ex.map(e=>({raw:e[0],en:e[0].replace(/[\[\]]/g,''),ko:e[1],it})));
 const eById=new Map(EEX.map(x=>['e:'+x.en,x]));
 const eShort=it=>it.m.replace(/^\([^)]*\)\s*/,'').split(/[;,]| \(/)[0].trim();

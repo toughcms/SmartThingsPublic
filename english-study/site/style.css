@@ -224,7 +224,8 @@ h2{font-size:19px;margin:28px 0 10px}
 .uex .en b{color:var(--mintdeep)}
 .uex .ko{margin:2px 0 0;font-size:14px;color:var(--mut)}
 .uex.more{display:none}
-.uses.noko .uex .ko{display:none}
+.uses.noko .uex{cursor:pointer}
+.uses.noko .uex:not(.showko) .ko{color:transparent;background:var(--line);border-radius:6px;user-select:none;min-height:1.2em}
 .cvbar{align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
 .cvbar button{padding:8px 14px;font-size:14px}
 .cvbar .mut{font-size:13px;margin:0}

@@ -664,6 +664,7 @@ function route(){
 }
 const redraw=()=>{quiz=null;ROUTES[cur()]()};
 document.addEventListener('click',e=>{
+ {const u=e.target.closest('.uses.noko .uex');if(u&&!e.target.closest('button')){u.classList.toggle('showko');return}}
  const g=e.target.closest('[data-golv]');if(g){P.lv=+g.dataset.golv;save();return}
  const b=e.target.closest('button,[data-act],tr[data-v]');if(!b)return;
  if(b.dataset.say){say(b.dataset.say);return}
@@ -694,8 +695,8 @@ document.addEventListener('click',e=>{
   case 'cvquiz':st.verbs.cq=st.verbs.cv;st.verbs.tab='quiz';redraw();window.scrollTo(0,0);break;
   case 'cvorder':st.verbs.cq=st.verbs.cv;st.verbs.tab='order';redraw();window.scrollTo(0,0);break;
   case 'scback':st.scripts.open=null;redraw();window.scrollTo(0,0);break;
-  case 'cvko':{const v=document.querySelector('.uses');st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
-  case 'dlko':{const v=document.querySelector('.uses');st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'cvko':{const v=document.querySelector('.uses');v&&v.querySelectorAll('.showko').forEach(x=>x.classList.remove('showko'));st.verbs.ko=!st.verbs.ko;v&&v.classList.toggle('noko',!st.verbs.ko);b.setAttribute('aria-pressed',!st.verbs.ko);b.textContent=st.verbs.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'dlko':{const v=document.querySelector('.uses');v&&v.querySelectorAll('.showko').forEach(x=>x.classList.remove('showko'));st.order.ko=!st.order.ko;v&&v.classList.toggle('noko',!st.order.ko);b.setAttribute('aria-pressed',!st.order.ko);b.textContent=st.order.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'esrnd':{const a=ESS.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}P.eord=a;P.ep=0;save();redraw();break}
   case 'esord':{P.eord=null;P.ep=0;save();redraw();break}
   case 'vrnd':{P.vseed=1+Math.floor(Math.random()*1e9);save();redraw();break}
@@ -703,7 +704,7 @@ document.addEventListener('click',e=>{
   case 'eswo':{P.ewo=!P.ewo;save();redraw();break}
   case 'eshm':{P.ehm=!P.ehm;save();redraw();break}
   case 'wor':{if(!e.target.closest('.say'))b.classList.toggle('show');break}
-  case 'esko':{const v=document.querySelector('.uses');st.words.ko=!st.words.ko;v&&v.classList.toggle('noko',!st.words.ko);b.setAttribute('aria-pressed',!st.words.ko);b.textContent=st.words.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
+  case 'esko':{const v=document.querySelector('.uses');v&&v.querySelectorAll('.showko').forEach(x=>x.classList.remove('showko'));st.words.ko=!st.words.ko;v&&v.classList.toggle('noko',!st.words.ko);b.setAttribute('aria-pressed',!st.words.ko);b.textContent=st.words.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scko':{const v=document.querySelector('.view.sc');st.scripts.ko=!st.scripts.ko;v&&v.classList.toggle('showko',st.scripts.ko);b.setAttribute('aria-pressed',st.scripts.ko);b.textContent=st.scripts.ko?'🙈 번역 숨기기':'🇰🇷 번역 보기';break}
   case 'scall':if(scPlay){scStop()}else{scPlay={i:0};b.textContent='■ 멈춤';scPlayFrom(0)}break;
   case 'scline':{const sc=SC.find(x=>x.id===st.scripts.open);scStop();if(sc){const i=+b.dataset.i,el=document.querySelector('.ln[data-i="'+i+'"]');el&&el.classList.add('on');sayLine(scPart(sc).lines[i],()=>el&&el.classList.remove('on'))}break}

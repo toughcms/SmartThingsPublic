@@ -724,7 +724,7 @@ function route(){
 }
 const redraw=()=>{quiz=null;ROUTES[cur()]()};
 document.addEventListener('click',e=>{
- {const u=e.target.closest('.uses.noko .uex');if(u&&!e.target.closest('button')){u.classList.toggle('showko');return}}
+ {const u=e.target.closest('.uses.noko .uex,.vexs .uex');if(u&&!e.target.closest('button')){u.classList.toggle('showko');return}}
  const g=e.target.closest('[data-golv]');if(g){P.lv=+g.dataset.golv;save();return}
  const b=e.target.closest('button,[data-act],tr[data-v],tr[data-a]');if(!b)return;
  if(b.dataset.say){say(b.dataset.say);return}

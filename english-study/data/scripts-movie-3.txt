@@ -1,0 +1,282 @@
+# 영화 대본 (직접 쓴 창작 장면) 3 — 상황별 회화 표현 (성격 · 인사 · 감사 · 사과 · 의견 · 쇼핑 · 공항 · 날씨 …)
+@ m31 | The Blind Date | 로맨틱 코미디 | 소개팅에 나가기 전, 친구에게 상대가 어떤 사람인지 꼬치꼬치 물어봐요. | NORA:f, BEN:m
+NORA | So, tell me about him. What's he like? | 그래서, 그 사람 얘기 좀 해 봐. 어떤 사람이야?
+BEN | He's really laid-back. Nothing ever stresses him out. | 정말 느긋한 사람이야. 뭐에도 스트레스를 안 받아.
+NORA | Does he have a good sense of humor? | 유머 감각은 있어?
+BEN | He'll have you laughing in five minutes. | 5분 안에 널 웃게 만들 거야.
+NORA | Is he a little shy? | 좀 수줍은 편이야?
+BEN | Not at all. He gets along with everybody. | 전혀. 누구하고나 잘 어울려.
+NORA | That sounds too good to be true. What's the catch? | 너무 좋아서 믿기지가 않네. 함정이 뭐야?
+BEN | Well, he's a bit wishy-washy. It takes him forever to order food. | 음, 좀 우유부단해. 음식 주문하는 데 한참 걸려.
+NORA | I can live with that. I'm pretty bossy anyway. | 그 정도는 괜찮아. 어차피 난 좀 대장 기질이 있거든.
+BEN | Then you two are a perfect match. | 그럼 너희 둘 완벽한 짝이네.
+! What's he like? | 그는 어떤 사람이야? (성격을 물을 때)
+! laid-back | 느긋한, 태평한
+! a good sense of humor | 좋은 유머 감각
+! get along with ~ | ~와 잘 지내다, 잘 어울리다
+! wishy-washy | 우유부단한
+! too good to be true | 너무 좋아서 믿기지 않는
+
+@ m32 | Long Time No See | 드라마 | 공항에서 10년 만에 고등학교 친구를 우연히 만나요. | TOM:m, AMY:f
+TOM | Amy? Is that you? Long time no see! | 에이미? 너 맞아? 진짜 오랜만이다!
+AMY | Tom! Oh my gosh, it's been ages! | 톰! 세상에, 이게 얼마 만이야!
+TOM | What have you been up to? | 그동안 어떻게 지냈어?
+AMY | Same old, same old. Work, home, work again. How about you? | 늘 똑같지 뭐. 일, 집, 또 일. 너는?
+TOM | Can't complain. I just got back from Vancouver. | 그럭저럭 잘 지내. 밴쿠버에서 막 돌아왔어.
+AMY | You look great. You haven't changed a bit. | 너 좋아 보인다. 하나도 안 변했어.
+TOM | Neither have you. Hey, they're calling my flight. | 너도 그래. 아, 내 비행기 탑승 안내가 나오네.
+AMY | Already? Let's keep in touch this time. | 벌써? 이번엔 연락하고 지내자.
+TOM | Definitely. Take care, Amy! | 꼭. 잘 지내, 에이미!
+AMY | You too. Have a safe flight! | 너도. 조심히 가!
+! Long time no see! | 오랜만이야!
+! It's been ages! | 정말 오랜만이다!
+! What have you been up to? | 그동안 뭐 하고 지냈어?
+! Same old, same old. | 늘 똑같지 뭐.
+! Can't complain. | 그럭저럭 잘 지내. (불평할 게 없어)
+! keep in touch | 연락하고 지내다
+
+@ m33 | The Spilled Coffee | 코미디 | 카페에서 낯선 사람에게 커피를 쏟고 사과하다가 대화가 이어져요. | LEO:m, MIA:f
+LEO | Oh no! I'm so sorry. That was totally my fault. | 이런! 정말 죄송해요. 완전히 제 잘못이에요.
+MIA | It's okay. It was an accident. | 괜찮아요. 실수였잖아요.
+LEO | Please, let me pay for your dry cleaning. | 제발 세탁비라도 내게 해 주세요.
+MIA | Don't worry about it. It's an old shirt anyway. | 신경 쓰지 마세요. 어차피 오래된 셔츠예요.
+LEO | At least let me buy you another coffee. | 적어도 커피 한 잔 다시 살게요.
+MIA | Well, if you insist. Thank you. | 음, 정 그러시다면요. 고마워요.
+LEO | No, thank you for being so nice about it. | 아니에요, 이렇게 너그럽게 이해해 줘서 제가 고맙죠.
+MIA | No problem. Just watch where you're going next time. | 별말씀을요. 다음엔 앞 잘 보고 다니세요.
+LEO | I will. I'm Leo, by the way. | 그럴게요. 참, 저는 레오예요.
+MIA | Mia. Nice to meet you, Leo. Even like this. | 미아예요. 반가워요, 레오. 이런 식이긴 해도요.
+! That was totally my fault. | 완전히 제 잘못이에요.
+! Don't worry about it. | 신경 쓰지 마세요.
+! if you insist | 정 그러시다면
+! Thank you for being so nice about it. | 너그럽게 이해해 줘서 고마워요.
+! by the way | 그건 그렇고, 참
+
+@ m34 | Wrong Number | 코미디 | 회사에 전화를 걸었는데 엉뚱한 곳에 연결돼요. | SAM:m, JUNE:f
+JUNE | Good morning, Sunny Bakery. How can I help you? | 안녕하세요, 써니 베이커리입니다. 무엇을 도와드릴까요?
+SAM | Hi, could I speak to Mr. Kim, please? | 안녕하세요, 김 선생님과 통화할 수 있을까요?
+JUNE | I'm sorry, there's no Mr. Kim here. I think you have the wrong number. | 죄송하지만 여기 김 선생님은 안 계세요. 전화 잘못 거신 것 같아요.
+SAM | Oh, sorry. Is this 555-2031? | 아, 죄송해요. 555-2031 아닌가요?
+JUNE | No, this is 555-2013. | 아니요, 여긴 555-2013이에요.
+SAM | My mistake. Sorry to bother you. | 제 실수예요. 번거롭게 해서 죄송해요.
+JUNE | No problem. But since you called, we have fresh bread today. | 괜찮아요. 그런데 전화하신 김에, 오늘 갓 구운 빵이 있어요.
+SAM | Really? Can you hold on a second? | 정말요? 잠깐만 기다려 주실래요?
+JUNE | Sure, take your time. | 그럼요, 천천히 하세요.
+SAM | Okay, could you save me two loaves? I'll pick them up after work. | 좋아요, 두 덩이 남겨 주실래요? 퇴근하고 찾으러 갈게요.
+! Could I speak to ~? | ~와 통화할 수 있을까요?
+! You have the wrong number. | 전화 잘못 거셨어요.
+! Sorry to bother you. | 번거롭게 해서 죄송해요.
+! Hold on a second. | 잠깐만 기다려 주세요.
+! pick up | 찾아가다, 가지러 가다
+
+@ m35 | The Movie Night Debate | 코미디 | 금요일 밤, 무슨 영화를 볼지 친구들이 의견을 나눠요. | ETHAN:m, LILY:f
+ETHAN | What do you feel like watching tonight? | 오늘 밤 뭐 보고 싶어?
+LILY | How about a horror movie? | 공포 영화 어때?
+ETHAN | No way. I'd rather watch a comedy. | 절대 싫어. 난 코미디가 더 좋아.
+LILY | Come on. What do you think of the new zombie movie? | 에이. 새로 나온 좀비 영화는 어떻게 생각해?
+ETHAN | If you ask me, zombie movies are all the same. | 내 생각엔 좀비 영화는 다 똑같아.
+LILY | I see your point, but this one got great reviews. | 무슨 말인지 알겠는데, 이건 평이 엄청 좋아.
+ETHAN | I'm not so sure about that. | 난 잘 모르겠는데.
+LILY | Okay, let's meet halfway. A funny zombie movie? | 좋아, 서로 양보하자. 웃긴 좀비 영화는?
+ETHAN | You know what? That works for me. | 있잖아? 그거 괜찮다.
+LILY | Great. I'll make the popcorn. | 좋아. 팝콘은 내가 만들게.
+! What do you feel like ~ing? | 뭐 ~하고 싶어?
+! I'd rather ~ | 차라리 ~하는 게 낫겠어
+! If you ask me, | 내 생각엔, 내가 보기엔
+! I see your point, but ~ | 무슨 말인지 알겠지만 ~
+! meet halfway | 서로 양보하다, 타협하다
+! That works for me. | 난 그거 좋아.
+
+@ m36 | Good News, Bad News | 드라마 | 같은 날 한 친구는 합격 소식을, 다른 친구는 안 좋은 소식을 들어요. | JAKE:m, ELLA:f
+ELLA | Jake, guess what? I got the job! | 제이크, 있잖아! 나 합격했어!
+JAKE | No way! That's fantastic! Congratulations! | 말도 안 돼! 대단하다! 축하해!
+ELLA | Thanks! I still can't believe it. | 고마워! 아직도 믿기지 않아.
+JAKE | You deserve it. You worked so hard. | 넌 그럴 자격 있어. 정말 열심히 했잖아.
+ELLA | Why the long face, though? Is something wrong? | 그런데 왜 그렇게 우울한 얼굴이야? 무슨 일 있어?
+JAKE | My grandpa is in the hospital. | 할아버지가 입원하셨어.
+ELLA | Oh, I'm so sorry to hear that. | 아, 정말 안됐다.
+JAKE | The doctors say he'll be fine, but I'm worried. | 의사들은 괜찮으실 거래, 그래도 걱정돼.
+ELLA | That must be hard. If there's anything I can do, just let me know. | 많이 힘들겠다. 내가 해 줄 수 있는 게 있으면 말만 해.
+JAKE | Thanks, Ella. That means a lot. | 고마워, 엘라. 정말 큰 힘이 돼.
+! Guess what? | 있잖아? (소식을 전할 때)
+! You deserve it. | 넌 그럴 자격이 있어.
+! Why the long face? | 왜 그렇게 시무룩해?
+! I'm so sorry to hear that. | 그 얘기를 들으니 정말 안타깝다.
+! That means a lot. | 정말 큰 힘이 돼.
+
+@ m37 | The Party Invitation | 로맨틱 코미디 | 수줍은 동료를 생일 파티에 초대하고 싶어요. | RYAN:m, ZOE:f
+RYAN | Zoe, are you free this Saturday? | 조이, 이번 토요일에 시간 있어?
+ZOE | I think so. Why? | 그런 것 같아. 왜?
+RYAN | I'm having a birthday party. Would you like to come? | 생일 파티를 하는데. 올래?
+ZOE | I'd love to! What time does it start? | 좋지! 몇 시에 시작해?
+RYAN | Around seven. Feel free to bring a friend. | 7시쯤. 편하게 친구 데려와도 돼.
+ZOE | Should I bring anything? | 뭐 가져갈까?
+RYAN | Just bring yourself. | 그냥 몸만 와.
+ZOE | Come on, I can't come empty-handed. | 에이, 빈손으로 갈 수는 없지.
+RYAN | Okay, then maybe some snacks. | 좋아, 그럼 간식 좀.
+ZOE | Deal. Count me in! | 좋아. 나도 끼워 줘!
+! Are you free ~? | ~에 시간 있어?
+! Would you like to come? | 올래요?
+! I'd love to! | 좋지! 기꺼이!
+! Feel free to ~ | 편하게 ~해도 돼
+! empty-handed | 빈손으로
+! Count me in! | 나도 낄게!
+
+@ m38 | The Job Interview | 드라마 | 첫 면접장, 긴장한 지원자가 면접관과 이야기해요. | MR. PARK:m, HANNA:f
+MR. PARK | Please have a seat. So, tell me a little about yourself. | 앉으세요. 자, 자기소개를 간단히 해 주세요.
+HANNA | Sure. I majored in design, and I've worked part-time at a small studio. | 네. 디자인을 전공했고, 작은 스튜디오에서 아르바이트를 했어요.
+MR. PARK | What do you like most about your work? | 일에서 무엇을 가장 좋아하나요?
+HANNA | I love turning ideas into something people can actually use. | 아이디어를 사람들이 실제로 쓸 수 있는 것으로 바꾸는 게 좋아요.
+MR. PARK | What would you say is your biggest weakness? | 가장 큰 약점은 뭐라고 생각하나요?
+HANNA | I tend to be a perfectionist, so I'm learning to manage my time better. | 완벽주의 성향이 있어서, 시간을 더 잘 관리하는 법을 배우고 있어요.
+MR. PARK | Where do you see yourself in five years? | 5년 뒤 자신이 어떤 모습일 것 같나요?
+HANNA | Leading my own team here, I hope. | 여기서 제 팀을 이끌고 있기를 바라요.
+MR. PARK | Good answer. Do you have any questions for me? | 좋은 답이에요. 저한테 질문 있나요?
+HANNA | Yes. What does a typical day look like here? | 네. 여기서의 평범한 하루는 어떤가요?
+! Tell me a little about yourself. | 자기소개를 간단히 해 주세요.
+! major in ~ | ~을 전공하다
+! I tend to ~ | 나는 ~하는 경향이 있어
+! Where do you see yourself in five years? | 5년 뒤 어떤 모습일 것 같나요?
+! What does a typical day look like? | 평범한 하루는 어떤가요?
+
+@ m39 | Say That Again? | 코미디 | 시끄러운 공사장 옆에서 길을 묻다가 계속 되물어요. | MATT:m, IVY:f
+MATT | Excuse me, how do I get to the museum? | 실례합니다, 박물관에 어떻게 가요?
+IVY | Go straight, then take the second left after the bridge. | 쭉 가다가 다리 지나서 두 번째에서 왼쪽으로 가세요.
+MATT | Sorry, could you say that again? It's really loud here. | 죄송한데, 다시 말해 주실래요? 여기 너무 시끄러워서요.
+IVY | Straight, bridge, second left. Got it? | 직진, 다리, 두 번째 왼쪽. 아시겠어요?
+MATT | Second left. And what do you mean by bridge? There are two. | 두 번째 왼쪽이요. 그런데 다리라는 게 무슨 말씀이세요? 두 개가 있는데요.
+IVY | The big red one. Does that make sense? | 크고 빨간 거요. 이해되세요?
+MATT | I think so. So I turn left after the red bridge? | 그런 것 같아요. 그러니까 빨간 다리 지나서 왼쪽으로 돌면 되죠?
+IVY | Exactly. You can't miss it. | 맞아요. 바로 보일 거예요.
+MATT | Thanks so much. Sorry for asking so many times. | 정말 고마워요. 여러 번 물어봐서 죄송해요.
+IVY | No worries. Enjoy the museum! | 괜찮아요. 박물관 즐겁게 구경하세요!
+! How do I get to ~? | ~에 어떻게 가요?
+! Could you say that again? | 다시 말해 주실래요?
+! What do you mean by ~? | ~가 무슨 뜻이에요?
+! Does that make sense? | 이해되세요?
+! You can't miss it. | 바로 보일 거예요, 못 찾을 리 없어요.
+
+@ m40 | Don't Give Up | 스포츠 드라마 | 마라톤 30km 지점, 포기하고 싶은 친구를 응원해요. | DAN:m, KATE:f
+DAN | I can't do this anymore. My legs are killing me. | 더는 못 하겠어. 다리가 너무 아파.
+KATE | Hang in there! You're almost there. | 조금만 버텨! 거의 다 왔어.
+DAN | Almost? We still have twelve kilometers to go. | 거의? 아직 12킬로미터나 남았잖아.
+KATE | Just take it one step at a time. | 그냥 한 걸음씩 가.
+DAN | I'm not cut out for this. | 난 이런 거 체질이 아닌가 봐.
+KATE | Yes, you are. You've come this far. Don't give up now. | 아니야, 체질 맞아. 여기까지 왔잖아. 지금 포기하지 마.
+DAN | Okay. Keep talking to me. | 알았어. 계속 말 걸어 줘.
+KATE | You're doing great. I'm so proud of you. | 정말 잘하고 있어. 네가 너무 자랑스러워.
+DAN | Hey, look! Is that the finish line? | 저기 봐! 저거 결승선이야?
+KATE | Not yet. That's the water station. But keep going! | 아직. 그건 급수대야. 그래도 계속 가!
+! ~ is killing me | ~가 너무 아파, 죽을 것 같아
+! Hang in there! | 조금만 버텨!
+! one step at a time | 한 걸음씩, 차근차근
+! be cut out for ~ | ~에 적임이다, 체질이다
+! You've come this far. | 여기까지 왔잖아.
+! Keep going! | 계속 가! 멈추지 마!
+
+@ m41 | Did You Forget Again? | 코미디 | 결혼기념일을 잊은 남편이 아내에게 변명해요. | PAUL:m, RITA:f
+RITA | Paul, do you know what day it is today? | 폴, 오늘이 무슨 날인지 알아?
+PAUL | Uh, Tuesday? | 어, 화요일?
+RITA | It's our anniversary. Don't tell me you forgot. | 우리 결혼기념일이잖아. 설마 잊어버린 건 아니지.
+PAUL | Forgot? Of course not. It slipped my mind for a second. | 잊다니? 당연히 아니지. 잠깐 깜빡했을 뿐이야.
+RITA | I reminded you last week. Twice. | 지난주에 내가 알려 줬잖아. 두 번이나.
+PAUL | You're right. I have no excuse. | 당신 말이 맞아. 변명할 여지가 없어.
+RITA | Hmm. Do you remember where we first met? | 흠. 우리가 처음 만난 곳은 기억나?
+PAUL | That I'll never forget. The little Italian place on Main Street. | 그건 절대 못 잊지. 메인 스트리트에 있는 작은 이탈리아 식당.
+RITA | Okay. That's a good start. | 좋아. 시작은 괜찮네.
+PAUL | Let me make it up to you. Dinner there tonight? | 만회할 기회를 줘. 오늘 저녁 거기서 먹을까?
+! Don't tell me ~ | 설마 ~는 아니겠지
+! It slipped my mind. | 깜빡했어.
+! remind | 상기시키다, 다시 알려 주다
+! I have no excuse. | 변명의 여지가 없어.
+! make it up to ~ | ~에게 (잘못을) 만회하다
+
+@ m42 | The Fitting Room | 코미디 | 옷 가게에서 사이즈와 가격 때문에 고민해요. | SOFIA:f, CLERK:m
+CLERK | Hi there. Are you looking for anything in particular? | 안녕하세요. 특별히 찾으시는 거 있으세요?
+SOFIA | I'm just looking, thanks. Actually, do you have this in a medium? | 그냥 둘러보는 중이에요. 사실, 이거 미디엄 사이즈 있어요?
+CLERK | Let me check. Here you go. The fitting room is over there. | 확인해 볼게요. 여기 있습니다. 탈의실은 저쪽이에요.
+SOFIA | It fits perfectly. How much is it? | 딱 맞네요. 얼마예요?
+CLERK | It's ninety dollars. | 90달러예요.
+SOFIA | That's a little out of my budget. Is it on sale? | 제 예산보다 조금 비싸네요. 할인하나요?
+CLERK | Not this one, but it's twenty percent off if you buy two. | 이건 아니지만 두 개 사시면 20% 할인돼요.
+SOFIA | Hmm, that's a good deal, but I only need one. | 음, 좋은 조건이지만 하나만 필요해요.
+CLERK | Then you could bring a friend. | 그럼 친구분을 데려오셔도 돼요.
+SOFIA | Nice try! Let me think about it. | 좋은 시도네요! 생각해 볼게요.
+! I'm just looking. | 그냥 둘러보는 중이에요.
+! Do you have this in ~? | 이거 ~ (사이즈·색상) 있어요?
+! out of my budget | 예산을 넘는
+! Is it on sale? | 할인하나요?
+! a good deal | 좋은 조건, 싸게 잘 산 것
+! Let me think about it. | 생각해 볼게요.
+
+@ m43 | Delayed Again | 드라마 | 공항 탑승구에서 비행기가 지연돼 승무원에게 물어봐요. | NICK:m, AGENT:f
+AGENT | Attention, please. Flight 208 to Tokyo has been delayed. | 안내 말씀드립니다. 도쿄행 208편이 지연되었습니다.
+NICK | Excuse me, how long is the delay? | 실례합니다, 얼마나 지연되나요?
+AGENT | About two hours. We're sorry for the inconvenience. | 두 시간 정도요. 불편을 드려 죄송합니다.
+NICK | I have a connecting flight in Tokyo. Will I miss it? | 도쿄에서 환승편이 있는데요. 놓치게 될까요?
+AGENT | Let me check your boarding pass. Hmm, it's going to be tight. | 탑승권 좀 확인할게요. 음, 시간이 빠듯하겠네요.
+NICK | Is there any way to change my seat to the front? | 좌석을 앞쪽으로 바꿀 방법이 있을까요?
+AGENT | Sure, I'll move you to an aisle seat in row three. | 네, 3열 통로 쪽 좌석으로 옮겨 드릴게요.
+NICK | Thank you. That helps a lot. | 고맙습니다. 큰 도움이 되네요.
+AGENT | Here's a meal voucher for the wait. | 기다리시는 동안 쓰실 식사 쿠폰이에요.
+NICK | Great. I guess I'll grab some noodles, then. | 좋네요. 그럼 국수나 먹으러 가야겠어요.
+! has been delayed | 지연되었습니다
+! Sorry for the inconvenience. | 불편을 드려 죄송합니다.
+! connecting flight | 환승 항공편
+! It's going to be tight. | (시간이) 빠듯할 거예요.
+! aisle seat | 통로 쪽 좌석
+! grab some ~ | ~을 간단히 먹다
+
+@ m44 | Sorry I'm Late | 코미디 | 매번 늦는 팀원이 오늘도 회의에 지각하고 핑계를 대요. | JAY:m, MS. LEE:f
+JAY | Sorry I'm late. The traffic was terrible. | 늦어서 죄송해요. 차가 엄청 막혔어요.
+MS. LEE | You took the subway yesterday, Jay. | 제이, 어제는 지하철 탔잖아요.
+JAY | Right. Well, today the subway was packed. I had to wait for the next one. | 맞아요. 음, 오늘은 지하철이 꽉 차서요. 다음 걸 기다려야 했어요.
+MS. LEE | And last week? | 지난주는요?
+JAY | My alarm didn't go off. I think the battery died. | 알람이 안 울렸어요. 배터리가 나갔나 봐요.
+MS. LEE | You're running out of excuses. | 핑계도 바닥나 가네요.
+JAY | I know. It won't happen again. I promise. | 알아요. 다시는 이런 일 없을 거예요. 약속해요.
+MS. LEE | You said that last time. | 지난번에도 그렇게 말했잖아요.
+JAY | This time I mean it. I'll be here ten minutes early tomorrow. | 이번엔 진심이에요. 내일은 10분 일찍 올게요.
+MS. LEE | I'll hold you to that. | 그 말 꼭 지키게 할 거예요.
+! Sorry I'm late. | 늦어서 죄송해요.
+! packed | (사람으로) 꽉 찬
+! go off | (알람이) 울리다
+! run out of ~ | ~이 바닥나다
+! It won't happen again. | 다시는 이런 일 없을 거예요.
+! I'll hold you to that. | 그 말 꼭 지키게 할 거야.
+
+@ m45 | Rain or Shine | 로맨스 | 소풍 날 하늘이 흐려지자 연인이 계획을 바꿀지 이야기해요. | CHRIS:m, ANNA:f
+ANNA | Look at those clouds. It looks like rain. | 저 구름 좀 봐. 비 올 것 같아.
+CHRIS | The forecast said it would be sunny all day. | 일기 예보에선 하루 종일 맑다고 했는데.
+ANNA | Well, the forecast was wrong. I just felt a drop. | 음, 예보가 틀렸네. 방금 빗방울 떨어졌어.
+CHRIS | It's just a little drizzle. It'll pass. | 그냥 이슬비야. 곧 그칠 거야.
+ANNA | Now it's pouring! We're getting soaked! | 이제 퍼붓는데! 우리 흠뻑 젖고 있어!
+CHRIS | Quick, under the tree! | 빨리, 나무 밑으로!
+ANNA | So much for our picnic. | 소풍은 물 건너갔네.
+CHRIS | Hey, it's not so bad. At least it's not freezing. | 에이, 그렇게 나쁘진 않아. 적어도 얼어 죽을 만큼 춥진 않잖아.
+ANNA | You always look on the bright side. | 넌 항상 긍정적으로 보는구나.
+CHRIS | Somebody has to. Sandwich? | 누군가는 그래야지. 샌드위치 먹을래?
+! It looks like rain. | 비 올 것 같아.
+! drizzle | 이슬비 (가 내리다)
+! It's pouring. | 비가 억수같이 쏟아져.
+! get soaked | 흠뻑 젖다
+! So much for ~ | ~는 물 건너갔네
+! look on the bright side | 긍정적으로 보다
+
+@ m46 | Burnout | 드라마 | 야근이 이어진 친구가 지쳐서 넋두리를 하고, 다른 친구가 다독여요. | MIKE:m, SARA:f
+SARA | You look exhausted. Are you okay? | 너 완전 지쳐 보여. 괜찮아?
+MIKE | I'm beat. I've been working late every night this week. | 녹초야. 이번 주 내내 야근했어.
+SARA | You need to get some rest. | 좀 쉬어야 해.
+MIKE | I know, but I'm swamped with work. | 알아, 그런데 일에 파묻혀 있어.
+SARA | Can't someone help you out? | 누가 좀 도와줄 수 없어?
+MIKE | Everyone's busy. I'm running on empty. | 다들 바빠. 나 완전히 방전 상태야.
+SARA | Your health comes first. Take tomorrow off. | 건강이 먼저야. 내일 하루 쉬어.
+MIKE | Maybe you're right. I can hardly keep my eyes open. | 네 말이 맞나 봐. 눈을 뜨고 있기도 힘들어.
+SARA | Go home and sleep. Promise me. | 집에 가서 자. 약속해.
+MIKE | Okay, okay. I promise. Thanks for looking out for me. | 알았어, 알았어. 약속할게. 챙겨 줘서 고마워.
+! I'm beat. | 녹초야, 완전 지쳤어.
+! be swamped with ~ | ~로 정신없이 바쁘다
+! help ~ out | ~을 도와주다
+! running on empty | 기운이 바닥난, 방전된
+! take a day off | 하루 쉬다
+! look out for ~ | ~을 챙기다, 보살피다

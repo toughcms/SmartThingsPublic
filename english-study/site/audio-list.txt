@@ -12674,3 +12674,163 @@ a1f5be71	Promise. And you have to visit me this summer.
 51103f38	Try and stop me.	MALE
 7a0f7eb6	Don't make me cry. I just did my makeup.
 648f35ac	Come here. You'll always be my best friend.	MALE
+c55d92fa	So, tell me about him. What's he like?
+6f575e9b	He's really laid-back. Nothing ever stresses him out.	MALE
+bf0688f0	Does he have a good sense of humor?
+4dd1caca	He'll have you laughing in five minutes.	MALE
+a8ee53a0	Is he a little shy?
+049bc5af	Not at all. He gets along with everybody.	MALE
+39611dc6	That sounds too good to be true. What's the catch?
+6b92203d	Well, he's a bit wishy-washy. It takes him forever to order food.	MALE
+41d2cf4f	I can live with that. I'm pretty bossy anyway.
+99df3a9b	Then you two are a perfect match.	MALE
+8b3464b9	Amy? Is that you? Long time no see!	MALE
+2a947a7e	Tom! Oh my gosh, it's been ages!
+8007794e	What have you been up to?	MALE
+5025acf3	Same old, same old. Work, home, work again. How about you?
+d69980ed	Can't complain. I just got back from Vancouver.	MALE
+4434ab52	You look great. You haven't changed a bit.
+7ee97ae0	Neither have you. Hey, they're calling my flight.	MALE
+7b8bf2e1	Already? Let's keep in touch this time.
+a0a398c3	Definitely. Take care, Amy!	MALE
+bbc6f61b	You too. Have a safe flight!
+0786743e	Oh no! I'm so sorry. That was totally my fault.	MALE
+610c326e	It's okay. It was an accident.
+6938091b	Please, let me pay for your dry cleaning.	MALE
+af8ba96a	Don't worry about it. It's an old shirt anyway.
+b0cc7a8f	At least let me buy you another coffee.	MALE
+2d8e0e82	Well, if you insist. Thank you.
+51f0b579	No, thank you for being so nice about it.	MALE
+1907f354	No problem. Just watch where you're going next time.
+7e2db6ef	I will. I'm Leo, by the way.	MALE
+c2760cb9	Mia. Nice to meet you, Leo. Even like this.
+9fecf2c7	Good morning, Sunny Bakery. How can I help you?
+0879e111	Hi, could I speak to Mr. Kim, please?	MALE
+aa7c27a3	I'm sorry, there's no Mr. Kim here. I think you have the wrong number.
+d7c02dc1	Oh, sorry. Is this 555-2031?	MALE
+9c3c1e36	No, this is 555-2013.
+985b13c9	My mistake. Sorry to bother you.	MALE
+633dab49	No problem. But since you called, we have fresh bread today.
+d4694bfd	Really? Can you hold on a second?	MALE
+6ef234b3	Sure, take your time.
+560d923b	Okay, could you save me two loaves? I'll pick them up after work.	MALE
+6af9867a	What do you feel like watching tonight?	MALE
+cf6e812a	How about a horror movie?
+d1c5901f	No way. I'd rather watch a comedy.	MALE
+6e80e82f	Come on. What do you think of the new zombie movie?
+2095d9a2	If you ask me, zombie movies are all the same.	MALE
+e6aa6283	I see your point, but this one got great reviews.
+906b7d09	I'm not so sure about that.	MALE
+a6753457	Okay, let's meet halfway. A funny zombie movie?
+f2e86a53	You know what? That works for me.	MALE
+704d51ca	Great. I'll make the popcorn.
+21355c8e	Jake, guess what? I got the job!
+8a9f3624	No way! That's fantastic! Congratulations!	MALE
+5c44c3f2	Thanks! I still can't believe it.
+cd78ee94	You deserve it. You worked so hard.	MALE
+2d600d05	Why the long face, though? Is something wrong?
+7d62426b	My grandpa is in the hospital.	MALE
+ca66cc16	Oh, I'm so sorry to hear that.
+a5024b35	The doctors say he'll be fine, but I'm worried.	MALE
+11286132	That must be hard. If there's anything I can do, just let me know.
+469e6e50	Thanks, Ella. That means a lot.	MALE
+b9090cfd	Zoe, are you free this Saturday?	MALE
+40aea2ef	I think so. Why?
+615e4d4d	I'm having a birthday party. Would you like to come?	MALE
+e3b52261	I'd love to! What time does it start?
+0af20944	Around seven. Feel free to bring a friend.	MALE
+3e3574e2	Should I bring anything?
+343a3543	Just bring yourself.	MALE
+764a4cc2	Come on, I can't come empty-handed.
+aceb6dca	Okay, then maybe some snacks.	MALE
+b0b99574	Deal. Count me in!
+4f5b3664	Please have a seat. So, tell me a little about yourself.	MALE
+3e244182	Sure. I majored in design, and I've worked part-time at a small studio.
+6325dc94	What do you like most about your work?	MALE
+256bba8e	I love turning ideas into something people can actually use.
+7d0d1c15	What would you say is your biggest weakness?	MALE
+76c3dc27	I tend to be a perfectionist, so I'm learning to manage my time better.
+6b5fa287	Where do you see yourself in five years?	MALE
+93d78767	Leading my own team here, I hope.
+2d466dc6	Good answer. Do you have any questions for me?	MALE
+b329b331	Yes. What does a typical day look like here?
+88fcc3c4	Excuse me, how do I get to the museum?	MALE
+5d339de1	Go straight, then take the second left after the bridge.
+3b4edfce	Sorry, could you say that again? It's really loud here.	MALE
+9c78e10f	Straight, bridge, second left. Got it?
+cd0c58f0	Second left. And what do you mean by bridge? There are two.	MALE
+67edc71e	The big red one. Does that make sense?
+c6658880	I think so. So I turn left after the red bridge?	MALE
+fd8d7c3e	Exactly. You can't miss it.
+0dd45ec4	Thanks so much. Sorry for asking so many times.	MALE
+1800e4fc	No worries. Enjoy the museum!
+859b930d	I can't do this anymore. My legs are killing me.	MALE
+fadac430	Hang in there! You're almost there.
+78385228	Almost? We still have twelve kilometers to go.	MALE
+296fc212	Just take it one step at a time.
+e52b8f27	I'm not cut out for this.	MALE
+1544f21b	Yes, you are. You've come this far. Don't give up now.
+eba95eda	Okay. Keep talking to me.	MALE
+6e82a901	You're doing great. I'm so proud of you.
+76fe99d6	Hey, look! Is that the finish line?	MALE
+0579152c	Not yet. That's the water station. But keep going!
+3cb1f0db	Paul, do you know what day it is today?
+bdbbb2e5	Uh, Tuesday?	MALE
+07df59bd	It's our anniversary. Don't tell me you forgot.
+37645f9b	Forgot? Of course not. It slipped my mind for a second.	MALE
+56abde1b	I reminded you last week. Twice.
+71712e48	You're right. I have no excuse.	MALE
+0f1c0632	Hmm. Do you remember where we first met?
+d17e292b	That I'll never forget. The little Italian place on Main Street.	MALE
+14cafdba	Okay. That's a good start.
+251e578f	Let me make it up to you. Dinner there tonight?	MALE
+e4521e53	Hi there. Are you looking for anything in particular?	MALE
+95e36f0f	I'm just looking, thanks. Actually, do you have this in a medium?
+34bc6109	Let me check. Here you go. The fitting room is over there.	MALE
+ac56cfd7	It fits perfectly. How much is it?
+ba34f591	It's ninety dollars.	MALE
+b39eaadf	That's a little out of my budget. Is it on sale?
+a5987b12	Not this one, but it's twenty percent off if you buy two.	MALE
+455c0170	Hmm, that's a good deal, but I only need one.
+f2943e58	Then you could bring a friend.	MALE
+caeeb419	Nice try! Let me think about it.
+42dbd1de	Attention, please. Flight 208 to Tokyo has been delayed.
+276cedb0	Excuse me, how long is the delay?	MALE
+73dbb082	About two hours. We're sorry for the inconvenience.
+38eb3d22	I have a connecting flight in Tokyo. Will I miss it?	MALE
+fac7df01	Let me check your boarding pass. Hmm, it's going to be tight.
+996078a9	Is there any way to change my seat to the front?	MALE
+b61e9764	Sure, I'll move you to an aisle seat in row three.
+509f9286	Thank you. That helps a lot.	MALE
+4b7bc412	Here's a meal voucher for the wait.
+4b323696	Great. I guess I'll grab some noodles, then.	MALE
+c179e4b8	Sorry I'm late. The traffic was terrible.	MALE
+4664e79f	You took the subway yesterday, Jay.
+7fcdc9dd	Right. Well, today the subway was packed. I had to wait for the next one.	MALE
+605d23a3	And last week?
+d2ea37c5	My alarm didn't go off. I think the battery died.	MALE
+1c0dd3d0	You're running out of excuses.
+bda8e788	I know. It won't happen again. I promise.	MALE
+bcf93b9b	You said that last time.
+05aa47a9	This time I mean it. I'll be here ten minutes early tomorrow.	MALE
+64620877	I'll hold you to that.
+febbe3f6	Look at those clouds. It looks like rain.
+33302e50	The forecast said it would be sunny all day.	MALE
+168199f3	Well, the forecast was wrong. I just felt a drop.
+42d047c3	It's just a little drizzle. It'll pass.	MALE
+e1e77ba1	Now it's pouring! We're getting soaked!
+a8fd62a3	Quick, under the tree!	MALE
+d57826ad	So much for our picnic.
+17814371	Hey, it's not so bad. At least it's not freezing.	MALE
+20b908a9	You always look on the bright side.
+ad3058bb	Somebody has to. Sandwich?	MALE
+10245c3a	You look exhausted. Are you okay?
+931f1202	I'm beat. I've been working late every night this week.	MALE
+7ba485a7	You need to get some rest.
+b7ac7bfc	I know, but I'm swamped with work.	MALE
+6cfb3717	Can't someone help you out?
+3874e4e8	Everyone's busy. I'm running on empty.	MALE
+5c7b992a	Your health comes first. Take tomorrow off.
+ccf5bd73	Maybe you're right. I can hardly keep my eyes open.	MALE
+442eb783	Go home and sleep. Promise me.
+dd784c02	Okay, okay. I promise. Thanks for looking out for me.	MALE

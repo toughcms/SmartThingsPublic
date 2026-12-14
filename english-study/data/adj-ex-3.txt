@@ -1,0 +1,417 @@
+## 형용사 예문 3 (비교급이 없는 형용사 — 원급 예문 추가)
+other|원급|Where are the other kids?|다른 아이들은 어디 있어?
+other|원급|I'll call you some other time.|다음에 다시 전화할게.
+first|원급|Who was your first teacher?|네 첫 선생님은 누구였어?
+first|원급|Turn right at the first corner.|첫 번째 모퉁이에서 오른쪽으로 도세요.
+right|원급|Is this the right bus to the airport?|이게 공항 가는 버스 맞아요?
+right|원급|My right knee hurts.|오른쪽 무릎이 아파.
+last|원급|This is the last train tonight.|이게 오늘 밤 마지막 기차야.
+last|원급|Who was the last person to leave?|마지막으로 나간 사람이 누구야?
+best|원급|We did our best.|우리는 최선을 다했어.
+best|원급|What's the best time to visit Korea?|한국을 방문하기 가장 좋은 때가 언제야?
+same|원급|We went to the same school.|우리는 같은 학교를 다녔어.
+same|원급|I'll have the same, please.|저도 같은 걸로 주세요.
+used|원급|I bought a used car.|중고차를 샀어.
+used|원급|You'll get used to it soon.|곧 익숙해질 거야.
+better|원급|You'd better hurry.|서두르는 게 좋겠어.
+better|원급|Is there a better way?|더 좋은 방법이 있을까?
+own|원급|She runs her own business.|그녀는 자기 사업을 해.
+own|원급|You have to make your own bed.|침대는 네가 정리해야 해.
+next|원급|What's the next step?|다음 단계는 뭐야?
+next|원급|The bank is next to the post office.|은행은 우체국 옆에 있어.
+sure|원급|I'm not sure what to do.|어떻게 해야 할지 모르겠어.
+sure|원급|Make sure you lock the door.|문 꼭 잠가.
+second|원급|We live on the second floor.|우리는 2층에 살아.
+second|원급|Can I have a second cup of coffee?|커피 한 잔 더 마셔도 될까요?
+left|원급|I write with my left hand.|나는 왼손으로 글씨를 써.
+left|원급|There's a cafe on the left side.|왼쪽에 카페가 있어.
+real|원급|Is that a real diamond?|그거 진짜 다이아몬드야?
+real|원급|What's the real reason?|진짜 이유가 뭐야?
+public|원급|This is a public park.|여기는 공공 공원이야.
+public|원급|Don't talk loudly in public places.|공공장소에서는 크게 말하지 마.
+national|원급|We visited the National Museum.|우리는 국립 박물관에 갔어.
+national|원급|Taekwondo is Korea's national sport.|태권도는 한국의 국기야.
+white|원급|We had a white Christmas.|화이트 크리스마스였어.
+white|원급|Can I have some white wine?|화이트 와인 좀 주실래요?
+general|원급|He has good general knowledge.|그는 상식이 풍부해.
+general|원급|The general rule is no phones in class.|일반적인 규칙은 수업 중 휴대폰 금지야.
+united|원급|The family stayed united in hard times.|그 가족은 힘든 시기에도 똘똘 뭉쳤어.
+united|원급|The fans were united in their support.|팬들은 한마음으로 응원했어.
+black|원급|He always wears a black suit.|그는 항상 검은 정장을 입어.
+black|원급|A black cat crossed the road.|검은 고양이가 길을 건넜어.
+following|원급|Read the following sentences.|다음 문장들을 읽으세요.
+following|원급|She called me the following morning.|그녀는 다음 날 아침 나에게 전화했어.
+whole|원급|The whole family came to the party.|온 가족이 파티에 왔어.
+whole|원급|It rained the whole weekend.|주말 내내 비가 왔어.
+working|원급|She is a working mom.|그녀는 일하는 엄마야.
+working|원급|My working hours are nine to six.|내 근무 시간은 9시부터 6시까지야.
+able|원급|Will you be able to come?|올 수 있겠어?
+able|원급|She was able to finish on time.|그녀는 제시간에 끝낼 수 있었어.
+local|원급|We shop at the local market.|우리는 동네 시장에서 장을 봐.
+local|원급|Ask a local for directions.|현지인에게 길을 물어봐.
+social|원급|He is very active on social media.|그는 SNS 활동을 아주 활발히 해.
+social|원급|Humans are social animals.|인간은 사회적 동물이야.
+single|원급|I didn't hear a single word.|한마디도 못 들었어.
+single|원급|Is she single?|그녀는 미혼이야?
+lost|원급|I found a lost dog in the park.|공원에서 길 잃은 개를 발견했어.
+lost|원급|Where is the lost and found?|분실물 보관소가 어디예요?
+wrong|원급|Sorry, wrong number.|죄송해요, 전화 잘못 걸었어요.
+wrong|원급|What's wrong with you today?|오늘 무슨 일 있어?
+international|원급|Incheon is an international airport.|인천은 국제공항이야.
+international|원급|I want to make international friends.|외국인 친구를 사귀고 싶어.
+possible|원급|Please call me back as soon as possible.|가능한 한 빨리 전화 주세요.
+possible|원급|Anything is possible if you try.|노력하면 뭐든 가능해.
+due|원급|The baby is due in May.|아기는 5월에 태어날 예정이야.
+due|원급|The rent is due on Friday.|집세는 금요일까지 내야 해.
+human|원급|To make mistakes is human.|실수하는 건 인간적인 거야.
+human|원급|The human body is amazing.|인체는 정말 놀라워.
+red|원급|My face turned red.|얼굴이 빨개졌어.
+red|원급|Stop at the red light.|빨간불에서는 멈춰.
+major|원급|Seoul is a major city in Asia.|서울은 아시아의 주요 도시야.
+major|원급|There were no major changes.|큰 변화는 없었어.
+political|원급|He wants a political career.|그는 정치 경력을 원해.
+political|원급|They have different political views.|그들은 정치적 견해가 달라.
+available|원급|Is this seat available?|이 자리 비었나요?
+available|원급|The book is available online.|그 책은 온라인에서 구할 수 있어.
+final|원급|Is that your final answer?|그게 최종 답이야?
+final|원급|The final exam is next week.|기말시험은 다음 주야.
+former|원급|She is a former teacher.|그녀는 전직 교사야.
+former|원급|I met my former classmate yesterday.|어제 예전 반 친구를 만났어.
+ready|원급|Dinner is ready!|저녁 다 됐어!
+ready|원급|I'm not ready to go yet.|아직 갈 준비가 안 됐어.
+current|원급|What's the current time in London?|런던은 지금 몇 시야?
+current|원급|Check the current weather.|현재 날씨를 확인해 봐.
+main|원급|The main entrance is closed.|정문이 닫혀 있어.
+main|원급|What's the main dish tonight?|오늘 밤 메인 요리는 뭐야?
+likely|원급|He is likely to win.|그가 이길 것 같아.
+likely|원급|It's not likely to snow.|눈이 올 것 같지는 않아.
+military|원급|He was in the military for two years.|그는 2년 동안 군대에 있었어.
+military|원급|They saw a military plane.|그들은 군용기를 봤어.
+perfect|원급|Today is a perfect day for a picnic.|오늘은 소풍 가기 딱 좋은 날이야.
+perfect|원급|Nobody is perfect.|완벽한 사람은 없어.
+dead|원급|The battery is dead.|배터리가 다 됐어.
+dead|원급|Don't touch the dead bird.|죽은 새는 만지지 마.
+sorry|원급|I'm sorry to hear that.|그 얘기를 들으니 마음이 아프네.
+sorry|원급|You'll be sorry later.|나중에 후회할 거야.
+alone|원급|Leave me alone.|날 좀 내버려 둬.
+alone|원급|You're not alone.|너는 혼자가 아니야.
+certain|원급|I'm certain he'll come.|그는 분명히 올 거야.
+certain|원급|Certain foods make me sick.|어떤 음식은 먹으면 탈이 나.
+medical|원급|She is a medical student.|그녀는 의대생이야.
+medical|원급|Bring your medical records.|진료 기록을 가져오세요.
+original|원급|I prefer the original version.|나는 원작이 더 좋아.
+original|원급|Keep the original receipt.|원본 영수증을 보관하세요.
+worth|원급|The movie is worth watching.|그 영화는 볼 만해.
+worth|원급|How much is this ring worth?|이 반지는 얼마나 가치가 있어?
+official|원급|Korean is the official language here.|여기는 한국어가 공용어야.
+official|원급|Wait for the official announcement.|공식 발표를 기다려.
+blue|원급|She has blue eyes.|그녀는 눈이 파래.
+blue|원급|I'm feeling a little blue today.|오늘 좀 우울해.
+central|원급|The hotel is in central Seoul.|호텔은 서울 중심부에 있어.
+central|원급|Family plays a central role in my life.|가족은 내 삶에서 중심적인 역할을 해.
+various|원급|The store sells various kinds of tea.|그 가게는 다양한 종류의 차를 팔아.
+various|원급|People come here for various reasons.|사람들은 여러 이유로 여기 와.
+chief|원급|What's the chief reason?|주된 이유가 뭐야?
+chief|원급|She became the chief editor.|그녀는 편집장이 됐어.
+amazing|원급|You look amazing tonight.|오늘 밤 정말 멋져 보여.
+amazing|원급|The food here is amazing.|여기 음식 정말 맛있어.
+complete|원급|My collection is finally complete.|내 수집품이 드디어 다 모였어.
+complete|원급|It was a complete waste of time.|완전히 시간 낭비였어.
+economic|원급|The country had economic growth.|그 나라는 경제 성장을 이뤘어.
+economic|원급|We're worried about the economic situation.|우리는 경제 상황이 걱정돼.
+involved|원급|I don't want to get involved.|나는 끼어들고 싶지 않아.
+involved|원급|Many people were involved in the project.|많은 사람이 그 프로젝트에 참여했어.
+related|원급|Are you two related?|너희 둘 친척이야?
+related|원급|It's a work-related problem.|그건 일과 관련된 문제야.
+born|원급|When were you born?|너 언제 태어났어?
+born|원급|She is a born leader.|그녀는 타고난 리더야.
+entire|원급|The entire city lost power.|도시 전체가 정전됐어.
+entire|원급|I read the entire book in one day.|하루 만에 책 한 권을 다 읽었어.
+financial|원급|He works in the financial industry.|그는 금융업계에서 일해.
+financial|원급|I need some financial advice.|재정 상담이 좀 필요해.
+foreign|원급|There are many foreign tourists here.|여기는 외국인 관광객이 많아.
+foreign|원급|Do you accept foreign cards?|해외 카드도 받나요?
+legal|원급|You need legal advice.|법률 상담이 필요해.
+legal|원급|The legal age for drinking is 19 in Korea.|한국에서 음주 가능 나이는 19세야.
+super|원급|It was a super fun day.|정말 재미있는 하루였어.
+super|원급|She's super busy this week.|그녀는 이번 주에 엄청 바빠.
+daily|원급|I read the daily news on my phone.|나는 휴대폰으로 매일 뉴스를 봐.
+daily|원급|Walking is my daily exercise.|걷기는 내 매일 운동이야.
+huge|원급|They live in a huge house.|그들은 아주 큰 집에 살아.
+huge|원급|Thanks a lot. It's a huge help.|정말 고마워. 큰 도움이 돼.
+okay|원급|Is it okay if I sit here?|여기 앉아도 괜찮아요?
+okay|원급|The food was just okay.|음식은 그냥 그랬어.
+missing|원급|The police are looking for the missing child.|경찰이 실종된 아이를 찾고 있어.
+missing|원급|There's a page missing from this book.|이 책에 한 페이지가 없어.
+married|원급|They got married last year.|그들은 작년에 결혼했어.
+married|원급|She's married to a doctor.|그녀는 의사와 결혼했어.
+specific|원급|Do you have a specific date in mind?|생각해 둔 날짜가 있어?
+specific|원급|Each room has a specific purpose.|방마다 정해진 용도가 있어.
+brown|원급|He wore brown shoes.|그는 갈색 신발을 신었어.
+brown|원급|I prefer brown rice.|나는 현미가 더 좋아.
+double|원급|We booked a double room.|우리는 더블룸을 예약했어.
+double|원급|I'll have a double cheeseburger.|더블 치즈버거 주세요.
+western|원급|She lives in western Canada.|그녀는 캐나다 서부에 살아.
+western|원급|We watched an old western movie.|우리는 옛날 서부 영화를 봤어.
+female|원급|The team has a female coach.|그 팀은 여성 코치가 있어.
+female|원급|Is the puppy male or female?|그 강아지 수컷이야, 암컷이야?
+particular|원급|I'm not looking for anything in particular.|특별히 찾는 건 없어요.
+particular|원급|He is very particular about food.|그는 음식에 아주 까다로워.
+previous|원급|I had no previous experience.|나는 이전 경험이 없었어.
+previous|원급|Go back to the previous page.|이전 페이지로 돌아가.
+additional|원급|Do you need additional help?|추가로 도움이 필요해?
+additional|원급|Additional charges may apply.|추가 요금이 붙을 수 있어요.
+extra|원급|Can I get extra cheese?|치즈 추가해 주실 수 있어요?
+extra|원급|I worked extra hours this week.|이번 주에 초과 근무를 했어.
+favorite|원급|Who is your favorite singer?|가장 좋아하는 가수가 누구야?
+favorite|원급|Summer is my favorite season.|여름은 내가 가장 좋아하는 계절이야.
+annual|원급|The annual festival is in October.|연례 축제는 10월에 열려.
+annual|원급|What's your annual salary?|연봉이 얼마야?
+physical|원급|You need a physical checkup.|건강 검진을 받아야 해.
+physical|원급|This job requires physical strength.|이 일은 체력이 필요해.
+civil|원급|They got married in a civil ceremony.|그들은 간소하게 혼인 신고식을 올렸어.
+civil|원급|He studied civil law.|그는 민법을 공부했어.
+worst|원급|The worst part was the waiting.|가장 힘든 건 기다리는 거였어.
+worst|원급|Don't worry. The worst is over.|걱정 마. 최악의 고비는 넘겼어.
+commercial|원급|The area is full of commercial buildings.|그 지역은 상가 건물로 가득해.
+commercial|원급|The movie was a commercial success.|그 영화는 흥행에 성공했어.
+latest|원급|Did you see the latest episode?|최신 회 봤어?
+latest|원급|She always wears the latest fashion.|그녀는 늘 최신 유행 옷을 입어.
+senior|원급|Senior citizens ride the subway for free.|어르신들은 지하철을 무료로 타.
+senior|원급|She is a senior at the university.|그녀는 대학교 4학년이야.
+awesome|원급|You did an awesome job.|정말 잘했어.
+awesome|원급|The concert was awesome.|콘서트 정말 최고였어.
+supposed|원급|You're not supposed to park here.|여기 주차하시면 안 돼요.
+supposed|원급|It was supposed to be a secret.|그건 비밀이었어야 했는데.
+closed|원급|The road is closed for repairs.|공사 때문에 도로가 막혔어.
+closed|원급|Keep your eyes closed.|눈 감고 있어.
+glad|원급|I'm glad you came.|와 줘서 기뻐.
+glad|원급|I'd be glad to help.|기꺼이 도와줄게.
+male|원급|Most of the nurses here are male.|여기 간호사는 대부분 남자야.
+male|원급|The male lion has a big mane.|수사자는 갈기가 커.
+worse|원급|It could be worse.|그나마 다행이야.
+worse|원급|My cough is getting worse.|기침이 점점 심해져.
+broken|원급|Watch out for the broken glass.|깨진 유리 조심해.
+broken|원급|She has a broken heart.|그녀는 마음에 상처를 받았어.
+primary|원급|My son goes to primary school.|우리 아들은 초등학교에 다녀.
+primary|원급|Safety is our primary concern.|안전이 우리의 가장 큰 관심사야.
+actual|원급|What's the actual price?|실제 가격이 얼마예요?
+actual|원급|The actual work starts tomorrow.|실제 작업은 내일 시작해.
+mobile|원급|Turn off your mobile phone.|휴대폰을 꺼 주세요.
+mobile|원급|They run a mobile coffee truck.|그들은 이동식 커피 트럭을 운영해.
+northern|원급|We traveled through northern Italy.|우리는 이탈리아 북부를 여행했어.
+northern|원급|It snows a lot in the northern part.|북부 지역은 눈이 많이 와.
+religious|원급|Christmas is a religious holiday.|크리스마스는 종교 명절이야.
+religious|원급|We visited a religious site.|우리는 종교 유적지를 방문했어.
+royal|원급|We saw the royal tombs in Gyeongju.|우리는 경주에서 왕릉을 봤어.
+royal|원급|She is a member of the royal family.|그녀는 왕족이야.
+southern|원급|Busan is in the southern part of Korea.|부산은 한국 남부에 있어.
+southern|원급|I love southern cooking.|나는 남부 요리를 좋아해.
+digital|원급|I keep digital copies of my photos.|나는 사진을 디지털 파일로 보관해.
+digital|원급|We live in a digital age.|우리는 디지털 시대에 살아.
+mental|원급|Golf is a mental game.|골프는 멘탈 게임이야.
+mental|원급|Make a mental note of it.|그거 잘 기억해 둬.
+separate|원급|They sleep in separate rooms.|그들은 각자 다른 방에서 자.
+separate|원급|Keep the raw meat separate.|날고기는 따로 보관해.
+prime|원급|This is prime beef.|이건 최상급 소고기야.
+prime|원급|He was the prime suspect.|그가 가장 유력한 용의자였어.
+correct|원급|Please check if the address is correct.|주소가 맞는지 확인해 주세요.
+correct|원급|What's the correct answer?|정답이 뭐야?
+eastern|원급|The sun rises in the eastern sky.|해는 동쪽 하늘에서 떠.
+eastern|원급|Gangneung is on the eastern coast.|강릉은 동해안에 있어.
+impossible|원급|It's impossible to finish today.|오늘 끝내는 건 불가능해.
+impossible|원급|She's impossible to talk to.|그녀랑은 대화가 안 돼.
+dear|원급|She is a dear friend of mine.|그녀는 나의 소중한 친구야.
+dear|원급|Oh dear, I forgot my wallet.|이런, 지갑을 깜빡했네.
+alive|원급|Is the plant still alive?|그 식물 아직 살아 있어?
+alive|원급|I feel so alive after a swim.|수영하고 나면 정말 살아 있는 느낌이야.
+fellow|원급|He helped a fellow student.|그는 동료 학생을 도왔어.
+fellow|원급|We are fellow travelers.|우리는 같은 여행자야.
+cultural|원급|There's a cultural festival this weekend.|이번 주말에 문화 축제가 있어.
+cultural|원급|Gyeongju has many cultural sites.|경주에는 문화 유적지가 많아.
+unique|원급|Every person is unique.|사람은 누구나 특별해.
+unique|원급|This tea has a unique taste.|이 차는 독특한 맛이 나.
+excellent|원급|The service was excellent.|서비스가 훌륭했어.
+excellent|원급|That's an excellent question.|아주 좋은 질문이에요.
+nuclear|원급|They talked about nuclear energy.|그들은 원자력에 대해 이야기했어.
+nuclear|원급|Many people fear nuclear war.|많은 사람이 핵전쟁을 두려워해.
+classic|원급|He drives a classic car.|그는 클래식 카를 몰아.
+classic|원급|That's a classic mistake.|그건 흔히 하는 실수야.
+electric|원급|I use an electric toothbrush.|나는 전동 칫솔을 써.
+electric|원급|The electric bill is high this month.|이번 달 전기 요금이 많이 나왔어.
+initial|원급|The initial price was too high.|처음 가격이 너무 비쌌어.
+initial|원급|What were your initial thoughts?|처음에 어떻게 생각했어?
+massive|원급|There was a massive traffic jam.|엄청난 교통 체증이 있었어.
+massive|원급|He had a massive heart attack.|그는 심한 심장마비를 겪었어.
+regional|원급|Try the regional food.|그 지역 음식을 먹어 봐.
+regional|원급|There are regional differences in accent.|억양에는 지역마다 차이가 있어.
+upper|원급|My upper back hurts.|등 윗부분이 아파.
+upper|원급|Put it on the upper shelf.|그건 위쪽 선반에 올려놔.
+fantastic|원급|You did a fantastic job.|정말 훌륭하게 해냈어.
+fantastic|원급|We had a fantastic time.|정말 즐거운 시간을 보냈어.
+industrial|원급|Ulsan is an industrial city.|울산은 공업 도시야.
+industrial|원급|They work in an industrial park.|그들은 산업 단지에서 일해.
+joint|원급|We have a joint bank account.|우리는 공동 은행 계좌가 있어.
+joint|원급|It was a joint decision.|그건 함께 내린 결정이었어.
+environmental|원급|Plastic is a big environmental issue.|플라스틱은 큰 환경 문제야.
+environmental|원급|She works for an environmental group.|그녀는 환경 단체에서 일해.
+fixed|원급|I have a fixed income.|나는 고정 수입이 있어.
+fixed|원급|The date is fixed.|날짜는 정해졌어.
+domestic|원급|Domestic flights leave from this terminal.|국내선은 이 터미널에서 출발해.
+domestic|원급|They share the domestic chores.|그들은 집안일을 나눠서 해.
+historical|원급|We watched a historical drama.|우리는 사극을 봤어.
+historical|원급|This is a historical moment.|이건 역사적인 순간이야.
+minimum|원급|The minimum wage went up.|최저 임금이 올랐어.
+minimum|원급|Keep the noise to a minimum.|소음을 최소한으로 줄여 줘.
+native|원급|Korean is my native language.|한국어는 나의 모국어야.
+native|원급|This plant is native to Jeju.|이 식물은 제주도 토종이야.
+yellow|원급|The leaves turn yellow in autumn.|가을엔 나뭇잎이 노랗게 변해.
+yellow|원급|She bought a yellow umbrella.|그녀는 노란 우산을 샀어.
+illegal|원급|It's illegal to drive without a license.|면허 없이 운전하는 건 불법이야.
+illegal|원급|He was fined for illegal parking.|그는 불법 주차로 벌금을 냈어.
+scientific|원급|They did a scientific study.|그들은 과학적인 연구를 했어.
+scientific|원급|Is there a scientific reason for it?|거기에 과학적인 이유가 있어?
+internal|원급|This is an internal document.|이건 내부 문서야.
+internal|원급|He had internal bleeding.|그는 내출혈이 있었어.
+equal|원급|Men and women should get equal pay.|남녀는 같은 임금을 받아야 해.
+equal|원급|Cut the cake into equal pieces.|케이크를 똑같은 크기로 잘라.
+urban|원급|Urban areas are crowded.|도시 지역은 붐벼.
+urban|원급|She studies urban planning.|그녀는 도시 계획을 공부해.
+fake|원급|Don't believe fake news.|가짜 뉴스를 믿지 마.
+fake|원급|He gave a fake name.|그는 가짜 이름을 댔어.
+corporate|원급|She has a corporate job.|그녀는 회사에 다녀.
+corporate|원급|They had a corporate event.|그들은 회사 행사를 했어.
+mixed|원급|I ordered a mixed salad.|나는 믹스 샐러드를 시켰어.
+mixed|원급|The movie got mixed reviews.|그 영화는 평이 엇갈렸어.
+false|원급|That's false information.|그건 잘못된 정보야.
+false|원급|It was a false alarm.|그건 잘못 울린 경보였어.
+incredible|원급|It's incredible how fast kids grow.|아이들이 얼마나 빨리 크는지 놀라워.
+incredible|원급|She has an incredible voice.|그녀는 목소리가 정말 대단해.
+minor|원급|I had minor surgery.|나는 간단한 수술을 받았어.
+minor|원급|There are a few minor mistakes.|사소한 실수가 몇 개 있어.
+opposite|원급|We live on opposite sides of the city.|우리는 도시 정반대편에 살아.
+opposite|원급|What's the opposite word of "hot"?|"hot"의 반대말이 뭐야?
+giant|원급|There's a giant tree in the park.|공원에 거대한 나무가 있어.
+giant|원급|We ate a giant pizza.|우리는 엄청 큰 피자를 먹었어.
+medium|원급|I'd like my steak medium.|스테이크는 미디엄으로 해 주세요.
+medium|원급|He is of medium height.|그는 중간 키야.
+unable|원급|She was unable to sleep.|그녀는 잠을 이룰 수 없었어.
+unable|원급|We're unable to reach him.|그와 연락이 안 돼.
+maximum|원급|The room holds a maximum of ten people.|그 방은 최대 열 명까지 들어가.
+maximum|원급|Turn the volume to maximum.|볼륨을 최대로 올려.
+academic|원급|The academic year starts in March.|학년은 3월에 시작해.
+academic|원급|She writes academic papers.|그녀는 학술 논문을 써.
+weekly|원급|I do a weekly grocery shop.|나는 일주일에 한 번 장을 봐.
+weekly|원급|He gets a weekly allowance.|그는 매주 용돈을 받아.
+pregnant|원급|She is six months pregnant.|그녀는 임신 6개월이야.
+pregnant|원급|Give your seat to pregnant women.|임산부에게 자리를 양보하세요.
+electronic|원급|The store sells electronic goods.|그 가게는 전자 제품을 팔아.
+electronic|원급|Please turn off all electronic devices.|모든 전자 기기를 꺼 주세요.
+nearby|원급|We stayed at a nearby hotel.|우리는 근처 호텔에 묵었어.
+nearby|원급|Is there a bus stop nearby?|근처에 버스 정류장이 있어요?
+absolute|원급|I have absolute trust in you.|나는 너를 전적으로 믿어.
+absolute|원급|He's an absolute beginner.|그는 완전 초보야.
+raw|원급|Wash raw vegetables well.|생채소는 잘 씻어.
+raw|원급|My throat feels raw.|목이 따끔따끔해.
+ultimate|원급|It's the ultimate driving machine.|그건 최고의 자동차야.
+ultimate|원급|The ultimate decision is yours.|최종 결정은 네가 해.
+unknown|원급|The singer was unknown five years ago.|그 가수는 5년 전엔 무명이었어.
+unknown|원급|I got a call from an unknown number.|모르는 번호로 전화가 왔어.
+blind|원급|He went blind in one eye.|그는 한쪽 눈이 멀었어.
+blind|원급|Love is blind.|사랑은 눈이 멀게 해.
+immediate|원급|The medicine had an immediate effect.|그 약은 바로 효과가 있었어.
+immediate|원급|Only immediate family came to the funeral.|가까운 가족만 장례식에 왔어.
+pink|원급|The cherry blossoms are pink.|벚꽃은 분홍색이야.
+pink|원급|She painted her room pink.|그녀는 방을 분홍색으로 칠했어.
+musical|원급|Can you play a musical instrument?|악기 다룰 줄 알아?
+musical|원급|He comes from a musical family.|그는 음악가 집안 출신이야.
+equivalent|원급|One hour is equivalent to sixty minutes.|한 시간은 60분과 같아.
+equivalent|원급|Is there an equivalent word in Korean?|한국어에 같은 뜻의 단어가 있어?
+outstanding|원급|The view from the top is outstanding.|정상에서 보는 경치가 뛰어나.
+outstanding|원급|You have an outstanding bill.|미납 요금이 있어요.
+visual|원급|Visual aids help students learn.|시각 자료는 학생들의 학습에 도움이 돼.
+visual|원급|The movie has amazing visual effects.|그 영화는 시각 효과가 놀라워.
+junior|원급|My son is in junior high school.|아들은 중학생이야.
+junior|원급|She is a junior designer.|그녀는 신입 디자이너야.
+vast|원급|The desert is vast.|사막은 광활해.
+vast|원급|There's a vast difference between them.|그 둘은 엄청난 차이가 있어.
+grey|원급|My dad has grey hair.|아빠는 머리가 희끗하셔.
+grey|원급|It's a grey, rainy day.|흐리고 비 오는 날이야.
+temporary|원급|This is just a temporary solution.|이건 임시방편일 뿐이야.
+temporary|원급|She found a temporary job for the summer.|그녀는 여름 동안 할 임시 일자리를 구했어.
+everyday|원급|These are everyday clothes.|이건 평소에 입는 옷이야.
+everyday|원급|Learn everyday English expressions.|일상 영어 표현을 배워 봐.
+ideal|원급|This is the ideal weather for golf.|골프 치기에 딱 좋은 날씨야.
+ideal|원급|What's your ideal job?|네가 꿈꾸는 직업은 뭐야?
+naked|원급|The baby ran around naked.|아기가 벌거벗고 뛰어다녔어.
+naked|원급|Don't touch the naked wires.|피복 벗겨진 전선은 만지지 마.
+alright|원급|Everything will be alright.|다 괜찮을 거야.
+alright|원급|Is it alright if I open the window?|창문 열어도 괜찮을까?
+comic|원급|He played a comic role.|그는 코믹한 역할을 맡았어.
+comic|원급|My son loves comic books.|아들은 만화책을 정말 좋아해.
+spiritual|원급|He is my spiritual leader.|그는 나의 정신적 지도자야.
+spiritual|원급|Many people come here for spiritual reasons.|많은 사람이 정신적인 이유로 여기에 와.
+subsequent|원급|Subsequent events proved him right.|이후의 일들이 그가 옳았음을 증명했어.
+subsequent|원급|The subsequent chapters are easier.|그다음 장들은 더 쉬워.
+asleep|원급|I fell asleep on the sofa.|소파에서 잠들었어.
+asleep|원급|My foot is asleep.|발이 저려.
+automatic|원급|The doors are automatic.|문은 자동이야.
+automatic|원급|It's an automatic reaction.|그건 반사적인 반응이야.
+extraordinary|원급|It was an extraordinary experience.|특별한 경험이었어.
+extraordinary|원급|He made an extraordinary effort.|그는 엄청난 노력을 기울였어.
+instant|원급|The book was an instant hit.|그 책은 바로 히트했어.
+instant|원급|I drink instant coffee at work.|회사에서는 믹스 커피를 마셔.
+ethnic|원급|The city has many ethnic groups.|그 도시에는 여러 민족이 살아.
+ethnic|원급|Let's try some ethnic food tonight.|오늘 밤엔 이국적인 음식을 먹어 보자.
+wooden|원급|The kids played with wooden blocks.|아이들은 나무 블록을 가지고 놀았어.
+wooden|원급|We walked across a wooden bridge.|우리는 나무다리를 건넜어.
+frozen|원급|The lake is frozen.|호수가 꽁꽁 얼었어.
+frozen|원급|My hands are frozen.|손이 꽁꽁 얼었어.
+purple|원급|Purple is my favorite color.|보라색은 내가 가장 좋아하는 색이야.
+purple|원급|The grapes are dark purple.|포도는 진한 보라색이야.
+underground|원급|Take the underground walkway.|지하 보도로 가.
+underground|원급|The station is underground.|역은 지하에 있어.
+disabled|원급|The building has a disabled toilet.|그 건물엔 장애인 화장실이 있어.
+disabled|원급|He helps disabled children.|그는 장애 아동을 도와.
+spare|원급|What do you do in your spare time?|여가 시간에 뭐 해?
+spare|원급|We have a spare room for guests.|손님용 여분 방이 있어.
+homeless|원급|The dog was homeless.|그 개는 집이 없었어.
+homeless|원급|They opened a shelter for homeless people.|그들은 노숙인 쉼터를 열었어.
+enormous|원급|We ate an enormous lunch.|우리는 점심을 엄청 많이 먹었어.
+enormous|원급|It costs an enormous amount of money.|엄청난 돈이 들어.
+outer|원급|Remove the outer leaves of the cabbage.|양배추 겉잎을 떼어 내.
+outer|원급|They live on the outer edge of the city.|그들은 도시 외곽에 살아.
+artificial|원급|The cake has no artificial colors.|그 케이크엔 인공 색소가 없어.
+artificial|원급|Artificial intelligence is changing our lives.|인공 지능이 우리 삶을 바꾸고 있어.
+outdoor|원급|Let's sit at an outdoor table.|야외 테이블에 앉자.
+outdoor|원급|The hotel has an outdoor pool.|그 호텔엔 야외 수영장이 있어.
+consecutive|원급|We won five consecutive games.|우리는 다섯 경기 연속 이겼어.
+consecutive|원급|It's the third consecutive day of rain.|사흘 연속 비가 오고 있어.
+abstract|원급|I don't understand abstract art.|나는 추상화를 이해 못 하겠어.
+abstract|원급|His explanation was too abstract for me.|그의 설명은 나한테 너무 추상적이었어.
+awake|원급|I was awake all night.|밤새 깨어 있었어.
+awake|원급|Coffee keeps me awake.|커피를 마시면 잠이 안 와.
+blank|원급|My mind went blank.|머릿속이 하얘졌어.
+blank|원급|Write your name on a blank page.|빈 종이에 이름을 써.
+indoor|원급|Let's play indoor games today.|오늘은 실내 게임을 하자.
+indoor|원급|The school has an indoor pool.|그 학교엔 실내 수영장이 있어.
+inevitable|원급|Mistakes are inevitable when you learn.|배울 때 실수는 피할 수 없어.
+inevitable|원급|The delay was inevitable.|지연은 어쩔 수 없었어.
+unbelievable|원급|The ending was unbelievable.|결말이 믿기지 않았어.
+unbelievable|원급|It's unbelievable how cheap it is.|얼마나 싼지 믿기지 않아.
+terrific|원급|We had a terrific time.|정말 즐거운 시간이었어.
+terrific|원급|That's a terrific idea.|정말 좋은 생각이야.
+unemployed|원급|The unemployed get help from the government.|실업자는 정부 지원을 받아.
+unemployed|원급|She was unemployed for a year.|그녀는 1년 동안 실직 상태였어.
+definite|원급|Is the date definite?|날짜 확정이야?
+definite|원급|There's a definite change in his attitude.|그의 태도에 분명한 변화가 있어.
+injured|원급|The injured player left the field.|부상당한 선수가 경기장을 떠났어.
+injured|원급|Three people were injured in the fire.|화재로 세 명이 다쳤어.
+unconscious|원급|He was unconscious for an hour.|그는 한 시간 동안 의식이 없었어.
+unconscious|원급|She found him unconscious on the floor.|그녀는 그가 바닥에 의식을 잃고 쓰러져 있는 걸 발견했어.
+elderly|원급|He takes care of his elderly parents.|그는 연로하신 부모님을 돌봐.
+elderly|원급|Please give your seat to elderly people.|어르신들께 자리를 양보해 주세요.
+slight|원급|I have a slight headache.|머리가 살짝 아파.
+slight|원급|There's a slight chance of rain.|비가 올 가능성이 조금 있어.
+sufficient|원급|Is one hour sufficient?|한 시간이면 충분해?
+sufficient|원급|We don't have sufficient money.|돈이 충분하지 않아.

@@ -264,3 +264,4 @@ h2{font-size:19px;margin:28px 0 10px}
  .vt td.ko{font-size:13px}
  .vt td.fu .wl{display:block;font-size:11px;font-weight:500;color:var(--mut)}
 }
+@media(max-width:600px){.vt.at th:nth-child(1),.vt.at th:nth-child(2),.vt.at th:nth-child(3){width:25%}.vt.at th:nth-child(4){width:auto}.vt.at td.fu .wl{display:block;font-size:11px;font-weight:500;color:var(--mut)}}

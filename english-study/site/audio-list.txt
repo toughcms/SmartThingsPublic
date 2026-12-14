@@ -7469,6 +7469,1085 @@ f9be29e9	You will weep with joy.
 9341062e	This road winds through the mountains.
 0bad9b61	She wound the string around her finger.
 ca8981e8	I will wind up the meeting at five.
+891d807b	My phone is newer than yours.
+46efbab7	This is the newest model.
+d59e6aad	Where are the other kids?
+ba8d0f1b	I'll call you some other time.
+54277e0c	This coffee is better than yesterday's.
+f61e9c75	She is my best friend.
+5915ca26	Who was your first teacher?
+3f838cd9	Turn right at the first corner.
+ca5b6d0e	Is this the right bus to the airport?
+47e12878	My right knee hurts.
+ab4adee7	The second movie was greater than the first.
+03ae2c56	It was the greatest day of my life.
+78a1abd3	This is the last train tonight.
+f8bc8e8b	Who was the last person to leave?
+c1a873ba	We did our best.
+3522731c	What's the best time to visit Korea?
+4a2d9e8c	The days are longer in summer.
+5f0ac2be	This is the longest bridge in Korea.
+dcd72757	We went to the same school.
+204c1994	I'll have the same, please.
+86499a07	I bought a used car.
+f18be227	You'll get used to it soon.
+0e513bb5	You'd better hurry.
+f7dd3fb2	Is there a better way?
+d13197af	Prices are higher in Seoul.
+44c40415	Hallasan is the highest mountain in South Korea.
+29ffa9e8	I have less time than before.
+3477768e	He did the least work of all.
+22de27ac	My brother is two years older than me.
+c66cc44f	This is the oldest temple in the city.
+a012f526	She runs her own business.
+ba5fd079	You have to make your own bed.
+adf67068	What's the next step?
+179ed1c1	The bank is next to the post office.
+6912283e	Your house is bigger than mine.
+0303b67e	What's the biggest city in Canada?
+c4e24fc4	I'm not sure what to do.
+37c49e67	Make sure you lock the door.
+f9ffab24	I feel freer after quitting my job.
+b121c8b9	Kids are the freest when they play outside.
+8f2d1f5d	We live on the second floor.
+a8d5ded7	Can I have a second cup of coffee?
+f9a99643	I write with my left hand.
+e08476e1	There's a cafe on the left side.
+5cc12710	Is that a real diamond?
+125197a7	What's the real reason?
+4d13458b	The city is more different than I expected.
+3e813521	That was the most different trip I've ever had.
+254bf52f	This is a public park.
+5b5bfdbe	Don't talk loudly in public places.
+97b1cf92	The bus is fuller in the morning.
+3bee41c9	The moon is fullest on Chuseok.
+9f4f204c	The traffic is worse than yesterday.
+ffc75bd0	That was the worst meal I've ever eaten.
+9129b212	This test was harder than the last one.
+c36e2edd	The last question was the hardest.
+60c02800	We visited the National Museum.
+1aad5083	Taekwondo is Korea's national sport.
+fa45ca56	I need a smaller size.
+6e570d40	This is the smallest room in the hotel.
+d3a6437c	We had a white Christmas.
+108418eb	Can I have some white wine?
+ec6b44c8	Young people are more open to new ideas.
+710fb5ae	She is the most open person I know.
+4ea5e253	He has good general knowledge.
+3b1b9f51	The general rule is no phones in class.
+6e3bd909	The family stayed united in hard times.
+d5d7b18c	The fans were united in their support.
+fed75f22	He always wears a black suit.
+e4ac5b09	A black cat crossed the road.
+384031eb	Read the following sentences.
+191c8dfa	She called me the following morning.
+9b02e1bd	The whole family came to the party.
+ab49eb7c	It rained the whole weekend.
+66208d1d	He is kinder than he looks.
+a4556bca	My grandmother was the kindest woman.
+bfdeee2a	She is a working mom.
+8c22f082	My working hours are nine to six.
+658785a2	Family is the most important thing to me.
+79ad5283	Will you be able to come?
+ad84c5e4	She was able to finish on time.
+173eb02e	We shop at the local market.
+b5078431	Ask a local for directions.
+c332d219	She looks younger than her age.
+ca678acb	He is the youngest player on the team.
+bb75f236	He is very active on social media.
+45f091b1	Humans are social animals.
+60db9429	I didn't hear a single word.
+cb686d96	Is she single?
+9ddca2ef	Nothing is truer than a mother's love.
+820b5d03	He is the truest friend I have.
+44328571	Can I get a larger cup?
+14d877a7	Russia is the largest country in the world.
+6cc44859	I found a lost dog in the park.
+b7435fcb	Where is the lost and found?
+b86fe016	Sorry, wrong number.
+76632b73	What's wrong with you today?
+db8911ee	The weather is nicer today.
+3c9dee19	This is the nicest hotel in town.
+761b8f25	Incheon is an international airport.
+38d949d4	I want to make international friends.
+63ebd9ae	Please call me back as soon as possible.
+c39d1865	Anything is possible if you try.
+7a91e392	The baby is due in May.
+ec4d5ed7	The rent is due on Friday.
+31cba0f7	I'm happier since I moved here.
+120775f9	It was the happiest moment of my life.
+600a524e	To make mistakes is human.
+7f5b7f88	The human body is amazing.
+5508cd34	Let's talk about it later.
+5a12e755	What's the latest news?
+e04c648e	This year's birthday felt more special.
+ac428365	You are the most special person to me.
+38bc3a61	The price is lower online.
+25386265	This is the lowest price we can offer.
+4f950e34	My new haircut is shorter.
+468a7069	I'm the shortest person in my family.
+d135d1f5	My face turned red.
+ab660838	Stop at the red light.
+bf9415c9	Seoul is a major city in Asia.
+f09c0e65	There were no major changes.
+40964ac0	The second test was easier.
+d3ac3177	What's the easiest way to learn English?
+91b85c1d	He wants a political career.
+f981639f	They have different political views.
+8361b73c	Is this seat available?
+8297c207	The book is available online.
+93532942	Is that your final answer?
+63d5c408	The final exam is next week.
+41f93f5f	She is a former teacher.
+db86e806	I met my former classmate yesterday.
+ee6536cb	Dinner is ready!
+79a3b21d	I'm not ready to go yet.
+638d9f18	What's the current time in London?
+7f813f11	Check the current weather.
+a3004f44	The sky is clearer after the rain.
+e0111d9a	Her explanation was the clearest.
+79ed2539	The main entrance is closed.
+0e72ef1d	What's the main dish tonight?
+eec3db50	This sand is finer than sugar.
+c1b32f65	They serve the finest food in the city.
+0ce9567c	The beach was more beautiful than in the photos.
+59bd41b0	Jeju is the most beautiful island in Korea.
+bbfe3180	I need a stronger coffee today.
+d737e001	He is the strongest man in our village.
+e0893246	Your idea is more similar to mine than his.
+e42e1e1b	These two are the most similar.
+34a82e8e	Colds are more common in winter.
+76e9f719	Kim is the most common last name in Korea.
+30bfd6f9	He is likely to win.
+04c18f31	It's not likely to snow.
+83b30147	He was in the military for two years.
+b8989568	They saw a military plane.
+4d9151ae	Today is a perfect day for a picnic.
+4e67e793	Nobody is perfect.
+f1c50d0a	Can I ask a more personal question?
+b6236f0c	Her most personal song is about her father.
+7264033b	The battery is dead.
+acde48e6	Don't touch the dead bird.
+b8b23e01	Let's go somewhere more private.
+6cd672ed	This is the most private room in the house.
+1540d3b7	I'm sorry to hear that.
+77edf7ed	You'll be sorry later.
+5516a2a9	Leave me alone.
+59e3ea54	You're not alone.
+8cadfcd0	I'm certain he'll come.
+c11a63c4	Certain foods make me sick.
+834be067	Today is hotter than yesterday.
+714e7bdb	August is the hottest month in Korea.
+37c8d346	She is a medical student.
+95580807	Bring your medical records.
+b1862412	I prefer the original version.
+157ee95c	Keep the original receipt.
+29629689	The movie is worth watching.
+9dc21475	How much is this ring worth?
+d2658b46	It's cooler in the mountains.
+06c718d4	That's the coolest car I've ever seen.
+bc41dfd1	Korean is the official language here.
+b885ffa6	Wait for the official announcement.
+e34c3fa7	She has blue eyes.
+1fb261a4	I'm feeling a little blue today.
+c4050e83	The train is faster than the bus.
+76edb426	He is the fastest runner in our school.
+64926dbe	The grass is always greener on the other side.
+3f631c59	Spring is when the trees are greenest.
+5f6a7286	The hotel is in central Seoul.
+ac60b0ef	Family plays a central role in my life.
+9c2601b1	The store sells various kinds of tea.
+ede453e3	People come here for various reasons.
+85c2052e	What's the chief reason?
+02390a5b	She became the chief editor.
+186ce258	Your English sounds more natural now.
+86174c5f	Walking is the most natural exercise.
+037e70b5	You look amazing tonight.
+cc56b3ed	The food here is amazing.
+117345cf	My collection is finally complete.
+e47770c9	It was a complete waste of time.
+041fc7d3	The country had economic growth.
+24f215dc	We're worried about the economic situation.
+dfc0048e	I don't want to get involved.
+57a2b028	Many people were involved in the project.
+080181b4	Are you two related?
+ba616c93	It's a work-related problem.
+cbd1cc2a	The problem is more serious than we thought.
+d3589307	Cancer is one of the most serious diseases.
+66a63759	When were you born?
+ab329022	She is a born leader.
+86d15a73	The entire city lost power.
+266043b4	I read the entire book in one day.
+1bdaf0e7	The village became poorer after the factory closed.
+3f36bfd6	It is one of the poorest countries in the world.
+15827323	He works in the financial industry.
+f7dcb0b5	I need some financial advice.
+29b799d9	There are many foreign tourists here.
+fa085e47	Do you accept foreign cards?
+eb398083	You need legal advice.
+1dcee1de	The legal age for drinking is 19 in Korea.
+8a90e644	Is there a simpler way?
+625682b0	The simplest answer is often the best.
+6f85a258	It was a super fun day.
+affa51b1	She's super busy this week.
+cbec0808	The traffic is crazier than usual.
+c28d88e9	That was the craziest day ever.
+20d1863a	I read the daily news on my phone.
+1ad9e903	Walking is my daily exercise.
+c90f5c66	Korean grammar is more difficult than I thought.
+bcec0488	What's the most difficult part of your job?
+a17116ef	The new airport is more modern.
+f319bb16	It's the most modern hospital in the city.
+b2f8038b	Soccer is more popular than baseball here.
+0487accf	This is our most popular dish.
+6e82ac5f	It's safer to take a taxi at night.
+a8a5f2b1	Korea is one of the safest countries.
+84b32032	They live in a huge house.
+6d6dd706	Thanks a lot. It's a huge help.
+e204a04d	Is it okay if I sit here?
+49b3b9d3	The food was just okay.
+95bacc13	The lake is deeper in the middle.
+4e008409	This is the deepest part of the river.
+91e6619b	The police are looking for the missing child.
+d0fd47a2	There's a page missing from this book.
+6d827d80	You need a more professional photo for your resume.
+9f80a83f	She is the most professional person on our team.
+337d080e	It gets darker earlier in winter.
+6f0a9d9d	It's always darkest before the dawn.
+a1d8fc99	Do you have a more recent photo?
+192f38d8	This is his most recent book.
+b950d19e	They got married last year.
+bfc1e1a8	She's married to a doctor.
+a25e0ade	Do you have a specific date in mind?
+e0fce26c	Each room has a specific purpose.
+286c448c	It's colder than last week.
+64364972	January is the coldest month.
+1866c7c9	His new show is funnier.
+fe866bd2	He's the funniest guy I know.
+c810118e	Parking is more limited downtown.
+e9e14c0f	This is the most limited edition.
+d6cd1d71	He wore brown shoes.
+8e5bcdf7	I prefer brown rice.
+79eec6c6	We booked a double room.
+3c008725	I'll have a double cheeseburger.
+23318636	My schedule is more normal now.
+2b07f7da	It was the most normal day in weeks.
+9303536b	She lives in western Canada.
+6ce06425	We watched an old western movie.
+1565bcda	The team has a female coach.
+ff7065df	Is the puppy male or female?
+acab96e1	The book was more interesting than the movie.
+79ac5ed7	That was the most interesting class.
+43ddf3a5	I'm not looking for anything in particular.
+e4c512ca	He is very particular about food.
+fb58299b	I had no previous experience.
+4e0e3cb2	Go back to the previous page.
+d49010d8	The new system is fairer.
+02dfebf1	What's the fairest way to split the bill?
+768ee906	Try to be more positive.
+f51ce853	She is the most positive person I know.
+7fed27c6	Do you need additional help?
+224708be	Additional charges may apply.
+205b7c7a	Can I get extra cheese?
+0daa7285	I worked extra hours this week.
+0b5bdb87	Is there a quicker way to get there?
+e6ee6e87	What's the quickest way to the station?
+83098c22	The change was more significant than expected.
+2dd245a5	It was the most significant event of the year.
+13acf6cb	The new subway is cleaner.
+e1858378	This is the cleanest beach I've been to.
+50cf52f9	Who is your favorite singer?
+63f61ebb	Summer is my favorite season.
+696fff9c	My bag is heavier than yours.
+6fb50d34	Which is the heaviest box?
+325be3a9	The road is wider here.
+eb5cf591	This is the widest river in Asia.
+ac86a748	The company wants to be more global.
+f7e446ea	It is the most global brand in the world.
+90f5953e	I'm more interested in history than science.
+b10d3360	Kids are most interested in animals.
+bc05b6c0	Try to keep more regular hours.
+50ff9e87	He's our most regular customer.
+3f97c928	The annual festival is in October.
+4eecf1e4	What's your annual salary?
+4360fc55	You need a physical checkup.
+e2e299fa	This job requires physical strength.
+485bc9a8	Nothing is more stupid than texting while driving.
+30b836cc	That was the most stupid mistake I've made.
+535f4a12	Her second shop was more successful.
+c48c6210	He is the most successful writer in Korea.
+0d8507d2	I want to be more active this year.
+1a439b6d	She is the most active member of the club.
+f6f3c95a	They got married in a civil ceremony.
+0239e4e9	He studied civil law.
+9048ae50	My daughter is more independent now.
+78af679e	He is the most independent child in the class.
+12cdd2c5	The worst part was the waiting.
+0956577a	Don't worry. The worst is over.
+e1ce2d86	The area is full of commercial buildings.
+5ee1b8c7	The movie was a commercial success.
+8c0c0726	Did you see the latest episode?
+9bf803d6	She always wears the latest fashion.
+c77a80f3	Senior citizens ride the subway for free.
+f39a9800	She is a senior at the university.
+775aff5a	You did an awesome job.
+e1da284e	The concert was awesome.
+c4a0d975	Is there a more direct flight?
+791393f9	This is the most direct route.
+fb2fc668	Sleep is more necessary than you think.
+ce8f36b2	Water is the most necessary thing for life.
+27d4afb1	He is richer than he looks.
+e6c0c29b	She is the richest woman in Asia.
+2e73e903	You're not supposed to park here.
+505b65c7	It was supposed to be a secret.
+e8079325	These grapes are sweeter.
+b9c627e0	You're the sweetest person.
+1a2b90d3	The road is closed for repairs.
+118a6409	Keep your eyes closed.
+48787d49	I'm glad you came.
+cb9df394	I'd be glad to help.
+1089dfe8	Let's start with a more basic question.
+2fdd9aa9	This is the most basic rule.
+2c6a8a57	This medicine is more effective.
+24ec4e2a	Exercise is the most effective way to relieve stress.
+b22fef33	Most of the nurses here are male.
+cde4ab77	The male lion has a big mane.
+b024ec88	It could be worse.
+69ffd56f	My cough is getting worse.
+c533f099	Watch out for the broken glass.
+34d67fbb	She has a broken heart.
+11d1e860	My son goes to primary school.
+e99d0d69	Safety is our primary concern.
+293c7237	You need to be more responsible.
+57278a07	She is the most responsible student in my class.
+81e5a9a2	I felt sicker after lunch.
+3083407f	That was the sickest I've ever been.
+f87c93c4	The problem is more complex than it looks.
+c1b57137	The brain is the most complex organ.
+ee7db622	What's the actual price?
+466797a3	The actual work starts tomorrow.
+101f05dd	My cat is getting fatter.
+c9abc022	He caught the fattest fish.
+d3052ee2	Turn off your mobile phone.
+3f97536a	They run a mobile coffee truck.
+98ad5cf2	We traveled through northern Italy.
+98eb3513	It snows a lot in the northern part.
+34ea24bf	The new engine is more powerful.
+e639c4c7	He is the most powerful man in the company.
+4ecbacd9	Christmas is a religious holiday.
+163f3994	We visited a religious site.
+69da8bbe	We saw the royal tombs in Gyeongju.
+a4059281	She is a member of the royal family.
+7b85f538	The internet is slower at night.
+fc2f6faf	This is the slowest line.
+f02433c1	The trip was more wonderful than I imagined.
+b41b7643	It was the most wonderful evening.
+401d735b	She became more famous after the movie.
+204be344	This is the most famous restaurant in town.
+620e50f1	The ending was sadder than I expected.
+189f42f9	It was the saddest day of my life.
+cd8a9860	Busan is in the southern part of Korea.
+6e17f466	I love southern cooking.
+b09e1279	My parents prefer a more traditional wedding.
+8a6f98cc	This is the most traditional village in Andong.
+e7c26e04	The next two days are more critical.
+76dc4d52	This is the most critical moment of the game.
+95f80ada	I keep digital copies of my photos.
+eae1068e	We live in a digital age.
+6e862b83	The fish at the market is fresher.
+3b55e8bd	We only use the freshest vegetables.
+233264f9	Golf is a mental game.
+81ff7b01	Make a mental note of it.
+71a24caa	They sleep in separate rooms.
+d5ef82cd	Keep the raw meat separate.
+3326f0fa	Phones are getting smarter every year.
+be16a3f6	She is the smartest student in her class.
+fc072be8	This is prime beef.
+5bae9f48	He was the prime suspect.
+a96ccf6d	The second movie was even weirder.
+59cc63f7	That's the weirdest thing I've ever heard.
+2498aee9	I want to eat healthier food.
+177e68a5	What's the healthiest breakfast?
+a0803245	The party got wilder after midnight.
+49896464	That was the wildest ride at the park.
+ba8c3b39	Please check if the address is correct.
+4bd1fc1f	What's the correct answer?
+be29acc7	Driving in snow is more dangerous.
+46c64a9c	This is the most dangerous road in the area.
+0f78f446	He's more negative than usual today.
+97c34912	That was the most negative review.
+bb0fadd8	People are more aware of their health now.
+432072ad	She was the most aware of the danger.
+ed4ce7c5	The sun rises in the eastern sky.
+39b426a5	Gangneung is on the eastern coast.
+a2d7d474	It's impossible to finish today.
+f7f8e24c	She's impossible to talk to.
+ecd1b471	I've never been prouder of you.
+28f8ac73	It was the proudest day of my life.
+032b818a	She is a dear friend of mine.
+be80ed33	Oh dear, I forgot my wallet.
+624140ed	You were luckier than me.
+16e690a3	I'm the luckiest man in the world.
+97099b3c	This bird is rarer than you think.
+6be1b50e	It's one of the rarest flowers in Korea.
+7be4399f	This year was tougher than last year.
+2618c83a	It was the toughest decision of my life.
+f7adaf1d	Is the plant still alive?
+e13d8ab8	I feel so alive after a swim.
+f8dad509	He helped a fellow student.
+f1b09340	We are fellow travelers.
+7c0b09da	Weekends are busier than weekdays at the cafe.
+46d4149d	December is our busiest month.
+a5e551a2	I'm more concerned about your health than your grades.
+4c0aa203	Parents are most concerned about safety.
+e3c10457	There's a cultural festival this weekend.
+8dc034ea	Gyeongju has many cultural sites.
+51ca78df	Can you explain it in a less technical way? It's getting more technical.
+0ed5b28c	This is the most technical part of the job.
+3e7c2000	Every person is unique.
+5e6a666a	This tea has a unique taste.
+724e9fe8	The air is drier in winter.
+3b9d7f75	This is the driest place on Earth.
+b47b511d	The villain in the sequel is more evil.
+72192fff	He played the most evil character in the show.
+37df6121	The kids are more excited than we are.
+46fc9fde	I was most excited about the food.
+4bfdd961	The garden is lovelier in spring.
+28c1f317	She has the loveliest smile.
+b64e8df6	He got madder when I laughed.
+7a7880ce	That was the maddest I've ever seen him.
+e64f7ca3	I feel more prepared this time.
+b7fe5347	She was the most prepared student in the room.
+cf566739	That's an excellent question.
+a0d8ff24	Be more honest with me.
+63815df7	He is the most honest man I know.
+ab66899f	They talked about nuclear energy.
+a3822a69	Many people fear nuclear war.
+63c57e65	The new bridge is more solid.
+34c80ccc	This is our most solid plan.
+147f322c	He drives a classic car.
+519dac25	That's a classic mistake.
+e0dada3d	I use an electric toothbrush.
+df7ac510	The electric bill is high this month.
+d6b1bf97	The road gets flatter after the hill.
+665b6257	This is the flattest part of the course.
+4d989828	She felt worse in the evening.
+fb0a0808	Those who were worst affected went to the hospital.
+63836f20	The initial price was too high.
+8f9eff60	What were your initial thoughts?
+2a46b9ca	There was a massive traffic jam.
+a95a41e0	He had a massive heart attack.
+285c6930	You need more proper shoes for hiking.
+e3bcea80	What's the most proper way to greet elders?
+b840d60c	Try the regional food.
+d77a1803	There are regional differences in accent.
+41e52ae6	My upper back hurts.
+a46c1483	Put it on the upper shelf.
+5fa03332	This app is more useful than the old one.
+1dae3237	What's the most useful English phrase?
+9d1028f4	People are more willing to help in small towns.
+c330bf61	She was the most willing to try new things.
+17df55e3	I'd like to join a more advanced class.
+d03edeee	It's the most advanced phone on the market.
+75e04987	It's cheaper to buy it online.
+fe413df3	What's the cheapest flight to Tokyo?
+af18c80a	You did a fantastic job.
+789148c3	We had a fantastic time.
+c395ea6b	Ulsan is an industrial city.
+132201a3	They work in an industrial park.
+6d3cc5c3	We have a joint bank account.
+926977e6	It was a joint decision.
+0ea38469	The second day was even more terrible.
+706e0958	It was the most terrible storm in years.
+5585cac1	I'm more tired than usual today.
+9e37a83b	I was most tired on the last day of the trip.
+1c6a39ce	It's warmer inside.
+0e32b75c	This is the warmest jacket I have.
+5393cf71	I'm more afraid of heights than snakes.
+342bdeba	What are you most afraid of?
+2848023f	Plastic is a big environmental issue.
+79f4f5a6	She works for an environmental group.
+50b1c05c	I have a fixed income.
+8fd04274	The date is fixed.
+f1de67f7	Domestic flights leave from this terminal.
+48bf7075	They share the domestic chores.
+ce35e565	Taxis are more expensive than buses.
+f8fc424a	This is the most expensive restaurant in town.
+25c32af7	We watched a historical drama.
+07ce87e6	This is a historical moment.
+bd3485a5	Keep the noise to a minimum.
+a30b88e2	Korean is my native language.
+f5c57d36	This plant is native to Jeju.
+229413ac	The leaves turn yellow in autumn.
+8e0161a3	She bought a yellow umbrella.
+9b8ba07b	This temple is even more ancient than that one.
+0717dfb7	It's the most ancient city in the country.
+dd53c85d	It's illegal to drive without a license.
+a5ff40c4	He was fined for illegal parking.
+90c8188d	This pillow is softer.
+140190ec	It's the softest towel I've ever used.
+454848da	I was more surprised than anyone.
+56ab4a5a	Who was the most surprised?
+0ee139cd	Jeans aren't appropriate. Wear something more appropriate.
+83a67c3b	What's the most appropriate gift for a teacher?
+1afdb7e7	They did a scientific study.
+e884ff06	Is there a scientific reason for it?
+b51d18dd	He got angrier and angrier.
+c4cad29e	That was the angriest I've ever been.
+dc92dffb	These shoes are more comfortable.
+9d6dd0e0	This is the most comfortable chair in the house.
+aad06c09	Women aren't always more emotional than men.
+a1b3f1f9	The last scene was the most emotional.
+16f3b7e6	This is an internal document.
+080edf46	He had internal bleeding.
+f1889cee	My eyes are getting weaker.
+5051ce01	Math is my weakest subject.
+9901a67d	Your puppy is cuter than mine.
+d474c62d	That's the cutest baby I've ever seen.
+2f4416cd	Men and women should get equal pay.
+b0021499	Cut the cake into equal pieces.
+f63044e0	The library is quieter in the morning.
+429273af	This is the quietest room in the hotel.
+3e58eebf	Urban areas are crowded.
+a95f70e1	She studies urban planning.
+06eb1fe9	Don't believe fake news.
+f000e992	He gave a fake name.
+a944c374	She has a corporate job.
+3bd03be0	They had a corporate event.
+d7fe0def	After failing once, she was even more determined.
+5b8a6e53	He is the most determined player on the team.
+3efc8777	People in the countryside are friendlier.
+c1db9238	She is the friendliest nurse in the hospital.
+e99bea22	I ordered a mixed salad.
+b9064e76	The movie got mixed reviews.
+088ef1ed	The water here is purer.
+73e9f4d1	This is the purest gold.
+ffe445fc	Use a more secure password.
+252bb9ca	This is the most secure bank in the country.
+9d0030ea	The story got stranger and stranger.
+0e62d7e4	It was the strangest dream.
+600a7bb5	We need a more experienced driver.
+76447816	She is the most experienced doctor here.
+e4d96e43	That's false information.
+3551eeb6	It was a false alarm.
+089bec27	It's incredible how fast kids grow.
+79de8d95	She has an incredible voice.
+5cdb1408	The answer was more obvious than I thought.
+f9bd59aa	The most obvious choice isn't always the best.
+e5f19c63	My mom is more worried than I am.
+f99d5415	I'm most worried about the weather.
+8ca74d2f	I had minor surgery.
+7e546062	There are a few minor mistakes.
+2268acfc	We live on opposite sides of the city.
+284b1364	What's the opposite word of "hot"?
+c2863417	The new phone is even tinier.
+3b5c496d	It's the tiniest apartment I've ever seen.
+c5e9024c	Traffic is heavier than usual today.
+718d5296	The most usual answer was "I don't know."
+781e1f4b	There's a giant tree in the park.
+93bdacbd	We ate a giant pizza.
+407c21a8	This lamp is brighter.
+d759e1b6	Sirius is the brightest star in the night sky.
+af9da598	She is more capable than she thinks.
+f349b008	He is the most capable person for the job.
+6d41dbe3	He got more drunk as the night went on.
+86e954d6	He was the most drunk person at the party.
+efc30582	Nothing is more essential than clean water.
+90b629bd	What's the most essential item for camping?
+b91f881c	This place looks more familiar now.
+4b2a344a	Her voice was the most familiar sound to me.
+a107e08d	I felt even more guilty after lying.
+8b1fef94	He looked the most guilty of all.
+70c29aad	I'd like my steak medium.
+1c66bf09	He is of medium height.
+315bc30e	Your experience is more relevant to this job.
+d5b5741f	Please choose the most relevant answer.
+95dc03cf	She was unable to sleep.
+db11a05c	We're unable to reach him.
+dc314205	She got more upset when he left.
+522c0ddf	I was most upset about the broken promise.
+74d1d91a	Kids are often more creative than adults.
+3246c2ae	She is the most creative designer in the company.
+14368539	The weather is getting more extreme.
+effe9bc3	That's the most extreme sport I've tried.
+c709419d	The room holds a maximum of ten people.
+9cf4ca6e	Turn the volume to maximum.
+bb850b50	I was more scared than my kids.
+eec63a2d	What were you most scared of as a child?
+ea615a3f	Be more careful next time.
+94fc35b6	He is the most careful driver I know.
+80cce120	The streets are emptier on holidays.
+22d7fe38	The emptiest train is the first one in the morning.
+0ef8c66e	That price is more reasonable.
+a13a65ca	This is the most reasonable plan.
+b62bbf9c	We moved to a more rural area.
+9826090f	It's the most rural part of the province.
+35f4e23d	This dish is more typical of the south.
+09232d93	What's the most typical Korean breakfast?
+d07b1d87	The academic year starts in March.
+86fc324d	She writes academic papers.
+dfb540ee	This scale is more accurate.
+5fd534fc	Which weather app is the most accurate?
+d9b09a03	The job market is more competitive now.
+f7071b12	They offer the most competitive prices.
+fefbc887	I'm looking for a more permanent job.
+c7d70318	Tattoos are the most permanent decision you can make.
+abd7bba5	These pants are tighter than before.
+64a3f14b	This month our budget is the tightest.
+6e1c1150	I do a weekly grocery shop.
+c13af1c9	He gets a weekly allowance.
+1c426953	She is six months pregnant.
+6fcf2ac2	Give your seat to pregnant women.
+b9e361f3	The pain became more severe at night.
+1efd9cd0	It was the most severe winter in decades.
+e94cf686	Her second idea was even more brilliant.
+27cd7076	He is the most brilliant student I've taught.
+e84ce9ad	Your shoes are dirtier than mine.
+95ab7655	This is the dirtiest car in the parking lot.
+6f11807e	The store sells electronic goods.
+813e8e51	Please turn off all electronic devices.
+48ac3562	We stayed at a nearby hotel.
+21d2a51a	Is there a bus stop nearby?
+2f1cf3a3	I have absolute trust in you.
+632c22d8	He's an absolute beginner.
+bd967949	The sea is calmer in the morning.
+7d0f507e	She stayed the calmest during the storm.
+e17c4dd9	The noise became more constant at night.
+43d0bbc6	My dog is my most constant companion.
+aad31ae4	The second half was more exciting.
+3fecd947	It was the most exciting game of the season.
+22112705	July is wetter than June here.
+f3073fd1	This is the wettest month of the year.
+44aea6c0	The new design is more attractive.
+e23a5898	It's the most attractive offer we've received.
+2ba1bcc9	His shoulders are broader than mine.
+33d7ee28	She has the broadest knowledge of art.
+d399b961	Can you speak a little louder?
+97b59ecb	He has the loudest voice in the family.
+18f2f7ce	Wash raw vegetables well.
+7bd28ab6	My throat feels raw.
+a550eddc	It's the ultimate driving machine.
+1c28e081	The ultimate decision is yours.
+caf16d90	The singer was unknown five years ago.
+3665c3c3	I got a call from an unknown number.
+1286eab7	He went blind in one eye.
+929769be	Love is blind.
+e666dede	Please keep it briefer next time.
+af76c6c5	That was the briefest meeting ever.
+5ba99584	The medicine had an immediate effect.
+e982a2c5	Only immediate family came to the funeral.
+52a43df1	The cherry blossoms are pink.
+d75145d4	She painted her room pink.
+d26b5cf6	My son is taller than me now.
+be39562f	It was the tallest building in the world.
+5e3e1944	Can you give me a more detailed answer?
+f3989aee	This is the most detailed map of the area.
+586302aa	I need a more exact number.
+fa2e001c	What's the most exact way to measure it?
+e5e5d9de	The injured player left the field.
+ea7c7510	Three people were injured in the fire.
+dfcc5763	Can you play a musical instrument?
+b5a7e106	He comes from a musical family.
+6595548a	Time is more valuable than money.
+f2124465	This is the most valuable painting in the museum.
+d887ea48	He became wiser with age.
+08f6073e	My grandfather was the wisest man I knew.
+87d6eb4c	One hour is equivalent to sixty minutes.
+b893a620	Is there an equivalent word in Korean?
+42e561a1	The view from the top is outstanding.
+08e37234	You have an outstanding bill.
+e7636427	Visual aids help students learn.
+8bb7c47b	The movie has amazing visual effects.
+7db49610	The damage was more extensive than reported.
+f64edad2	It has the most extensive collection of books.
+897e3451	My son is in junior high school.
+448c0e48	She is a junior designer.
+2e0d3b2b	The sea was rougher than yesterday.
+743dcf2b	That was the roughest week of my year.
+673bd707	The desert is vast.
+8934d1ad	There's a vast difference between them.
+178996f3	My dad has grey hair.
+96ea03ab	It's a grey, rainy day.
+c37f27cb	A smaller car is more practical in the city.
+f6fbe340	What's the most practical gift for a student?
+d26126cd	I need a sharper knife.
+10191b61	She has the sharpest mind on the team.
+57f2a118	The patient is more stable today.
+65de6804	It's the most stable job I've ever had.
+b8b9266c	This is just a temporary solution.
+b0d7c6d3	She found a temporary job for the summer.
+f15f5375	The new rules are more complicated.
+5185fbcd	This is the most complicated recipe in the book.
+00568c28	I'm more confused than before.
+0317f474	I was the most confused person in the room.
+3f150489	These are everyday clothes.
+edffc6a7	Learn everyday English expressions.
+c4bac005	Her second performance was more impressive.
+78d2d36e	It's the most impressive building in the city.
+6776e903	You look thinner these days.
+9c9af92d	This is the thinnest laptop on the market.
+d7b639e6	The food was more awful than the service.
+14c1bdc5	It was the most awful smell.
+67864ff3	My belt is looser since I lost weight.
+180cd8c0	This is the loosest shirt I own.
+e393977a	Some say people were more moral in the past.
+b4a7a44c	He is the most moral person I know.
+9f04ccf7	His excuse was even more ridiculous.
+dffaa5c5	That's the most ridiculous idea I've ever heard.
+ed2cb7e9	My skin is more sensitive in winter.
+a2f08ed9	She is the most sensitive child in the family.
+5d9b7ee4	I need a thicker blanket.
+4cc15c21	This is the thickest book I've ever read.
+f2f74b0c	The second movie is more violent.
+9a051f2a	It was the most violent storm of the year.
+2d9d4c17	Children are more curious than adults.
+164bf109	She is the most curious student in my class.
+f62e0984	You should wear something more formal.
+ba5bece5	This is the most formal event of the year.
+fdf2569f	I'm hungrier than I thought.
+a2e6d9e9	I'm always hungriest after swimming.
+6e9c4e53	Kids are more innocent than adults.
+529f7141	She has the most innocent smile.
+00be042a	The room became more silent.
+e05f48fb	Night is the most silent time in the village.
+620a0877	This year's weather is more unusual than ever.
+49bf4fb8	It's the most unusual building in the city.
+a219abab	The second day was even more horrible.
+82dc6d49	That was the most horrible flight of my life.
+d470d1fc	This is the ideal weather for golf.
+1f723cbb	What's your ideal job?
+c81aaabe	My boss was more pleased than I expected.
+4fff4195	Mom was most pleased with the flowers.
+d7e9b0f4	The second half was more boring.
+fd9bde35	It was the most boring meeting ever.
+9b8b7b70	I feel more confident about my English now.
+7127852d	She is the most confident speaker on the team.
+2a030afe	The second guide was more helpful.
+4c13be38	She is the most helpful person in the office.
+b48fbb99	The baby ran around naked.
+772309fa	Don't touch the naked wires.
+90744c92	I prefer a plainer design.
+b26fe8ba	She wore the plainest dress at the party.
+08643c6f	Paris is more romantic at night.
+eed262a6	It was the most romantic dinner ever.
+b9fc6f06	I was more disappointed than angry.
+b5fe9d37	The fans were most disappointed by the ending.
+ba19f581	The new system is more efficient.
+24d903d0	What's the most efficient way to study?
+4473e98d	I'm more nervous than I was last time.
+e85ceca5	I was most nervous before the interview.
+7c17e6ec	Things got odder as the night went on.
+e6205d17	That was the oddest phone call.
+20aa8f18	I want a more ordinary life.
+e4912fe1	It was the most ordinary day, until he called.
+09df1387	The new building is uglier than the old one.
+c538af5b	That's the ugliest sweater I've ever seen.
+c5a261fa	Everything will be alright.
+0f37c015	Is it alright if I open the window?
+4b6bc399	He played a comic role.
+9f546a75	My son loves comic books.
+7f490c1e	The ending was more dramatic than I expected.
+a1862783	It was the most dramatic game of the year.
+65d5c1a0	We drove to a more remote village.
+f5424302	It's the most remote island in Korea.
+6a17c509	The new road is smoother.
+7410d560	It was the smoothest flight I've had.
+cd94413c	He is my spiritual leader.
+a92588ce	Many people come here for spiritual reasons.
+9da5e05e	The change was more sudden than we expected.
+d598e0c9	It was the most sudden storm I've seen.
+bb9c9c8e	The training is more intense this year.
+b923fb82	That was the most intense game of the season.
+4ff4e164	The road gets narrower near the village.
+387acf83	This is the narrowest street in the old town.
+3b7e884f	His second joke was even sillier.
+f61f8401	That's the silliest question I've ever heard.
+f6129cad	Subsequent events proved him right.
+96659406	The subsequent chapters are easier.
+16e854a7	The stars are more visible in the countryside.
+43f04a72	The tower is the most visible landmark in the city.
+2a81b53b	Growth was more rapid last year.
+78518a75	It's the most rapid change in history.
+4ae33ca4	This room is more suitable for a family.
+30c0b8ea	Which date is the most suitable for you?
+cc131999	Sleep is more vital than you think.
+6fb73bb2	Water is the most vital resource.
+07bd4ee6	Her smile seemed more genuine this time.
+d7ec0e1a	He is the most genuine person I know.
+0f92143e	The sequel is scarier than the first movie.
+c9e88b17	It's the scariest ride in the park.
+8332b5ea	I fell asleep on the sofa.
+96259047	My foot is asleep.
+0287fd26	The doors are automatic.
+65708a99	It's an automatic reaction.
+e3ab9656	It was an extraordinary experience.
+d545591a	He made an extraordinary effort.
+59b5e39a	Let's go somewhere fancier for our anniversary.
+0b029b8d	It's the fanciest hotel in Seoul.
+cbaba251	I've never been more grateful.
+bfc33500	I'm most grateful for my family.
+960f8b4c	Homemade kimchi is more delicious.
+9d220232	This is the most delicious cake I've ever had.
+f93f515d	I was more impressed by the food than the view.
+19b85276	The judges were most impressed by her voice.
+c3cb3477	The book was an instant hit.
+27baef5f	I drink instant coffee at work.
+7fd8d7d7	She is braver than her older brother.
+deaa369c	He is the bravest firefighter in the city.
+48eb8127	The city has many ethnic groups.
+9da42f5f	Let's try some ethnic food tonight.
+f7c9e63d	There is a more fundamental problem.
+d3639c61	Trust is the most fundamental part of a relationship.
+6c1ce0e2	We need a more substantial meal.
+7ead49dc	This is the most substantial change in years.
+14a0fdfa	The kids played with wooden blocks.
+f94541ce	We walked across a wooden bridge.
+344e4a3c	The dog became more aggressive.
+a7c1dca0	He's the most aggressive driver I know.
+754a91cf	The problem became more apparent over time.
+9fdbf9f2	The most apparent change is the new logo.
+5b3ee1ee	He grew more desperate as time passed.
+2facbe2d	It was the most desperate moment of his life.
+b25c53f5	The lake is frozen.
+14ecee27	My hands are frozen.
+56b97c09	The second shot was more painful.
+88857615	It was the most painful goodbye.
+f275aaba	Purple is my favorite color.
+a7d85012	The grapes are dark purple.
+644c8964	Is one hour sufficient?
+b127ff3d	We don't have sufficient money.
+853092d2	Take the underground walkway.
+967a5635	The station is underground.
+b7c8d869	His hands got steadier with practice.
+7100b0ba	She is the steadiest player on the team.
+a977a8c6	Rain is more unlikely in October.
+5a0c1d09	He was the most unlikely winner.
+3de38f7a	Her sister is even more talented.
+5efa60ca	He is the most talented singer in the group.
+c35effb0	It got more awkward when he started crying.
+b8e64820	That was the most awkward date ever.
+386db218	The building has a disabled toilet.
+67445c51	He helps disabled children.
+3d2c5cfd	Dolphins are more intelligent than most animals.
+2613d7b0	She is the most intelligent person I've met.
+75e8361c	This car is more reliable than my old one.
+0531e7a3	He is the most reliable worker on the team.
+a377bbf4	Her recovery was more remarkable than anyone expected.
+0031f387	It was the most remarkable thing I've seen.
+be97d7f3	The next game is even more crucial.
+9c017b12	This is the most crucial step.
+4561207b	Life in the country is more peaceful.
+175dc703	Early morning is the most peaceful time of day.
+401d8979	Customers are more satisfied with the new service.
+b22f8a00	She was the most satisfied with the result.
+a1ea3d37	What do you do in your spare time?
+efeddb5a	We have a spare room for guests.
+2414a448	The ending was more surprising than I thought.
+a5bc739c	The most surprising thing was the price.
+5af2233b	This price is more acceptable.
+6c7897bc	What's the most acceptable answer?
+fa20713c	Earthquakes are becoming more frequent.
+ec232675	He is our most frequent visitor.
+0e45e2c5	I was more shocked than angry.
+88f98af7	Her mother was the most shocked of all.
+315e72d5	Try a bolder color this time.
+fd198cc1	It was the boldest move of his career.
+dee7ca27	The dog was homeless.
+f9601a1a	They opened a shelter for homeless people.
+6c9f03d5	The cost was more considerable than expected.
+52a61d96	The most considerable change was in prices.
+e41719f4	We ate an enormous lunch.
+25bd72c2	It costs an enormous amount of money.
+58adb370	I felt lonelier in the big city.
+f3579d6a	It was the loneliest Christmas of my life.
+fa465262	Remove the outer leaves of the cabbage.
+abcb120a	They live on the outer edge of the city.
+1f2db791	He was ruder than usual today.
+f0f600ae	That's the rudest thing anyone has said to me.
+0f8995a7	The cake has no artificial colors.
+134d715c	Artificial intelligence is changing our lives.
+3526db49	I get lazier in winter.
+36799e5f	Sunday is my laziest day.
+43c75d46	Let's sit at an outdoor table.
+b24cb71d	The hotel has an outdoor pool.
+7c4d431a	My new boss is stricter.
+7749cb39	She was the strictest teacher in our school.
+d430ffd2	The result was even more unexpected.
+633034e0	It was the most unexpected gift.
+4612d028	Fridays are more casual at our office.
+d6f9169c	This is my most casual outfit.
+7316636e	The weather is more pleasant in autumn.
+0c29f94b	It was the most pleasant trip we've had.
+89022099	I have a slight headache.
+b37ac712	There's a slight chance of rain.
+7ab3cc59	This map is more useless than the old one.
+1fd3e1e1	That's the most useless gadget I own.
+daecbcd4	He looks more handsome with short hair.
+ab62cbb3	He was the most handsome actor of his time.
+a74615fe	This medicine is more bitter than the last one.
+9ba1049f	It was the most bitter defeat of the season.
+7667ae61	She is cleverer than her brother.
+5b09a968	That's the cleverest idea so far.
+8688ec4b	The family became more wealthy over the years.
+6d2d2a5c	It's the most wealthy area in the city.
+52395bb2	The kids got more bored as the day went on.
+9d1819ce	I was most bored during the long speech.
+2991ce24	He was more generous than I expected.
+a8c7d180	She is the most generous person I know.
+05d25204	The sound became more distant.
+983a3360	Pluto is one of the most distant objects in our solar system.
+0d3a267e	The second chair was even more uncomfortable.
+18177111	It was the most uncomfortable bed I've slept in.
+f613b517	People are more conscious of their health today.
+bb554dc2	She is the most style-conscious person I know.
+99f9eb68	We won five consecutive games.
+cee331a5	It's the third consecutive day of rain.
+5b484022	Be gentler with the baby.
+f0cefda4	He is the gentlest dog I've ever met.
+703cfb88	The new rule is even more unfair.
+e721287a	It was the most unfair decision.
+995f38a7	Let's set a more realistic goal.
+ea6b70e0	This is the most realistic plan.
+f19e20a8	She is shyer than her sister.
+379da96f	He was the shyest boy in class.
+872232b1	The subway is more convenient than the bus.
+5bf66cc8	What's the most convenient time for you?
+71890794	He takes care of his elderly parents.
+8592bd01	Please give your seat to elderly people.
+077926ef	His second mistake was even more embarrassing.
+65e359e8	It was the most embarrassing moment of my life.
+30fb7dc2	This task is more urgent.
+dd6167be	What's the most urgent problem?
+557f3933	I don't understand abstract art.
+51de52c0	His explanation was too abstract for me.
+9bc57b0f	I was awake all night.
+106b44ea	Coffee keeps me awake.
+63d1000f	My mind went blank.
+ddfb24dd	Write your name on a blank page.
+ec379b3a	She felt more depressed in winter.
+684fdd76	He was most depressed after losing his job.
+ffa32af9	Your plan is more logical than mine.
+5a66ab35	What's the most logical answer?
+d785f240	The new leader was even more corrupt.
+7372baf6	It was one of the most corrupt governments in history.
+e977aad5	The museum was more fascinating than I expected.
+d661d85f	It's the most fascinating book I've read.
+819e609e	I need a more flexible schedule.
+9eba5062	She is the most flexible dancer in the group.
+8fbceaa5	He's keener on golf than tennis.
+e086a145	She is the keenest student in my class.
+9476631f	We need more skilled workers.
+b5238916	He is the most skilled chef in the kitchen.
+89a5e263	Nothing is more cruel than ignoring a child.
+ca46014f	It was the most cruel joke.
+c4f75a53	This curry is milder than that one.
+3df69984	Busan has the mildest winters in Korea.
+654c73ce	I'm more anxious about the results than the test.
+c0fa9a5a	She was most anxious on the first day.
+cde8f9dc	Nobody was more delighted than my mother.
+00c3f7b3	The kids were most delighted by the puppy.
+058f03df	Let's play indoor games today.
+e489f566	The school has an indoor pool.
+d478b7f5	She became more passionate about cooking.
+17a49af7	He is the most passionate teacher I've had.
+a3de224c	I was more exhausted after the second day.
+a008513e	I was most exhausted after the marathon.
+4194c45b	I got more frustrated as the line got longer.
+cc6df9c9	Players were most frustrated by the referee.
+38f32d3a	Mistakes are inevitable when you learn.
+bfd19317	The delay was inevitable.
+d600576e	You look paler than yesterday.
+98f46e67	She chose the palest pink.
+0b09af72	The ending was unbelievable.
+38a4e164	It's unbelievable how cheap it is.
+2fed333e	It will be sunnier tomorrow.
+fceb9ace	This is the sunniest room in the house.
+b2ab2e48	The old town is more charming than the new city.
+76bb27cb	She is the most charming hostess.
+1bd49bb9	I was more ashamed than angry.
+e25145f1	That's the moment I'm most ashamed of.
+8d1f965d	He seemed unhappier after the move.
+9030ae06	It was the unhappiest year of her life.
+0b7200dc	I want a more compact camera.
+16feeca7	This is the most compact model.
+171f6218	We need a more adequate budget.
+d18f7823	This is the most adequate room for the meeting.
+839893fb	I was more embarrassed than hurt.
+04407a45	He was the most embarrassed person there.
+2f11daf8	The water is shallower near the shore.
+42d036b9	This is the shallowest part of the pool.
+791a7e4d	The kids are more eager than ever.
+b726dc0b	She was the most eager to start.
+9e281994	He is more modest than his brother.
+965a7190	She is the most modest star I've met.
+6505549b	The new map is more confusing.
+0e5d4171	It's the most confusing station in Seoul.
+17a52f7a	I feel more relaxed after a bath.
+1be56d00	He is the most relaxed person I know.
+5f9b4466	Your handwriting is neater than mine.
+01b65699	She keeps the neatest desk in the office.
+f426a20d	My legs were more sore the next day.
+97f2e8d1	My shoulders are the most sore after golf.
+054ae2d9	The trail gets steeper near the top.
+e2b80e33	This is the steepest street in the city.
+6008bc52	The subway is more crowded in the morning.
+488e17b3	It's the most crowded beach in summer.
+41b5fe96	That's a more sensible choice.
+545bba8f	She is the most sensible person in the family.
+dffb5274	Some drinks are more harmful than you think.
+388b330a	Smoking is the most harmful habit.
+bd9a6f7a	The second check was more thorough.
+41561984	She is the most thorough editor I know.
+58999ed6	The second half was duller.
+fb13d6f7	It was the dullest party I've been to.
+b74efb42	He was unconscious for an hour.
+1e55169e	She found him unconscious on the floor.
+78c156ad	Could you be more polite?
+7d962d0f	She is the most polite student in the school.
+21996241	We need a more competent manager.
+b8529af3	He is the most competent engineer on the team.
+629ff66c	We had a terrific time.
+0b5e6a7c	That's a terrific idea.
+58a9a2dd	The unemployed get help from the government.
+e946892d	She was unemployed for a year.
+634a05f5	These lemons are sourer than usual.
+759dd530	This is the sourest candy I've ever tasted.
+fa24a7eb	The second meeting was more informal.
+6b2ae09a	It was the most informal interview I've had.
+98e8cff3	The market is livelier on weekends.
+599b6155	She is the liveliest girl in the class.
+c445c945	We need a more prompt reply.
+a63ba67b	They gave the most prompt service.
+fee25e6c	The crowd was more enthusiastic in the second half.
+444139cb	He is the most enthusiastic fan I know.
+64ef0373	This ramen is spicier than that one.
+38dcea3a	What's the spiciest dish on the menu?
+be119517	Is the date definite?
+bbd6ae8f	There's a definite change in his attitude.
+323e6f04	His second story was more credible.
+fa71e01c	She is the most credible witness.
+c510670c	The book is more amusing than the movie.
+4a20a814	It was the most amusing story of the night.
+2cadb0ef	The kids were more frightened than hurt.
+ae4aa585	The puppy was the most frightened by the thunder.
+d99c04d9	I'm thirstier after eating salty food.
+9990e79c	I was thirstiest at the top of the mountain.
+6e0e5f47	The air is crisper in autumn.
+d432e5f6	These are the crispest fries in town.
+af2cc1cb	The street is noisier at night.
+c16760f8	It's the noisiest classroom in the school.
+852bdf55	Short coats are more fashionable this year.
+a41e2d48	It's the most fashionable street in Seoul.
+1a17a99e	You're getting more careless with your money.
+9c2d6ed3	That was the most careless mistake.
+b0a22abe	She seems more cheerful today.
+0550e460	He is the most cheerful person in our office.
+9e6bd52d	It's windier by the sea.
+cde214fc	March is the windiest month here.
+4486ae22	It's cloudier than yesterday.
+d02a1281	It was the cloudiest week of the summer.
+ca8501f6	Your room is tidier than mine.
+cf2fbbd2	She keeps the tidiest kitchen.
 bfdbdb95	a piece of cake
 f4ed3ca3	The test was a piece of cake.
 2cd59464	break the ice
@@ -7792,7 +8871,6 @@ c72aab64	call back
 de24ca06	come up
 5048d91a	Something came up.
 8661d3d6	fall asleep
-8332b5ea	I fell asleep on the sofa.
 6547a31f	get together
 296ae00d	Let's get together next week.
 30cb0b52	go ahead
@@ -8280,7 +9358,6 @@ f5d42979	Let's take a walk after dinner.
 46c54806	take turns
 1011c30e	Let's take turns driving.
 370d8e98	make sure
-37c49e67	Make sure you lock the door.
 8cd32eb1	make sense
 0384e422	make a decision
 2c8145c8	I have to make a decision.
@@ -8303,7 +9380,6 @@ a4599438	I feel like having pizza.
 aa61a1e9	get used to
 ec3b966a	I'm getting used to Linux.
 215b2ee8	had better
-0e513bb5	You'd better hurry.
 eb292d59	used to
 aa45e8cf	I used to smoke.
 695621d0	would rather
@@ -9208,12 +10284,10 @@ d1a382b8	I'm on my way.
 6fe1a5df	He's not here right now.
 e7fd9bae	Can I take a message?
 b29f7c8f	I'll call you back.
-b86fe016	Sorry, wrong number.
 4a52d2fe	I can't hear you very well.
 f0f208e4	You're breaking up.
 45fce4f4	My battery is about to die.
 a9e8d7b5	Text me when you get there.
-d399b961	Can you speak a little louder?
 d592eec6	I missed your call.
 4e03e952	Let's talk later.
 43b6d293	Thanks for calling.
@@ -9262,7 +10336,6 @@ d94e07d8	I'm a little upset.
 21239fa8	I'm not in the mood.
 6b6021c3	That's amazing news!
 5f6d50eb	I miss you.
-1540d3b7	I'm sorry to hear that.
 df325717	Good for you!
 7af75a69	Really? Are you serious?
 64684ab1	You're kidding me!
@@ -9655,7 +10728,6 @@ fc217367	I lost my wallet, but at least I have my phone.
 61825b9d	Can you at least say sorry?
 5ff6eb12	I'm used to getting up early.
 58c16cd2	She's not used to spicy food yet.
-f18be227	You'll get used to it soon.
 1b9cb9fa	It took me a month to get used to my new job.
 ebecfbe4	I used to live in Busan.
 3911dc1a	We used to play soccer every weekend.

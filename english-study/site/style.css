@@ -267,3 +267,11 @@ h2{font-size:19px;margin:28px 0 10px}
 @media(max-width:600px){.vt.at th:nth-child(1),.vt.at th:nth-child(2),.vt.at th:nth-child(3){width:25%}.vt.at th:nth-child(4){width:auto}.vt.at td.fu .wl{display:block;font-size:11px;font-weight:500;color:var(--mut)}}
 .vexs .uex{cursor:pointer}
 .vexs .uex:not(.showko) .ko{filter:blur(5px);user-select:none;transition:filter .2s}
+/* 번역: 기본은 흐리게, 누르면 그 문장만 보이기 */
+.uses.noko .uex:not(.showko) .ko{color:inherit;background:none;filter:blur(5px)}
+.tk{cursor:pointer}
+.tk:not(.showko) .bk{filter:blur(5px);user-select:none;transition:filter .2s}
+.ln .ko{display:block}
+.sc.showko .tk .bk{filter:none}
+.fsrch{position:fixed;right:18px;bottom:24px;z-index:30;width:52px;height:52px;border-radius:999px;font-size:22px;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.18);background:var(--bg)}
+@media(max-width:860px){.fsrch{bottom:calc(84px + env(safe-area-inset-bottom))}}

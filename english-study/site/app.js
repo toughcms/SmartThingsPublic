@@ -670,9 +670,15 @@ function lcs(a,b){const n=a.length,m=b.length,d=Array.from({length:n+1},()=>new 
  const ka=new Array(n).fill(false),kb=new Array(m).fill(false);let i=0,j=0;
  while(i<n&&j<m){if(a[i]===b[j]){ka[i]=kb[j]=true;i++;j++}else if(d[i+1][j]>=d[i][j+1])i++;else j++}
  return{len:d[0][0],ka,kb}}
+function wCaps(text,pat){ // 고유명사 · I 는 대문자로 써야 해요 (문장 첫 단어는 빼고)
+ const cap=new Set();pat.split('||').forEach(a=>a.replace(/[\[\]()\/]/g,' ').split(/\s+/).slice(1).forEach(w=>{w=w.replace(/[^A-Za-z]/g,'');if(/^[A-Z]/.test(w))cap.add(w)}));
+ const bad=[];text.split(/\s+/).slice(1).forEach(t=>{const w=t.replace(/[^A-Za-z]/g,'');const c=[...cap].find(x=>x.toLowerCase()===w.toLowerCase());if(c&&w!==c&&!bad.some(b=>b[0]===w))bad.push([w,c])});
+ if(/^\s*i\b/.test(text)&&!bad.some(b=>b[1]==='I'))bad.unshift(['i','I']);
+ return bad;
+}
 function wCheck(text,pat){
  const u=wNorm(text),vs=wVariants(pat),us=u.join(' ');
- if(vs.some(v=>v.join(' ')===us))return{ok:true};
+ if(vs.some(v=>v.join(' ')===us)){const caps=wCaps(text,pat);return caps.length?{ok:false,caps}:{ok:true}}
  let best=null;for(const v of vs){const r=lcs(u,v),sc=r.len*2-u.length-v.length;if(!best||sc>best.sc)best={sc,v,r}}
  return{ok:false,u,v:best.v,ka:best.r.ka,kb:best.r.kb};
 }
@@ -713,7 +719,9 @@ function wGrade(){
  const{id,q}=wCur(),ta=$('#wans');if(!q||!ta)return;const t=ta.value.trim();if(!t){ta.focus();return}
  const r=wCheck(t,q.pat);P.wt[id]=r.ok?1:0;save();
  const ans='<p class="wans">'+esc(q.ans)+' '+sayBtn(q.ans)+'</p>';
- if(r.ok){$('#wres').innerHTML='<div class="res ok"><h3>정답이에요! 👍</h3>'+ans+'</div>';say(q.ans)}
+ const same=wNorm(t).join(' ')===wNorm(q.ans).join(' ');
+ if(r.ok){$('#wres').innerHTML='<div class="res ok"><h3>정답이에요! 👍</h3>'+(same?ans:'<p class="wans">'+esc(t)+' '+sayBtn(t)+'</p><p class="mut" style="font-size:13px;margin:8px 0 2px">이렇게도 말할 수 있어요</p>'+ans)+'</div>';say(t)}
+ else if(r.caps)$('#wres').innerHTML='<div class="res"><h3>거의 맞았어요! 대문자만 고쳐 주세요 ✏️</h3><p class="wdiff">'+r.caps.map(([a,b])=>'<del>'+esc(a)+'</del> → <ins>'+esc(b)+'</ins>').join(' &nbsp; ')+'</p><p class="mut" style="font-size:13px;margin:4px 0">나라 · 도시 · 사람 이름과 I는 문장 중간에서도 항상 대문자로 써요.</p><div class="row"><button data-act="wfix">✏️ 고쳐 쓰기</button></div></div>';
  else $('#wres').innerHTML='<div class="res"><h3>아쉬워요. 다시 볼까요?</h3>'+
   '<p class="wdiff"><span class="mut">내 답</span> '+r.u.map((x,k)=>r.ka[k]?esc(x):'<del>'+esc(x)+'</del>').join(' ')+'</p>'+
   '<p class="wdiff"><span class="mut">고칠 곳</span> '+r.v.map((x,k)=>r.kb[k]?esc(x):'<ins>'+esc(x)+'</ins>').join(' ')+'</p>'+
@@ -859,6 +867,7 @@ document.addEventListener('click',e=>{
   case 'srch':{const i=main.querySelector('input[type=search]');if(i){i.scrollIntoView({block:'center',behavior:'smooth'});i.focus({preventScroll:true});i.select()}break}
   case 'wchk':wGrade();break;
   case 'wgive':{const{id,q}=wCur();if(!q)break;if(!(id in P.wt)){P.wt[id]=0;save()}$('#wres').innerHTML='<div class="res"><h3>정답</h3><p class="wans">'+esc(q.ans)+' '+sayBtn(q.ans)+'</p><p class="mut" style="font-size:13px">한 번 소리 내어 읽고, 다시 써 보세요.</p><div class="row"><button data-act="wretry">✏️ 다시 쓰기</button></div></div>';break}
+  case 'wfix':{const ta=$('#wans');if(ta){ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)}break}
   case 'wretry':{const ta=$('#wans');if(ta){ta.value='';ta.focus()}$('#wres').innerHTML='';break}
   case 'wmine':{const{id}=wCur();P.wt[id]=1;save();$('#wres').innerHTML='<div class="res ok"><h3>맞은 걸로 표시했어요 👍</h3></div>';const nd=$('.wdots .cur');nd&&(nd.className='cur ok');break}
   case 'wprev':{const{i}=wCur();wGo(i-1);break}

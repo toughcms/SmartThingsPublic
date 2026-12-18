@@ -637,6 +637,91 @@ function review(){
  startQuiz('rv','오답 집중',qs);
 }
 
+/* ---------- 문장 · 영작 (힌트 없이 영어로 쓰고 바로 채점) ---------- */
+const OLV=[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[5,'💬 생활영어'],[6,'✍️ 영작']];
+const WR=window.WRITE||[],WRQ=new Map();
+WR.forEach(w=>w.q.forEach((q,i)=>WRQ.set(w.id+':'+i,{w,i,ko:q[0],pat:q[1],ans:q[2]})));
+const WEEK0='2026-12-21'; // 과제 주간 (월요일)
+const WPLAN=[['월','12/21','sothat'],['화','12/22','havepp'],['수','12/23','havebeenpp'],['목','12/24','that'],['금','12/25','what'],['토·일','12/26–27','wrong']];
+function wNorm(t){ // 대소문자 · 문장부호 · 축약형을 똑같이 맞춰서 비교해요
+ t=' '+t.toLowerCase().replace(/[’‘`´]/g,"'").replace(/(\d)\s*(a\.?m|p\.?m)\b/g,'$1 $2').replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ')+' ';
+ const R=[[/ can ?not /g," can't "],[/ will not /g," won't "],[/ (do|does|did|is|are|was|were|have|has|had|would|could|should|must|need) not /g,(m,a)=>' '+a+"n't "],
+  [/ i am /g," i'm "],[/ (you|we|they) are /g,(m,a)=>' '+a+"'re "],[/ (he|she|it|that|what|there|who|where|here) (is|has) /g,(m,a)=>' '+a+"'s "],
+  [/ (i|you|we|they) have /g,(m,a)=>' '+a+"'ve "],[/ (i|you|we|they|he|she|it|that|there) will /g,(m,a)=>' '+a+"'ll "],[/ (i|you|we|they|he|she|it|that|there) (would|had) /g,(m,a)=>' '+a+"'d "]];
+ for(let k=0;k<2;k++)R.forEach(([a,b])=>{t=t.replace(a,b)});
+ return t.trim().split(' ').filter(Boolean).map(x=>x.replace(/^'+|'+$/g,''));
+}
+const WVC=new Map();
+function wVariants(pat){
+ if(WVC.has(pat))return WVC.get(pat);
+ const out=[];
+ for(let alt of pat.split('||')){
+  alt=alt.trim().replace(/\(([^)]*)\)/g,'[$1/]');let acc=[''];
+  for(const p of alt.split(/(\[[^\]]*\])/)){
+   if(p.startsWith('[')){const o=p.slice(1,-1).split('/');acc=acc.flatMap(a=>o.map(x=>a+x))}else acc=acc.map(a=>a+p);
+   if(acc.length>5000)acc=acc.slice(0,5000);
+  }
+  out.push(...acc);
+ }
+ const v=[...new Set(out.map(x=>wNorm(x).join(' ')))].map(x=>x.split(' '));WVC.set(pat,v);return v;
+}
+function lcs(a,b){const n=a.length,m=b.length,d=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)d[i][j]=a[i]===b[j]?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
+ const ka=new Array(n).fill(false),kb=new Array(m).fill(false);let i=0,j=0;
+ while(i<n&&j<m){if(a[i]===b[j]){ka[i]=kb[j]=true;i++;j++}else if(d[i+1][j]>=d[i][j+1])i++;else j++}
+ return{len:d[0][0],ka,kb}}
+function wCheck(text,pat){
+ const u=wNorm(text),vs=wVariants(pat),us=u.join(' ');
+ if(vs.some(v=>v.join(' ')===us))return{ok:true};
+ let best=null;for(const v of vs){const r=lcs(u,v),sc=r.len*2-u.length-v.length;if(!best||sc>best.sc)best={sc,v,r}}
+ return{ok:false,u,v:best.v,ka:best.r.ka,kb:best.r.kb};
+}
+const wList=()=>{const s=st.order;if(s.wset!=='wrong')return(WR.find(w=>w.id===s.wset)||WR[0]).q.map((_,i)=>s.wset+':'+i);return s.wlist||[]};
+const wWrong=()=>Object.keys(P.wt||{}).filter(k=>P.wt[k]===0&&WRQ.has(k));
+function writePage(){
+ const s=st.order;P.wt=P.wt||{};P.wi=P.wi||{};
+ const dn=Math.floor((new Date(today()+'T00:00')-new Date(WEEK0+'T00:00'))/864e5),todayK=dn>=0&&dn<5?WPLAN[dn][2]:dn>=5&&dn<7?'wrong':null;
+ if(!s.wset)s.wset=todayK||'sothat';
+ if(s.wset==='wrong'&&!s.wlist)s.wlist=wWrong();
+ const nW=wWrong().length;
+ main.innerHTML='<div class="view"><h1>영작</h1><p class="lead">한국어 문장을 보고 힌트 없이 영어로 써 보세요. 채점을 누르면 맞았는지 바로 알려 줘요.</p>'+seg('olv',OLV,6)+
+ '<div class="wplan"><b>📅 다음 주 과제 · 12/21(월) ~ 12/27(일)</b><div class="wdays">'+WPLAN.map(([d,dt,k])=>{
+  const w=WR.find(x=>x.id===k),n=w?w.q.filter((_,i)=>(w.id+':'+i) in P.wt).length:0,ok=w?w.q.filter((_,i)=>P.wt[w.id+':'+i]===1).length:0;
+  const sub=w?(n+' / 30'+(n===30?' ✓':'')):('틀린 문장 '+nW+'개');
+  return '<button data-wset="'+k+'" aria-pressed="'+(s.wset===k)+'" class="'+(k===todayK?'today':'')+(w&&n===30?' done':'')+'"><span class="wd1">'+d+' '+dt+(k===todayK?' · 오늘':'')+'</span><b>'+(w?esc(w.t):'🔁 복습')+'</b><span class="wd2">'+sub+(w&&n?' · 맞힘 '+ok:'')+'</span></button>'}).join('')+'</div></div><div id="wbox"></div></div>';
+ drawWrite();
+}
+function drawWrite(){
+ const s=st.order,L=wList(),box=$('#wbox');if(!box)return;
+ const w=WR.find(x=>x.id===s.wset);
+ if(!L.length){box.innerHTML='<div class="wcard"><p class="mut">'+(s.wset==='wrong'?'틀린 문장이 없어요. 과제를 풀다 틀린 문장이 여기에 모여요. 👍':'문장이 없어요.')+'</p></div>';return}
+ let i=s.wset==='wrong'?(s.wwi||0):(P.wi[s.wset]||0);
+ if(i>=L.length){const ok=L.filter(k=>P.wt[k]===1).length;
+  box.innerHTML='<div class="wcard wend"><h3>🎉 '+(w?esc(w.t):'틀린 문장 복습')+' '+L.length+'문장을 다 풀었어요!</h3><p>맞힘 <b>'+ok+'</b> · 틀림 <b>'+L.filter(k=>P.wt[k]===0).length+'</b>'+(L.filter(k=>!(k in P.wt)).length?' · 안 푼 문장 <b>'+L.filter(k=>!(k in P.wt)).length+'</b>':'')+'</p><div class="row"><button class="primary" data-act="wagain">처음부터 다시</button>'+(wWrong().length?'<button data-wset="wrong">🔁 틀린 문장 '+wWrong().length+'개 다시 쓰기</button>':'')+'</div></div>';return}
+ const id=L[i],q=WRQ.get(id),r=P.wt[id];
+ box.innerHTML='<div class="wcard"><div class="whead"><span>'+esc(q.w.t)+' · <b>'+(i+1)+'</b> / '+L.length+'</span><span class="mut">'+esc(q.w.d)+'</span></div>'+
+ '<div class="wdots">'+L.map((k,j)=>'<button data-wi="'+j+'" class="'+(P.wt[k]===1?'ok':P.wt[k]===0?'no':'')+(j===i?' cur':'')+'" aria-label="'+(j+1)+'번"></button>').join('')+'</div>'+
+ '<p class="wko">'+esc(q.ko)+'</p>'+
+ '<textarea id="wans" rows="2" placeholder="영어로 써 보세요" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="sentences"></textarea>'+
+ '<div class="row"><button class="primary" data-act="wchk">채점하기</button><button data-act="wgive">정답 보기</button>'+(r===1?'<span class="wbadge ok">✓ 맞힌 문장</span>':r===0?'<span class="wbadge no">✗ 틀렸던 문장</span>':'')+'</div>'+
+ '<div id="wres"></div><div class="row wnav"><button data-act="wprev"'+(i>0?'':' disabled')+'>◀ 이전</button><button data-act="wnext">'+(i+1<L.length?'다음 ▶':'끝내기 ▶')+'</button></div></div>';
+ const ta=$('#wans');ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();wGrade()}});
+}
+function wCur(){const s=st.order,L=wList(),i=s.wset==='wrong'?(s.wwi||0):(P.wi[s.wset]||0);return{L,i,id:L[i],q:WRQ.get(L[i])}}
+function wGo(i){const s=st.order;if(s.wset==='wrong')s.wwi=Math.max(0,i);else{P.wi[s.wset]=Math.max(0,i);save()}drawWrite();const c=$('.wcard');c&&c.scrollIntoView({block:'start',behavior:'smooth'})}
+function wGrade(){
+ const{id,q}=wCur(),ta=$('#wans');if(!q||!ta)return;const t=ta.value.trim();if(!t){ta.focus();return}
+ const r=wCheck(t,q.pat);P.wt[id]=r.ok?1:0;save();
+ const ans='<p class="wans">'+esc(q.ans)+' '+sayBtn(q.ans)+'</p>';
+ if(r.ok){$('#wres').innerHTML='<div class="res ok"><h3>정답이에요! 👍</h3>'+ans+'</div>';say(q.ans)}
+ else $('#wres').innerHTML='<div class="res"><h3>아쉬워요. 다시 볼까요?</h3>'+
+  '<p class="wdiff"><span class="mut">내 답</span> '+r.u.map((x,k)=>r.ka[k]?esc(x):'<del>'+esc(x)+'</del>').join(' ')+'</p>'+
+  '<p class="wdiff"><span class="mut">고칠 곳</span> '+r.v.map((x,k)=>r.kb[k]?esc(x):'<ins>'+esc(x)+'</ins>').join(' ')+'</p>'+
+  '<p class="mut" style="font-size:13px;margin:6px 0 2px">정답 예시</p>'+ans+
+  '<div class="row"><button data-act="wretry">✏️ 다시 쓰기</button><button data-act="wmine">✋ 내 답도 맞아요</button></div></div>';
+ const nd=$('.wdots .cur');nd&&(nd.className='cur '+(r.ok?'ok':'no'));
+}
+
 /* ---------- 문장 배열 ---------- */
 let ord=null;
 // 오늘의 문장 30개: 레벨마다 고정된 무작위 순서를 하루 30개씩 잘라 씁니다 (10일이면 300개를 한 바퀴).
@@ -654,11 +739,12 @@ function todaySet(lv){
  return{list:pool.slice(k*PER_DAY,k*PER_DAY+PER_DAY),set:k+1,sets:n};
 }
 function order(){
+ if(st.order.write)return writePage();
  const s=st.order,lv=ordLv(),t=todaySet(lv);
  if(s.tab==='review'||(s.tab==='list'&&lv!==5))s.tab='learn';
 
  main.innerHTML='<div class="view"><h1>문장 배열</h1><p class="lead">레벨마다 300문장(생활영어 '+DLY.length+'문장) 중 매일 무작위로 30문장이 나와요. 단어를 모두 놓으면 바로 채점돼요.</p>'+
- seg('olv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[5,'💬 생활영어']],lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']].concat(lv===5?[['list','📖 전체 문장']]:[]),s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
+ seg('olv',OLV,lv)+seg('tab',[['learn','오늘의 30문장'],['quiz','퀴즈 10문제']].concat(lv===5?[['list','📖 전체 문장']]:[]),s.tab,true)+'<p class="mut" style="font-size:13px;margin:-4px 0 10px">명언 문장은 <a href="#quotes">명언 메뉴</a>에서 읽고 배열해요.</p>'+
  '<div class="row" style="margin:0 0 12px;align-items:center"><span class="mut" style="font-size:14px">'+LV[lv]+' 세트 '+t.set+' / '+t.sets+'</span><button data-act="oset" style="min-height:36px;font-size:14px">다른 30문장 →</button></div><div id="body"></div></div>';
  if(s.tab==='list'){
   const cats=[...new Set(DLY.map(x=>x.cat))],c=cats.includes(s.cat)?s.cat:'all',L=DLY.filter(x=>c==='all'||x.cat===c);
@@ -735,7 +821,9 @@ document.addEventListener('click',e=>{
  const r=cur(),s=st[r]||{};
  if(b.dataset.lv){const v=b.dataset.lv;if(v==='ess')st.words.ess=true;else{st.words.ess=false;P.lv=+v;save()}return redraw()}
  if(b.dataset.kind){st.scripts.kind=b.dataset.kind;return redraw()}
- if(b.dataset.olv){const v=+b.dataset.olv;st.order.daily=v===5;if(v!==5){P.lv=v;save()}return redraw()}
+ if(b.dataset.wset){const s=st.order;s.wset=b.dataset.wset;s.wlist=null;s.wwi=0;return redraw()}
+ if(b.dataset.wi!==undefined){wGo(+b.dataset.wi);return}
+ if(b.dataset.olv){const v=+b.dataset.olv;st.order.daily=v===5;st.order.write=v===6;if(v<5){P.lv=v;save()}return redraw()}
  if(b.dataset.vlv){const v=b.dataset.vlv;st.verbs.core=v==='core';if(v!=='core'){P.lv=+v;save()}return redraw()}
  if(b.dataset.dcat){st.order.cat=b.dataset.dcat;redraw();return}
  if(b.dataset.cv){st.verbs.cv=b.dataset.cv;redraw();window.scrollTo(0,0);return}
@@ -769,6 +857,13 @@ document.addEventListener('click',e=>{
   case 'arnd':{P.aseed=1+Math.floor(Math.random()*1e9);save();redraw();break}
   case 'aord':{P.aseed=0;save();redraw();break}
   case 'srch':{const i=main.querySelector('input[type=search]');if(i){i.scrollIntoView({block:'center',behavior:'smooth'});i.focus({preventScroll:true});i.select()}break}
+  case 'wchk':wGrade();break;
+  case 'wgive':{const{id,q}=wCur();if(!q)break;if(!(id in P.wt)){P.wt[id]=0;save()}$('#wres').innerHTML='<div class="res"><h3>정답</h3><p class="wans">'+esc(q.ans)+' '+sayBtn(q.ans)+'</p><p class="mut" style="font-size:13px">한 번 소리 내어 읽고, 다시 써 보세요.</p><div class="row"><button data-act="wretry">✏️ 다시 쓰기</button></div></div>';break}
+  case 'wretry':{const ta=$('#wans');if(ta){ta.value='';ta.focus()}$('#wres').innerHTML='';break}
+  case 'wmine':{const{id}=wCur();P.wt[id]=1;save();$('#wres').innerHTML='<div class="res ok"><h3>맞은 걸로 표시했어요 👍</h3></div>';const nd=$('.wdots .cur');nd&&(nd.className='cur ok');break}
+  case 'wprev':{const{i}=wCur();wGo(i-1);break}
+  case 'wnext':{const{i}=wCur();wGo(i+1);break}
+  case 'wagain':wGo(0);break;
   case 'eswo':{P.ewo=!P.ewo;save();redraw();break}
   case 'eshm':{P.ehm=!P.ehm;save();redraw();break}
   case 'wor':{if(!e.target.closest('.say'))b.classList.toggle('show');break}

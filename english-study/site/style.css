@@ -275,3 +275,32 @@ h2{font-size:19px;margin:28px 0 10px}
 .sc.showko .tk .bk{filter:none}
 .fsrch{position:fixed;right:18px;bottom:24px;z-index:30;width:52px;height:52px;border-radius:999px;font-size:22px;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.18);background:var(--bg)}
 @media(max-width:860px){.fsrch{bottom:calc(84px + env(safe-area-inset-bottom))}}
+/* 영작 */
+.wplan{border:1px solid var(--line);border-radius:16px;padding:14px;margin:4px 0 16px}
+.wplan>b{display:block;margin-bottom:10px}
+.wdays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:861px){.wdays{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.wdays button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 10px;min-height:64px;text-align:left;border-radius:12px}
+.wdays button b{font:700 15px var(--en)}
+.wdays .wd1,.wdays .wd2{font-size:12px;color:var(--mut)}
+.wdays button.today{border-color:var(--mintdeep)}
+.wdays button.done .wd2{color:var(--mintdeep)}
+.wcard{border:1px solid var(--line);border-radius:16px;padding:16px}
+.whead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:14px}
+.wdots{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 4px}
+.wdots button{width:16px;height:16px;min-height:0;padding:0;border-radius:99px;border:1px solid var(--line);background:var(--soft)}
+.wdots button.ok{background:var(--mintdeep);border-color:var(--mintdeep)}
+.wdots button.no{background:light-dark(#d92d20,#ff6b5e);border-color:transparent}
+.wdots button.cur{outline:2px solid var(--ink);outline-offset:1px}
+.wko{font-size:20px;font-weight:700;margin:14px 0 10px;line-height:1.45}
+#wans{width:100%;box-sizing:border-box;font:500 18px/1.5 var(--en);padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical;margin-bottom:10px}
+#wans:focus{outline:2px solid var(--mintdeep);border-color:transparent}
+.wans{font:600 17px/1.5 var(--en);margin:4px 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wdiff{font:500 16px/1.6 var(--en);margin:6px 0}
+.wdiff .mut{font:500 12px var(--sans,inherit);margin-right:6px}
+.wdiff del{color:light-dark(#d92d20,#ff6b5e)}
+.wdiff ins{text-decoration:none;color:var(--mintdeep);font-weight:700;background:var(--soft);border-radius:4px;padding:0 3px}
+.wbadge{font-size:13px;padding:2px 10px;border-radius:99px;background:var(--soft)}
+.wbadge.ok{color:var(--mintdeep)}.wbadge.no{color:light-dark(#d92d20,#ff6b5e)}
+.wnav{justify-content:space-between;margin-top:14px}
+.wend h3{margin:0 0 8px}

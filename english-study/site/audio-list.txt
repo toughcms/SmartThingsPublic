@@ -8548,6 +8548,156 @@ cde214fc	March is the windiest month here.
 d02a1281	It was the cloudiest week of the summer.
 ca8501f6	Your room is tidier than mine.
 cf2fbbd2	She keeps the tidiest kitchen.
+9472df11	I got up early so that I wouldn't be late.
+f62e13d1	Please speak loudly so that everyone can hear you.
+e3f64d81	Wear warm clothes so that you don't catch a cold.
+e7b81235	I'll write it down so that I don't forget it.
+50e48ca1	I turned down the TV so that the baby could sleep.
+abd24f83	I'm studying hard so that I can pass the exam.
+442321e9	Take a map so that you don't get lost.
+e5cbcb3e	I hung the picture on the wall so that everyone could see it.
+9b5dfd23	I'll pack my bags tonight so that I can leave early tomorrow.
+24142bc0	I bring my lunch every day so that I can save money.
+6edc9600	I called my mom so that she wouldn't worry.
+bcbc7556	Can you wait for me so that we can go together?
+e24087f1	Speak quietly so that the baby doesn't wake up.
+5c7745be	I turned on the light so that I could see better.
+fc4cb712	He ran so that he wouldn't miss the bus.
+428a32d6	I put the leftovers in the fridge so that I could eat them later.
+b5d5ad0c	I practice every day so that I can speak English better.
+1616f44b	Could you speak slowly so that I can understand you?
+0946e5c4	I checked twice so that I wouldn't make a mistake.
+77b1e8d2	We left at 4 a.m. so that we could see the sunrise.
+170547fd	We put up a sign in front of the store so that the customers could find it easily.
+ad63c486	She finished her work quickly so that she could go to bed early.
+1961e0e4	I'll bring more chairs so that everyone can sit down.
+0e10f094	Put the knives up high so that the kids don't get hurt.
+2f9e2039	Take an umbrella so that you don't get wet.
+cddd6e62	I wrote down the address so that I could come back next time.
+56ab4da9	I did the dishes so that my parents could rest.
+47b3abfa	I'll do my best so that our team can win.
+6f3ae48d	I choose my clothes the night before so that I can save time in the morning.
+778edc70	I translated the materials into Korean so that everyone could understand them.
+2c2404ef	I have been to Japan three times.
+9fc870ac	I have already seen that movie.
+bc740758	Have you ever eaten sushi?
+a6f6e3a7	I have known him for 10 years.
+fd734bb4	They have lived in Seoul since 2015.
+37ddc075	I haven't finished my homework yet.
+6a08d8a5	I have lost my key.
+115f1eba	She has just arrived.
+a75e80f5	I have never been on a plane before.
+32ed3ad6	We have already talked about this problem.
+e857b8b9	Have you finished reading that book?
+345bef88	He hasn't eaten anything since this morning.
+4d255ccb	It has gotten much colder.
+2914cf7d	I have heard that song many times.
+9eabc729	You have lost weight recently/lately!
+49f4cdfd	That store has closed down.
+5eca03c2	I have worked at this company for 5 years.
+9d468d88	She has never forgotten my birthday.
+c7f27a5e	We have already eaten dinner.
+1ff73dbb	It has stopped raining.
+3a17daca	He hasn't replied yet.
+43d07174	Have you ever lived abroad?
+d92f24dc	I haven't seen her for a long time.
+c72d3f9e	They have just gotten married.
+e8254aae	I have thought about that problem a lot.
+7bba8c3e	Have you done your homework yet?
+3c93c9e3	My dad has quit smoking.
+50908b33	Have we met before?
+bfc3c212	I have never seen such a beautiful place before.
+a570f097	She has been sick since yesterday.
+369e0910	The meeting has been cancelled.
+40346129	My wallet has been stolen.
+911b0aea	The problem has already been solved.
+4294814a	The restaurant has just been remodeled.
+7bf94352	The flight has been delayed for two hours.
+7b2a4d3e	This song has been translated into many languages.
+e91061e1	He has been promoted to a manager.
+db06f78a	The email has already been sent.
+c5b5cee7	All of the tickets have been sold out.
+fc6caed7	The package hasn't been delivered yet.
+9603ec22	Have you been invited to the party?
+729aa795	The book has been read by millions of people.
+3220540f	The window has been broken.
+3622f332	The meeting time has been changed.
+91fd704a	The road has been closed for a week.
+a0a6d2db	My car has been repaired.
+0c60056d	The rule has been changed many times.
+e7980ab1	Your order has been confirmed.
+d028f621	The decision has already been made.
+fdf3ba65	Has this room been cleaned yet?
+4d8f2419	The thief hasn't been caught yet.
+283ab0b9	Many trees have been cut down.
+6e6fb02d	This bridge has been rebuilt three times.
+ac8f9e83	He has been taken to the hospital.
+e485030c	My password has been changed.
+50be7ef4	The game has been postponed because of the rain.
+4b683d46	The plan hasn't been decided yet.
+172fc20d	Our house has been sold.
+20837c61	This app has been used by thousands of people.
+6306d4ab	Everything has been prepared.
+c33e7b14	I think that he is right.
+c2c17f34	I'm glad that you came.
+e6cb355a	This is the book that I bought yesterday.
+1e342a96	Is it true that she lied?
+57aa5a3f	The person that helped me was my neighbor.
+344a69e7	The problem is that we don't have enough time.
+41b9fff9	He said that he would be late.
+c3f2dd3f	I'm sure that you will succeed.
+6f0d1e71	This is the best movie that I have ever seen.
+cda2b84d	The cake that she made was really delicious.
+c7374427	I can't believe that he said that.
+4b772bb7	Where is the restaurant that you talked about?
+3352211c	I know that he is busy this week.
+e2843b92	I hope that you understand me.
+7623cf6d	That's all that I want.
+1ec38029	I realized that I have to practice English every day.
+9ebfa5fe	The woman that I met yesterday is a doctor.
+3b113836	He was so tired that he fell asleep right away.
+0820ba30	The weather was so nice that we went for a walk.
+f5c72f26	The fact that we were late made him angry.
+acce3501	I don't think that it's a good idea.
+4421e3bf	She realized that she had lost her wallet.
+9398d05b	This is the ring that my grandmother gave me.
+1f179ac8	I'm glad that you think so.
+a5a55d3a	I heard that our team won.
+b34549b5	He is the kindest person that I know.
+3c40099d	I didn't know that the exam would be so hard.
+08d470f7	Is this the key that you were looking for?
+d6b75685	Are you sure that he knows it?
+d68f9dae	The movie was so sad that I cried.
+058ed626	What I want is rest.
+fc94d268	I didn't understand what you said.
+62d68ef2	That's exactly what I wanted to do.
+690f2ac3	Do you know what time it is now?
+4181bd9f	I don't know what he wants.
+e07e3624	Show me what you bought yesterday.
+e0760cda	Listen carefully to what I say.
+fb3f80f3	What's important is not giving up.
+72f53134	Do you remember what she said?
+993aa12e	I'm grateful for what I have.
+db3f4510	That's what you really need.
+581a9eab	I don't know what to do.
+4827711c	Have you decided what to eat for lunch today?
+80004649	He was different from what I expected.
+ef4ab20a	Tell me what you saw.
+b06a0c92	This is what I was looking for!
+b4d9e413	Do you know what she likes?
+f63146c3	What I want to say is thank you.
+185a35a0	What he did was really amazing.
+058a1eb9	What I'm worried about is the time.
+685279b0	Do you know what it means?
+cb92c4d2	I want to try what you made.
+ffbe825c	He knows what he is doing.
+ed947a92	What I need is a cup of coffee.
+def5cb80	That's exactly what I was going to say.
+1eb7cae2	I don't know what they are talking about.
+5e3e82a7	Do what you can.
+5ee2c5a6	What she gave me was a small box.
+f420e187	Can you tell me what happened?
+8886e306	Let's review what we learned today.
 bfdbdb95	a piece of cake
 f4ed3ca3	The test was a piece of cake.
 2cd59464	break the ice
@@ -10886,7 +11036,6 @@ d7dfc2b5	She has lived here for ten years.
 371804cc	I have just finished my homework.
 fca393e0	She has already left for work.
 8aa3dc0f	We have known each other since high school.
-bc740758	Have you ever eaten sushi?
 8eea3dcc	He has never seen snow.
 37d1bc5c	I have lost my keys again.
 e1655a6b	They have lived in Seoul for five years.
@@ -11227,7 +11376,6 @@ c17337a4	I'll do my best.
 4b7c1234	Who's going to do the laundry?
 20b8b15c	I did the shopping this morning.
 0b91bba4	He does the cooking, and she does the cleaning.
-7bba8c3e	Have you done your homework yet?
 0b10d5c7	I need to do some housework.
 8d9cdc4b	She did her hair before the party.
 8dfe4278	Do your homework before you play games.

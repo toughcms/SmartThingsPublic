@@ -1,0 +1,163 @@
+# 영작 연습 (직접 쓴 문장) — 한국어 | 정답 패턴
+# 패턴: [A/B] 는 둘 중 하나, (word) 는 있어도 되고 없어도 되는 말, || 로 다른 정답을 더 적어요.
+# 축약형(I'm, don't, she's …)과 대소문자 · 문장부호는 채점할 때 똑같이 봐요.
+
+@ sothat | so that | 목적 · ~하도록, ~하기 위해 (so that + 주어 + can/could/will/would …)
+늦지 않도록 일찍 일어났어. | I [got up/woke up] early so (that) I [wouldn't/would not] be late.
+모두가 들을 수 있도록 크게 말해 주세요. | (Please) [speak/talk] [loudly/louder/up] so (that) everyone can hear (you).
+감기에 걸리지 않도록 따뜻한 옷을 입어. | Wear warm clothes so (that) you [don't/won't] catch a cold.
+잊지 않도록 메모해 둘게. | I'll [write it down/make a note/take a note] so (that) I [don't/won't] forget (it).
+아기가 잘 수 있도록 TV 소리를 줄였어. | I turned [down the TV/the TV down/down the volume/the volume down] so (that) the baby could sleep.
+시험에 합격할 수 있도록 열심히 공부하고 있어. | I'm studying hard so (that) I can pass the [exam/test].
+길을 잃지 않도록 지도를 가져가. | Take a map so (that) you [don't/won't] get lost.
+모두가 볼 수 있도록 사진을 벽에 걸었어. | I hung the [picture/photo] on the wall so (that) everyone could see it.
+내일 일찍 출발할 수 있도록 오늘 밤에 짐을 쌀 거야. | [I'll/I'm going to] pack (my bags) tonight so (that) I can [leave/start/head out] early tomorrow.
+돈을 모을 수 있도록 매일 도시락을 싸 와. | I [bring/pack] my lunch every day so (that) I can save money.
+엄마가 걱정하지 않도록 전화했어. | I called my [mom/mother] so (that) she wouldn't worry.
+같이 갈 수 있도록 나 좀 기다려 줄래? | [Can/Could/Will/Would] you wait for me so (that) we can go together?
+아기가 깨지 않도록 조용히 말해. | [Speak/Talk] quietly so (that) the baby [doesn't/won't] wake up.
+더 잘 보이도록 불을 켰어. | I [turned on the light/turned the light on/switched on the light/switched the light on] so (that) I could see better.
+그는 버스를 놓치지 않도록 뛰었어. | He ran so (that) he wouldn't miss the bus.
+나중에 먹을 수 있도록 남은 음식을 냉장고에 넣었어. | I put the leftovers in the [fridge/refrigerator] so (that) I could [eat/have] them later.
+영어를 더 잘할 수 있도록 매일 연습해. | I practice every day so (that) I can [speak English better/get better at English/improve my English].
+제가 이해할 수 있도록 천천히 말씀해 주시겠어요? | [Could/Can/Would] you speak [slowly/more slowly/slower] so (that) I can understand (you)?
+실수하지 않도록 두 번 확인했어. | I [checked twice/checked it twice/double-checked/double-checked it] so (that) I wouldn't make [a mistake/any mistakes/mistakes].
+우리는 해 뜨는 것을 볼 수 있도록 새벽 4시에 출발했어. | We left at [4/four] [a.m./am/in the morning] so (that) we could see the sunrise.
+손님들이 쉽게 찾을 수 있도록 가게 앞에 간판을 달았어. | [We/I] put (up) a sign in front of the [store/shop] so (that) (the) customers could find [it/us] easily.
+그녀는 일찍 잘 수 있도록 일을 빨리 끝냈어. | She finished her work quickly so (that) she could [go to bed/sleep] early.
+모두가 앉을 수 있도록 의자를 더 가져올게. | I'll [bring/get] more chairs so (that) everyone can sit (down).
+아이들이 다치지 않도록 칼을 높은 곳에 두세요. | [Put/Keep] the knives [up high/somewhere high/in a high place] so (that) the [kids/children] [don't/won't] get hurt.
+비에 젖지 않도록 우산을 가져가. | Take an umbrella so (that) you [don't/won't] get wet.
+다음에 다시 올 수 있도록 주소를 적어 뒀어. | I wrote [down the address/the address down] so (that) I could come back next time.
+부모님이 쉬실 수 있도록 내가 설거지를 했어. | I [did/washed] the dishes so (that) my parents could [rest/relax/take a rest].
+우리 팀이 이길 수 있도록 최선을 다할게. | I'll do my best so (that) [our/my] team can win.
+아침에 시간을 아낄 수 있도록 전날 밤에 옷을 골라 둬. | I [choose/pick out/pick] my clothes the night before so (that) I can save time in the morning.
+모두가 이해할 수 있도록 자료를 한국어로 번역했어. | I translated the [materials/documents] into Korean so (that) everyone could understand (them).
+
+@ havepp | have p.p. | 현재완료 · 경험 · 완료 · 계속 · 결과 (have/has + 과거분사)
+나는 일본에 세 번 가 봤어. | I have been to Japan [three/3] times.
+그 영화 벌써 봤어. | I have already [seen/watched] [that/the] movie. || I have [seen/watched] [that/the] movie already.
+너 스시 먹어 본 적 있어? | Have you ever [eaten/tried/had] sushi?
+나는 그를 10년 동안 알고 지냈어. | I have known him for [10/ten] years.
+그들은 2015년부터 서울에 살고 있어. | They have lived in Seoul since 2015. || They have been living in Seoul since 2015.
+나는 아직 숙제를 끝내지 못했어. | I haven't finished my homework yet.
+열쇠를 잃어버렸어. (그래서 지금 없어) | I have lost my [key/keys].
+그녀는 방금 도착했어. | She has just [arrived/got here/gotten here/come].
+나는 한 번도 비행기를 타 본 적이 없어. | I have never [been on/taken/flown on/ridden] a plane (before). || I have never flown (before).
+우리 이 문제에 대해 이미 이야기했어. | We have already talked about this [problem/issue].
+너 그 책 다 읽었어? | Have you finished (reading) [that/the] book?
+그는 오늘 아침부터 아무것도 안 먹었어. | He hasn't eaten anything since this morning.
+날씨가 많이 추워졌어. | [It/The weather] has [gotten/become/got/turned] [much/a lot/really] colder.
+나는 그 노래를 여러 번 들어 봤어. | I have heard [that/the] song [many times/several times/a lot of times/many times before].
+너 요즘 살 빠졌구나! | You have lost weight (recently/lately)!
+그 가게는 문을 닫았어. (지금은 없어) | [That/The] [store/shop] has closed (down).
+나는 이 회사에서 5년 동안 일하고 있어. | I have worked [at/for] this company for [5/five] years. || I have been working [at/for] this company for [5/five] years.
+그녀는 내 생일을 한 번도 잊은 적이 없어. | She has never forgotten my birthday.
+우리는 벌써 저녁을 먹었어. | We have already [eaten/had] dinner. || We have [eaten/had] dinner already.
+비가 그쳤어. | It has stopped raining. || The rain has stopped.
+그는 아직 답장을 안 했어. | He hasn't [replied/answered/written back/responded] yet.
+너는 해외에 살아 본 적 있어? | Have you ever lived [abroad/overseas/in another country]?
+나는 오랫동안 그녀를 못 봤어. | I haven't seen her [for a long time/in a long time/for ages/in ages].
+그들은 막 결혼했어. | They have just [gotten/got] married.
+나는 그 문제에 대해 많이 생각해 왔어. | I have thought about [that/the] [problem/issue] a lot. || I have been thinking about [that/the] [problem/issue] a lot.
+너 숙제 했어? | Have you [done/finished] your homework (yet)?
+아빠는 담배를 끊으셨어. | My [dad/father] has [quit/stopped/given up] smoking.
+우리 전에 만난 적 있나요? | Have we met before?
+나는 지금까지 이렇게 아름다운 곳을 본 적이 없어. | I have never seen such a beautiful place (before). || I have never seen a place this beautiful (before).
+그녀는 어제부터 아팠어. (지금도 아파) | She has been [sick/ill] since yesterday.
+
+@ havebeenpp | have been p.p. | 현재완료 수동태 · ~되었다, ~당했다 (have/has been + 과거분사)
+그 회의는 취소되었어. | The meeting has been [cancelled/canceled].
+내 지갑이 도난당했어. | My wallet has been stolen.
+그 문제는 이미 해결되었어. | The [problem/issue] has already been [solved/fixed/resolved].
+그 식당은 막 새로 단장되었어. | The restaurant has just been [remodeled/renovated/redecorated].
+비행기가 두 시간 지연되었어. | The [flight/plane] has been delayed [for/by] [two/2] hours. || The [flight/plane] has been delayed [two/2] hours.
+이 노래는 여러 언어로 번역되었어. | This song has been translated into [many/several/a lot of] languages.
+그는 매니저로 승진했어. | He has been promoted to (a) manager.
+이메일이 벌써 보내졌어. | The email has already been sent. || The email has been sent already.
+표가 모두 팔렸어. | All (of) the tickets have been sold (out).
+그 소포는 아직 배달되지 않았어. | The [package/parcel] hasn't been delivered yet.
+너 파티에 초대받았어? | Have you been invited to the party?
+그 책은 수백만 명에게 읽혀 왔어. | [The/That] book has been read by millions of people.
+창문이 깨졌어. | The window has been broken.
+회의 시간이 바뀌었어. | The meeting time has been changed. || The time of the meeting has been changed.
+그 도로는 일주일 동안 막혀 있어. | The road has been closed for [a/one] week.
+내 차가 수리되었어. | My car has been [repaired/fixed].
+그 규칙은 여러 번 바뀌어 왔어. | The [rule has/rules have] been changed [many times/several times/a lot].
+주문이 확인되었습니다. | Your order has been confirmed.
+결정은 이미 내려졌어. | The decision has already been made.
+이 방은 청소되었나요? | Has this room been cleaned (yet)?
+그 도둑은 아직 잡히지 않았어. | The thief hasn't been caught yet.
+많은 나무가 베어졌어. | [Many/A lot of/Lots of] trees have been cut down.
+이 다리는 세 번 다시 지어졌어. | This bridge has been rebuilt [three/3] times.
+그는 병원으로 옮겨졌어. | He has been [taken/moved/brought/rushed] to the hospital.
+내 비밀번호가 변경되었어. | My password has been changed.
+그 경기는 비 때문에 연기되었어. | The [game/match] has been [postponed/put off] because of the rain.
+그 계획은 아직 확정되지 않았어. | The plan hasn't been [decided/finalized/confirmed] yet.
+우리 집이 팔렸어. | [Our/My] house has been sold.
+이 앱은 수천 명이 사용해 왔어. | This app has been used by thousands of people.
+모든 준비가 다 되었어. | Everything has been [prepared/done/arranged].
+
+@ that | that | 접속사 that (~라는 것) · 관계대명사 that · so ~ that
+나는 그가 옳다고 생각해. | I think (that) he is right.
+네가 와서 기뻐. | I'm glad (that) you [came/are here/could come].
+이게 내가 어제 산 책이야. | This is the book [that/which/] I bought yesterday.
+그녀가 거짓말을 했다는 게 사실이야? | Is it true (that) she [lied/told a lie]?
+나를 도와준 사람은 내 이웃이었어. | The person [that/who] helped me was my neighbor.
+문제는 우리가 시간이 없다는 거야. | The problem is (that) we [don't have/have no] (enough) time.
+그는 늦을 거라고 말했어. | He said (that) he would be late.
+나는 네가 성공할 거라고 확신해. | I'm sure (that) you will succeed.
+이건 내가 본 것 중에 최고의 영화야. | This is the best [movie/film] (that) I have ever seen.
+그녀가 만든 케이크는 정말 맛있었어. | The cake [that/which/] she made was [really/very/so] [delicious/good/tasty].
+나는 그가 그렇게 말했다는 걸 믿을 수 없어. | I can't believe (that) he said that.
+네가 말한 그 식당 어디야? | Where is the restaurant [that/which/] you [talked about/mentioned/told me about]?
+그가 이번 주에 바쁘다는 걸 알아. | I know (that) he is busy this week.
+네가 내 말을 이해해 주길 바라. | I hope (that) you understand me.
+그게 내가 원하는 전부야. | That's all (that) I want.
+영어는 매일 연습해야 한다는 걸 깨달았어. | I realized (that) I [have to/need to/should] practice English every day.
+내가 어제 만난 여자는 의사야. | The woman [that/who/whom/] I met yesterday is a doctor.
+그는 너무 피곤해서 바로 잠들었어. | He was so tired (that) he fell asleep [right away/immediately/at once].
+날씨가 너무 좋아서 우리는 산책을 했어. | The weather was so [nice/good/beautiful] (that) we [went for a walk/took a walk].
+우리가 늦었다는 사실이 그를 화나게 했어. | The fact that we were late made him angry.
+그건 좋은 생각이 아닌 것 같아. | I don't think (that) it's a good idea. || I think (that) it's not a good idea.
+그녀는 지갑을 잃어버렸다는 걸 알게 됐어. | She [realized/found out/noticed] (that) she [had lost/lost] her wallet.
+이건 우리 할머니가 주신 반지야. | This is the ring [that/which/] my [grandmother/grandma] gave me.
+네가 그렇게 생각한다니 다행이야. | I'm glad (that) you think so.
+우리 팀이 이겼다는 소식을 들었어. | I heard (that) [our/your/the] team won.
+그는 내가 아는 사람 중에 가장 친절한 사람이야. | He is the kindest person (that) I know.
+그 시험이 그렇게 어려울 줄 몰랐어. | I didn't know (that) the [exam/test] would be [so/that] [hard/difficult].
+이게 네가 찾던 열쇠니? | Is this the key [that/which/] you were looking for?
+그가 그걸 안다는 게 확실해? | Are you sure (that) he knows [it/that/about it]?
+그 영화가 너무 슬퍼서 나는 울었어. | The movie was so sad (that) I cried.
+
+@ what | what | 관계대명사 what (~하는 것) · 의문사 what 간접의문문
+내가 원하는 건 휴식이야. | What I want is [rest/a rest/a break].
+네가 말한 것을 이해 못 했어. | I didn't understand what you said.
+그게 바로 내가 하고 싶었던 거야. | That's (exactly) what I wanted to do.
+지금 몇 시인지 알아? | Do you know what time it is (now)?
+그가 뭘 원하는지 모르겠어. | I don't know what he wants.
+네가 어제 산 걸 보여 줘. | Show me what you bought yesterday.
+내가 하는 말 잘 들어. | Listen [carefully/closely] to what I [say/am saying]. || Listen to what I [say/am saying] [carefully/closely].
+중요한 건 포기하지 않는 거야. | What's important is [not giving up/not to give up/to not give up].
+그녀가 뭐라고 했는지 기억해? | Do you remember what she said?
+나는 내가 가진 것에 감사해. | I'm [grateful/thankful] for what I have.
+그게 네가 정말 필요한 거야. | That's what you really need.
+무엇을 해야 할지 모르겠어. | I don't know what to do. || I don't know what I should do.
+오늘 점심으로 뭐 먹을지 정했어? | [Have you decided/Did you decide] what to eat for lunch (today)?
+그는 내가 예상했던 것과 달랐어. | He was different from what I [expected/had expected].
+네가 본 걸 말해 줘. | Tell me what you saw.
+이게 내가 찾던 거야! | This is what I [was looking/have been looking] for!
+그녀가 무엇을 좋아하는지 알아? | Do you know what she likes?
+내가 하고 싶은 말은 고맙다는 거야. | What I want to say is [thank you/thanks].
+그가 한 일은 정말 놀라웠어. | What he did was [really/truly] [amazing/surprising/incredible].
+내가 걱정하는 건 시간이야. | What I'm worried about is (the) time. || What worries me is (the) time.
+그게 무슨 뜻인지 알아? | Do you know what [it/that] means?
+네가 만든 걸 먹어 보고 싶어. | I want to [try/taste/eat] what you made.
+그는 자기가 무엇을 하고 있는지 알아. | He knows what he is doing.
+나에게 필요한 건 커피 한 잔이야. | What I need is [a cup of coffee/a coffee/coffee].
+그게 바로 내가 말하려던 거야. | That's (exactly) what I [was going to/was trying to/wanted to] say.
+그들이 무슨 이야기를 하는지 모르겠어. | I [don't know/have no idea] what they are talking about.
+네가 할 수 있는 걸 해. | Do what you can.
+그녀가 나에게 준 건 작은 상자였어. | What she gave me was a small box.
+무슨 일이 있었는지 말해 줄래? | [Can/Could/Will/Would] you tell me what happened?
+오늘 배운 걸 복습하자. | Let's review what we [learned/learnt/studied] today.

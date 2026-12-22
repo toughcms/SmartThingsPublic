@@ -76,6 +76,10 @@ function voiceSel(){
  return '<select id="voicesel" aria-label="목소리 선택">'+ok.map(v=>'<option value="'+esc(v.name)+'"'+(cur&&v.name===cur.name?' selected':'')+'>'+esc(v.name.replace(/^Microsoft |^Google /,''))+' ('+esc(v.lang)+')</option>').join('')+'</select>';
 }
 document.addEventListener('change',e=>{if(e.target.id==='voicesel'){P.voice=e.target.value;save();say('Hello! This is my voice.')}});
+const ipaOf=t=>{const IP=window.IPA||{};return String(t).split(/\s*\/\s*/).map(part=>{const w=(part.toLowerCase().match(/[a-z']+/g)||[]).map(x=>x.replace(/^'+|'+$/g,'')).filter(Boolean);const r=w.map(x=>IP[x]);return w.length&&r.every(Boolean)?r.join(' '):''}).filter(Boolean).map(x=>'/'+x+'/').join(' ')};
+const ipaH=(t,c)=>{const p=ipaOf(t);return p?'<span class="ipa'+(c?' '+c:'')+'">'+esc(p)+'</span>':''};
+// 형태 하나 = 라벨 · 단어 · 발음기호 · 듣기
+const formCell=(lab,w,sayT)=>'<div class="fc"><span class="fl">'+lab+'</span><b>'+esc(w)+'</b>'+ipaH(w)+(sayT===false?'':sayBtn(sayT||w))+'</div>';
 const sayBtn=t=>'<button class="say" data-say="'+esc(t)+'" aria-label="발음 듣기">🔊</button>';
 const seg=(name,items,cur,sm)=>'<div class="seg'+(sm?' sm':'')+'" role="group">'+items.map(([k,l])=>'<button data-'+name+'="'+k+'" aria-pressed="'+(String(k)===String(cur))+'">'+l+'</button>').join('')+'</div>';
 const lvSeg=()=>{const w=cur()==='words';return seg('lv',[[1,'초급 · 초등'],[2,'중급 · 중학'],[3,'고급 · 고등'],[4,'명언']].concat(w?[['ess','🔥 필수 표현']]:[]),w&&st.words.ess?'ess':P.lv)};
@@ -172,7 +176,7 @@ function words(){
   const draw=()=>{const q=s.q.trim().toLowerCase();
    const l=q?W.filter(w=>w.en.toLowerCase().startsWith(q)||w.ko.includes(q)).slice(0,60):list;
    $('#wlist').innerHTML=(q?'<p class="mut" style="margin:0 0 10px">검색 결과 '+l.length+'개'+(l.length>=60?' (앞 60개)':'')+'</p>':'<p class="mut" style="margin:0 0 10px">'+LV[lv]+' Day '+d+' · '+((d-1)*UNIT+1)+'–'+((d-1)*UNIT+l.length)+'번째 단어</p>')+
-   '<div class="cards'+(s.cover?' cover':'')+'">'+l.map(w=>'<div class="wc"><div class="en">'+esc(w.en)+'<span class="pos">'+esc(w.pos)+(q?' · '+LV[w.lv]:'')+'</span></div>'+sayBtn(w.en)+'<div class="ko" data-act="peek">'+esc(w.ko)+'</div><div class="ex tk">'+mark(w.ex,w.en)+'<br><span class="bk">'+esc(w.exko)+'</span></div></div>').join('')+'</div>'+
+   '<div class="cards'+(s.cover?' cover':'')+'">'+l.map(w=>'<div class="wc"><div class="en">'+esc(w.en)+'<span class="pos">'+esc(w.pos)+(q?' · '+LV[w.lv]:'')+'</span>'+ipaH(w.en)+'</div>'+sayBtn(w.en)+'<div class="ko" data-act="peek">'+esc(w.ko)+'</div><div class="ex tk">'+mark(w.ex,w.en)+'<br><span class="bk">'+esc(w.exko)+'</span></div></div>').join('')+'</div>'+
    (q?'':'<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">Day '+d+' 퀴즈 풀기</button></div>')};
   draw();$('#wq').addEventListener('input',e=>{s.q=e.target.value;draw()});
  }else if(s.tab==='quiz'){
@@ -215,11 +219,11 @@ function essPage(){
   '<button data-act="esrnd" aria-pressed="'+!!ord+'">'+(ord?'🔀 다시 섞기':'🔀 랜덤 순서')+'</button>'+(ord?'<button data-act="esord">🔢 순서대로</button>':'')+
   '<p class="mut">'+(wo&&hm?'단어를 누르면 뜻이 보여요. 떠올려 본 뒤 눌러 확인하세요.':'단어를 길게 누르면 뜻과 발음이 나와요.')+'</p></div>'+
   '<input type="search" id="eq" placeholder="필수 표현 검색 (영어/한글)" aria-label="필수 표현 검색" value="'+esc(s.eq||'')+'" style="margin:0 0 10px">'+
-  (eq?'<p class="mut" style="margin:0 0 10px">검색 결과 '+L.length+'개'+(L.length?'':' · 찾는 표현이 없어요')+'</p>':pg)+(wo?'<div class="wolist'+(hm?' hidem':'')+'">'+L.slice(qp*PG,qp*PG+PG).map(([it,k])=>'<div class="woi" data-act="wor"><span class="un">'+(k+1)+'</span><div class="wot"><b class="eh">'+esc(it.h)+'</b><span class="pat">'+esc(it.m)+'</span>'+
-   it.rel.map(r=>'<span class="worl">＋ <b>'+esc(r.h)+'</b> <span class="pat">'+esc(r.m)+'</span></span>').join('')+'</div>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div>').join('')+'</div>':
-  '<div class="uses'+(s.ko?'':' noko')+'">'+L.slice(qp*PG,qp*PG+PG).map(([it,k])=>{return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div><span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
+  (eq?'<p class="mut" style="margin:0 0 10px">검색 결과 '+L.length+'개'+(L.length?'':' · 찾는 표현이 없어요')+'</p>':pg)+(wo?'<div class="wolist'+(hm?' hidem':'')+'">'+L.slice(qp*PG,qp*PG+PG).map(([it,k])=>'<div class="woi" data-act="wor"><span class="un">'+(k+1)+'</span><div class="wot"><b class="eh">'+esc(it.h)+'</b>'+ipaH(it.h)+'<span class="pat">'+esc(it.m)+'</span>'+
+   it.rel.map(r=>'<span class="worl">＋ <b>'+esc(r.h)+'</b> '+ipaH(r.h)+' <span class="pat">'+esc(r.m)+'</span></span>').join('')+'</div>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div>').join('')+'</div>':
+  '<div class="uses'+(s.ko?'':' noko')+'">'+L.slice(qp*PG,qp*PG+PG).map(([it,k])=>{return '<div class="use"><div class="uh"><span class="un">'+(k+1)+'</span><div><div class="ehrow"><b class="eh">'+esc(it.h)+'</b>'+sayBtn(it.h.replace(/ \/ /g,', '))+'</div>'+ipaH(it.h,'blk')+'<span class="pat">'+esc(it.m)+'</span><span class="enote">'+esc(it.n)+'</span></div></div>'+
    it.ex.map(exRow).join('')+
-   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>'}).join('')+'</div>')+
+   it.rel.map(r=>'<div class="erel"><div class="erh">＋ <b>'+esc(r.h)+'</b> '+ipaH(r.h)+' '+sayBtn(r.h.replace(/ \/ /g,', '))+' · '+esc(r.m)+'<span class="enote">'+esc(r.n)+'</span></div>'+r.ex.map(exRow).join('')+'</div>').join('')+'</div>'}).join('')+'</div>')+
   (eq?'':'<div class="row epnav"><button data-ep="'+(p0-1)+'"'+(p0>0?'':' disabled')+'>◀ 이전 10개</button><span class="mut">'+(p0+1)+' / '+np+'</span><button data-ep="'+(p0+1)+'"'+(p0<np-1?'':' disabled')+'>다음 10개 ▶</button></div>')+
   '<div class="row" style="justify-content:center;margin-top:18px"><button class="primary" data-tab="quiz">필수 표현 퀴즈 풀기</button></div>';
  const ei=$('#eq');if(ei){if(st.words._ef){ei.focus();ei.setSelectionRange(ei.value.length,ei.value.length);st.words._ef=0}ei.addEventListener('input',e=>{s.eq=e.target.value;st.words._ef=1;const y=window.scrollY;essPage();window.scrollTo(0,y)})}
@@ -271,7 +275,7 @@ function verbs(){
   '<p class="mut" style="font-size:13px">초록색 과거형은 불규칙 동사예요. 미래는 모든 동사가 will + 원형이에요.</p>';
   const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?V.filter(v=>v.base.startsWith(q)||v.past.startsWith(q)||v.ko.includes(q)):P.vseed?seeded(list,P.vseed):list;
    $('#vlist').innerHTML='<table class="vt"><thead><tr><th>현재(원형)</th><th>과거</th><th>과거분사</th><th>미래</th><th>뜻</th></tr></thead><tbody>'+
-   l.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+'</td><td class="e p">'+esc(v.past).replace(/\//g,'/<wbr>')+'</td><td class="e">'+esc(v.pp).replace(/\//g,'/<wbr>')+'</td><td class="e fu"><span class="wl">will</span> '+esc(v.base)+'</td><td class="ko">'+esc(v.ko)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 동사가 없어요.</p>')};
+   l.map(v=>'<tr class="main-row'+(v.irr?' irr':'')+'" data-v="'+esc(v.base)+'"><td class="e">'+esc(v.base)+ipaH(v.base,'blk sm')+'</td><td class="e p">'+esc(v.past).replace(/\//g,'/<wbr>')+'</td><td class="e">'+esc(v.pp).replace(/\//g,'/<wbr>')+'</td><td class="e fu"><span class="wl">will</span> '+esc(v.base)+'</td><td class="ko">'+esc(v.ko)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 동사가 없어요.</p>')};
   draw();$('#vq').addEventListener('input',e=>{s.q=e.target.value;draw()});
  }else if(s.tab==='quiz'){
   $('#body').innerHTML=seg('f',[['all','전체'],['irr','불규칙만'],['reg','규칙만']],s.f,true)+'<div id="qbox"></div>';
@@ -287,7 +291,8 @@ function verbRow(tr){
  const v=V.find(x=>x.base===tr.dataset.v);tr.classList.add('open');
  const pr=v.base==='be'?'am / is / are':v.base+' / '+sForm(v.base);
  tr.insertAdjacentHTML('afterend','<tr class="exrow open"><td colspan="5"><div class="exs">'+
-  '현재 <b>'+esc(pr)+'</b> · 과거 <b>'+esc(v.past)+'</b> · 과거분사 <b>'+esc(v.pp)+'</b> · 미래 <b>will '+esc(v.base)+'</b><br>완료 <b>have '+esc(v.pp)+'</b> · 진행 <b>be '+esc(ing(v.base))+'</b>'+
+  '<div class="fgrid">'+formCell('현재',v.base)+(v.base==='be'?'':formCell('3인칭 단수',sForm(v.base),false))+v.past.split('/').map(x=>formCell('과거',x)).join('')+v.pp.split('/').map(x=>formCell('과거분사',x)).join('')+formCell('진행 (~ing)',ing(v.base),false)+'</div>'+
+  '<div class="fsub">'+(v.base==='be'?'현재 <b>am / is / are</b> · ':'')+'미래 <b>will '+esc(v.base)+'</b> · 완료 <b>have '+esc(v.pp)+'</b> · 진행 <b>be '+esc(ing(v.base))+'</b></div>'+
   '</div>'+(v.exs.length?'<div class="vexs">'+v.exs.map(([t,e,k])=>'<div class="uex"><div><span class="vtag">'+esc(t)+'</span><p class="en">'+mark(e,findForm(v,e))+'</p><p class="ko">'+esc(k)+'</p></div>'+sayBtn(e)+'</div>').join('')+'</div>':'')+'</td></tr>');
 }
 
@@ -330,7 +335,7 @@ function adjs(){
   const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?A.filter(a=>a.en.startsWith(q)||a.comp.split(' ').pop().startsWith(q)||a.ko.includes(q)):P.aseed?seeded(list,P.aseed):list;
    const c=x=>x?esc(x).replace(/^(more|most) /,'<span class="wl">$1</span> '):'<span class="mut">—</span>';
    $('#alist').innerHTML='<table class="vt at"><thead><tr><th>원급</th><th>비교급</th><th>최상급</th><th>뜻</th></tr></thead><tbody>'+
-   l.map(a=>'<tr class="main-row'+(a.kind==='irr'?' irr':'')+'" data-a="'+esc(a.en)+'"><td class="e">'+esc(a.en)+'</td><td class="e p fu">'+c(a.comp)+'</td><td class="e fu">'+c(a.sup)+'</td><td class="ko">'+esc(a.ko)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 형용사가 없어요.</p>')};
+   l.map(a=>'<tr class="main-row'+(a.kind==='irr'?' irr':'')+'" data-a="'+esc(a.en)+'"><td class="e">'+esc(a.en)+ipaH(a.en,'blk sm')+'</td><td class="e p fu">'+c(a.comp)+'</td><td class="e fu">'+c(a.sup)+'</td><td class="ko">'+esc(a.ko)+'</td></tr>').join('')+'</tbody></table>'+(l.length?'':'<p class="mut">찾는 형용사가 없어요.</p>')};
   draw();$('#aq').addEventListener('input',e=>{s.q=e.target.value;draw()});
  }else if(s.tab==='quiz'){
   $('#body').innerHTML=seg('f',[['all','전체'],['er','-er · -est'],['more','more · most'],['none','비교 없음']],s.f,true)+'<div id="qbox"></div>';
@@ -344,7 +349,7 @@ function adjRow(tr){
  const next=tr.nextElementSibling;
  if(next&&next.classList.contains('exrow')){next.remove();tr.classList.remove('open');return}
  const a=A.find(x=>x.en===tr.dataset.a);tr.classList.add('open');
- const fl=ACMP(a)?'원급 <b>'+esc(a.en)+'</b> · 비교급 <b>'+esc(a.comp)+'</b> · 최상급 <b>the '+esc(a.sup)+'</b><br>'+({irr:'불규칙 변화',er:'짧은 형용사: -er · -est',more:'긴 형용사: more · most'}[a.kind])+' · 비교 <b>'+esc(a.comp)+' than ~</b>':'원급 <b>'+esc(a.en)+'</b> · 뜻 자체로 비교하지 않는 형용사예요';
+ const fl=ACMP(a)?'<div class="fgrid">'+formCell('원급',a.en)+formCell('비교급',a.comp)+formCell('최상급',a.sup)+'</div><div class="fsub">최상급은 보통 <b>the '+esc(a.sup)+'</b>로 써요 · '+({irr:'불규칙 변화',er:'짧은 형용사: -er · -est',more:'긴 형용사: more · most'}[a.kind])+' · 비교 <b>'+esc(a.comp)+' than ~</b></div>':'<div class="fgrid">'+formCell('원급',a.en)+'</div><div class="fsub">뜻 자체로 비교하지 않는 형용사예요</div>';
  tr.insertAdjacentHTML('afterend','<tr class="exrow open"><td colspan="4"><div class="exs">'+fl+'</div>'+
   (a.exs.length?'<div class="vexs">'+a.exs.map(([t,e,k])=>'<div class="uex"><div><span class="vtag">'+esc(t)+'</span><p class="en">'+mark(e,aForm(a,t))+'</p><p class="ko">'+esc(k)+'</p></div>'+sayBtn(e)+'</div>').join('')+'</div>':'')+'</td></tr>');
 }
@@ -431,7 +436,7 @@ function idioms(){
   $('#body').innerHTML='<input type="search" id="iq" placeholder="전체 표현에서 검색 (영어/한글)" aria-label="숙어 검색" value="'+esc(s.q)+'"><div id="ilist" style="margin-top:12px"></div>';
   const draw=()=>{const q=s.q.trim().toLowerCase();const l=q?I.filter(x=>x.en.toLowerCase().includes(q)||x.ko.includes(q)):list;
    $('#ilist').innerHTML='<p class="mut" style="margin:0 0 10px">'+(q?'검색 결과 '+l.length+'개':LV[lv]+' 표현 '+l.length+'개')+'</p><div class="cards">'+
-   l.map(x=>'<div class="wc"><div class="en">'+esc(x.en)+(q?'<span class="pos">'+LV[x.lv]+'</span>':'')+'</div>'+sayBtn(x.ex)+'<div class="ko">'+esc(x.ko)+'</div><div class="ex tk">'+esc(x.ex)+'<br><span class="bk">'+esc(x.exko)+'</span></div></div>').join('')+'</div>'+(l.length?'':'<p class="mut">찾는 표현이 없어요.</p>')};
+   l.map(x=>'<div class="wc"><div class="en">'+esc(x.en)+(q?'<span class="pos">'+LV[x.lv]+'</span>':'')+ipaH(x.en)+'</div>'+sayBtn(x.ex)+'<div class="ko">'+esc(x.ko)+'</div><div class="ex tk">'+esc(x.ex)+'<br><span class="bk">'+esc(x.exko)+'</span></div></div>').join('')+'</div>'+(l.length?'':'<p class="mut">찾는 표현이 없어요.</p>')};
   draw();$('#iq').addEventListener('input',e=>{s.q=e.target.value;draw()});
  }else if(s.tab==='quiz'){
   $('#body').innerHTML='<div id="qbox"></div>';

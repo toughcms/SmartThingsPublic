@@ -304,3 +304,17 @@ h2{font-size:19px;margin:28px 0 10px}
 .wbadge.ok{color:var(--mintdeep)}.wbadge.no{color:light-dark(#d92d20,#ff6b5e)}
 .wnav{justify-content:space-between;margin-top:14px}
 .wend h3{margin:0 0 8px}
+/* 발음기호 */
+.ipa{font:400 13px/1.4 'Lucida Sans Unicode','Segoe UI','Noto Sans',var(--en),sans-serif;color:var(--mut);margin-left:6px;letter-spacing:.01em}
+.ipa.blk{display:block;margin:2px 0 0}
+.ipa.sm{font-size:11px;font-weight:400}
+.wc .en .ipa{display:block;margin:2px 0 0;font-weight:400}
+.ehrow+.ipa{margin:0 0 4px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:2px 0 8px}
+.fc{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:7px 8px 7px 12px}
+.fc .fl{grid-column:1/-1;font-size:11px;color:var(--mut)}
+.fc b{font:700 16px var(--en)}
+.fc .ipa{grid-column:1;margin:0}
+.fc .say{grid-row:2/4;grid-column:2;min-height:36px;min-width:36px;padding:0}
+.fsub{font-size:13px;color:var(--mut);margin:0 0 6px}
+.fsub b{color:var(--ink);font-family:var(--en)}

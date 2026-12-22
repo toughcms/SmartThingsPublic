@@ -320,7 +320,8 @@ def fnv(t):  # app.js 의 akey() 와 같은 계산 (UTF-16 코드 단위 기준 
 texts = []
 for w in words: texts += [w[0], w[3]]
 for v in verbs: texts += [v[0], v[4]] + [x[1] for x in v[8]]
-for a in adjs: texts += [a[0]] + [x[1] for x in a[8]]
+for a in adjs: texts += [a[0]] + [x for x in (a[1], a[2]) if x] + [x[1] for x in a[8]]
+for v in verbs: texts += [f for f in v[1].split('/') + v[2].split('/')]
 for w in write: texts += [q[2] for q in w['q']]
 for i in idioms: texts += [i[0], i[3]]
 for t in sents: texts.append(t[0])
